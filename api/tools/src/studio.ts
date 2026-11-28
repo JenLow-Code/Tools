@@ -194,7 +194,7 @@ export async function studioRoute(request:Request,env:Env){
    const byId=new Map(rows.results.map((p:any)=>[p.id,p]));
    for(const item of clean.items){if(!item.productId)continue;const p:any=byId.get(item.productId);if(!p)return err('unknown_catalogue_product',400);item.name=p.model;item.brand=p.brand;item.category=p.category_key;if(item.dimensionsStatus==='unknown'&&p.dimensions_status!=='unknown'){const d=parseJSON(p.dimensions_json,{});item.widthCm=d.widthCm??null;item.heightCm=d.heightCm??null;item.depthCm=d.depthCm??null;item.dimensionsStatus=p.dimensions_status;item.dimensionsSourceUrl=p.dimensions_source_url;item.dimensionsSourceName=p.dimensions_source_name;}if(!item.sceneImageUrl&&p.scene_image_review_status==='front_verified'){item.sceneImageUrl=p.scene_image_url;item.sceneImageKind=p.scene_image_kind??'photo';}}
   }
-  const catalogKeys=[...new Set([...clean.studios.flatMap((s:any)=>[...s.furniture.map((f:any)=>f.catalogKey),...s.decor.map((d:any)=>d.catalogKey)]).filter(Boolean))];
+  const catalogKeys=[...new Set(clean.studios.flatMap((s:any)=>[...s.furniture.map((f:any)=>f.catalogKey),...s.decor.map((d:any)=>d.catalogKey)]).filter(Boolean))];
   if(catalogKeys.length){
    const rows=await env.CORE_DB.prepare("SELECT catalog_key,asset_type,kind,label,default_width_cm,default_height_cm,default_depth_cm FROM tool_studio_scene_catalog WHERE is_active=1 AND catalog_key IN (SELECT value FROM json_each(?))").bind(JSON.stringify(catalogKeys)).all();
    const byKey=new Map(rows.results.map((a:any)=>[a.catalog_key,a]));
