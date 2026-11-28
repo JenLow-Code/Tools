@@ -4,8 +4,9 @@
  * No functional endpoint is forwarded until the Tools backend is installed
  * and its resource authorization contract is verified.
  */
+import {studioRoute} from './studio.ts';
 type Fetcher={fetch(request:Request):Promise<Response>};
-type Env={SECURITY?:Fetcher;ALLOWED_ORIGIN?:string};
+type Env={SECURITY?:Fetcher;ALLOWED_ORIGIN?:string;CORE_DB?:Parameters<typeof studioRoute>[1]['CORE_DB']};
 const routes=new Map<string,{method:string;path:string}>([
   ['/core/identity',{method:'GET',path:'/v1/auth/me'}],
   ['/core/auth/supabase/exchange',{method:'POST',path:'/v1/auth/supabase/exchange'}],
@@ -37,11 +38,13 @@ export async function handle(request:Request,env:Env):Promise<Response>{
   const json=(data:unknown,status=200)=>finish(Response.json(data,{status}));
   const error=(code:string,status:number)=>json({error:{code,requestId}},status);
   if(origin&&!allowed)return error('origin_not_allowed',403);
+  const studio=url.pathname==='/tools/studios/workspace';
   const route=routes.get(url.pathname);
   if(request.method==='OPTIONS'){
-    if(!route)return error('route_not_found',404);
+    if(!route&&!studio)return error('route_not_found',404);
     return finish(new Response(null,{status:204}));
   }
+  if(studio)return finish(await studioRoute(request,env));
   if(url.pathname==='/health'&&request.method==='GET')return json({status:'ok',product:'tools',security:env.SECURITY?'bound':'not_configured',functionalBackend:'not_connected'});
   if(!route)return error('route_not_found',404);
   if(request.method!==route.method)return error('method_not_allowed',405);
