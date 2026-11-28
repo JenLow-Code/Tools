@@ -86,6 +86,8 @@ export default {
   "Add to comparison": "Ajouter à la comparaison",
   "Remove from comparison": "Retirer de la comparaison",
   "Clear comparison": "Tout effacer",
+  "Collapse comparison tray": "Réduire le comparateur",
+  "Expand comparison tray": "Déployer le comparateur",
   "Select products": "Sélectionner du matériel",
   "Select at least two products from the catalogue to compare them.": "Sélectionnez au moins deux produits dans le catalogue pour les comparer.",
   "You can compare up to six products.": "Vous pouvez comparer jusqu’à six produits.",

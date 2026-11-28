@@ -1,7 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from "react";
 import {
   ArrowLeft, ArrowRight, ArrowUpRight, Bell, Check, CheckCircle2,
-  ChevronRight, Download, Filter, GitCompareArrows, Globe, Heart, Home, Info, Layers3,
+  ChevronDown, ChevronUp, ChevronRight, Download, Filter, GitCompareArrows, Globe, Heart, Home, Info, Layers3,
   LayoutGrid, List, MapPin, Mic2, Package, Pencil, Plus, Search, ShieldCheck,
   ShoppingBag, SlidersHorizontal, Sparkles, Trash2, X
 } from "lucide-react";
@@ -15,19 +15,12 @@ import {
 } from "./data.js";
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { useT, LOCALES } from "./i18n.jsx";
-import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE } from "./ui-state.js";
+import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE, routeFromPath, pathForNavigation } from "./ui-state.js";
 import "./styles.css";
 
-// Official JenLow Tools mark (from the brand source): a cyan→blue equaliser
-// on a transparent background. Unique gradient id per instance.
-function JlWave({className = "jl-wave"}) {
-  const gid = "wave" + useId().replace(/[^a-zA-Z0-9]/g, "");
-  return (
-    <svg className={className} viewBox="0 0 120 120" aria-hidden="true">
-      <defs><linearGradient id={gid} x2=".3" y2="1"><stop stopColor="#00e9ed"/><stop offset="1" stopColor="#003bff"/></linearGradient></defs>
-      <g fill="none" stroke={`url(#${gid})`} strokeWidth="11" strokeLinecap="round"><path d="M8 73v12m18-29v38m19-68v82m18-64v13m20-70v78m19-30v25m18-15v13"/></g>
-    </svg>
-  );
+// Original symbol from the shared JenLow Marketing / Branding folder.
+function JlWave({className="jl-wave"}){
+  return <img className={className+" official-tools-mark"} src="/assets/brand/logo-hardware.png" alt=""/>;
 }
 
 const KEY = "jenlow-tools-front-v1";
@@ -179,20 +172,24 @@ function App() {
   useEffect(()=>{fetchCatalogue().then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
   useEffect(()=>{fetchMarket().then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
   const [restored]=useState(()=>readNavigation());
-  const [page,setPage]=useState(restored.page);
-  const [studioId,setStudioId]=useState(restored.studioId);
-  const [studioOpen,setStudioOpen]=useState(restored.studioOpen);
+  const [route,setRoute]=useState(()=>routeFromPath(window.location.pathname,restored));
+  const {page,studioId,studioOpen,exploreTab}=route;
+  const setPage=page=>setRoute(r=>({...r,page}));
+  const setStudioId=studioId=>setRoute(r=>({...r,studioId}));
+  const setStudioOpen=studioOpen=>setRoute(r=>({...r,studioOpen}));
+  const setExploreTab=exploreTab=>setRoute(r=>({...r,exploreTab}));
   const previousPage=useRef(page);
+  const initialRoute=useRef(true);
   const [activeLocation,setActiveLocation]=useState("All locations");
   const [itemSearch,setItemSearch]=useState("");
   const [modal,setModal]=useState(null);
   const [selectedItem,setSelectedItem]=useState(null);
-  const [exploreTab,setExploreTab]=useState(restored.exploreTab);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
   const [fitOnly,setFitOnly]=useState(false);
   const [compareIds,setCompareIds]=useState(restored.compareIds);
+  const [trayCollapsed,setTrayCollapsed]=useState(restored.trayCollapsed);
   const [marketTab,setMarketTab]=useState("all");
   const [marketType,setMarketType]=useState("all");
   const [marketCategory,setMarketCategory]=useState("all");
@@ -211,7 +208,9 @@ function App() {
   const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
   useEffect(()=>{document.title="JenLow Tools — "+pageTitle;},[pageTitle]);
   useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
-  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds});},[page,studioId,studioOpen,exploreTab,compareIds]);
+  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
+  useEffect(()=>{const onPop=()=>setRoute(r=>routeFromPath(window.location.pathname,r));window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
+  useEffect(()=>{const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path+window.location.search+window.location.hash);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route]);
 
   // ---- studios, locations, items ----
   const studios=store.studios;
@@ -244,6 +243,7 @@ function App() {
   const pickCategory=(c)=>{setExploreCategory(c);setExploreTab("browse");goToList();};
   const compareProduct=(p)=>{
     if(!compareIds.includes(p.id)&&compareIds.length>=MAX_COMPARE){notify(t("You can compare up to six products."));return;}
+    if(compareIds.length===0)setTrayCollapsed(false);
     setCompareIds(ids=>toggleCompared(ids,p.id));
   };
   const openComparison=()=>{setExploreTab("compare");goToList();};
@@ -332,7 +332,7 @@ function App() {
           <a className="ecosystem-link" href="https://jenlow.net" target="_blank" rel="noreferrer" title="JenLow ecosystem"><LayoutGrid size={17}/></a>
         </div>
       </header>
-      <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?" has-compare-tray":"")}>
+      <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
         {page==="studio"&&<div className="page-studio">
           <div className="studio-main">
             {!studioOpen&&<>
@@ -428,9 +428,9 @@ function App() {
               </table>
             </div>}
           </div>}
-          {exploreTab==="browse"&&compared.length>0&&<aside className="compare-tray" aria-label={t("Comparison selection")}>
-            <div className="compare-tray-head"><div className="compare-tray-title"><GitCompareArrows size={18}/><strong>{t("Comparison selection")} · {compared.length}/{MAX_COMPARE}</strong></div><button type="button" className="compare-clear" onClick={()=>setCompareIds([])}>{t("Clear comparison")}</button></div>
-            <div className="compare-tray-body"><div className="compare-tray-products">{compared.map(p=><div className="compare-tray-item" key={p.id}>{p.image&&<img src={p.image} alt=""/>}<span>{p.brand} {p.model}</span><button type="button" className="compare-remove" onClick={()=>setCompareIds(ids=>ids.filter(id=>id!==p.id))} aria-label={t("Remove from comparison")+" "+p.model}><X size={15}/></button></div>)}</div><button type="button" className="primary-button compare-submit" onClick={openComparison} disabled={compared.length<2}><GitCompareArrows size={16}/> {t("Compare")} ({compared.length})</button></div>
+          {exploreTab==="browse"&&compared.length>0&&<aside className={"compare-tray"+(trayCollapsed?" is-collapsed":"")} aria-label={t("Comparison selection")}>
+            <div className="compare-tray-head"><div className="compare-tray-title"><GitCompareArrows size={18}/><strong>{t("Comparison selection")} · {compared.length}/{MAX_COMPARE}</strong></div><div className="compare-tray-controls"><button type="button" className="compare-clear" onClick={()=>{setCompareIds([]);setTrayCollapsed(false);}}>{t("Clear comparison")}</button><button type="button" className="compare-collapse" aria-expanded={!trayCollapsed} aria-controls="comparison-tray-body" aria-label={t(trayCollapsed?"Expand comparison tray":"Collapse comparison tray")} title={t(trayCollapsed?"Expand comparison tray":"Collapse comparison tray")} onClick={()=>setTrayCollapsed(v=>!v)}>{trayCollapsed?<ChevronUp size={19}/>:<ChevronDown size={19}/>}</button></div></div>
+            <div id="comparison-tray-body" className="compare-tray-body" hidden={trayCollapsed}><div className="compare-tray-products">{compared.map(p=><div className="compare-tray-item" key={p.id}>{p.image&&<img src={p.image} alt=""/>}<span>{p.brand} {p.model}</span><button type="button" className="compare-remove" onClick={()=>setCompareIds(ids=>ids.filter(id=>id!==p.id))} aria-label={t("Remove from comparison")+" "+p.model}><X size={15}/></button></div>)}</div><button type="button" className="primary-button compare-submit" onClick={openComparison} disabled={compared.length<2}><GitCompareArrows size={16}/> {t("Compare")} ({compared.length})</button></div>
           </aside>}
         </div>}
 
