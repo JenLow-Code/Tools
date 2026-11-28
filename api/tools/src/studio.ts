@@ -12,10 +12,11 @@ const portKeys=new Set(['micOut','micIn','phantomRequired','phantom48','lineOut'
 const boolKeys=new Set(['micOut','micIn','phantomRequired','phantom48','active','instrumentOut','instrumentIn']);
 const connectors=new Set(['TRS','XLR','RCA','jack6','jack3','ADAT','SPDIF_COAX','SPDIF_OPTICAL','AES3_XLR','MIDI_DIN','HDMI','DISPLAYPORT']);
 const countKeys=new Set(['micInputCount','lineOutputCount','headphoneOutputCount']);
+const fieldConnectors:Record<string,string[]>={lineOut:['TRS','XLR','RCA'],lineIn:['TRS','XLR','RCA'],headphoneOut:['jack6','jack3'],headphoneIn:['jack6','jack3'],digitalOut:['ADAT','SPDIF_COAX','SPDIF_OPTICAL','AES3_XLR','MIDI_DIN'],digitalIn:['ADAT','SPDIF_COAX','SPDIF_OPTICAL','AES3_XLR','MIDI_DIN'],videoOut:['HDMI','DISPLAYPORT'],videoIn:['HDMI','DISPLAYPORT']};
 function validText(v:any,max:number,empty=false){return typeof v==='string'&&v.length<=max&&(empty||v.trim().length>0);}
 function id(v:any){return typeof v==='string'&&UUID.test(v);}
 function geom(o:any){return o&&['x','y','w','h'].every(k=>Number.isFinite(o[k])&&Number.isInteger(o[k]))&&o.x>=0&&o.y>=0&&o.w>=20&&o.h>=20&&o.x+o.w<=1000&&o.y+o.h<=600;}
-function ports(p:any){return p&&typeof p==='object'&&!Array.isArray(p)&&Object.entries(p).every(([k,v])=>portKeys.has(k)&&(boolKeys.has(k)?typeof v==='boolean':countKeys.has(k)?typeof v==='number'&&Number.isInteger(v)&&v>=0&&v<=256:Array.isArray(v)&&v.length<=8&&v.every(x=>connectors.has(x as string))));}
+function ports(p:any){return p&&typeof p==='object'&&!Array.isArray(p)&&Object.entries(p).every(([k,v])=>portKeys.has(k)&&(boolKeys.has(k)?typeof v==='boolean':countKeys.has(k)?typeof v==='number'&&Number.isInteger(v)&&v>=0&&v<=256:Array.isArray(v)&&v.length<=8&&new Set(v).size===v.length&&v.every(x=>fieldConnectors[k]?.includes(x as string))));}
 export function validateWorkspace(body:any){
  if(!body||!Number.isSafeInteger(body.revision)||body.revision<0||!Array.isArray(body.studios)||!Array.isArray(body.items)||body.studios.length>20||body.items.length>500)return false;
  const seen=new Set<string>(),studios=new Map<string,any>();

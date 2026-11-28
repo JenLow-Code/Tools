@@ -12,7 +12,7 @@ import StudioWorkspace from "./StudioWorkspace.jsx";
 import ToolsPage from "./ToolsPage.jsx";
 import {
   CHECKED_AT, categories as seedCategories, products as seedProducts,
-  market as seedMarket, otherStudios, catName, productByModel
+  market as seedMarket, catName, productByModel
 } from "./data.js";
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { useT, LOCALES } from "./i18n.jsx";
@@ -25,13 +25,6 @@ function JlWave({className="jl-wave"}){
 }
 
 const KEY = "jenlow-tools-front-v1";
-const DEFAULT_LOCATIONS = ["Desk", "Rack", "Storage", "Cellar"];
-const BASE = {
-  setupComplete: false, studioName: "My Home Studio", purpose: "Music production", daw: "",
-  studios: [], items: [], listings: [], requests: [], wishlist: []
-};
-// The first four locations of a studio occupy the four hotspots of the sample room, even if renamed.
-const SLOTS = [{left:"40%",top:"67%"},{left:"74%",top:"44%"},{left:"82%",top:"75%"},{left:"14%",top:"75%"}];
 const NAV = [
   {key:"studio", label:"My Studio"},
   {key:"equipment", label:"Equipment"},
@@ -87,10 +80,7 @@ function App() {
   const setExploreTab=exploreTab=>setRoute(r=>({...r,exploreTab}));
   const previousPage=useRef(page);
   const initialRoute=useRef(true);
-  const [activeLocation,setActiveLocation]=useState("All locations");
-  const [itemSearch,setItemSearch]=useState("");
   const [modal,setModal]=useState(null);
-  const [selectedItem,setSelectedItem]=useState(null);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
@@ -106,7 +96,6 @@ function App() {
   const [marketSearch,setMarketSearch]=useState("");
   const [marketView,setMarketView]=useState("cards");
   const [toast,setToast]=useState("");
-  const [itemForm,setItemForm]=useState({name:"",brand:"",category:"microphones",location:"Desk",quantity:1,serial:"",condition:"Good"});
   const [offerForm,setOfferForm]=useState({type:"rent",price:"",location:"",availability:"Available",itemId:"",newName:"",newBrand:"",newCategory:"microphones"});
   const [requestForm,setRequestForm]=useState({title:"",category:"microphones",location:"",type:"borrow"});
 
@@ -125,11 +114,7 @@ function App() {
   const studio=studios.find(s=>s.id===studioId)||studios[0]||{id:"",name:"",locations:[]};
   const locations=studio.locations;
   const allActive=verifiedSnapshot.items.filter(x=>x.status!=="Sold");
-  const studioItems=verifiedSnapshot.items.filter(x=>x.studioId===studio.id);
   const activeItems=allActive.filter(x=>x.studioId===studio.id);
-  const availableCount=activeItems.filter(x=>x.status==="Available").length;
-  const countIn=(loc)=>activeItems.filter(x=>x.location===loc).length;
-  const inventory=activeItems.filter(x=>(activeLocation==="All locations"||x.location===activeLocation)&&[x.name,x.brand,x.category,x.location,x.serial].join(" ").toLowerCase().includes(itemSearch.trim().toLowerCase()));
 
   // ---- marketplace ----
   const userOffers=store.listings.map(o=>({...o,direction:"offer",source:"tools",isSample:false,mine:true}));
@@ -157,7 +142,6 @@ function App() {
   const openComparison=()=>{setExploreTab("compare");goToList();};
 
   const notify=(s)=>setToast(s);
-  const selectStudio=(id,keepOpen)=>{setStudioId(id);setStudioOpen(!!keepOpen);setActiveLocation("All locations");setItemSearch("");};
   const openAdd=(product)=>{setStudioAddRequest({id:crypto.randomUUID(),product:product||null});setModal(null);setPage("studio");setStudioOpen(true);};
   const openOffer=(id)=>{setOfferForm({type:"rent",price:"",location:"",availability:"Available",itemId:id||activeItems[0]?.id||allActive[0]?.id||"__new",newName:"",newBrand:"",newCategory:"Microphones"});setModal({type:"offer"});};
   const createOffer=(e)=>{e.preventDefault();

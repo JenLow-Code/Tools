@@ -1,0 +1,8 @@
+import React,{useState} from 'react';import{createRoot}from'react-dom/client';import StudioWorkspace from '../src/StudioWorkspace.jsx';
+// Test-only endpoint emulation, deliberately excluded from production build. Not evidence of real user login.
+const fixture={revision:0,studios:[],items:[]};
+const catalogue={categories:[{id:'interfaces',name:'Interfaces'},{id:'microphones',name:'Microphones'}],products:[{id:'11111111-1111-4111-8111-111111111111',legacyKey:'focusrite-scarlett-2i2-4th',brand:'Focusrite',model:'Scarlett 2i2 4th Gen',category:'interfaces',image:'/assets/products/focusrite-scarlett-2i2-4th.png',specs:{},sources:[]},{id:'22222222-2222-4222-8222-222222222222',legacyKey:'shure-sm58',brand:'Shure',model:'SM58',category:'microphones',specs:{Type:'Dynamique',Connectique:'XLR 3 broches'},sources:[]}]};
+let snapshot=structuredClone(fixture);
+const identity={account:{id:'test-account'},busy:false,async studioRequest(method,body){if(method==='GET')return {...structuredClone(snapshot),catalogue};snapshot={...structuredClone(body),revision:body.revision+1};return {revision:snapshot.revision};}};
+function Harness(){const [opened,setOpened]=useState(true),[key,setKey]=useState(0);return <><button onClick={()=>setKey(k=>k+1)}>Reload fixture workspace</button><StudioWorkspace key={key} identity={identity} locale="fr" opened={opened} setOpened={setOpened} addRequest={null} onConsumed={()=>{}} onSignIn={()=>{}} onSnapshot={()=>{}} active/></>;}
+createRoot(document.getElementById('root')).render(<Harness/>);

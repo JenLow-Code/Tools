@@ -16,9 +16,7 @@ export function productPorts(product){if(!product)return {};const s=product.spec
 export function evidence(product){return VERIFIED[product?.legacyKey||product?.id]?.source||product?.sources?.[0]?.url||null;}
 const result=(status,rule,detail,accessories=[])=>({status,rule,detail,accessories});
 const known=(p,k)=>Object.hasOwn(p,k);
-export function assess(a,b){
- let x=a.ports||{},y=b.ports||{};
- if((known(y,'micOut')&&known(x,'micIn'))||(known(y,'instrumentOut')&&known(x,'instrumentIn'))||(known(y,'lineOut')&&known(x,'lineIn'))||(known(y,'headphoneOut')&&known(x,'headphoneIn'))||(known(y,'digitalOut')&&known(x,'digitalIn'))||(known(y,'videoOut')&&known(x,'videoIn'))) [x,y]=[y,x];
+function assessDirection(x,y){
  if(known(x,'micOut')&&known(y,'micIn')){
   if(!x.micOut||!y.micIn)return result('incompatible','Microphone XLR','Pas de liaison XLR micro directe déclarée.');
   if(x.phantomRequired===true&&y.phantom48===false)return result('incompatible','Microphone XLR','Le micro exige 48 V, indisponible sur cette entrée.',['Préampli / alimentation fantôme adaptée']);
@@ -37,6 +35,7 @@ export function assess(a,b){
  for(const [out,inp,label] of [['digitalOut','digitalIn','Numérique / MIDI'],['videoOut','videoIn','Écran vidéo']]){if(Array.isArray(x[out])&&Array.isArray(y[inp])){const same=x[out].find(p=>y[inp].includes(p));if(!same)return result('incompatible',label,'Aucun protocole ou connecteur commun documenté. Un convertisseur peut être nécessaire.');return result('conditional',label,'Liaison '+same+' possible; vérifier '+(label==='Écran vidéo'?'résolution, fréquence et version du port.':'sens, fréquence, synchronisation ou configuration MIDI selon le protocole.'),['Câble '+same]);}}
  return result('unknown','Données manquantes','Aucune liaison documentée dans ce moteur; renseigner les ports et consulter les manuels.');
 }
+export function assess(a,b){const x=a.ports||{},y=b.ports||{};const left=assessDirection(x,y),right=assessDirection(y,x);const rank={compatible:3,conditional:2,incompatible:1,unknown:0};return rank[right.status]>rank[left.status]?right:left;}
 export function complements(item,products,owned=new Set()){return products.filter(p=>!owned.has(p.id)&&p.id!==item.productId).map(p=>({product:p,...assess(item,{ports:productPorts(p)})})).filter(p=>p.status==='compatible').slice(0,6);}
 
 export function assessBundle(hub,devices){const links=devices.map(item=>({item,...assess(hub,item)}));const ports=hub.ports||{},micCount=devices.filter(i=>i.ports?.micOut===true).length;const known=typeof ports.micInputCount==='number';return {links,micCount,micCapacity:known?ports.micInputCount:null,micStatus:!micCount?'not_applicable':!known?'unknown':micCount>ports.micInputCount?'incompatible':'compatible'};}
