@@ -1,10 +1,185 @@
-export const STYLES={minimal:{label:'Minimaliste',wall:'#e6e9ed',floor:'#b9bdc2',trim:'#85909b',furniture:'#b79e84'},industrial:{label:'Industriel',wall:'#657078',floor:'#393f45',trim:'#2d333b',furniture:'#9a7652'},warm:{label:'Studio chaleureux',wall:'#d7c3a9',floor:'#957253',trim:'#745d4a',furniture:'#ad7950'},live:{label:'Live / scène',wall:'#242b38',floor:'#171d28',trim:'#445578',furniture:'#40474f'}};
-export const FURNITURE={desk:{label:'Bureau',w:440,h:170},rack:{label:'Rack',w:125,h:235},shelf:{label:'Étagère',w:250,h:140},stand:{label:'Support',w:95,h:180},zone:{label:'Zone',w:220,h:150}};
-export const WIDTH=1000,HEIGHT=600;
-export const clamp=(n,min,max)=>Math.round(Math.max(min,Math.min(max,n)));
-export function geometry(o){const w=clamp(o.w,20,WIDTH),h=clamp(o.h,20,HEIGHT);return {...o,w,h,x:clamp(o.x,0,WIDTH-w),y:clamp(o.y,0,HEIGHT-h)};}
-export function snapPlacement(p,furniture){const base=geometry({...p,anchorId:null});let best=26,result=base;for(const f of furniture){if(f.kind==='zone')continue;const overlaps=base.x+base.w>f.x&&base.x<f.x+f.w;const gap=Math.abs(base.y+base.h-f.y);if(overlaps&&base.w<=f.w&&gap<best&&f.y>=base.h){best=gap;result={...base,x:clamp(base.x,f.x,f.x+f.w-base.w),y:f.y-base.h,anchorId:f.id};}}if(result.anchorId===null){const z=furniture.find(f=>f.kind==='zone'&&base.x+base.w/2>=f.x&&base.x+base.w/2<=f.x+f.w&&base.y+base.h/2>=f.y&&base.y+base.h/2<=f.y+f.h);if(z)result={...base,anchorId:z.id};}return geometry(result);}
-export function moveFurniture(old,next,items){const f=geometry(next);return items.map(i=>{const p=i.placement;if(p?.anchorId!==old.id)return i;const moved=geometry({...p,x:p.x+f.x-old.x,y:p.y+f.y-old.y});if(f.kind==='zone'){const g=geometry({...p,x:f.x+(p.x-old.x)*f.w/old.w,y:f.y+(p.y-old.y)*f.h/old.h});return {...i,placement:{...g,anchorId:f.id}};}if(p.w>f.w||p.h>f.y)return {...i,placement:{...moved,anchorId:null}};return {...i,placement:geometry({...p,x:clamp(f.x+(p.x-old.x),f.x,f.x+f.w-p.w),y:f.y-p.h,anchorId:f.id})};});}
-export const detachFurniture=(items,id)=>items.map(i=>i.placement?.anchorId===id?{...i,placement:{...i.placement,anchorId:null}}:i);
-export function createStudio(name){return {id:crypto.randomUUID(),name:name.trim(),style:'minimal',locations:[],furniture:[]};}
-export function itemSize(category){return category==='monitoring'?{w:100,h:145}:category==='microphones'?{w:56,h:120}:category==='interfaces'?{w:150,h:65}:category==='midi'?{w:230,h:65}:category==='screens'?{w:220,h:145}:category==='instruments'?{w:90,h:190}:{w:130,h:100};}
+export const STYLES = [
+  { key: 'minimal', label: 'Minimaliste', description: 'Clair, épuré et fonctionnel' },
+  { key: 'industrial', label: 'Industriel', description: 'Bois, métal et matières brutes' },
+  { key: 'neon', label: 'Néon', description: 'Lumières magenta, cyan et violet' },
+  { key: 'warm', label: 'Chaleureux', description: 'Bois, tapis et lumière ambrée' },
+  { key: 'live', label: 'Live', description: 'Répétition, instruments et performance' },
+];
+
+export const STATUS_OPTIONS = ['Available', 'In use', 'Lent out', 'Rented out', 'In repair', 'Sold', 'Lost', 'Retired'];
+export const CONDITION_OPTIONS = ['New', 'Excellent', 'Good', 'Fair', 'Needs repair'];
+export const FUNCTIONAL_ZONES = [
+  { key: 'workstation', label: 'Poste de travail' },
+  { key: 'listening', label: 'Écoute' },
+  { key: 'recording', label: 'Enregistrement' },
+  { key: 'storage', label: 'Rangement' },
+  { key: 'instruments', label: 'Instruments' },
+  { key: 'live', label: 'Live / répétition' },
+];
+
+export const CATEGORY_VISUALS = {
+  monitoring: { widthCm: 21, heightCm: 35 },
+  interfaces: { widthCm: 22, heightCm: 6 },
+  consoles: { widthCm: 45, heightCm: 18 },
+  microphones: { widthCm: 6, heightCm: 20 },
+  midi: { widthCm: 60, heightCm: 12 },
+  keyboards: { widthCm: 125, heightCm: 14 },
+  samplers: { widthCm: 35, heightCm: 10 },
+  instruments: { widthCm: 38, heightCm: 105 },
+  computers: { widthCm: 35, heightCm: 28 },
+  casques: { widthCm: 20, heightCm: 22 },
+  other: { widthCm: 25, heightCm: 18 },
+};
+
+export function createId() {
+  return globalThis.crypto?.randomUUID?.() ?? ('studio-' + Date.now() + '-' + Math.floor(Math.random() * 1e9));
+}
+
+export function createStudio(name, template = null, sceneStyle = 'minimal') {
+  return {
+    id: createId(),
+    name: name.trim() || 'Mon studio',
+    style: sceneStyle,
+    sceneStyle,
+    room: template ? {
+      widthCm: Number(template.widthCm),
+      heightCm: Number(template.heightCm),
+      depthCm: Number(template.depthCm),
+    } : null,
+    roomTemplate: template?.key ?? null,
+    archivedAt: null,
+    locations: ['Bureau', 'Rack', 'Rangement'],
+    furniture: [],
+    decor: [],
+    zones: [],
+  };
+}
+
+export function validRoom(room) {
+  return !!room &&
+    Number.isFinite(room.widthCm) && room.widthCm >= 120 && room.widthCm <= 2000 &&
+    Number.isFinite(room.heightCm) && room.heightCm >= 180 && room.heightCm <= 1000 &&
+    Number.isFinite(room.depthCm) && room.depthCm >= 100 && room.depthCm <= 2000;
+}
+
+export function cmToPercent(value, total) {
+  if (!Number.isFinite(value) || !Number.isFinite(total) || total <= 0) return 0;
+  return (value / total) * 100;
+}
+
+export function sceneObjectStyle(object, room) {
+  if (!validRoom(room)) return {};
+  return {
+    left: String(cmToPercent(object.xCm, room.widthCm)) + '%',
+    top: String(cmToPercent(object.yCm, room.heightCm)) + '%',
+    width: String(cmToPercent(object.widthCm, room.widthCm)) + '%',
+    height: String(cmToPercent(object.heightCm, room.heightCm)) + '%',
+  };
+}
+
+export function isOutOfBounds(object, room) {
+  if (!validRoom(room) || !object) return false;
+  return object.xCm < 0 || object.yCm < 0 ||
+    object.xCm + object.widthCm > room.widthCm + 0.001 ||
+    object.yCm + object.heightCm > room.heightCm + 0.001;
+}
+
+export function outOfBoundsObjects(studio) {
+  if (!validRoom(studio?.room)) return [];
+  const room = studio.room;
+  const objects = [
+    ...(studio.furniture ?? []).map((item) => ({ ...item, objectType: 'furniture' })),
+    ...(studio.decor ?? []).filter((item) => item.surface === 'wall').map((item) => ({ ...item, objectType: 'decor' })),
+    ...(studio.zones ?? []).map((item) => ({ ...item, objectType: 'zone' })),
+    ...(studio.items ?? []).filter((item) => item.placement).map((item) => ({
+      ...item.placement,
+      id: item.id,
+      name: item.name,
+      objectType: 'equipment',
+    })),
+  ];
+  return objects.filter((object) => isOutOfBounds(object, room));
+}
+
+export function itemVisualSize(item, product = null) {
+  const widthCm = item?.widthCm ?? product?.dimensions?.widthCm;
+  const heightCm = item?.heightCm ?? product?.dimensions?.heightCm;
+  const depthCm = item?.depthCm ?? product?.dimensions?.depthCm;
+  const status = item?.dimensionsStatus ?? product?.dimensionsStatus ?? 'unknown';
+  if (Number.isFinite(widthCm) && Number.isFinite(heightCm)) {
+    return { widthCm, heightCm, depthCm: Number.isFinite(depthCm) ? depthCm : null, status };
+  }
+  const category = String(item?.category ?? product?.category ?? 'other').toLowerCase();
+  const fallback = CATEGORY_VISUALS[category] ?? CATEGORY_VISUALS.other;
+  return { ...fallback, depthCm: null, status: 'unknown', isVisualEstimate: true };
+}
+
+export function detachFurniture(items, furnitureId) {
+  return (items ?? []).map((item) => item.placement?.anchorId === furnitureId
+    ? { ...item, placement: { ...item.placement, anchorId: null } }
+    : item);
+}
+
+export function detachZone(items, zoneId) {
+  return (items ?? []).map((item) => item.placement?.zoneId === zoneId
+    ? { ...item, placement: { ...item.placement, zoneId: null } }
+    : item);
+}
+
+export function moveFurniture(previous, next, items) {
+  const dx = next.xCm - previous.xCm;
+  const dy = next.yCm - previous.yCm;
+  return (items ?? []).map((item) => {
+    const placement = item.placement;
+    if (!placement || placement.anchorId !== previous.id) return item;
+    const widthCm = placement.widthCm;
+    const heightCm = placement.heightCm;
+    const relativeX = placement.xCm - previous.xCm;
+    const xCm = next.xCm + relativeX;
+    const yCm = next.yCm - heightCm;
+    const fits = Number.isFinite(widthCm) && Number.isFinite(heightCm) &&
+      widthCm <= next.widthCm && xCm >= next.xCm &&
+      xCm + widthCm <= next.xCm + next.widthCm &&
+      yCm >= 0;
+    if (!fits) return { ...item, placement: { ...placement, anchorId: null, xCm: placement.xCm + dx, yCm: placement.yCm + dy } };
+    return { ...item, placement: { ...placement, xCm, yCm } };
+  });
+}
+
+export function snapPlacement(placement, furniture, zones = [], snapDistanceCm = 14) {
+  let next = { ...placement, anchorId: null, zoneId: null };
+  const centerX = next.xCm + next.widthCm / 2;
+  const centerY = next.yCm + next.heightCm / 2;
+  const containingZone = (zones ?? []).find((zone) =>
+    centerX >= zone.xCm && centerX <= zone.xCm + zone.widthCm &&
+    centerY >= zone.yCm && centerY <= zone.yCm + zone.heightCm
+  );
+  if (containingZone) next.zoneId = containingZone.id;
+
+  const candidates = (furniture ?? [])
+    .filter((f) => f.kind !== 'zone' && next.widthCm <= f.widthCm)
+    .map((f) => {
+      const proposedX = Math.max(f.xCm, Math.min(next.xCm, f.xCm + f.widthCm - next.widthCm));
+      const proposedY = f.yCm - next.heightCm;
+      const horizontalOverlap = next.xCm + next.widthCm > f.xCm && next.xCm < f.xCm + f.widthCm;
+      return { f, proposedX, proposedY, distance: Math.abs(next.yCm - proposedY) + Math.abs(next.xCm - proposedX), horizontalOverlap };
+    })
+    .filter((candidate) => candidate.horizontalOverlap && candidate.proposedY >= 0 && candidate.distance <= snapDistanceCm * 2)
+    .sort((a, b) => a.distance - b.distance);
+
+  if (candidates.length) {
+    const { f, proposedX, proposedY } = candidates[0];
+    next = { ...next, xCm: proposedX, yCm: proposedY, anchorId: f.id };
+  }
+  return next;
+}
+
+export function normalizeLegacyRect(object, room) {
+  const widthCm = object.widthCm ?? 30;
+  const heightCm = object.heightCm ?? 30;
+  const width = Math.max(20, Math.min(1000, Math.round(widthCm / (room?.widthCm ?? 400) * 1000)));
+  const height = Math.max(20, Math.min(600, Math.round(heightCm / (room?.heightCm ?? 240) * 600)));
+  const x = Math.max(0, Math.min(1000 - width, Math.round((object.xCm ?? 0) / (room?.widthCm ?? 400) * 1000)));
+  const y = Math.max(0, Math.min(600 - height, Math.round((object.yCm ?? 0) / (room?.heightCm ?? 240) * 600)));
+  return { x, y, w: width, h: height };
+}
