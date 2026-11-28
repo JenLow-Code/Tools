@@ -278,9 +278,9 @@ END;
 
 INSERT INTO tool_studio_room_templates(id,template_key,label,width_cm,height_cm,depth_cm,description,sort_order)
 VALUES
-  ('room-compact','compact','Compact',280,230,280,'Suggestion de départ pour une petite pièce ; dimensions modifiables.',10),
-  ('room-standard','standard','Standard',400,250,350,'Suggestion de départ pour un home studio polyvalent ; dimensions modifiables.',20),
-  ('room-spacious','spacious','Spacieux',550,280,450,'Suggestion de départ pour une pièce plus large ; dimensions modifiables.',30)
+  ('room-compact','compact','Compact',280,230,280,'Suggestion de départ pour une petite pièce, dimensions modifiables.',10),
+  ('room-standard','standard','Standard',400,250,350,'Suggestion de départ pour un home studio polyvalent, dimensions modifiables.',20),
+  ('room-spacious','spacious','Spacieux',550,280,450,'Suggestion de départ pour une pièce plus large, dimensions modifiables.',30)
 ON CONFLICT(template_key) DO UPDATE SET
   label=excluded.label,width_cm=excluded.width_cm,height_cm=excluded.height_cm,
   depth_cm=excluded.depth_cm,description=excluded.description,sort_order=excluded.sort_order,is_active=1,
@@ -291,10 +291,10 @@ INSERT INTO tool_studio_scene_catalog(
   image_url,image_source_url,image_source_name,image_kind,image_status,front_view_status,rights_status,surface,
   style_tags_json,finish_options_json,anchor_types_json,sort_order
 ) VALUES
-  ('scene-deskstand','deskstand-studio-desk','furniture','desk','Bureau Studio DeskStand',160,73.8,80,
-   'https://www.deskstand.com/cdn/shop/products/Studio_desk_ergonomic_study_space_flat_pack43_grande.png?v=1542705484',
-   'https://www.deskstand.com/products/studio-desk','DeskStand','photo','source_linked','front','review_required','object',
-   '["minimal","warm"]','["natural-birch"]','["top-surface"]',10),
+  ('scene-g4m-desk','gear4music-3-tier-desk-black','furniture','desk','Bureau studio 3 niveaux Gear4music',152,96,55,
+   'https://r2.gear4music.com/media/137/1376784/1200/preview.jpg',
+   'https://www.gear4music.com/Recording-and-Computers/modul-3-Tier-Pro-Audio-8U-Studio-Desk-Black/2FVY','Gear4music','photo','source_linked','front','review_required','object',
+   '["industrial","live"]','["black","light-oak"]','["top-surface","rack-4u"]',10),
   ('scene-rack-8u','gear4music-8u-rack-black','furniture','rack','Rack studio 8U Gear4music',52,76,47,
    'https://r2.gear4music.com/media/50/506223/1200/preview_1.jpg',
    'https://www.gear4music.com/Recording-and-Computers/modul-8U-Studio-Rack-Cabinet-Black/33OX','Gear4music','photo','source_linked','front','review_required','object',
@@ -305,8 +305,23 @@ INSERT INTO tool_studio_scene_catalog(
    '["minimal","industrial","warm"]','["natural-wood","black"]','["shelf-surface"]',30),
   ('scene-km-omega','km-omega-pro-18820','furniture','stand','Support clavier K&M Omega Pro',97,60,57.5,
    'https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/463937/14511284_800.jpg',
-   'https://www.k-m.de/en/keyboard-tables/18820-table-style-keyboard-stand-omega-pro-black','K&M / Thomann','photo','source_linked','front','review_required','object',
+   'https://www.k-m.de/en/keyboard-tables/18820-table-style-keyboard-stand-omega-pro-black','K&M / Thomann','photo','source_linked','oblique','review_required','object',
    '["industrial","live"]','["black","red"]','["keyboard-surface"]',40),
+  ('scene-chair','studio-chair','furniture','stand','Chaise de studio',65,105,70,
+   NULL,NULL,NULL,'css','verified','front','not_applicable','object',
+   '["minimal","warm","live"]','["black","sand","wood"]','[]',50),
+  ('scene-keyboard-stand','keyboard-stand-front','furniture','stand','Support clavier frontal',97,60,57.5,
+   NULL,NULL,NULL,'css','verified','front','not_applicable','object',
+   '["industrial","live"]','["black","red"]','["keyboard-surface"]',60),
+  ('scene-speaker-stand','speaker-stand-front','furniture','stand','Pied d’enceinte',30,95,30,
+   NULL,NULL,NULL,'css','verified','front','not_applicable','object',
+   '["minimal","industrial","live"]','["black","white"]','["speaker-platform"]',70),
+  ('scene-guitar-stand','guitar-stand-front','furniture','stand','Support guitare',40,70,35,
+   NULL,NULL,NULL,'css','verified','front','not_applicable','object',
+   '["minimal","industrial","warm","live"]','["black","chrome"]','["instrument-support"]',80),
+  ('scene-machine-table','machine-table','furniture','shelf','Meuble machines / sampler',90,80,55,
+   NULL,NULL,NULL,'css','verified','front','not_applicable','object',
+   '["industrial","neon","live"]','["black","wood"]','["top-surface"]',90),
   ('scene-rug','rug','decor','rug','Tapis de studio',160,24,220,NULL,NULL,NULL,'css','verified','front','not_applicable','floor',
    '["warm","live"]','["neutral","patterned"]','[]',110),
   ('scene-wood-slats','wood-slats','decor','wood_slats','Parement bois / lattes',180,200,2,NULL,NULL,NULL,'css','verified','front','not_applicable','wall',
