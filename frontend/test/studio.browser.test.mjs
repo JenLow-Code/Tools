@@ -1,12 +1,80 @@
-import {chromium} from 'playwright';import assert from 'node:assert/strict';import {spawn} from 'node:child_process';
-const server=spawn('npm',['run','dev','--','--host','127.0.0.1','--port','4179'],{stdio:'inherit'});let browser;
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+
+const server=spawn('npm',['run','dev','--','--host','127.0.0.1','--port','4179'],{stdio:'inherit'});
+let browser;
 try{
- for(let i=0;i<60;i++){try{if((await fetch('http://127.0.0.1:4179/test/studio-harness.html')).ok)break;}catch{}await new Promise(r=>setTimeout(r,500));}
- browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('dialog',d=>d.accept());await page.goto('http://127.0.0.1:4179/test/studio-harness.html');await page.getByPlaceholder('Nouveau studio').fill('Test studio');await page.getByRole('button',{name:'+ Créer',exact:true}).click();
- await page.getByRole('button',{name:'+ Bureau',exact:true}).click();let desk=page.locator('[data-testid^="furniture-"]');await desk.waitFor();assert.equal(await desk.locator('image').getAttribute('href'),'/assets/studio/desk.webp');for(const kind of ['desk','rack','shelf','stand']){const r=await page.request.get('http://127.0.0.1:4179/assets/studio/'+kind+'.webp');assert.ok(r.ok());assert.match(r.headers()['content-type'],/image\/webp/);}let box=await desk.boundingBox();await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.mouse.move(box.x+box.width/2+60,box.y+box.height/2-35,{steps:5});await page.mouse.up();assert.notEqual((await desk.boundingBox()).x,box.x);await page.getByRole('button',{name:'Enregistrer',exact:true}).click();await page.getByText('Enregistré dans Core',{exact:true}).waitFor();await page.getByRole('button',{name:'Reload fixture workspace'}).click();await desk.waitFor();
- // Add a known catalogue item and inspect/place it.
- await page.getByRole('button',{name:'+ Ajouter du matériel',exact:true}).click();await page.getByLabel('Produit du catalogue',{exact:true}).selectOption('11111111-1111-4111-8111-111111111111');await page.getByRole('button',{name:'Ajouter du matériel',exact:true}).click();await page.getByRole('button',{name:'Placer dans la scène',exact:true}).click();let gear=page.locator('[data-testid^="gear-"]');await gear.waitFor();await page.getByRole('button',{name:'Enregistrer',exact:true}).click();await page.getByText('Enregistré dans Core',{exact:true}).waitFor();await page.getByRole('button',{name:'Reload fixture workspace'}).click();await gear.waitFor();
- // Add second item, check a real XLR/phantom rule through UI.
- await page.getByRole('button',{name:'+ Ajouter du matériel',exact:true}).click();await page.getByLabel('Produit du catalogue',{exact:true}).selectOption('22222222-2222-4222-8222-222222222222');await page.getByRole('button',{name:'Ajouter du matériel',exact:true}).click();await page.getByLabel('Comparer avec…',{exact:true}).selectOption({label:'Focusrite Scarlett 2i2 4th Gen'});await page.getByText('Compatible (liaison) · Microphone XLR',{exact:true}).waitFor();await page.getByRole('button',{name:'Enregistrer',exact:true}).click();await page.getByText('Enregistré dans Core',{exact:true}).waitFor();
- await page.setViewportSize({width:390,height:844});await page.getByTestId('studio-scene').waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile layout overflow');assert.deepEqual(errors,[]);console.log('Studio browser harness passed: create, drag, save, reload, add, place, compare, responsive');
-}finally{await browser?.close();server.kill();}
+  let ready=false;
+  for(let i=0;i<60;i++){
+    try{if((await fetch('http://127.0.0.1:4179/test/studio-harness.html')).ok){ready=true;break;}}catch{}
+    await new Promise(r=>setTimeout(r,500));
+  }
+  assert.ok(ready,'Vite test server did not start');
+  browser=await chromium.launch({headless:true});
+  const page=await browser.newPage({viewport:{width:1440,height:1000}});
+  const errors=[];
+  page.on('pageerror',e=>errors.push(String(e)));
+  await page.goto('http://127.0.0.1:4179/test/studio-harness.html');
+  await page.getByRole('button',{name:/Nouveau studio/}).click();
+  await page.getByLabel('Nom du studio').fill('Studio test physique');
+  await page.getByLabel('Modèle de départ').selectOption('standard');
+  await page.getByLabel('Ambiance').selectOption('neon');
+  await page.getByRole('button',{name:'Créer',exact:true}).click();
+  await page.getByLabel('Largeur (cm)').fill('420');
+  await page.getByLabel('Hauteur (cm)').fill('260');
+  await page.getByLabel('Profondeur (cm)').fill('360');
+  assert.equal(await page.locator('.studio-room--neon').count(),1);
+  for(const style of ['minimal','industrial','neon','warm','live']){
+    await page.getByLabel('Ambiance').selectOption(style);
+    assert.equal(await page.locator('.studio-room--'+style).count(),1,'missing room style '+style);
+  }
+  await page.getByLabel('Ambiance').selectOption('warm');
+  await page.getByLabel('Meubles').selectOption('desk');
+  const desk=page.locator('.studio-scene-furniture').first();
+  await desk.waitFor();
+  assert.equal(await desk.locator('.studio-furniture-glyph').count(),1,'fallback furniture illustration should render');
+  const before=await desk.boundingBox();
+  await page.mouse.move(before.x+before.width/2,before.y+before.height/2);
+  await page.mouse.down();
+  await page.mouse.move(before.x+before.width/2+55,before.y+before.height/2-25,{steps:5});
+  await page.mouse.up();
+  const after=await desk.boundingBox();
+  assert.ok(Math.abs(after.x-before.x)>8,'furniture drag did not update its visual position');
+  await page.getByLabel('Décor et acoustique').selectOption('rug');
+  await page.getByLabel('Décor et acoustique').selectOption('wood');
+  await page.getByRole('button',{name:/Zone libre/}).click();
+  await page.getByRole('button',{name:/Zone fonctionnelle/}).click();
+  assert.equal(await page.locator('.studio-scene-decor').count(),2);
+  assert.equal(await page.locator('.studio-scene-zone').count(),2);
+
+  await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
+  await page.waitForFunction(()=>window.__studioFixtureState?.().revision===1);
+  await page.getByRole('button',{name:'Recharger le test',exact:true}).click();
+  await page.locator('.studio-scene-furniture').first().waitFor();
+  assert.equal(await page.locator('.studio-scene-decor').count(),2,'decor did not survive fixture reload');
+  assert.equal(await page.locator('.studio-scene-zone').count(),2,'zones did not survive fixture reload');
+
+  await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
+  await page.getByRole('button',{name:'Ajouter',exact:true}).click();
+  await page.getByRole('button',{name:'Placer dans la scène',exact:true}).click();
+  assert.equal(await page.locator('.studio-scene-gear').count(),1);
+  await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
+  await page.waitForFunction(()=>window.__studioFixtureState?.().revision===2);
+  await page.getByRole('button',{name:'Recharger le test',exact:true}).click();
+  await page.locator('.studio-scene-gear').first().waitFor();
+
+  await page.getByLabel('Modèle catalogue').selectOption('22222222-2222-4222-8222-222222222222');
+  await page.getByRole('button',{name:'Ajouter',exact:true}).click();
+  await page.getByText('Connexion micro XLR possible sans alimentation fantôme; gain et niveau restent à vérifier.').waitFor();
+  await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
+  await page.waitForFunction(()=>window.__studioFixtureState?.().revision===3);
+
+  await page.setViewportSize({width:390,height:844});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile layout overflow');
+  assert.deepEqual(errors,[]);
+  console.log('Mon Studio v2 browser harness passed: room dimensions, five styles, furniture drag, decor, zones, Core-contract save/reload, equipment placement, compatibility and responsive layout');
+}finally{
+  await browser?.close();
+  server.kill();
+}
