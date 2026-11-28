@@ -9,7 +9,7 @@ const TABS = [
   {id: "all", name: "All"},
   {id: "reviews", name: "Reviews"},
   {id: "articles", name: "News"},
-  {id: "releases", name: "Releases"},
+  {id: "releases", name: "Updates"},
   {id: "events", name: "Events"},
 ];
 const MONTHS = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
@@ -107,7 +107,7 @@ export default function NewsPage({notify}) {
     </section>}
 
     {show("releases") && <section className="news-section">
-      <div className="news-section-head"><div><h2>{t("New releases")}</h2><p>{t("Freshly announced gear. Turn on an alert for the categories you care about.")}</p></div></div>
+      <div className="news-section-head"><div><h2>{t("Updates")}</h2><p>{t("Freshly announced gear. Turn on an alert for the categories you care about.")}</p></div></div>
       <div className="release-list">{data.releases.map((r) => <div className="release-row" key={r.id}>
         <div><span className="overline">{r.family} · {fmtDate(r.date)}</span><h3>{r.title}</h3><p>{r.summary} <span className="review-by">· {r.sourceName}</span></p></div>
         <button className={"alert-toggle" + (alerts[r.id] ? " active" : "")} aria-pressed={!!alerts[r.id]} onClick={() => { setAlerts((s) => ({...s, [r.id]: !s[r.id]})); notify(t("Alerts need an account. This only changes the button for now.")); }}><Bell size={14}/>{alerts[r.id] ? t("Alert on") : t("Alert me")}</button>
