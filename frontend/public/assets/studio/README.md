@@ -1,0 +1,2 @@
+# Generic furniture visual assets
+Four original AI-generated photorealistic generic furniture illustrations, isolated and optimized for a frontal 2D studio scene. These do not depict identified commercial products or claim to be real product photographs. The equipment catalogue retains its separate real-product imagery policy. Custom finishes are rendered with a non-destructive color filter. Free zones remain schematic.

@@ -1,11 +1,11 @@
 import React,{useEffect,useRef,useState,useCallback} from "react";
 import {createClient} from "@supabase/supabase-js";
-import {identityRequest,verifyToolsSession} from "./identity-api.js";
+import {CORE_API,identityRequest,verifyToolsSession} from "./identity-api.js";
 const supabase=createClient("https://ldliraxelqftisjofwgv.supabase.co","sb_publishable_cpxxQyXcEYEy3mwWAaTG9w_QNFg9tC9",{auth:{flowType:"pkce",detectSessionInUrl:true,persistSession:true,autoRefreshToken:true,storageKey:"jenlow-tools-auth-v1"}});
 export function useToolsIdentity(){
   const [account,setAccount]=useState(null),[error,setError]=useState(""),[busy,setBusy]=useState(true);
-  const token=useRef(null),generation=useRef(0),lastActivity=useRef(0),pending=useRef(null),loggingOut=useRef(false);
-  const clear=useCallback(()=>{generation.current++;token.current=null;setAccount(null);},[]);
+  const token=useRef(null),tokenOwner=useRef(null),generation=useRef(0),lastActivity=useRef(0),pending=useRef(null),loggingOut=useRef(false);
+  const clear=useCallback(()=>{generation.current++;token.current=null;tokenOwner.current=null;setAccount(null);},[]);
   const verify=useCallback(async(session)=>{
     if(loggingOut.current)return;
     const seq=++generation.current;
@@ -13,10 +13,10 @@ export function useToolsIdentity(){
     try{
       const data=await verifyToolsSession(session);
       if(seq!==generation.current)return;
-      token.current=data.token;setAccount(data.account);setError("");
+      token.current=data.token;tokenOwner.current=data.account.id;setAccount(data.account);setError("");
     }catch(e){
       if(seq!==generation.current)return;
-      token.current=null;setAccount(null);setError(e.message||"identity_unavailable");
+      token.current=null;tokenOwner.current=null;setAccount(null);setError(e.message||"identity_unavailable");
       if(e.message==="session_revoked_or_inactive")await supabase.auth.signOut({scope:"local"});
     }finally{if(seq===generation.current)setBusy(false);}
   },[clear]);
@@ -46,13 +46,14 @@ export function useToolsIdentity(){
     try{const r=await supabase.auth.signOut({scope:"local"});if(r.error)ok=false;}catch{ok=false;}
     loggingOut.current=false;setBusy(false);setError(ok?"":"remote_revocation_unconfirmed");
   }
-  return {account,error,busy,signIn,google,signOut};
+  async function studioRequest(method,body){if(!account||!token.current||tokenOwner.current!==account.id)throw Error('not_authenticated');const r=await fetch(CORE_API+'/tools/studios/workspace',{method,headers:{Authorization:'Bearer '+token.current,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),cache:'no-store',signal:AbortSignal.timeout(15000)});const result=await r.json().catch(()=>({}));if(!r.ok||!result.data)throw Error(result.error?.code||'studio_http_'+r.status);return result.data;}
+  return {account,error,busy,signIn,google,signOut,studioRequest};
 }
 const copy={
- fr:{email:"Adresse e-mail",password:"Mot de passe",login:"Se connecter",google:"Continuer avec Google",logout:"Se déconnecter",local:"Votre inventaire et vos brouillons restent sur cet appareil. La synchronisation métier n’est pas encore activée.",failure:"Connexion non confirmée. Réessayez.",revocation:"Session locale fermée ; révocation serveur non confirmée.",pending:"Vérification en cours…"},
- en:{email:"Email address",password:"Password",login:"Sign in",google:"Continue with Google",logout:"Sign out",local:"Your inventory and drafts remain on this device. Business data synchronization is not enabled yet.",failure:"Sign-in not confirmed. Please try again.",revocation:"Local session closed; server revocation was not confirmed.",pending:"Verifying…"},
- de:{email:"E-Mail-Adresse",password:"Passwort",login:"Anmelden",google:"Mit Google fortfahren",logout:"Abmelden",local:"Inventar und Entwürfe bleiben auf diesem Gerät. Die Synchronisierung ist noch nicht aktiv.",failure:"Anmeldung nicht bestätigt. Bitte erneut versuchen.",revocation:"Lokale Sitzung beendet; Server-Widerruf nicht bestätigt.",pending:"Überprüfung läuft…"},
- pt:{email:"Endereço de e-mail",password:"Palavra-passe",login:"Iniciar sessão",google:"Continuar com Google",logout:"Terminar sessão",local:"O inventário e os rascunhos permanecem neste dispositivo. A sincronização ainda não está ativa.",failure:"Sessão não confirmada. Tente novamente.",revocation:"Sessão local encerrada; revogação no servidor não confirmada.",pending:"A verificar…"}
+ fr:{email:"Adresse e-mail",password:"Mot de passe",login:"Se connecter",google:"Continuer avec Google",logout:"Se déconnecter",local:"Mon Studio utilise Core lorsqu’il est disponible. Les autres brouillons ne sont pas encore synchronisés.",failure:"Connexion non confirmée. Réessayez.",revocation:"Session locale fermée ; révocation serveur non confirmée.",pending:"Vérification en cours…"},
+ en:{email:"Email address",password:"Password",login:"Sign in",google:"Continue with Google",logout:"Sign out",local:"My Studio uses Core when available. Other drafts are not synchronized yet.",failure:"Sign-in not confirmed. Please try again.",revocation:"Local session closed; server revocation was not confirmed.",pending:"Verifying…"},
+ de:{email:"E-Mail-Adresse",password:"Passwort",login:"Anmelden",google:"Mit Google fortfahren",logout:"Abmelden",local:"Mein Studio nutzt Core, wenn verfügbar. Andere Entwürfe werden noch nicht synchronisiert.",failure:"Anmeldung nicht bestätigt. Bitte erneut versuchen.",revocation:"Lokale Sitzung beendet; Server-Widerruf nicht bestätigt.",pending:"Überprüfung läuft…"},
+ pt:{email:"Endereço de e-mail",password:"Palavra-passe",login:"Iniciar sessão",google:"Continuar com Google",logout:"Terminar sessão",local:"O Meu Estúdio utiliza Core quando disponível. Outros rascunhos ainda não são sincronizados.",failure:"Sessão não confirmada. Tente novamente.",revocation:"Sessão local encerrada; revogação no servidor não confirmada.",pending:"A verificar…"}
 };
 export function AccountForm({identity,locale}){
  const c=copy[locale]||copy.en,[email,setEmail]=useState(""),[password,setPassword]=useState("");

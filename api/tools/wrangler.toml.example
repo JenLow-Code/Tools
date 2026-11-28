@@ -10,3 +10,10 @@ ALLOWED_ORIGIN = "https://tools.jenlow-production.workers.dev,https://tools.jenl
 binding = "SECURITY"
 service = "jenlow-security"
 entrypoint = "ToolsSecurity"
+
+# Canonical Core, not the legacy Tools D1. Apply reviewed migration first.
+[[d1_databases]]
+binding = "CORE_DB"
+database_name = "core"
+database_id = "849e6b04-0672-4240-8eeb-35ad3acb8dcf"
+migrations_dir = "migrations/core"
