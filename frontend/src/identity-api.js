@@ -1,4 +1,4 @@
-export const CORE_API=import.meta.env.VITE_TOOLS_API_URL||"https://api-tools.jenlow.net";
+export const CORE_API=import.meta.env?.VITE_TOOLS_API_URL||"https://api-tools.jenlow.net";
 export async function identityRequest(path, token, method="GET", request=fetch){
   const r=await request(CORE_API+path,{method,headers:{Authorization:"Bearer "+token,Accept:"application/json"},signal:AbortSignal.timeout(10000),cache:"no-store"});
   const data=await r.json().catch(()=>({}));
