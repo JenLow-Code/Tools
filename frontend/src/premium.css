@@ -86,6 +86,7 @@ h1,h2,h3{letter-spacing:-.047em}
 .product-card p{font-size:12px;line-height:1.6;margin:0;color:#8c969c}
 .product-actions{border-top:1px solid #e1e5e7;margin-top:15px;padding-top:11px}
 .product-actions button{color:#2f6c9a;font-size:12px}
+.product-quick-actions{display:flex;align-items:center;gap:4px}
 .compare-panel{padding:15px 0 40px;border-top:0}
 .compare-title h2{font-size:28px}
 .compare-selectors select{background:#fff;border-radius:0;border-color:#d7dfe4}

@@ -238,6 +238,13 @@ function App() {
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
   const pickCategory=(c)=>{setExploreCategory(c);setExploreTab("browse");goToList();};
+  const compareProduct=(p)=>{
+    const other=products.find(x=>x.id===compareB&&x.id!==p.id&&x.category===p.category)||products.find(x=>x.id!==p.id&&x.category===p.category)||products.find(x=>x.id!==p.id);
+    setCompareA(p.id);
+    setCompareB(other?.id||p.id);
+    setExploreTab("compare");
+    goToList();
+  };
 
   const notify=(s)=>setToast(s);
   const selectStudio=(id,keepOpen)=>{setStudioId(id);setStudioOpen(!!keepOpen);setActiveLocation("All locations");setItemSearch("");};
@@ -302,7 +309,7 @@ function App() {
       <span className="overline">{catName(p.category)}{p.sub?" · "+p.sub:""}</span>
       <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {p.model}</h3>
       <p>{p.description}</p>
-      <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div>
+      <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><div className="product-quick-actions"><button type="button" className="small-heart" onClick={()=>compareProduct(p)} aria-label={t("Compare")+" "+p.brand+" "+p.model} title={t("Compare")}><GitCompareArrows size={17}/></button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div></div>
     </div></article>;
   const cmpA=products.find(p=>p.id===compareA), cmpB=products.find(p=>p.id===compareB);
   const cmpSpecs=[...new Set([...Object.keys(cmpA?.specs||{}),...Object.keys(cmpB?.specs||{})])];
