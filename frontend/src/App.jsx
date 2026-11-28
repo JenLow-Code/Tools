@@ -8,6 +8,7 @@ import {
 import PageHero from "./PageHero.jsx";
 import {useToolsIdentity, AccountForm} from "./identity.jsx";
 import NewsPage from "./NewsPage.jsx";
+import StudioWorkspace from "./StudioWorkspace.jsx";
 import ToolsPage from "./ToolsPage.jsx";
 import {
   CHECKED_AT, categories as seedCategories, products as seedProducts,
@@ -164,6 +165,8 @@ function App() {
   const { t, locale, setLocale } = useT();
   const identity=useToolsIdentity();
   const [store,setStore]=useState(readStore);
+  const [studioSnapshot,setStudioSnapshot]=useState({owner:null,studios:[],items:[]});
+  const [studioAddRequest,setStudioAddRequest]=useState(null);
   // Catalogue and marketplace come from the bundled seed, overlaid by the live API when present.
   const [catalog,setCatalog]=useState({categories:seedCategories,products:seedProducts});
   const [marketData,setMarketData]=useState(seedMarket);
@@ -213,11 +216,12 @@ function App() {
   useEffect(()=>{const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path+window.location.search+window.location.hash);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route]);
 
   // ---- studios, locations, items ----
-  const studios=store.studios;
-  const studio=studios.find(s=>s.id===studioId)||studios[0];
+  const verifiedSnapshot=studioSnapshot.owner===identity.account?.id?studioSnapshot:{studios:[],items:[]};
+  const studios=verifiedSnapshot.studios;
+  const studio=studios.find(s=>s.id===studioId)||studios[0]||{id:"",name:"",locations:[]};
   const locations=studio.locations;
-  const allActive=store.items.filter(x=>x.status!=="Sold");
-  const studioItems=store.items.filter(x=>x.studioId===studio.id);
+  const allActive=verifiedSnapshot.items.filter(x=>x.status!=="Sold");
+  const studioItems=verifiedSnapshot.items.filter(x=>x.studioId===studio.id);
   const activeItems=allActive.filter(x=>x.studioId===studio.id);
   const availableCount=activeItems.filter(x=>x.status==="Available").length;
   const countIn=(loc)=>activeItems.filter(x=>x.location===loc).length;
@@ -250,14 +254,14 @@ function App() {
 
   const notify=(s)=>setToast(s);
   const selectStudio=(id,keepOpen)=>{setStudioId(id);setStudioOpen(!!keepOpen);setActiveLocation("All locations");setItemSearch("");};
-  const openAdd=(product)=>{setItemForm({name:product?.model||"",brand:product?.brand||"",category:product?.category||"microphones",location:activeLocation==="All locations"?(locations[0]||""):activeLocation,quantity:1,serial:"",condition:"Good"});setModal({type:"add"});};
+  const openAdd=(product)=>{setStudioAddRequest({id:crypto.randomUUID(),product:product||null});setModal(null);setPage("studio");setStudioOpen(true);};
   const openOffer=(id)=>{setOfferForm({type:"rent",price:"",location:"",availability:"Available",itemId:id||activeItems[0]?.id||allActive[0]?.id||"__new",newName:"",newBrand:"",newCategory:"Microphones"});setModal({type:"offer"});};
   const addItem=(e)=>{e.preventDefault();if(!itemForm.name.trim())return;const count=Math.min(30,Math.max(1,Number(itemForm.quantity)||1));const added=Array.from({length:count},()=>({id:uid(),studioId:studio.id,name:itemForm.name.trim(),brand:itemForm.brand.trim(),category:itemForm.category,location:itemForm.location,condition:itemForm.condition,serial:count===1?itemForm.serial.trim():"",status:"Available",addedAt:new Date().toISOString()}));setStore(s=>({...s,items:[...s.items,...added]}));setModal(null);notify(count+" item"+(count>1?"s":"")+" added to "+studio.name);};
   const updateItem=(id,change)=>setStore(s=>({...s,items:s.items.map(x=>x.id===id?{...x,...change}:x)}));
   const deleteItem=(id)=>{setStore(s=>({...s,items:s.items.filter(x=>x.id!==id),listings:s.listings.filter(x=>x.itemId!==id)}));setSelectedItem(null);notify("Item removed from inventory");};
   const createOffer=(e)=>{e.preventDefault();
     const isNew=offerForm.itemId==="__new";
-    let item=store.items.find(x=>x.id===offerForm.itemId);
+    let item=verifiedSnapshot.items.find(x=>x.id===offerForm.itemId);
     if(isNew){
       if(!offerForm.newName.trim())return;
       // Offering gear that is not registered yet silently creates its private My Studio record.
@@ -265,9 +269,9 @@ function App() {
     }
     if(!item)return;
     const offer={id:uid(),itemId:item.id,title:item.name,category:item.category,location:offerForm.location.trim()||"Location not set",type:offerForm.type,price:Number(offerForm.price)||0,availability:offerForm.availability};
-    setStore(s=>({...s,items:isNew?[...s.items,item]:s.items,listings:[offer,...s.listings]}));
+    setStore(s=>({...s,listings:[offer,...s.listings]}));
     setModal(null);
-    notify(isNew?"Draft offer created · item added privately to My Studio · not published online":"Draft offer created locally · not published online");
+    notify(isNew?"Draft offer created · not added to My Studio or published online":"Draft offer created locally · not published online");
     postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability}).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
   };
   const createRequest=(e)=>{e.preventDefault();if(!requestForm.title.trim())return;setStore(s=>({...s,requests:[{id:uid(),title:requestForm.title.trim(),category:requestForm.category,location:requestForm.location.trim()||"Location not set",type:requestForm.type,price:0,availability:"Flexible"},...s.requests]}));setModal(null);notify("Request saved locally · not visible to others");
@@ -333,68 +337,7 @@ function App() {
         </div>
       </header>
       <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
-        {page==="studio"&&<div className="page-studio">
-          <div className="studio-main">
-            {!studioOpen&&<>
-              <section className="premium-studio-hero" role="button" tabIndex={0} aria-label={"Open "+studio.name} onClick={()=>setStudioOpen(true)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setStudioOpen(true);}}}>
-                <div className="hero-photography" aria-hidden="true"/>
-                <div className="hero-shade" aria-hidden="true"/>
-                <div className="hero-content">
-                  <div className="hero-topline"><span className="hero-kicker">{t("JENLOW TOOLS / YOUR STUDIO")}</span><span className="hero-topline-right"><span className="hero-indicator"/> {t("PRIVATE STUDIO")}</span></div>
-                  <div className="hero-center">
-                    <span className="hero-pretitle">{t("MY STUDIO")}</span>
-                    <h1>{studio.name}</h1>
-                    <p>{t("{n} items across {m} locations. Everything you own, in its place.",{n:activeItems.length,m:locations.length})}</p>
-                    <div className="hero-buttons">
-                      <button className="hero-primary" onClick={e=>{e.stopPropagation();setStudioOpen(true);}}>{t("Open my studio")} <ArrowUpRight size={19}/></button>
-                      <button className="hero-secondary" onClick={e=>{e.stopPropagation();openAdd();}}>{t("Add equipment")} <ArrowRight size={18}/></button>
-                    </div>
-                  </div>
-                  <nav className="studio-chapters" aria-label={t("My studios")} onClick={e=>e.stopPropagation()}>
-                    <span className="chapters-title">{t("MY STUDIOS")}</span>
-                    {studios.map((st,n)=><button key={st.id} className={st.id===studio.id?"active":""} aria-current={st.id===studio.id?"true":undefined} onClick={e=>{e.stopPropagation();selectStudio(st.id);}}><span className="ch-num">{String(n+1).padStart(2,"0")}</span><span className="ch-name">{st.name}</span><span className="ch-count">{store.items.filter(x=>x.studioId===st.id&&x.status!=="Sold").length}</span></button>)}
-                    <button className="ch-add" onClick={e=>{e.stopPropagation();setModal({type:"studio"});}}><Plus size={14}/> {t("New studio")}</button>
-                  </nav>
-                  <div className="hero-bottomline"><span>{t("STUDIO")} {String(studios.indexOf(studio)+1).padStart(2,"0")} <i/> {studio.name}</span><span>{t("CLICK TO OPEN · SCROLL FOR OTHER STUDIOS")} <ArrowRight size={16} style={{transform:"rotate(90deg)"}}/></span></div>
-                </div>
-              </section>
-              <section className="other-studios">
-                <div className="other-studios-head"><div><span className="premium-small-caps">{t("DISCOVER")}</span><h2>{t("Other studios")}</h2><p>{t("Studios with similar features. Sample entries only: no real studios are listed yet.")}</p></div></div>
-                <div className="studio-cards">{otherStudios.map(o=><button key={o.id} className="studio-card" onClick={()=>notify(t("Sample studio: illustrative only. Studio pages and booking are not built yet."))}><div className="studio-card-art"><span className="sample-tag">SAMPLE</span>{o.kind.toUpperCase()}</div><h3>{o.name}</h3><p>{o.place} · {o.terms}</p><div className="studio-tags">{o.tags.map(tag=><span key={tag}>{tag}</span>)}</div></button>)}</div>
-              </section>
-            </>}
-            {studioOpen&&<>
-              <div className="studio-topbar"><button className="studio-back" onClick={()=>setStudioOpen(false)}><ArrowLeft size={15}/> {t("Overview")}</button>
-                <div className="studio-pick" role="group" aria-label={t("Switch studio")}>{studios.map(st=><button key={st.id} className={st.id===studio.id?"active":""} onClick={()=>selectStudio(st.id,true)}>{st.name}</button>)}<button className="pick-add" onClick={()=>setModal({type:"studio"})}><Plus size={13}/> {t("New studio")}</button></div></div>
-              <section className="studio-head">
-                <div>
-                  <span className="premium-small-caps">YOUR WORKSPACE</span>
-                  <h2>{studio.name}</h2>
-                  <p className="studio-summary"><strong>{activeItems.length}</strong> {t("items")}<i/><strong>{locations.length}</strong> {t("locations")}<i/><strong>{availableCount}</strong> {t("available")}<i/>{t("private by default")}</p>
-                </div>
-                <div className="heading-buttons"><button className="secondary-button" onClick={()=>setModal({type:"studio",rename:true})}><Pencil size={15}/> {t("Rename")}</button><button className="secondary-button" onClick={exportCSV}><Download size={16}/> {t("Export CSV")}</button><button className="primary-button" onClick={()=>openAdd()}><Plus size={17}/> {t("Add equipment")}</button></div>
-              </section>
-              <div className="studio-workspace">
-                <div className="studio-visual">
-                  <Scene items={studioItems} locations={locations} onSelect={l=>setActiveLocation(a=>a===l?"All locations":l)} location={activeLocation} onAdd={()=>openAdd()}/>
-                  <div className="premium-room-caption"><span>{t("SAMPLE ROOM")}</span><span>{t("Select a spot to filter the equipment list")}</span></div>
-                </div>
-                <section className="studio-inventory" aria-label={t("Equipment inventory")}>
-                  <div className="inventory-head"><div><h2>{t("Equipment")}</h2><p>{t("Each physical item is tracked separately.")}</p></div><span className="subtle-label">{inventory.length} {t("SHOWN")}</span></div>
-                  <div className="location-chips" role="group" aria-label={t("Filter by location")}>
-                    <button className={activeLocation==="All locations"?"active":""} onClick={()=>setActiveLocation("All locations")}>{t("All")} <span>{activeItems.length}</span></button>
-                    {locations.map(l=><button key={l} className={activeLocation===l?"active":""} onClick={()=>setActiveLocation(l)}>{l} <span>{countIn(l)}</span></button>)}
-                    <button className="chip-action" onClick={()=>setModal({type:"location"})}><Plus size={13}/> {t("Location")}</button>
-                    {activeLocation!=="All locations"&&<button className="chip-action" onClick={()=>setModal({type:"location",rename:activeLocation})}><Pencil size={13}/> {t("Rename")}</button>}
-                  </div>
-                  <div className="search-input inventory-search"><Search size={17}/><input placeholder={t("Search equipment, brand, location or serial…")} value={itemSearch} onChange={e=>setItemSearch(e.target.value)}/></div>
-                  {inventory.length>0?<div className="inventory-list">{inventory.map(renderItem)}</div>:<div className="empty-state"><div className="empty-icon"><Package size={26}/></div><h3>{activeItems.length?t("No matching equipment"):t("Your studio starts here.")}</h3><p>{activeItems.length?t("Try a different search or location."):t("Add your first microphone, instrument or interface. You'll see it in the list and at its chosen location.")}</p><button className="primary-button" onClick={()=>openAdd()}><Plus size={16}/> {t("Add equipment")}</button></div>}
-                </section>
-              </div>
-              <div className="studio-bottom"><div className="small-feature"><span><Sparkles size={19}/></span><div><strong>{t("Explore your next upgrade")}</strong><p>{t("Browse the catalogue and compare products.")}</p><button onClick={()=>{setPage("equipment");setExploreTab("browse");}}>{t("Explore equipment")} <ArrowRight size={15}/></button></div></div><div className="small-feature"><span><ShoppingBag size={19}/></span><div><strong>{t("Make the most of your gear")}</strong><p>{t("Draft a sale, rental or free loan from an inventory item.")}</p><button onClick={()=>openOffer()}>{t("Create an offer")} <ArrowRight size={15}/></button></div></div></div>
-            </>}
-          </div>
-        </div>}
+        <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} products={products} categories={categories} opened={studioOpen} setOpened={setStudioOpen} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={()=>setModal({type:"account"})} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
           <PageHero
@@ -473,10 +416,8 @@ function App() {
         {page==="tools"&&<ToolsPage notify={notify}/>}
       </main>
     </div>
-    {!store.setupComplete&&<Onboarding state={{...store,studioName:studios[0].name}} onComplete={changes=>setStore(s=>({...s,...changes,studios:s.studios.map((st,i)=>i===0?{...st,name:changes.studioName}:st),setupComplete:true}))} onAdd={()=>openAdd()}/>}
     {modal?.type==="account"&&<Modal title={t("Account")} subtitle="JenLow · Tools" onClose={()=>setModal(null)}><AccountForm identity={identity} locale={locale}/></Modal>}
-    {modal?.type==="add"&&<Modal title="Add equipment" subtitle={"Register what you physically own in "+studio.name+". Each copy gets its own record."} onClose={()=>setModal(null)}><form className="form-grid" onSubmit={addItem}><label className="full">Equipment model / name<input required autoFocus value={itemForm.name} onChange={e=>setItemForm(f=>({...f,name:e.target.value}))} list="suggested-models" placeholder="e.g. Shure SM58"/><datalist id="suggested-models">{products.map(p=><option value={p.model} key={p.id}/>)}</datalist></label><label>Brand<input value={itemForm.brand} onChange={e=>setItemForm(f=>({...f,brand:e.target.value}))} placeholder="e.g. Shure"/></label><label>Category<select value={itemForm.category} onChange={e=>setItemForm(f=>({...f,category:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Physical location<select value={itemForm.location} onChange={e=>setItemForm(f=>({...f,location:e.target.value}))}><option value="">No location yet</option>{locations.map(c=><option key={c}>{c}</option>)}</select></label><label>Condition<select value={itemForm.condition} onChange={e=>setItemForm(f=>({...f,condition:e.target.value}))}>{["New","Excellent","Good","Fair","Needs repair"].map(c=><option key={c}>{c}</option>)}</select></label><label>Quantity<input type="number" min="1" max="30" value={itemForm.quantity} onChange={e=>setItemForm(f=>({...f,quantity:e.target.value}))}/></label><label>Serial number <span>optional, for 1 item</span><input value={itemForm.serial} disabled={Number(itemForm.quantity)>1} onChange={e=>setItemForm(f=>({...f,serial:e.target.value}))} placeholder="Serial number"/></label><div className="form-note full"><Info size={16}/>{Number(itemForm.quantity)>1?"We'll create "+itemForm.quantity+" separate item records, not one combined item.":"This item stays private until you explicitly create a marketplace offer."}</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button className="primary-button" type="submit"><Plus size={16}/> Save equipment</button></div></form></Modal>}
-    {modal?.type==="offer"&&<Modal title="Offer equipment" subtitle="Pick an item from My Studio, or describe one here. Its inventory record stays private." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createOffer}><label className="full">Equipment<select required value={offerForm.itemId} onChange={e=>setOfferForm(f=>({...f,itemId:e.target.value}))}>{allActive.map(i=><option key={i.id} value={i.id}>{i.name} · {i.location||"No location"}{studios.length>1?" · "+(studios.find(s=>s.id===i.studioId)?.name||""):""} · {i.id.slice(-5)}</option>)}<option value="__new">+ Something not in My Studio yet…</option></select></label>{offerForm.itemId==="__new"&&<><label className="full">Equipment model / name<input required autoFocus value={offerForm.newName} onChange={e=>setOfferForm(f=>({...f,newName:e.target.value}))} list="suggested-models" placeholder="e.g. Shure SM58"/><datalist id="suggested-models">{products.map(p=><option value={p.model} key={p.id}/>)}</datalist></label><label>Brand<input value={offerForm.newBrand} onChange={e=>setOfferForm(f=>({...f,newBrand:e.target.value}))} placeholder="e.g. Shure"/></label><label>Category<select value={offerForm.newCategory} onChange={e=>setOfferForm(f=>({...f,newCategory:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label></>}<label className="full">Transaction<select value={offerForm.type} onChange={e=>setOfferForm(f=>({...f,type:e.target.value}))}><option value="rent">Rent out (paid, return expected)</option><option value="lend">Lend (free, return expected)</option><option value="sell">Sell (ownership transfer)</option></select></label>{offerForm.type!=="lend"&&<label>Price (€) {offerForm.type==="rent"?"per day":""}<input required min="0" type="number" value={offerForm.price} onChange={e=>setOfferForm(f=>({...f,price:e.target.value}))} placeholder="0"/></label>}<label>Location<input value={offerForm.location} onChange={e=>setOfferForm(f=>({...f,location:e.target.value}))} placeholder="City or region"/></label><label className="full">Availability<select value={offerForm.availability} onChange={e=>setOfferForm(f=>({...f,availability:e.target.value}))}><option>Available</option><option>Flexible</option><option>By request</option></select></label><div className="form-note full"><Info size={16}/>{offerForm.itemId==="__new"?"This also adds the item to your private My Studio inventory, so you never enter it twice. Local draft only: nothing is published.":"This creates a local draft only. Online bookings, payments, deposits and insurance are not enabled."}</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button className="primary-button" type="submit">Save offer draft <ArrowRight size={16}/></button></div></form></Modal>}
+    {modal?.type==="offer"&&<Modal title="Offer equipment" subtitle="Pick an item from My Studio, or describe one here. Its inventory record stays private." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createOffer}><label className="full">Equipment<select required value={offerForm.itemId} onChange={e=>setOfferForm(f=>({...f,itemId:e.target.value}))}>{allActive.map(i=><option key={i.id} value={i.id}>{i.name} · {i.location||"No location"}{studios.length>1?" · "+(studios.find(s=>s.id===i.studioId)?.name||""):""} · {i.id.slice(-5)}</option>)}<option value="__new">+ Something not in My Studio yet…</option></select></label>{offerForm.itemId==="__new"&&<><label className="full">Equipment model / name<input required autoFocus value={offerForm.newName} onChange={e=>setOfferForm(f=>({...f,newName:e.target.value}))} list="suggested-models" placeholder="e.g. Shure SM58"/><datalist id="suggested-models">{products.map(p=><option value={p.model} key={p.id}/>)}</datalist></label><label>Brand<input value={offerForm.newBrand} onChange={e=>setOfferForm(f=>({...f,newBrand:e.target.value}))} placeholder="e.g. Shure"/></label><label>Category<select value={offerForm.newCategory} onChange={e=>setOfferForm(f=>({...f,newCategory:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label></>}<label className="full">Transaction<select value={offerForm.type} onChange={e=>setOfferForm(f=>({...f,type:e.target.value}))}><option value="rent">Rent out (paid, return expected)</option><option value="lend">Lend (free, return expected)</option><option value="sell">Sell (ownership transfer)</option></select></label>{offerForm.type!=="lend"&&<label>Price (€) {offerForm.type==="rent"?"per day":""}<input required min="0" type="number" value={offerForm.price} onChange={e=>setOfferForm(f=>({...f,price:e.target.value}))} placeholder="0"/></label>}<label>Location<input value={offerForm.location} onChange={e=>setOfferForm(f=>({...f,location:e.target.value}))} placeholder="City or region"/></label><label className="full">Availability<select value={offerForm.availability} onChange={e=>setOfferForm(f=>({...f,availability:e.target.value}))}><option>Available</option><option>Flexible</option><option>By request</option></select></label><div className="form-note full"><Info size={16}/>{offerForm.itemId==="__new"?"Local offer draft only. It does not create an inventory item or publish an offer.":"This creates a local draft only. Online bookings, payments, deposits and insurance are not enabled."}</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button className="primary-button" type="submit">Save offer draft <ArrowRight size={16}/></button></div></form></Modal>}
     {modal?.type==="request"&&<Modal title="Post an equipment request" subtitle="Looking to borrow, buy or rent something? Start with a simple request." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createRequest}><label className="full">What equipment do you need?<input required autoFocus placeholder="e.g. Two condenser microphones" value={requestForm.title} onChange={e=>setRequestForm(f=>({...f,title:e.target.value}))}/></label><label>Category<select value={requestForm.category} onChange={e=>setRequestForm(f=>({...f,category:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Request type<select value={requestForm.type} onChange={e=>setRequestForm(f=>({...f,type:e.target.value}))}><option value="borrow">Borrow for free</option><option value="rent">Looking to rent</option><option value="sell">Looking to buy</option></select></label><label className="full">Location<input placeholder="City or region" value={requestForm.location} onChange={e=>setRequestForm(f=>({...f,location:e.target.value}))}/></label><div className="form-note full"><Info size={16}/>Saved in your browser only. Publishing to other people requires a backend.</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button type="submit" className="primary-button">Save request draft <ArrowRight size={16}/></button></div></form></Modal>}
     {detail&&<Modal title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}><div className="product-detail">
       <div className="pd-media">{detail.image?<img src={detail.image} alt={detail.brand+" "+detail.model}/>:<ProductArt/>}{detail.imageCredit&&<span className="pd-credit">© {detail.imageCredit}</span>}</div>
