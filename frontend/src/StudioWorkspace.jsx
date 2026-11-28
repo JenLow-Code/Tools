@@ -119,7 +119,7 @@ function GearArt({ item, product }) {
 }
 
 function FurnitureArt({ asset, furniture }) {
-  const usePhoto = asset?.imageUrl && asset.imageKind === 'photo' && asset.frontViewStatus === 'front';
+  const usePhoto = asset?.imageUrl && asset.imageKind === 'photo' && asset.imageStatus === 'verified' && asset.frontViewStatus === 'front' && ['cleared','not_applicable'].includes(asset.rightsStatus);
   if (usePhoto) return <img className="studio-scene-photo studio-furniture-photo" src={asset.imageUrl} alt={asset.label} loading="lazy" referrerPolicy="no-referrer" />;
   return <div className={'studio-furniture-glyph studio-furniture-glyph--' + (asset?.kind || furniture.kind)}>
     {furniture.kind === 'desk' && <><span className="studio-furniture-glyph__top" /><span className="studio-furniture-glyph__shelf" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--left" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--right" /></>}
