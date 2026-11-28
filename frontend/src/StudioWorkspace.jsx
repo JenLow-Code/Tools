@@ -513,25 +513,25 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
       <section className="studio-scene-wrap">
         <div className="studio-scene-meta"><span>{studio.name}</span><span>{roomReady ? room.widthCm+' × '+room.heightCm+' × '+room.depthCm+' cm' : t.custom}</span></div>
         <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3'}}
-          onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag}>
+          >
           <RoomEnvironment style={currentStyle}/>
           {studio.zones.map((zone)=><button key={zone.id} type="button" className={'studio-scene-object studio-scene-zone '+(selected?.id===zone.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===zone.id)?' is-out-of-bounds':'')}
-            style={{...sceneObjectStyle(zone,room), '--zone-color':zone.color}} onPointerDown={(e)=>startDrag(e,'zone',zone.id)} onClick={()=>setSelected({type:'zone',id:zone.id})}>
+            style={{...sceneObjectStyle(zone,room), '--zone-color':zone.color}} onPointerDown={(e)=>startDrag(e,'zone',zone.id)} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag} onClick={()=>setSelected({type:'zone',id:zone.id})}>
             <span>{zone.name}</span><small>{zone.type==='functional'?labelForZone(zone.functionKey,t):t.free}</small>
           </button>)}
           {studio.decor.map((decor)=><button key={decor.id} type="button" className={'studio-scene-object studio-scene-decor '+(selected?.id===decor.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===decor.id)?' is-out-of-bounds':'')}
-            style={{...sceneObjectStyle(decor,room),'--decor-color':decor.color}} onPointerDown={(e)=>startDrag(e,'decor',decor.id)} onClick={()=>setSelected({type:'decor',id:decor.id})}>
+            style={{...sceneObjectStyle(decor,room),'--decor-color':decor.color}} onPointerDown={(e)=>startDrag(e,'decor',decor.id)} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag} onClick={()=>setSelected({type:'decor',id:decor.id})}>
             <DecorArt decor={decor}/><span className="studio-scene-object__label">{decor.name}</span>
           </button>)}
           {studio.furniture.map((furniture)=><button key={furniture.id} type="button" className={'studio-scene-object studio-scene-furniture '+(selected?.id===furniture.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===furniture.id)?' is-out-of-bounds':'')}
-            style={sceneObjectStyle(furniture,room)} onPointerDown={(e)=>startDrag(e,'furniture',furniture.id)} onClick={()=>setSelected({type:'furniture',id:furniture.id})}>
+            style={sceneObjectStyle(furniture,room)} onPointerDown={(e)=>startDrag(e,'furniture',furniture.id)} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag} onClick={()=>setSelected({type:'furniture',id:furniture.id})}>
             <FurnitureArt furniture={furniture} asset={assetByKey(furniture.catalogKey)}/><span className="studio-scene-object__label">{furniture.name}</span>
           </button>)}
           {itemsForStudio.filter((item)=>item.placement && item.status!=='Retired' && item.status!=='Sold' && item.status!=='Lost').map((item)=>{
             const product=catalogue.products.find((p)=>p.id===item.productId);
             const p=item.placement;
             return <button key={item.id} type="button" className={'studio-scene-object studio-scene-gear '+(selected?.id===item.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===item.id)?' is-out-of-bounds':'')}
-              style={sceneObjectStyle({xCm:p.xCm,yCm:p.yCm,widthCm:p.widthCm,heightCm:p.heightCm},room)} onPointerDown={(e)=>startDrag(e,'item',item.id)} onClick={()=>setSelected({type:'item',id:item.id})}>
+              style={sceneObjectStyle({xCm:p.xCm,yCm:p.yCm,widthCm:p.widthCm,heightCm:p.heightCm},room)} onPointerDown={(e)=>startDrag(e,'item',item.id)} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag} onClick={()=>setSelected({type:'item',id:item.id})}>
               <GearArt item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
               {item.dimensionsStatus==='unknown' && <span className="studio-scale-flag">≈</span>}
             </button>;
