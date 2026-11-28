@@ -16,7 +16,7 @@ try{
   const errors=[];
   page.on('pageerror',e=>errors.push(String(e)));
   await page.goto('http://127.0.0.1:4179/test/studio-harness.html');
-  await page.getByRole('button',{name:/Nouveau studio/}).click();
+  await page.getByRole('button',{name:/Nouveau studio/}).first().click();
   await page.getByLabel('Nom du studio').fill('Studio test physique');
   await page.getByLabel('Modèle de départ').selectOption('standard');
   await page.getByLabel('Ambiance').selectOption('neon');
