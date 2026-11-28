@@ -199,7 +199,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
     } finally { setLoading(false); }
   };
 
-  useEffect(() => { void load(); }, [identity]);
+  useEffect(() => { void load(); }, [identity.account?.id]);
   const studio = data.studios.find((s) => s.id === studioId) || data.studios.find((s) => !s.archivedAt) || null;
   const room = studio?.room || null;
   const itemsForStudio = data.items.filter((item) => item.studioId === studio?.id);
@@ -400,9 +400,11 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
     const widthCm = asNumber(gearForm.widthCm) ?? product?.dimensions?.widthCm ?? null;
     const heightCm = asNumber(gearForm.heightCm) ?? product?.dimensions?.heightCm ?? null;
     const depthCm = asNumber(gearForm.depthCm) ?? product?.dimensions?.depthCm ?? null;
-    const dimensionsStatus = widthCm && heightCm
-      ? (product?.dimensionsStatus === 'manufacturer' && !gearForm.widthCm && !gearForm.heightCm ? 'manufacturer' : 'user')
-      : 'unknown';
+    const manufacturerDimensions = product?.dimensionsStatus === 'manufacturer' &&
+      Number(gearForm.widthCm) === product.dimensions?.widthCm &&
+      Number(gearForm.heightCm) === product.dimensions?.heightCm &&
+      (gearForm.depthCm === '' || Number(gearForm.depthCm) === product.dimensions?.depthCm);
+    const dimensionsStatus = widthCm && heightCm ? (manufacturerDimensions ? 'manufacturer' : 'user') : 'unknown';
     const quantity = Math.max(1,Math.min(50,Number(gearForm.quantity)||1));
     const purchasePriceMinor = gearForm.purchasePrice === '' ? null : Math.max(0,Math.round(Number(gearForm.purchasePrice)*100));
     const created = Array.from({length:quantity},(_,index)=>({
