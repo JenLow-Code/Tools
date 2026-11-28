@@ -34,6 +34,7 @@ const catalogue={
  ]
 };
 let snapshot=structuredClone(fixture);
+window.__studioFixtureState=()=>structuredClone(snapshot);
 const identity={
  account:{id:'test-account',email:'studio-test@example.invalid'},busy:false,
  async studioRequest(method,body){
