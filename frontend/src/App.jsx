@@ -189,7 +189,7 @@ function App() {
         </div>
       </header>
       <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
-        <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={()=>setModal({type:"account"})} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
+        <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={()=>setModal({type:"account"})} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
           <PageHero

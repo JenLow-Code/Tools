@@ -33,7 +33,7 @@ function AddGear({products,categories,initial,onSave,onClose,t}){
  <div className="studio-form-grid"><label>{t.model}<input required maxLength={160} value={form.name} readOnly={!!pId} onChange={e=>patch('name',e.target.value)}/></label><label>{t.brand}<input maxLength={100} value={form.brand} readOnly={!!pId} onChange={e=>patch('brand',e.target.value)}/></label><label>{t.category}<select disabled={!!pId} value={form.category} onChange={e=>patch('category',e.target.value)}>{[...categories,...categoryExtras.filter(x=>!categories.some(c=>c.id===x.id))].map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>{t.qty}<input type="number" min="1" max="30" required value={form.quantity} onChange={e=>patch('quantity',e.target.value)}/></label><label>{t.condition}<select value={form.condition} onChange={e=>patch('condition',e.target.value)}>{conditions.map(v=><option key={v}>{v}</option>)}</select></label><label>{t.serial}<input maxLength={160} disabled={Number(form.quantity)>1} value={form.serial} onChange={e=>patch('serial',e.target.value)}/></label></div>
  <button className="studio-primary" type="submit">{t.add}</button></form>
 }
-export default function StudioWorkspace({identity,locale,opened,setOpened,addRequest,onConsumed,onSignIn,onSnapshot,active}){
+export default function StudioWorkspace({identity,locale,opened,setOpened,addRequest,onConsumed,onSignIn,onSnapshot,active,studioId,onSelectStudio}){
  const t=labels[locale]||labels.en;
  const owner=identity.account?.id;
  const [catalogue,setCatalogue]=useState({products:[],categories:[]});const {products,categories}=catalogue;
@@ -44,7 +44,7 @@ export default function StudioWorkspace({identity,locale,opened,setOpened,addReq
  async function load(){const seq=++loadSeq.current;setError('');setLoaded(false);try{const result=await identity.studioRequest('GET');if(!alive.current||seq!==loadSeq.current)return;if(!Array.isArray(result.catalogue?.products)||!Array.isArray(result.catalogue?.categories)||!Array.isArray(result.studios)||!Array.isArray(result.items)||!Number.isSafeInteger(result.revision))throw Error('invalid_studio_response');setCatalogue(result.catalogue);setData({revision:result.revision,studios:result.studios,items:result.items});setLoaded(true);dirtyRef.current=false;setDirty(false);onSnapshot({owner,studios:result.studios,items:result.items});}catch(e){if(alive.current&&seq===loadSeq.current)setError(e.message||'studio_unavailable');}}
  useEffect(()=>{if(owner)void load();},[owner]);
  useEffect(()=>{const guard=e=>{if(dirtyRef.current||savingRef.current){e.preventDefault();e.returnValue='';}};window.addEventListener('beforeunload',guard);return()=>window.removeEventListener('beforeunload',guard);},[]);
- const studio=data.studios.find(s=>s.id===selectedStudio)||data.studios[0];
+ const studio=data.studios.find(s=>s.id===(studioId??selectedStudio))||data.studios[0];
  const items=data.items.filter(i=>i.studioId===studio?.id);
  const byId=new Map(products.map(p=>[p.id,p]));
  const currentItem=items.find(i=>selected?.kind==='item'&&i.id===selected.id);
@@ -54,7 +54,7 @@ export default function StudioWorkspace({identity,locale,opened,setOpened,addReq
  const change=fn=>{if(!loaded||savingRef.current)return;dirtyRef.current=true;setDirty(true);setError('');setData(fn);};
  const editStudio=fn=>change(d=>({...d,studios:d.studios.map(s=>s.id===studio.id?fn(s):s)}));
  const editItem=(id,patch)=>change(d=>({...d,items:d.items.map(i=>i.id===id?{...i,...patch}:i)}));
- function switchStudio(id){setSelectedStudio(id);setSelected(null);setSearch('');setLocation('');setOther('');setBundleIds([]);setAdd(null);}
+ function switchStudio(id){setSelectedStudio(id);onSelectStudio?.(id);setSelected(null);setSearch('');setLocation('');setOther('');setBundleIds([]);setAdd(null);}
  function newStudio(e){e.preventDefault();if(savingRef.current||!name.trim()||data.studios.length>=20)return;if(savingRef.current)return;const s=createStudio(name);change(d=>({...d,studios:[...d.studios,s]}));switchStudio(s.id);setName('');setOpened(true);}
  async function save(){if(!dirtyRef.current||savingRef.current)return;savingRef.current=true;setSaving(true);setError('');try{const res=await identity.studioRequest('POST',data);if(!alive.current)return;const saved={...data,revision:res.revision};setData(saved);dirtyRef.current=false;setDirty(false);onSnapshot({owner,studios:saved.studios,items:saved.items});}catch(e){if(alive.current)setError(e.message||'studio_unavailable');}finally{savingRef.current=false;if(alive.current)setSaving(false);}}
  function addFurniture(kind){if(studio.furniture.length>=100)return;const f=FURNITURE[kind],o=geometry({id:crypto.randomUUID(),kind,name:f.label,color:STYLES[studio.style].furniture,x:kind==='desk'?280:60+studio.furniture.length*35%700,y:kind==='zone'?350:kind==='desk'?340:230,w:f.w,h:f.h});editStudio(s=>({...s,furniture:[...s.furniture,o]}));setSelected({kind:'furniture',id:o.id});}
