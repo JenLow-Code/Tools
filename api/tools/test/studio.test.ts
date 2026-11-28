@@ -6,9 +6,11 @@ import {handle} from '../src/index.ts';
 import {validateWorkspace} from '../src/studio.ts';
 const id=(n:number)=>'11111111-1111-4111-8111-'+String(n).padStart(12,'0');
 function fixture(){
- const db=new DatabaseSync(':memory:');db.exec('PRAGMA foreign_keys=ON; CREATE TABLE users(id TEXT PRIMARY KEY);');
- for(const migration of ['0000_catalogue.sql','0001_studio.sql'])db.exec(readFileSync(new URL('../migrations/core/'+migration,import.meta.url),'utf8'));
+ const db=new DatabaseSync(':memory:');db.exec('PRAGMA foreign_keys=ON; CREATE TABLE users(id TEXT PRIMARY KEY); CREATE TABLE product_profiles(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,product TEXT NOT NULL,status TEXT NOT NULL DEFAULT \'active\',UNIQUE(user_id,product),UNIQUE(id,user_id,product));');
+ for(const migration of ['0000_catalogue.sql','0001_studio.sql','0002_mon_studio_scene_v2.sql'])db.exec(readFileSync(new URL('../migrations/core/'+migration,import.meta.url),'utf8'));
  db.prepare('INSERT INTO users VALUES (?),(?)').run('alice','bob');
+ db.prepare('INSERT INTO product_profiles(id,user_id,product,status) VALUES (?,?,?,?)').run('profile-alice','alice','tools','active');
+ db.prepare('INSERT INTO product_profiles(id,user_id,product,status) VALUES (?,?,?,?)').run('profile-bob','bob','tools','active');
  const D1={prepare(sql:string){const make=(values:any[]=[])=>({sql,values,bind(...v:any[]){return make(v);},async all(){return {results:db.prepare(sql).all(...values)};},async run(){return {meta:{changes:Number(db.prepare(sql).run(...values).changes)}};}});return make();},async batch(statements:any[]){db.exec('BEGIN');try{const out=statements.map(x=>/^\s*SELECT/i.test(x.sql)?{results:db.prepare(x.sql).all(...x.values)}:{meta:{changes:Number(db.prepare(x.sql).run(...x.values).changes)}});db.exec('COMMIT');return out;}catch(e){db.exec('ROLLBACK');throw e;}}};
  const security={async fetch(req:Request){let u=req.headers.get('authorization')?.replace('Bearer ','');if(!['alice','bob','network','suspended'].includes(u||''))return Response.json({error:'not_authenticated'},{status:401});return Response.json({user:{id:u,product:u==='network'?'network':'tools',profile_id:'profile-'+u,account_status:u==='suspended'?'suspended':'active'}});}};
  const request=(user:string|null,method='GET',body?:unknown)=>handle(new Request('https://api-tools.jenlow.net/tools/studios/workspace',{method,headers:{...(user?{authorization:'Bearer '+user}:{}),...(body?{'content-type':'application/json'}:{}),'x-user-id':'bob'},...(body?{body:JSON.stringify(body)}:{})}),{CORE_DB:D1,SECURITY:security});
