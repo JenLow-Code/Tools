@@ -37,7 +37,7 @@ CREATE TABLE IF NOT EXISTS tool_studio_items (
  owner_user_id TEXT NOT NULL,
  id TEXT NOT NULL,
  studio_id TEXT NOT NULL,
- product_id TEXT,
+ product_id TEXT REFERENCES tool_catalog_products(id) ON DELETE RESTRICT,
  name TEXT NOT NULL CHECK(length(trim(name)) BETWEEN 1 AND 160),
  brand TEXT NOT NULL DEFAULT '', category TEXT NOT NULL, serial TEXT NOT NULL DEFAULT '',
  location TEXT NOT NULL DEFAULT '', condition TEXT NOT NULL CHECK(condition IN ('New','Excellent','Good','Fair','Needs repair')),

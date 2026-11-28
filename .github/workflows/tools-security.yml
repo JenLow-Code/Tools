@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --experimental-strip-types --test api/tools/test/gateway.test.ts
+      - run: node --experimental-strip-types --test api/tools/test/*.test.ts
       - run: npx --yes esbuild@0.28.2 api/tools/src/index.ts --bundle --format=esm --platform=neutral --outfile=/tmp/tools-gateway.js --log-level=warning
       - name: Record verified gateway bundle
         run: |
