@@ -345,7 +345,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
     if (!object) return;
     dragRef.current = {type,id,startX:event.clientX,startY:event.clientY,rect,initial:{...object}};
     setSelected({type,id});
-    sceneRef.current.setPointerCapture?.(event.pointerId);
+    event.currentTarget.setPointerCapture?.(event.pointerId);
   };
   const moveDrag = (event) => {
     const drag = dragRef.current;
