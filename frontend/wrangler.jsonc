@@ -5,6 +5,7 @@
   "name": "tools",
   "compatibility_date": "2025-11-05",
   "main": "worker/index.js",
+  "routes": [{"pattern": "tools.jenlow.net", "custom_domain": true}],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
