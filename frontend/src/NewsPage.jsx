@@ -60,7 +60,8 @@ function Carousel({slides, goTo}) {
 
 export default function NewsPage({notify}) {
   const { t } = useT();
-  const [tab, setTab] = useState("all");
+  const [tab, setTab] = useState(()=>{try{const saved=localStorage.getItem("jenlow-tools-news-tab");return TABS.some(x=>x.id===saved)?saved:"all";}catch{return "all";}});
+  useEffect(()=>{try{localStorage.setItem("jenlow-tools-news-tab",tab);}catch{}},[tab]);
   const [alerts, setAlerts] = useState({});
   const [data, setData] = useState({news: seedNews, releases: seedReleases, events: seedEvents});
   useEffect(() => { fetchNews().then((d) => { if (d && Array.isArray(d.news)) setData(d); }); }, []);

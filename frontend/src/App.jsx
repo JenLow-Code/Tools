@@ -1,4 +1,4 @@
-import React, { useEffect, useId, useState } from "react";
+import React, { useEffect, useId, useRef, useState } from "react";
 import {
   ArrowLeft, ArrowRight, ArrowUpRight, Bell, Check, CheckCircle2,
   ChevronRight, Download, Filter, GitCompareArrows, Globe, Heart, Home, Info, Layers3,
@@ -15,6 +15,7 @@ import {
 } from "./data.js";
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { useT, LOCALES } from "./i18n.jsx";
+import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE } from "./ui-state.js";
 import "./styles.css";
 
 // Official JenLow Tools mark (from the brand source): a cyan→blue equaliser
@@ -41,7 +42,7 @@ const NAV = [
   {key:"studio", label:"My Studio"},
   {key:"equipment", label:"Equipment"},
   {key:"news", label:"News"},
-  {key:"market", label:"Gear Exchange"},
+  {key:"market", label:"Market"},
   {key:"tools", label:"Tools"}
 ];
 const marketLabel = (m) => m.direction==="request"
@@ -177,20 +178,21 @@ function App() {
   const products=catalog.products;
   useEffect(()=>{fetchCatalogue().then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
   useEffect(()=>{fetchMarket().then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
-  const [page,setPage]=useState("studio");
-  const [studioId,setStudioId]=useState(null);
-  const [studioOpen,setStudioOpen]=useState(false);
+  const [restored]=useState(()=>readNavigation());
+  const [page,setPage]=useState(restored.page);
+  const [studioId,setStudioId]=useState(restored.studioId);
+  const [studioOpen,setStudioOpen]=useState(restored.studioOpen);
+  const previousPage=useRef(page);
   const [activeLocation,setActiveLocation]=useState("All locations");
   const [itemSearch,setItemSearch]=useState("");
   const [modal,setModal]=useState(null);
   const [selectedItem,setSelectedItem]=useState(null);
-  const [exploreTab,setExploreTab]=useState("browse");
+  const [exploreTab,setExploreTab]=useState(restored.exploreTab);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
   const [fitOnly,setFitOnly]=useState(false);
-  const [compareA,setCompareA]=useState(seedProducts[0].id);
-  const [compareB,setCompareB]=useState(seedProducts[1].id);
+  const [compareIds,setCompareIds]=useState(restored.compareIds);
   const [marketTab,setMarketTab]=useState("all");
   const [marketType,setMarketType]=useState("all");
   const [marketCategory,setMarketCategory]=useState("all");
@@ -206,8 +208,10 @@ function App() {
 
   useEffect(()=>{localStorage.setItem(KEY,JSON.stringify(store));},[store]);
   useEffect(()=>{if(toast){const h=setTimeout(()=>setToast(""),3800);return()=>clearTimeout(h);}},[toast]);
-  const pageTitle=(NAV.find(n=>n.key===page)||NAV[0]).label;
-  useEffect(()=>{document.title="JenLow Tools — "+pageTitle;window.scrollTo(0,0);},[page,pageTitle]);
+  const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
+  useEffect(()=>{document.title="JenLow Tools — "+pageTitle;},[pageTitle]);
+  useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
+  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds});},[page,studioId,studioOpen,exploreTab,compareIds]);
 
   // ---- studios, locations, items ----
   const studios=store.studios;
@@ -239,12 +243,10 @@ function App() {
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
   const pickCategory=(c)=>{setExploreCategory(c);setExploreTab("browse");goToList();};
   const compareProduct=(p)=>{
-    const other=products.find(x=>x.id===compareB&&x.id!==p.id&&x.category===p.category)||products.find(x=>x.id!==p.id&&x.category===p.category)||products.find(x=>x.id!==p.id);
-    setCompareA(p.id);
-    setCompareB(other?.id||p.id);
-    setExploreTab("compare");
-    goToList();
+    if(!compareIds.includes(p.id)&&compareIds.length>=MAX_COMPARE){notify(t("You can compare up to six products."));return;}
+    setCompareIds(ids=>toggleCompared(ids,p.id));
   };
+  const openComparison=()=>{setExploreTab("compare");goToList();};
 
   const notify=(s)=>setToast(s);
   const selectStudio=(id,keepOpen)=>{setStudioId(id);setStudioOpen(!!keepOpen);setActiveLocation("All locations");setItemSearch("");};
@@ -309,10 +311,10 @@ function App() {
       <span className="overline">{catName(p.category)}{p.sub?" · "+p.sub:""}</span>
       <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {p.model}</h3>
       <p>{p.description}</p>
-      <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><div className="product-quick-actions"><button type="button" className="small-heart" onClick={()=>compareProduct(p)} aria-label={t("Compare")+" "+p.brand+" "+p.model} title={t("Compare")}><GitCompareArrows size={17}/></button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div></div>
+      <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><div className="product-quick-actions"><button type="button" className={"small-heart compare-pick"+(compareIds.includes(p.id)?" active":"")} onClick={()=>compareProduct(p)} aria-pressed={compareIds.includes(p.id)} aria-label={t("Compare")+" "+p.brand+" "+p.model} title={t(compareIds.includes(p.id)?"Remove from comparison":"Add to comparison")}><GitCompareArrows size={17}/></button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div></div>
     </div></article>;
-  const cmpA=products.find(p=>p.id===compareA), cmpB=products.find(p=>p.id===compareB);
-  const cmpSpecs=[...new Set([...Object.keys(cmpA?.specs||{}),...Object.keys(cmpB?.specs||{})])];
+  const compared=compareIds.map(id=>products.find(p=>p.id===id)).filter(Boolean);
+  const cmpSpecs=[...new Set(compared.flatMap(p=>Object.keys(p.specs||{})))];
   const detail=modal?.type==="product"?products.find(p=>p.id===modal.id):null;
 
   return <div className="app-shell">
@@ -330,7 +332,7 @@ function App() {
           <a className="ecosystem-link" href="https://jenlow.net" target="_blank" rel="noreferrer" title="JenLow ecosystem"><LayoutGrid size={17}/></a>
         </div>
       </header>
-      <main className="main-content">
+      <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?" has-compare-tray":"")}>
         {page==="studio"&&<div className="page-studio">
           <div className="studio-main">
             {!studioOpen&&<>
@@ -408,23 +410,35 @@ function App() {
             <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
-              <button type="button" className="saved-toggle" onClick={()=>{setExploreTab("compare");goToList();}}><GitCompareArrows size={15}/> {t("Compare")}</button></div>
+              <button type="button" className="saved-toggle" onClick={openComparison}><GitCompareArrows size={15}/> {t("Compare")}{compared.length?` (${compared.length})`:""}</button></div>
             <div className="category-chips" role="group" aria-label={t("Filter by category")}><button className={exploreCategory==="all"?"active":""} onClick={()=>setExploreCategory("all")}>{t("All categories")}</button>{productCategories.map(c=><button key={c.id} className={exploreCategory===c.id?"active":""} onClick={()=>setExploreCategory(c.id)}>{c.name}</button>)}</div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
             <div className="product-grid">{displayProducts.map(productCard)}</div>
             {!displayProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
             <p className="catalogue-note"><Info size={14}/> {t("{n} products across {m} categories, compiled from manufacturer and press sources. Last checked {date}.",{n:products.length,m:productCategories.length,date:CHECKED_AT})}</p>
           </>}
-          {exploreTab==="compare"&&<div className="panel compare-panel"><div className="compare-title"><GitCompareArrows size={24}/><div><h2>{t("Compare products")}</h2><p>{t("Side-by-side specifications from the catalogue.")}</p></div></div><div className="compare-selectors"><select value={compareA} onChange={e=>setCompareA(e.target.value)}>{products.map(p=><option key={p.id} value={p.id}>{p.brand} {p.model}</option>)}</select><span>VS</span><select value={compareB} onChange={e=>setCompareB(e.target.value)}>{products.map(p=><option key={p.id} value={p.id}>{p.brand} {p.model}</option>)}</select></div>
-            <div className="compare-photos"><div>{cmpA?.image&&<img src={cmpA.image} alt={cmpA.model}/>}<strong>{cmpA?.brand} {cmpA?.model}</strong></div><div>{cmpB?.image&&<img src={cmpB.image} alt={cmpB.model}/>}<strong>{cmpB?.brand} {cmpB?.model}</strong></div></div>
-            <div className="compare-results"><div className="compare-row"><span>{t("Category")}</span><strong>{catName(cmpA?.category)}</strong><strong>{catName(cmpB?.category)}</strong></div><div className="compare-row"><span>{t("Type")}</span><strong>{cmpA?.sub||"—"}</strong><strong>{cmpB?.sub||"—"}</strong></div>{cmpSpecs.map(k=><div className="compare-row" key={k}><span>{k}</span><strong>{cmpA?.specs?.[k]||"—"}</strong><strong>{cmpB?.specs?.[k]||"—"}</strong></div>)}</div></div>}
+          {exploreTab==="compare"&&<div className="panel compare-panel">
+            <div className="compare-title"><GitCompareArrows size={24}/><div><h2>{t("Compare products")}</h2><p>{t("Side-by-side specifications from the catalogue.")}</p></div></div>
+            <div className="compare-panel-actions"><button type="button" className="secondary-button" onClick={()=>{setExploreTab("browse");goToList();}}><ArrowLeft size={16}/> {t("Select products")}</button>{compared.length>0&&<button type="button" className="secondary-button" onClick={()=>setCompareIds([])}>{t("Clear comparison")}</button>}</div>
+            {compared.length<2?<div className="empty-state"><p>{t("Select at least two products from the catalogue to compare them.")}</p></div>:<div className="compare-table-scroll" tabIndex={0} role="region" aria-label={t("Compare products")}>
+              <table className="multi-compare-table" style={{minWidth:180+compared.length*180}}>
+                <thead><tr><th scope="col">{t("Equipment")}</th>{compared.map(p=><th scope="col" key={p.id}><div className="multi-compare-product"><button type="button" className="compare-remove" onClick={()=>setCompareIds(ids=>ids.filter(id=>id!==p.id))} aria-label={t("Remove from comparison")+" "+p.model}><X size={15}/></button>{p.image&&<img src={p.image} alt={p.model}/>}<strong>{p.brand} {p.model}</strong></div></th>)}</tr></thead>
+                <tbody><tr><th scope="row">{t("Category")}</th>{compared.map(p=><td key={p.id}>{catName(p.category)}</td>)}</tr><tr><th scope="row">{t("Type")}</th>{compared.map(p=><td key={p.id}>{p.sub||"—"}</td>)}</tr>
+                {cmpSpecs.map(k=><tr key={k}><th scope="row">{k}</th>{compared.map(p=><td key={p.id}>{p.specs?.[k]??"—"}</td>)}</tr>)}</tbody>
+              </table>
+            </div>}
+          </div>}
+          {exploreTab==="browse"&&compared.length>0&&<aside className="compare-tray" aria-label={t("Comparison selection")}>
+            <div className="compare-tray-head"><div className="compare-tray-title"><GitCompareArrows size={18}/><strong>{t("Comparison selection")} · {compared.length}/{MAX_COMPARE}</strong></div><button type="button" className="compare-clear" onClick={()=>setCompareIds([])}>{t("Clear comparison")}</button></div>
+            <div className="compare-tray-body"><div className="compare-tray-products">{compared.map(p=><div className="compare-tray-item" key={p.id}>{p.image&&<img src={p.image} alt=""/>}<span>{p.brand} {p.model}</span><button type="button" className="compare-remove" onClick={()=>setCompareIds(ids=>ids.filter(id=>id!==p.id))} aria-label={t("Remove from comparison")+" "+p.model}><X size={15}/></button></div>)}</div><button type="button" className="primary-button compare-submit" onClick={openComparison} disabled={compared.length<2}><GitCompareArrows size={16}/> {t("Compare")} ({compared.length})</button></div>
+          </aside>}
         </div>}
 
         {page==="news"&&<NewsPage notify={notify}/>}
 
         {page==="market"&&<div className="page-market">
           <PageHero
-            kicker={t("JENLOW TOOLS / GEAR EXCHANGE")} title={t("Good equipment.")} accent={t("New possibilities.")}
+            kicker={t("JENLOW TOOLS / MARKET")} title={t("Market")}
             text={t("Borrow, rent or sell gear with other studios nearby.")}
             foot={[t("OFFERS · REQUESTS"),t("LEND · RENT · SELL")]} variant="exchange" short
           >

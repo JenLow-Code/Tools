@@ -10,7 +10,7 @@ export default function PageHero({kicker, title, accent, text, foot = [], varian
       <div className="page-hero-shade" aria-hidden="true"/>
       <div className="page-hero-copy">
         <span className="hero-kicker">{kicker}</span>
-        <h1>{title}<br/><em>{accent}</em></h1>
+        <h1>{title}{accent&&<><br/><em>{accent}</em></>}</h1>
         <p>{text}</p>
         {children}
       </div>
