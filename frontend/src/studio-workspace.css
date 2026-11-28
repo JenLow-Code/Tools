@@ -3,3 +3,5 @@
 .studio-bundle{max-height:160px;overflow:auto;display:grid;gap:6px}.studio-bundle label{display:flex;flex-direction:row;align-items:center;font-size:12px}.studio-bundle input{width:auto}.studio-object img{mix-blend-mode:normal}.studio-selection-image .studio-gear-fallback{height:92px}
 
 .studio-shell,.studio-shell *,.studio-landing,.studio-landing *{box-sizing:border-box}
+
+.studio-furniture svg{filter:drop-shadow(0 3px 4px #0003)}
