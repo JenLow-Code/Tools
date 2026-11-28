@@ -5,6 +5,7 @@ import {
   outOfBoundsObjects, moveFurniture, detachFurniture, detachZone, snapPlacement,
 } from './studio-model.js';
 import { assess, complements, productPorts } from './studio-compatibility.js';
+import './studio-v2.css';
 
 const copy = {
   fr: {
