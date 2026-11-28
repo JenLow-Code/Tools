@@ -21,9 +21,9 @@ try{
   await page.getByLabel('Modèle de départ').selectOption('standard');
   await page.getByLabel('Ambiance').selectOption('neon');
   await page.getByRole('button',{name:'Créer',exact:true}).click();
-  await page.getByLabel('Largeur (cm)').fill('420');
-  await page.getByLabel('Hauteur (cm)').fill('260');
-  await page.getByLabel('Profondeur (cm)').fill('360');
+  await page.locator('.studio-room-toolbar').getByLabel('Largeur (cm)').fill('420');
+  await page.locator('.studio-room-toolbar').getByLabel('Hauteur (cm)').fill('260');
+  await page.locator('.studio-room-toolbar').getByLabel('Profondeur (cm)').fill('360');
   assert.equal(await page.locator('.studio-room--neon').count(),1);
   for(const style of ['minimal','industrial','neon','warm','live']){
     await page.getByLabel('Ambiance').selectOption(style);
