@@ -35,11 +35,13 @@ try{
   await desk.waitFor();
   assert.equal(await desk.locator('.studio-furniture-glyph').count(),1,'fallback furniture illustration should render');
   const before=await desk.boundingBox();
+  await page.evaluate(()=>{window.__pointerEvents=[];for(const type of ['pointerdown','pointermove','pointerup'])window.addEventListener(type,e=>window.__pointerEvents.push({type,target:e.target?.className?.baseVal||e.target?.className||e.target?.tagName,x:e.clientX,y:e.clientY}),true)});
   await page.mouse.move(before.x+before.width/2,before.y+before.height/2);
   await page.mouse.down();
   await page.mouse.move(before.x+before.width/2+55,before.y+before.height/2-25,{steps:5});
   await page.mouse.up();
   const after=await desk.boundingBox();
+  console.log('POINTER_DEBUG',JSON.stringify(await page.evaluate(()=>window.__pointerEvents)));
   assert.ok(Math.abs(after.x-before.x)>8,'furniture drag did not update its visual position');
   await page.getByLabel('Décor et acoustique').selectOption('rug');
   await page.getByLabel('Décor et acoustique').selectOption('wood');
