@@ -60,10 +60,10 @@ try{
   await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
   await page.locator('.studio-add-gear button.studio-button--primary').click();
   await page.waitForFunction(()=>window.__studioUiState?.itemCount===1);
-  const newGearCard=page.locator('.studio-inventory-item').last();
+  const newGearCard=page.locator('.studio-inventory-card').last();
   await newGearCard.waitFor();
   await newGearCard.click();
-  await newGearCard.locator('.studio-inventory-item__actions button').click();
+  await newGearCard.locator('.studio-inventory-card__actions button').click();
   assert.equal(await page.locator('.studio-scene-gear').count(),1);
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===2);
