@@ -691,7 +691,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
             <h4>Connexions avec le matériel installé</h4>
             {selectedConnections.length===0?<p className="studio-empty-note">{t.compatibilityUnknown}</p>:selectedConnections.map(({item,result})=><div key={item.id} className="studio-compat-row"><strong>{item.name}</strong><span className={'studio-compat-status studio-compat-status--'+result.status}>{result.status}</span><small>{result.detail}</small></div>)}
             <h4>Produits complémentaires confirmés</h4>
-            {selectedComplements.length===0?<p className="studio-empty-note">{t.noComplements}</p>:selectedComplements.map(({product,result})=><div key={product.id} className="studio-complement-row"><ProductArt src={product.image} label={product.model} kind={product.category}/><div><strong>{product.brand} {product.model}</strong><small>{result.detail}</small></div></div>)}
+            {selectedComplements.length===0?<p className="studio-empty-note">{t.noComplements}</p>:selectedComplements.map(({product,...result})=><div key={product.id} className="studio-complement-row"><ProductArt src={product.image} label={product.model} kind={product.category}/><div><strong>{product.brand} {product.model}</strong><small>{result.detail}</small></div></div>)}
           </>}
         </div>
       </section>
