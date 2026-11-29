@@ -411,7 +411,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
 
   const addGear = () => {
     if (!studio) return;
-    const product = catalogue.products.find((p) => p.id === gearForm.productId);
+    const product = catalogue.products.find((p) => String(p.id) === String(gearForm.productId));
     const name = product?.model || gearForm.name.trim();
     if (!name) return;
     const widthCm = asNumber(gearForm.widthCm) ?? product?.dimensions?.widthCm ?? null;
@@ -442,7 +442,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
   };
 
   const changeProduct = (productId) => {
-    const product = catalogue.products.find((p) => p.id === productId);
+    const product = catalogue.products.find((p) => String(p.id) === String(productId));
     setGearForm((previous) => ({...previous,productId,name:product?.model || '',brand:product?.brand || '',category:product?.category || 'other',widthCm:product?.dimensions?.widthCm ?? '',heightCm:product?.dimensions?.heightCm ?? '',depthCm:product?.dimensions?.depthCm ?? ''}));
   };
 
@@ -579,7 +579,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
                 <Field label={t.heightShort+' (cm)'} type="number" min={0.1} value={gearForm.heightCm} onChange={(v)=>setGearForm((p)=>({...p,heightCm:v??''}))}/>
                 <Field label={t.depthShort+' (cm)'} type="number" min={0.1} value={gearForm.depthCm} onChange={(v)=>setGearForm((p)=>({...p,depthCm:v??''}))}/>
               </div>
-              {gearForm.productId && <p className="studio-help-note">{catalogue.products.find((p)=>p.id===gearForm.productId)?.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:t.dimensionsUnknown}</p>}
+              {gearForm.productId && <p className="studio-help-note">{catalogue.products.find((p)=>String(p.id)===String(gearForm.productId))?.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:t.dimensionsUnknown}</p>}
             </details>
             <details className="studio-details"><summary>{t.acquisition}</summary>
               <div className="studio-form-grid">
