@@ -22,6 +22,7 @@ const copy = {
     configureRoom: 'Configure d’abord les dimensions de ta pièce pour placer les éléments.',
     roomWarning: 'Certains éléments dépassent les limites de la pièce. Rien n’a été déplacé automatiquement.',
     adjust: 'Repositionner explicitement les éléments', noSelection: 'Sélectionne un élément dans la scène ou l’inventaire.',
+    missingPhoto: 'Photo frontale manquante',
     dragGear: 'Glisser le matériel dans le studio',
     search: 'Rechercher du matériel…', addGear: 'Ajouter du matériel', product: 'Modèle catalogue',
     manual: 'Matériel absent du catalogue', quantity: 'Quantité', brand: 'Fabricant', model: 'Modèle',
@@ -60,6 +61,7 @@ const copy = {
     configureRoom: 'Set your room dimensions before placing objects.',
     roomWarning: 'Some objects are outside the room. Nothing was moved automatically.',
     adjust: 'Explicitly reposition objects', noSelection: 'Select an object in the scene or inventory.',
+    missingPhoto: 'Front photo missing',
     dragGear: 'Drag equipment into the studio',
     search: 'Search equipment…', addGear: 'Add equipment', product: 'Catalogue model',
     manual: 'Equipment not in catalogue', quantity: 'Quantity', brand: 'Manufacturer', model: 'Model',
@@ -112,17 +114,17 @@ function ProductArt({ src, label, kind = 'other' }) {
       </div>;
 }
 
-function GearArt({ item, product }) {
+function GearArt({ item, product, missingPhoto }) {
   const image = frontGearImage(product);
   if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
-  return <span className="studio-missing-photo studio-gear-name">{item.name}</span>;
+  return <span className="studio-missing-photo studio-gear-name">{item.name} · {missingPhoto}</span>;
 }
 
-function FurnitureArt({ furniture }) {
+function FurnitureArt({ furniture, missingPhoto }) {
   const filterId = useId();
   const image = frontFurnitureImage(furniture);
   const finish = FURNITURE_FINISHES.find(({key}) => key === furniture.finishKey);
-  if (!image) return <span className="studio-missing-photo">{furniture.name}</span>;
+  if (!image) return <span className="studio-missing-photo">{furniture.name} · {missingPhoto}</span>;
   const channel = (hex, offset) => parseInt(hex.slice(offset, offset + 2), 16) / 255;
   const colorRange = (offset) => channel(finish.shadow, offset) + ' ' + channel(finish.light, offset);
   return <>
@@ -553,7 +555,6 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
   if (error && !data.studios.length) return <div className="studio-error" role="alert">{error}</div>;
 
   const roomReady = validRoom(room);
-  const assetByKey = (key) => catalogue.sceneCatalog.find((asset) => asset.catalogKey === key);
   const currentStyle = studio?.sceneStyle || studio?.style || 'minimal';
   const movementsForItem = (id) => data.movements.filter((movement) => movement.itemId === id).slice(0,12);
   const selectedComplements = selectedItem ? complements(selectedItem,catalogue.products,new Set(itemsForStudio.map((item) => item.productId).filter(Boolean))) : [];
@@ -640,14 +641,14 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
           </button>)}
           {studio.furniture.map((furniture)=><button key={furniture.id} type="button" className={'studio-scene-object studio-scene-furniture '+(selected?.id===furniture.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===furniture.id)?' is-out-of-bounds':'')}
             style={sceneObjectStyle(furniture,room)} onPointerDown={(e)=>startDrag(e,'furniture',furniture.id)} onClick={()=>setSelected({type:'furniture',id:furniture.id})}>
-            <FurnitureArt furniture={furniture}/><span className="studio-scene-object__label">{furniture.name}</span>
+            <FurnitureArt missingPhoto={t.missingPhoto} furniture={furniture}/><span className="studio-scene-object__label">{furniture.name}</span>
           </button>)}
           {itemsForStudio.filter((item)=>item.placement && item.status!=='Retired' && item.status!=='Sold' && item.status!=='Lost').map((item)=>{
             const product=catalogue.products.find((p)=>p.id===item.productId);
             const p=item.placement;
             return <button key={item.id} type="button" className={'studio-scene-object studio-scene-gear '+(selected?.id===item.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===item.id)?' is-out-of-bounds':'')}
               style={sceneObjectStyle({xCm:p.xCm,yCm:p.yCm,widthCm:p.widthCm,heightCm:p.heightCm},room)} onPointerDown={(e)=>startDrag(e,'item',item.id)} onClick={()=>setSelected({type:'item',id:item.id})}>
-              <GearArt item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
+              <GearArt missingPhoto={t.missingPhoto} item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
               {item.dimensionsStatus==='unknown' && <span className="studio-scale-flag">≈</span>}
             </button>;
           })}
@@ -756,7 +757,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             </div>
           </div>}
           {selectedFurniture && <div className="studio-selection-content">
-            <FurnitureArt furniture={selectedFurniture}/>
+            <FurnitureArt missingPhoto={t.missingPhoto} furniture={selectedFurniture}/>
             <h3>{selectedFurniture.name}</h3>
             {selectedAsset?.imageSourceUrl && <a className="studio-source-link" href={selectedAsset.imageSourceUrl} target="_blank" rel="noreferrer">{t.source}: {selectedAsset.imageSourceName}</a>}
             {selectedAsset?.rightsStatus==='review_required' && <p className="studio-help-note">{t.sourceReview}</p>}
