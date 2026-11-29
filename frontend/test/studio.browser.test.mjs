@@ -39,13 +39,27 @@ try{
   assert.ok(Math.abs(await physicalRatio()-420/260)<0.03,'desktop must use the physical room ratio');
   for(const style of ['minimal','industrial','neon','warm','live']){
     await page.getByLabel('Ambiance').selectOption(style);
-    assert.equal(await page.locator('.studio-room--'+style).count(),1,'missing room style '+style);
+    const roomImage = page.locator('img.studio-room--'+style);
+    await roomImage.evaluate((img) => img.decode());
+
   }
   await page.getByLabel('Ambiance').selectOption('warm');
   await page.getByLabel('Meubles').selectOption('gear4music-3-tier-desk-black');
   const desk=page.locator('.studio-scene-furniture').first();
   await desk.waitFor();
   await desk.locator('img').evaluate(img => img.decode());
+  for (const key of ['gear4music-8u-rack-black', 'bludot-needwant-shelf', 'km-omega-pro-18820']) {
+    await page.getByLabel('Meubles').selectOption(key);
+    await page.locator('.studio-scene-furniture').last().locator('img').evaluate(img => img.decode());
+    await page.locator('.studio-selection-panel').getByRole('button',{name:'Supprimer'}).click();
+  }
+  await desk.click({position:{x:4,y:4}});
+  const finish = page.locator('.studio-selection-panel').getByLabel('Finition');
+  for (const key of ['white','beige','brown','gray','black','wood']) {
+    await finish.selectOption(key);
+    assert.match(await desk.locator('img').evaluate(img => getComputedStyle(img).filter), /url/);
+  }
+  await finish.selectOption('beige');
   await desk.scrollIntoViewIfNeeded();
   const before=await desk.boundingBox();
   await page.evaluate(()=>{window.__pointerEvents=[];for(const type of ['pointerdown','pointermove','pointerup'])window.addEventListener(type,e=>window.__pointerEvents.push({type,target:e.target?.className?.baseVal||e.target?.className||e.target?.tagName,x:e.clientX,y:e.clientY}),true)});
@@ -66,6 +80,7 @@ try{
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===1);
   await page.getByRole('button',{name:'Recharger le test',exact:true}).click();
   await page.locator('.studio-scene-furniture').first().waitFor();
+  assert.match(await desk.locator('img').evaluate(img => getComputedStyle(img).filter), /url/);
   assert.equal(await page.locator('.studio-scene-decor').count(),2,'decor did not survive fixture reload');
   assert.equal(await page.locator('.studio-scene-zone').count(),2,'zones did not survive fixture reload');
 

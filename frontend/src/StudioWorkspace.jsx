@@ -1,10 +1,11 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import {
   MODUL_DESK, deskSurfaceY, resizeFurniture, STYLES, STATUS_OPTIONS, CONDITION_OPTIONS, FUNCTIONAL_ZONES,
   createId, createStudio, validRoom, sceneObjectStyle, itemVisualSize,
   outOfBoundsObjects, moveFurniture, detachFurniture, detachZone, snapPlacement,
 } from './studio-model.js';
 import { assess, complements, productPorts } from './studio-compatibility.js';
+import { FURNITURE_FINISHES, ROOM_IMAGES, frontFurnitureImage, frontGearImage } from './studio-art.js';
 import './studio-v2.css';
 
 const copy = {
@@ -109,20 +110,44 @@ function ProductArt({ src, label, kind = 'other' }) {
 }
 
 function GearArt({ item, product }) {
-  const image = product?.legacyKey === 'focusrite-scarlett-18i20-4th'
-    ? '/assets/studio/scarlett-front.png'
-    : item.sceneImageUrl || product?.sceneImage;
+  const image = frontGearImage(product);
   if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
   return <span className="studio-missing-photo">{item.name}</span>;
 }
 
 function FurnitureArt({ asset, furniture }) {
-  if (furniture.catalogKey === MODUL_DESK) {
-    return <img className="studio-scene-photo studio-modul-desk" src="/assets/studio/modul-desk.png" alt={furniture.name} />;
-  }
-  const usePhoto = asset?.imageUrl && asset.imageKind === 'photo' && asset.imageStatus === 'verified' && asset.frontViewStatus === 'front' && ['cleared','not_applicable'].includes(asset.rightsStatus);
-  if (usePhoto) return <img className="studio-scene-photo studio-furniture-photo" src={asset.imageUrl} alt={asset.label} loading="lazy" referrerPolicy="no-referrer" />;
-  return <span className="studio-missing-photo">{furniture.name}</span>;
+  const filterId = useId();
+  const image = frontFurnitureImage(asset, furniture);
+  const finish = FURNITURE_FINISHES.find(({key}) => key === furniture.finishKey);
+  if (!image) return <span className="studio-missing-photo">{furniture.name}</span>;
+  const channel = (hex, offset) => parseInt(hex.slice(offset, offset + 2), 16) / 255;
+  const colorRange = (offset) => channel(finish.shadow, offset) + ' ' + channel(finish.light, offset);
+  return <>
+    {finish && <svg className="studio-finish-filter" aria-hidden="true">
+      <defs><filter id={filterId} colorInterpolationFilters="sRGB">
+        <feColorMatrix type="saturate" values="0" />
+        <feComponentTransfer>
+          <feFuncR type="table" tableValues={colorRange(1)} />
+          <feFuncG type="table" tableValues={colorRange(3)} />
+          <feFuncB type="table" tableValues={colorRange(5)} />
+        </feComponentTransfer>
+        {finish.key === 'wood' && <>
+          <feTurbulence type="fractalNoise" baseFrequency=".018 .56" numOctaves="2" seed="7" result="grain" />
+          <feComponentTransfer in="grain" result="softGrain"><feFuncA type="linear" slope=".35" /></feComponentTransfer>
+          <feComposite in="softGrain" in2="SourceAlpha" operator="in" result="maskedGrain" />
+          <feBlend in2="maskedGrain" in="SourceGraphic" mode="multiply" result="textured" />
+          <feColorMatrix in="textured" type="saturate" values="0" />
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues={colorRange(1)} />
+            <feFuncG type="table" tableValues={colorRange(3)} />
+            <feFuncB type="table" tableValues={colorRange(5)} />
+          </feComponentTransfer>
+        </>}
+      </filter></defs>
+    </svg>}
+    <img className="studio-scene-photo studio-furniture-photo" src={image} alt={furniture.name}
+      style={finish ? {filter: 'url(#' + filterId + ')'} : undefined} referrerPolicy="no-referrer" />
+  </>;
 }
 
 function DecorArt({ decor }) {
@@ -139,18 +164,8 @@ function DecorArt({ decor }) {
 }
 
 function RoomEnvironment({ style }) {
-  if (style === 'warm') return <div className="studio-room studio-room--warm studio-room-photo" aria-hidden="true" />;
-  return <div className={'studio-room studio-room--' + style} aria-hidden="true">
-    <div className="studio-room__ceiling"><span /><span /></div>
-    <div className="studio-room__wall">
-      <div className="studio-room__window"><i /><i /><i /></div>
-      <div className="studio-room__wall-light studio-room__wall-light--left" />
-      <div className="studio-room__wall-light studio-room__wall-light--right" />
-      <div className="studio-room__wall-accent" />
-    </div>
-    <div className="studio-room__baseboard" />
-    <div className="studio-room__floor"><span className="studio-room__floor-lines" /></div>
-  </div>;
+  return <img className={'studio-room studio-room--' + style}
+    src={ROOM_IMAGES[style] ?? ROOM_IMAGES.minimal} alt="" draggable={false} />;
 }
 
 function Field({ label, value, onChange, type = 'text', min, max, step = 'any', placeholder, disabled = false }) {
@@ -268,7 +283,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       id:createId(),kind:asset.kind,name:asset.label,color:'#292d31',catalogKey:asset.catalogKey,
       xCm:Math.max(0,(room.widthCm-asset.defaultWidthCm)/2),yCm:Math.max(0,room.heightCm * 0.93 - asset.defaultHeightCm),
       widthCm:asset.defaultWidthCm,heightCm:asset.defaultHeightCm,depthCm:asset.defaultDepthCm,
-      finishKey:asset.finishOptions?.[0] || null,finishColor:null,scaleStatus:'manufacturer',
+      finishKey:null,finishColor:null,scaleStatus:'manufacturer',
     };
     updateStudio((s) => ({...s,furniture:[...s.furniture,furniture]}));
     setSelected({type:'furniture',id:furniture.id});
@@ -661,8 +676,13 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
               <Field label={t.widthShort+' (cm)'} type="number" min={1} value={selectedFurniture.widthCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{widthCm:v,scaleStatus:'user'})}/>
               <Field label={t.heightShort+' (cm)'} type="number" min={1} value={selectedFurniture.heightCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{heightCm:v,scaleStatus:'user'})}/>
               <Field label={t.depthShort+' (cm)'} type="number" min={1} value={selectedFurniture.depthCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{depthCm:v,scaleStatus:'user'})}/>
-              <label className="studio-field"><span>{t.finish}</span><select value={selectedFurniture.finishKey||''} onChange={(e)=>updateFurniture(selectedFurniture.id,{finishKey:e.target.value||null})}><option value="">—</option>{(selectedAsset?.finishOptions||[]).map((v)=><option key={v}>{v}</option>)}</select></label>
-              <label className="studio-field"><span>{t.color}</span><input type="color" value={selectedFurniture.finishColor||selectedFurniture.color||'#292d31'} onChange={(e)=>updateFurniture(selectedFurniture.id,{finishColor:e.target.value})}/></label>
+              <label className="studio-field"><span>{t.finish}</span>
+                <select value={FURNITURE_FINISHES.some(({key}) => key === selectedFurniture.finishKey) ? selectedFurniture.finishKey : ''}
+                  onChange={(e)=>updateFurniture(selectedFurniture.id,{finishKey:e.target.value||null})}>
+                  <option value="">{locale === 'fr' ? 'Photo d’origine' : 'Original photo'}</option>
+                  {FURNITURE_FINISHES.map((finish)=><option key={finish.key} value={finish.key}>{finish[locale] || finish.en}</option>)}
+                </select>
+              </label>
             </div>
             <button type="button" className="studio-button studio-button--danger" onClick={()=>removeFurniture(selectedFurniture.id)}>{t.delete}</button>
           </div>}

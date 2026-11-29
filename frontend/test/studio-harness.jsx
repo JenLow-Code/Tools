@@ -10,9 +10,9 @@ const products=[
 ];
 const furniture=[
  ['gear4music-3-tier-desk-black','desk','Bureau studio 3 niveaux Gear4music',152,96,55],
- ['rack','rack','Rack 19 pouces',60,90,55],
- ['shelf','shelf','Étagère',100,140,35],
- ['stand','stand','Support clavier',120,75,45]
+ ['gear4music-8u-rack-black','rack','Rack 19 pouces',60,90,55],
+ ['bludot-needwant-shelf','shelf','Étagère',100,140,35],
+ ['km-omega-pro-18820','stand','Support clavier',120,75,45]
 ].map(([key,kind,label,w,h,d],i)=>({id:'f-'+key,catalogKey:key,assetType:'furniture',kind,label,defaultWidthCm:w,defaultHeightCm:h,defaultDepthCm:d,imageUrl:null,imageSourceUrl:null,imageSourceName:null,imageKind:'illustration',imageStatus:'fallback',frontViewStatus:'front',rightsStatus:'not_applicable',surface:'object',styleTags:[],finishOptions:['Bois naturel','Noir'],anchorTypes:['floor']}))
 const decor=[
  ['rug','rug','Tapis',200,120,'floor'],
