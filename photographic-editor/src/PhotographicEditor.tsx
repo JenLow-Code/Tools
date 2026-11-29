@@ -7,7 +7,7 @@ const groups:Record<Category,string>={keyboards:'Keyboards & synthesizers',piano
 const clamp=(v:number,min:number,max:number)=>Math.max(min,Math.min(max,v));
 const newId=()=>globalThis.crypto?.randomUUID?.()??('object-'+Date.now()+'-'+Math.random().toString(36).slice(2));
 function Sprite({object,asset,selected}:{object:SceneObject;asset:PhotoAsset;selected:boolean}){
- const image=useImage(asset.uri),w=asset.widthCm*object.scale,h=asset.heightCm*object.scale;
+ const image=useImage(asset.uri),w=object.widthCm*object.scale,h=object.heightCm*object.scale;
  if(!image)return null;
  return <Group origin={vec(object.xCm,object.yCm)} transform={[{rotate:object.rotationDeg*Math.PI/180}]}>
   <SkiaImage image={image} x={object.xCm-w/2} y={object.yCm-h/2} width={w} height={h} fit="contain"/>
