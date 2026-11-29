@@ -45,7 +45,7 @@ export async function handle(request:Request,env:Env):Promise<Response>{
     return finish(new Response(null,{status:204}));
   }
   if(studio)return finish(await studioRoute(request,env));
-  if(url.pathname==='/health'&&request.method==='GET')return json({status:'ok',product:'tools',security:env.SECURITY?'bound':'not_configured',functionalBackend:env.CORE_DB?'studio_configured':'not_connected'});
+  if(url.pathname==='/health'&&request.method==='GET')return json({status:'ok',product:'tools',security:env.SECURITY?'bound':'not_configured',functionalBackend:env.CORE_DB?'studio_configured':'not_connected',studioSchema:'v2'});
   if(!route)return error('route_not_found',404);
   if(request.method!==route.method)return error('method_not_allowed',405);
   if(!env.SECURITY)return error('security_service_unavailable',503);

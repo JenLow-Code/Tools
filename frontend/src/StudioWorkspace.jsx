@@ -1,111 +1,700 @@
-import React,{useEffect,useRef,useState} from 'react';
-import {STYLES,FURNITURE,geometry,snapPlacement,moveFurniture,detachFurniture,createStudio,itemSize} from './studio-model.js';
-import {productPorts,evidence,assess,complements,assessBundle,isManual} from './studio-compatibility.js';
-import './studio-workspace.css';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  STYLES, STATUS_OPTIONS, CONDITION_OPTIONS, FUNCTIONAL_ZONES,
+  createId, createStudio, validRoom, sceneObjectStyle, itemVisualSize,
+  outOfBoundsObjects, moveFurniture, detachFurniture, detachZone, snapPlacement,
+} from './studio-model.js';
+import { assess, complements, productPorts } from './studio-compatibility.js';
+import './studio-v2.css';
 
-const EMPTY={revision:0,studios:[],items:[]};
-const conditions=['New','Excellent','Good','Fair','Needs repair'];
-const statuses=['Available','In use','Lent out','Rented out','In repair','Sold'];
-const categoryExtras=[{id:'screens',name:'Écrans / Displays'},{id:'computers',name:'Ordinateurs / Computers'},{id:'instruments',name:'Instruments'},{id:'cables',name:'Câbles / Cables'},{id:'other',name:'Autre / Other'}];
-const labels={fr:{studio:'Mon Studio',open:'Ouvrir mon studio',back:'Vue d’ensemble',new:'Nouveau studio',name:'Nom du studio',create:'Créer',save:'Enregistrer',saved:'Enregistré dans Core',dirty:'Modifications non enregistrées',saving:'Enregistrement…',loading:'Chargement du studio…',login:'Connecte-toi pour ouvrir ton studio privé.',signin:'Se connecter',empty:'Crée ton premier studio, puis ajoute tes meubles et ton matériel.',furniture:'Meubles et zones',inventory:'Inventaire',add:'Ajouter du matériel',search:'Rechercher…',edit:'Sélection',style:'Style',color:'Couleur',remove:'Supprimer',unplace:'Retirer de la scène',place:'Placer dans la scène',location:'Emplacement',none:'Aucun',condition:'État',status:'Statut',serial:'N° de série',model:'Modèle / nom',brand:'Marque',category:'Catégorie',qty:'Quantité',catalogue:'Produit du catalogue',custom:'Saisie manuelle',rename:'Renommer',cancel:'Annuler',compat:'Compatibilité technique',compare:'Comparer avec…',complement:'Produits complémentaires vérifiables',ports:'Connexions déclarées',unknown:'Non vérifié',compatible:'Compatible (liaison)',incompatible:'Incompatible',conditional:'Sous conditions',reload:'Recharger depuis Core',conflict:'Le studio a changé sur un autre appareil. Tes modifications sont conservées ici. Recharge seulement si tu veux les abandonner.',failed:'Enregistrement ou chargement non confirmé. Réessaie.',noImage:'Illustration de secours',source:'Fiche technique / source',noSource:'Caractéristiques déclarées par l’utilisateur, à vérifier.',locAdd:'Ajouter un emplacement',locRename:'Renommer l’emplacement sélectionné',deleteConfirm:'Supprimer cet équipement de l’inventaire ? Cette action est définitive après enregistrement.',furnConfirm:'Supprimer ce meuble ? Le matériel restera dans l’inventaire et dans la scène.',reloadConfirm:'Abandonner les modifications non enregistrées ?',noPairs:'Sélectionne un équipement pour comparer ses connexions.',noComplements:'Aucun complément compatible démontré dans le catalogue actuel.',export:'Exporter CSV',unplaced:'Non placé',placed:'Placé',hint:'Déplace les objets à la souris ou au toucher. Ils s’accrochent près des meubles ou dans une zone.',unverified:'Seule la liaison technique évaluée est confirmée, pas la qualité sonore ni toute la configuration.',editPorts:'Modifier les caractéristiques déclarées',manual:'Source utilisateur / fiche à confirmer',check:'Vérifier',addTitle:'Nouvel équipement',close:'Fermer'},
-en:{studio:'My Studio',open:'Open my studio',back:'Overview',new:'New studio',name:'Studio name',create:'Create',save:'Save',saved:'Saved to Core',dirty:'Unsaved changes',saving:'Saving…',loading:'Loading studio…',login:'Sign in to open your private studio.',signin:'Sign in',empty:'Create your first studio, then add furniture and gear.',furniture:'Furniture and zones',inventory:'Inventory',add:'Add equipment',search:'Search…',edit:'Selection',style:'Style',color:'Color',remove:'Delete',unplace:'Remove from scene',place:'Place in scene',location:'Location',none:'None',condition:'Condition',status:'Status',serial:'Serial number',model:'Model / name',brand:'Brand',category:'Category',qty:'Quantity',catalogue:'Catalogue product',custom:'Manual entry',rename:'Rename',cancel:'Cancel',compat:'Technical compatibility',compare:'Compare with…',complement:'Verified complementary products',ports:'Declared connections',unknown:'Unverified',compatible:'Compatible (connection)',incompatible:'Incompatible',conditional:'Conditional',reload:'Reload from Core',conflict:'This studio changed on another device. Your edits remain here; reload only to discard them.',failed:'Load or save not confirmed. Try again.',noImage:'Fallback illustration',source:'Technical source',noSource:'User-declared specifications; verify them.',locAdd:'Add location',locRename:'Rename selected location',deleteConfirm:'Delete this equipment from inventory? Permanent after saving.',furnConfirm:'Delete furniture? Equipment stays in inventory and scene.',reloadConfirm:'Discard unsaved changes?',noPairs:'Select an item to compare its connections.',noComplements:'No demonstrated compatible complement in the current catalogue.',export:'Export CSV',unplaced:'Not placed',placed:'Placed',hint:'Drag objects with mouse or touch. Objects snap near furniture or inside a zone.',unverified:'Only the tested connection is confirmed, not sound quality or the entire setup.',editPorts:'Edit declared specifications',manual:'User source / verify specification',check:'Check',addTitle:'New equipment',close:'Close'}};
-const pct=(v,total)=>100*v/total+'%';
-const rectStyle=g=>({left:pct(g.x,1000),top:pct(g.y,600),width:pct(g.w,1000),height:pct(g.h,600)});
-function FurnitureArt({f}){const base=Object.values(STYLES).some(s=>s.furniture===f.color);const rgb=[1,3,5].map(i=>parseInt(f.color.slice(i,i+2),16)/255);const matrix=rgb.map(c=>[.2126*(.45+c*1.65),.7152*(.45+c*1.65),.0722*(.45+c*1.65),0,0].join(' ')).join(' ')+' 0 0 0 1 0';const filterId='finish-'+f.id;
- if(f.kind==='zone')return <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="1" y="1" width="98" height="98" rx="3" fill={f.color} fillOpacity=".15" stroke={f.color} strokeWidth="1.5" strokeDasharray="4 3"/></svg>;
- return <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><filter id={filterId} colorInterpolationFilters="sRGB"><feColorMatrix type="matrix" values={matrix}/></filter></defs><image href={'/assets/studio/'+f.kind+'.webp'} width="100" height="100" preserveAspectRatio="none" filter={base?undefined:'url(#'+filterId+')'}/></svg>;
+const copy = {
+  fr: {
+    title: 'Mon Studio', save: 'Enregistrer', saved: 'Enregistré', saving: 'Enregistrement…',
+    newStudio: 'Nouveau studio', create: 'Créer', studioName: 'Nom du studio',
+    room: 'Dimensions de la pièce', width: 'Largeur (cm)', height: 'Hauteur (cm)', depth: 'Profondeur (cm)',
+    template: 'Modèle de départ', custom: 'Personnalisé', style: 'Ambiance',
+    furniture: 'Meubles', decor: 'Décor et acoustique', zones: 'Zones', inventory: 'Inventaire',
+    selection: 'Sélection', compatibility: 'Compatibilité', addFurniture: 'Ajouter un meuble',
+    addDecor: 'Ajouter un élément décoratif', freeZone: 'Zone libre', functionalZone: 'Zone fonctionnelle',
+    selectFurniture: 'Choisir un meuble…', selectDecor: 'Choisir un décor…',
+    configureRoom: 'Configure d’abord les dimensions de ta pièce pour placer les éléments.',
+    roomWarning: 'Certains éléments dépassent les limites de la pièce. Rien n’a été déplacé automatiquement.',
+    adjust: 'Repositionner explicitement les éléments', noSelection: 'Sélectionne un élément dans la scène ou l’inventaire.',
+    search: 'Rechercher du matériel…', addGear: 'Ajouter du matériel', product: 'Modèle catalogue',
+    manual: 'Matériel absent du catalogue', quantity: 'Quantité', brand: 'Fabricant', model: 'Modèle',
+    category: 'Catégorie', serial: 'Numéro de série', location: 'Emplacement de rangement',
+    status: 'Statut', condition: 'État physique', place: 'Placer dans la scène', removeScene: 'Retirer de la scène',
+    retire: 'Retirer du registre', dimensions: 'Dimensions physiques', widthShort: 'Largeur', heightShort: 'Hauteur', depthShort: 'Profondeur',
+    dimensionsUnknown: 'Échelle non vérifiée', dimensionsManufacturer: 'Dimensions fabricant', dimensionsUser: 'Dimensions saisies',
+    dimensionsEstimated: 'Dimensions estimées', imageIllustration: 'Illustration de remplacement', imagePhoto: 'Photo frontale',
+    acquisition: 'Acquisition et garantie', acquiredAt: 'Date d’achat', purchasePrice: 'Prix d’achat', currency: 'Devise',
+    supplier: 'Fournisseur', invoice: 'Référence facture', warranty: 'Fin de garantie',
+    furnitureName: 'Nom du meuble', finish: 'Finition', color: 'Couleur', surface: 'Surface',
+    free: 'Libre', functional: 'Fonctionnelle', function: 'Usage', name: 'Nom',
+    widthHeight: 'Dimensions', history: 'Historique du matériel', noHistory: 'Aucun mouvement enregistré.',
+    source: 'Source', sourceReview: 'Droits de l’image à vérifier avant diffusion publique.',
+    export: 'Exporter CSV', emptyInventory: 'Aucun équipement dans cet inventaire.',
+    compatibilityUnknown: 'Données insuffisantes pour confirmer la compatibilité.',
+    noComplements: 'Aucun complément confirmé avec les données actuelles.',
+    active: 'Actif', archived: 'Archivé', all: 'Tous',
+    error: 'Impossible de charger ou sauvegarder Mon Studio.', loading: 'Chargement de Mon Studio…',
+    noStudios: 'Crée ton premier studio pour commencer.', roomPresetHint: 'Les dimensions proposées sont des points de départ modifiables.',
+    outOfScale: 'Aperçu visuel uniquement : dimensions réelles inconnues.',
+    account: 'Compte', delete: 'Supprimer', cancel: 'Annuler', add: 'Ajouter',
+    zoneWorkstation: 'Poste de travail', zoneListening: 'Écoute', zoneRecording: 'Enregistrement',
+    zoneStorage: 'Rangement', zoneInstruments: 'Instruments', zoneLive: 'Live / répétition',
+    furniturePhoto: 'Photo produit', illustration: 'Illustration frontale',
+  },
+  en: {
+    title: 'My Studio', save: 'Save', saved: 'Saved', saving: 'Saving…',
+    newStudio: 'New studio', create: 'Create', studioName: 'Studio name',
+    room: 'Room dimensions', width: 'Width (cm)', height: 'Height (cm)', depth: 'Depth (cm)',
+    template: 'Starting template', custom: 'Custom', style: 'Style',
+    furniture: 'Furniture', decor: 'Decor & acoustics', zones: 'Zones', inventory: 'Inventory',
+    selection: 'Selection', compatibility: 'Compatibility', addFurniture: 'Add furniture',
+    addDecor: 'Add decorative element', freeZone: 'Free zone', functionalZone: 'Functional zone',
+    selectFurniture: 'Choose furniture…', selectDecor: 'Choose decor…',
+    configureRoom: 'Set your room dimensions before placing objects.',
+    roomWarning: 'Some objects are outside the room. Nothing was moved automatically.',
+    adjust: 'Explicitly reposition objects', noSelection: 'Select an object in the scene or inventory.',
+    search: 'Search equipment…', addGear: 'Add equipment', product: 'Catalogue model',
+    manual: 'Equipment not in catalogue', quantity: 'Quantity', brand: 'Manufacturer', model: 'Model',
+    category: 'Category', serial: 'Serial number', location: 'Storage location',
+    status: 'Status', condition: 'Physical condition', place: 'Place in scene', removeScene: 'Remove from scene',
+    retire: 'Retire from register', dimensions: 'Physical dimensions', widthShort: 'Width', heightShort: 'Height', depthShort: 'Depth',
+    dimensionsUnknown: 'Scale unverified', dimensionsManufacturer: 'Manufacturer dimensions', dimensionsUser: 'User-entered dimensions',
+    dimensionsEstimated: 'Estimated dimensions', imageIllustration: 'Replacement illustration', imagePhoto: 'Front photo',
+    acquisition: 'Acquisition & warranty', acquiredAt: 'Purchase date', purchasePrice: 'Purchase price', currency: 'Currency',
+    supplier: 'Supplier', invoice: 'Invoice reference', warranty: 'Warranty expiry',
+    furnitureName: 'Furniture name', finish: 'Finish', color: 'Color', surface: 'Surface',
+    free: 'Free', functional: 'Functional', function: 'Purpose', name: 'Name',
+    widthHeight: 'Dimensions', history: 'Equipment history', noHistory: 'No movements recorded.',
+    source: 'Source', sourceReview: 'Image rights must be checked before public distribution.',
+    export: 'Export CSV', emptyInventory: 'No equipment in this inventory.',
+    compatibilityUnknown: 'Not enough data to confirm compatibility.',
+    noComplements: 'No confirmed complementary products with current data.',
+    active: 'Active', archived: 'Archived', all: 'All',
+    error: 'Unable to load or save My Studio.', loading: 'Loading My Studio…',
+    noStudios: 'Create your first studio to get started.', roomPresetHint: 'Suggested dimensions are editable starting points.',
+    outOfScale: 'Visual estimate only: actual dimensions are unknown.',
+    account: 'Account', delete: 'Delete', cancel: 'Cancel', add: 'Add',
+    zoneWorkstation: 'Workstation', zoneListening: 'Listening', zoneRecording: 'Recording',
+    zoneStorage: 'Storage', zoneInstruments: 'Instruments', zoneLive: 'Live / rehearsal',
+    furniturePhoto: 'Product photo', illustration: 'Front illustration',
+  },
+};
+
+const categories = ['interfaces','monitoring','consoles','casques','microphones','midi','keyboards','samplers','instruments','computers','other'];
+const currencies = ['EUR','CHF','USD'];
+const statusesActive = new Set(['Available','In use','Lent out','Rented out','In repair']);
+const statusText = {
+  fr: { Available:'Disponible','In use':'Installé','Lent out':'Prêté','Rented out':'Loué','In repair':'En réparation',Sold:'Vendu',Lost:'Perdu',Retired:'Retiré',New:'Neuf',Excellent:'Excellent',Good:'Bon',Fair:'Correct','Needs repair':'À réparer' },
+  en: { Available:'Available','In use':'Installed','Lent out':'On loan','Rented out':'Rented','In repair':'In repair',Sold:'Sold',Lost:'Lost',Retired:'Retired',New:'New',Excellent:'Excellent',Good:'Good',Fair:'Fair','Needs repair':'Needs repair' },
+};
+const fmtDate = (value, locale) => value ? new Date(value).toLocaleDateString(locale || 'fr-FR') : '—';
+const money = (minor, currency, locale) => Number.isInteger(minor) ? new Intl.NumberFormat(locale || 'fr-FR',{style:'currency',currency:currency || 'EUR'}).format(minor/100) : '—';
+const asNumber = (value) => value === '' || value === null || value === undefined ? null : Number(value);
+const labelForZone = (key, t) => {
+  const map = {workstation:t.zoneWorkstation,listening:t.zoneListening,recording:t.zoneRecording,storage:t.zoneStorage,instruments:t.zoneInstruments,live:t.zoneLive};
+  return map[key] || key;
+};
+
+function ProductArt({ src, label, kind = 'other' }) {
+  return src
+    ? <img className="studio-product-thumb" src={src} alt={label || ''} loading="lazy" />
+    : <div className={'studio-product-fallback studio-product-fallback--' + kind} aria-label={label || 'Illustration'}>
+        <span className="studio-product-fallback__shape" />
+        <span className="studio-product-fallback__label">{label || '—'}</span>
+      </div>;
 }
-function Placeholder({category}){return <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="10" fill="#263346" stroke="#8999ae" strokeWidth="2"/>{category==='monitoring'?<><circle cx="50" cy="27" r="13" fill="#0c121c" stroke="#9babc0"/><circle cx="50" cy="65" r="24" fill="#0c121c" stroke="#9babc0"/><circle cx="50" cy="65" r="10" fill="#6d819b"/></>:category==='microphones'?<><rect x="31" y="9" width="38" height="49" rx="19" fill="#a2afbf"/><rect x="44" y="58" width="12" height="32" fill="#65748b"/>{[20,28,36,44].map(y=><path key={y} d={'M35 '+y+' H65'} stroke="#263346" strokeWidth="2"/>)}</>:category==='screens'?<><rect x="10" y="15" width="80" height="55" rx="3" fill="#7d94af"/><rect x="46" y="70" width="8" height="17" fill="#b9c3cf"/><path d="M25 87H75" stroke="#b9c3cf" strokeWidth="5"/></>:category==='midi'?<><rect x="12" y="25" width="76" height="52" fill="#e1e7ee"/>{[23,34,45,56,67,78].map(x=><path key={x} d={'M'+x+' 25V77'} stroke="#263346" strokeWidth="2"/>)}</>:<><rect x="12" y="29" width="76" height="43" rx="4" fill="#65748b"/><circle cx="29" cy="50" r="8" fill="#111923"/><circle cx="70" cy="50" r="10" fill="#111923"/><path d="M43 40V60M50 40V60M57 40V60" stroke="#b9c3cf" strokeWidth="2"/></>}</svg>}
-function GearArt({item,product,t,scene=false}){const url=scene?product?.sceneImage:product?.image;const [broken,setBroken]=useState(false);useEffect(()=>setBroken(false),[url]);return url&&!broken?<img draggable={false} referrerPolicy="no-referrer" src={url} alt={item.brand+' '+item.name} onError={()=>setBroken(true)}/>:<span title={t.noImage} className="studio-gear-fallback"><Placeholder category={item.category}/></span>}
-function PortsEditor({item,onChange,t}){
- const bools=[['micOut','XLR mic OUT'],['micIn','XLR mic IN'],['phantomRequired','48 V required'],['phantom48','48 V available'],['active','Powered speaker'],['instrumentOut','Instrument OUT'],['instrumentIn','Hi-Z IN']];
- const groups=[['lineOut','Line OUT',['TRS','XLR','RCA']],['lineIn','Line IN',['TRS','XLR','RCA']],['headphoneOut','Headphones OUT',['jack6','jack3']],['headphoneIn','Headphones IN',['jack6','jack3']],['digitalOut','Digital / MIDI OUT',['ADAT','SPDIF_COAX','SPDIF_OPTICAL','AES3_XLR','MIDI_DIN']],['digitalIn','Digital / MIDI IN',['ADAT','SPDIF_COAX','SPDIF_OPTICAL','AES3_XLR','MIDI_DIN']],['videoOut','Video OUT',['HDMI','DISPLAYPORT']],['videoIn','Video IN',['HDMI','DISPLAYPORT']]];
- const set=(k,v)=>{const p={...item.ports};if(v===undefined)delete p[k];else p[k]=v;onChange(p);};
- return <details className="studio-ports"><summary>{t.editPorts}</summary><p>{t.manual}</p>{bools.map(([k,label])=><label key={k}>{label}<select value={item.ports[k]===undefined?'?':String(item.ports[k])} onChange={e=>set(k,e.target.value==='?'?undefined:e.target.value==='true')}><option value="?">?</option><option value="true">Yes</option><option value="false">No</option></select></label>)}{[['micInputCount','Mic input count'],['lineOutputCount','Line output count'],['headphoneOutputCount','Headphone output count']].map(([k,label])=><label key={k}>{label}<input type="number" min="0" max="256" placeholder="?" value={item.ports[k]??''} onChange={e=>set(k,e.target.value===''?undefined:Math.min(256,Math.max(0,Math.floor(Number(e.target.value)))))}/></label>)}{groups.map(([k,label,options])=><fieldset key={k}><legend>{label}</legend><button type="button" className="studio-text" onClick={()=>set(k,undefined)}>?</button><button type="button" className="studio-text" onClick={()=>set(k,[])}>None</button>{options.map(v=><label key={v}><input type="checkbox" checked={item.ports[k]?.includes(v)||false} onChange={e=>set(k,e.target.checked?[...(item.ports[k]||[]),v]:(item.ports[k]||[]).filter(x=>x!==v))}/>{v}</label>)}</fieldset>)}</details>;
+
+function GearArt({ item, product }) {
+  const image = item.sceneImageUrl || product?.sceneImage;
+  if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
+  return <div className={'studio-gear-glyph studio-gear-glyph--' + String(item.category || 'other').toLowerCase()}>
+    <span className="studio-gear-glyph__screen" />
+    <span className="studio-gear-glyph__controls" />
+    <small>{item.brand || item.name}</small>
+  </div>;
 }
-function AddGear({products,categories,initial,onSave,onClose,t}){
- const [pId,setPId]=useState(products.find(p=>p.id===initial?.id||p.legacyKey===initial?.id)?.id||''),[filter,setFilter]=useState(''),[form,setForm]=useState({name:initial?.model||'',brand:initial?.brand||'',category:initial?.category||'microphones',serial:'',quantity:1,condition:'Good'});
- const pick=id=>{setPId(id);const p=products.find(x=>x.id===id);if(p)setForm(f=>({...f,name:p.model,brand:p.brand,category:p.category}));};
- const patch=(key,v)=>setForm(f=>({...f,[key]:v}));
- return <form className="studio-add-form" onSubmit={e=>{e.preventDefault();const p=products.find(x=>x.id===pId);onSave({...form,productId:p?.id||null,ports:productPorts(p)});}}>
- <div className="studio-section-head"><h3>{t.addTitle}</h3><button type="button" className="studio-text" onClick={onClose}>{t.close}</button></div>
- <label>{t.search}<input value={filter} onChange={e=>setFilter(e.target.value)}/></label>
- <label>{t.catalogue}<select aria-label={t.catalogue} value={pId} onChange={e=>pick(e.target.value)}><option value="">{t.custom}</option>{products.filter(p=>p.id===pId||(p.brand+' '+p.model).toLowerCase().includes(filter.toLowerCase())).map(p=><option key={p.id} value={p.id}>{p.brand} {p.model}</option>)}</select></label>
- <div className="studio-form-grid"><label>{t.model}<input required maxLength={160} value={form.name} readOnly={!!pId} onChange={e=>patch('name',e.target.value)}/></label><label>{t.brand}<input maxLength={100} value={form.brand} readOnly={!!pId} onChange={e=>patch('brand',e.target.value)}/></label><label>{t.category}<select disabled={!!pId} value={form.category} onChange={e=>patch('category',e.target.value)}>{[...categories,...categoryExtras.filter(x=>!categories.some(c=>c.id===x.id))].map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>{t.qty}<input type="number" min="1" max="30" required value={form.quantity} onChange={e=>patch('quantity',e.target.value)}/></label><label>{t.condition}<select value={form.condition} onChange={e=>patch('condition',e.target.value)}>{conditions.map(v=><option key={v}>{v}</option>)}</select></label><label>{t.serial}<input maxLength={160} disabled={Number(form.quantity)>1} value={form.serial} onChange={e=>patch('serial',e.target.value)}/></label></div>
- <button className="studio-primary" type="submit">{t.add}</button></form>
+
+function FurnitureArt({ asset, furniture }) {
+  const usePhoto = asset?.imageUrl && asset.imageKind === 'photo' && asset.imageStatus === 'verified' && asset.frontViewStatus === 'front' && ['cleared','not_applicable'].includes(asset.rightsStatus);
+  if (usePhoto) return <img className="studio-scene-photo studio-furniture-photo" src={asset.imageUrl} alt={asset.label} loading="lazy" referrerPolicy="no-referrer" />;
+  return <div className={'studio-furniture-glyph studio-furniture-glyph--' + (asset?.kind || furniture.kind)}>
+    {furniture.kind === 'desk' && <><span className="studio-furniture-glyph__top" /><span className="studio-furniture-glyph__shelf" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--left" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--right" /></>}
+    {furniture.kind === 'rack' && <><span className="studio-furniture-glyph__rack" /><span className="studio-furniture-glyph__rack-rails" /></>}
+    {furniture.kind === 'shelf' && <><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--one" /><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--two" /><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--three" /></>}
+    {furniture.kind === 'stand' && <><span className="studio-furniture-glyph__stand-top" /><span className="studio-furniture-glyph__stand-leg" /><span className="studio-furniture-glyph__stand-foot" /></>}
+    <small>{asset?.label || furniture.name}</small>
+  </div>;
 }
-export default function StudioWorkspace({identity,locale,opened,setOpened,addRequest,onConsumed,onSignIn,onSnapshot,active,studioId,onSelectStudio}){
- const t=labels[locale]||labels.en;
- const owner=identity.account?.id;
- const [catalogue,setCatalogue]=useState({products:[],categories:[]});const {products,categories}=catalogue;
- const [bundleIds,setBundleIds]=useState([]);
- const [data,setData]=useState(EMPTY),[loaded,setLoaded]=useState(false),[dirty,setDirty]=useState(false),[saving,setSaving]=useState(false),[error,setError]=useState(''),[selectedStudio,setSelectedStudio]=useState(null),[selected,setSelected]=useState(null),[name,setName]=useState(''),[add,setAdd]=useState(null),[search,setSearch]=useState(''),[location,setLocation]=useState(''),[locationName,setLocationName]=useState(''),[other,setOther]=useState(''),[preview,setPreview]=useState(null);
- const dragging=useRef(null),scene=useRef(null),alive=useRef(true),loadSeq=useRef(0),dirtyRef=useRef(false),savingRef=useRef(false);
- useEffect(()=>{alive.current=true;return()=>{alive.current=false;loadSeq.current++;};},[]);
- async function load(){const seq=++loadSeq.current;setError('');setLoaded(false);try{const result=await identity.studioRequest('GET');if(!alive.current||seq!==loadSeq.current)return;if(!Array.isArray(result.catalogue?.products)||!Array.isArray(result.catalogue?.categories)||!Array.isArray(result.studios)||!Array.isArray(result.items)||!Number.isSafeInteger(result.revision))throw Error('invalid_studio_response');setCatalogue(result.catalogue);setData({revision:result.revision,studios:result.studios,items:result.items});setLoaded(true);dirtyRef.current=false;setDirty(false);onSnapshot({owner,studios:result.studios,items:result.items});}catch(e){if(alive.current&&seq===loadSeq.current)setError(e.message||'studio_unavailable');}}
- useEffect(()=>{if(owner)void load();},[owner]);
- useEffect(()=>{const guard=e=>{if(dirtyRef.current||savingRef.current){e.preventDefault();e.returnValue='';}};window.addEventListener('beforeunload',guard);return()=>window.removeEventListener('beforeunload',guard);},[]);
- const studio=data.studios.find(s=>s.id===(studioId??selectedStudio))||data.studios[0];
- const items=data.items.filter(i=>i.studioId===studio?.id);
- const byId=new Map(products.map(p=>[p.id,p]));
- const currentItem=items.find(i=>selected?.kind==='item'&&i.id===selected.id);
- const currentFurniture=studio?.furniture.find(f=>selected?.kind==='furniture'&&f.id===selected.id);
- const currentProduct=byId.get(currentItem?.productId);
- useEffect(()=>{if(active&&loaded&&studio&&addRequest){setAdd({product:addRequest.product});onConsumed();setOpened(true);}},[active,loaded,studio?.id,addRequest]);
- const change=fn=>{if(!loaded||savingRef.current)return;dirtyRef.current=true;setDirty(true);setError('');setData(fn);};
- const editStudio=fn=>change(d=>({...d,studios:d.studios.map(s=>s.id===studio.id?fn(s):s)}));
- const editItem=(id,patch)=>change(d=>({...d,items:d.items.map(i=>i.id===id?{...i,...patch}:i)}));
- function switchStudio(id){setSelectedStudio(id);onSelectStudio?.(id);setSelected(null);setSearch('');setLocation('');setOther('');setBundleIds([]);setAdd(null);}
- function newStudio(e){e.preventDefault();if(savingRef.current||!name.trim()||data.studios.length>=20)return;if(savingRef.current)return;const s=createStudio(name);change(d=>({...d,studios:[...d.studios,s]}));switchStudio(s.id);setName('');setOpened(true);}
- async function save(){if(!dirtyRef.current||savingRef.current)return;savingRef.current=true;setSaving(true);setError('');try{const res=await identity.studioRequest('POST',data);if(!alive.current)return;const saved={...data,revision:res.revision};setData(saved);dirtyRef.current=false;setDirty(false);onSnapshot({owner,studios:saved.studios,items:saved.items});}catch(e){if(alive.current)setError(e.message||'studio_unavailable');}finally{savingRef.current=false;if(alive.current)setSaving(false);}}
- function addFurniture(kind){if(studio.furniture.length>=100)return;const f=FURNITURE[kind],o=geometry({id:crypto.randomUUID(),kind,name:f.label,color:STYLES[studio.style].furniture,x:kind==='desk'?280:60+studio.furniture.length*35%700,y:kind==='zone'?350:kind==='desk'?340:230,w:f.w,h:f.h});editStudio(s=>({...s,furniture:[...s.furniture,o]}));setSelected({kind:'furniture',id:o.id});}
- function updateFurniture(id,patch){const old=studio.furniture.find(f=>f.id===id);if(!old)return;const next=geometry({...old,...patch});change(d=>({...d,studios:d.studios.map(s=>s.id===studio.id?{...s,furniture:s.furniture.map(f=>f.id===id?next:f)}:s),items:moveFurniture(old,next,d.items)}));}
- function removeFurniture(){if(!currentFurniture||!window.confirm(t.furnConfirm))return;const id=currentFurniture.id;change(d=>({...d,studios:d.studios.map(s=>s.id===studio.id?{...s,furniture:s.furniture.filter(f=>f.id!==id)}:s),items:detachFurniture(d.items,id)}));setSelected(null);}
- function addItems(form){const count=Math.min(30,Math.max(1,Math.floor(Number(form.quantity)||1)));if(data.items.length+count>500||!form.name.trim())return;const added=Array.from({length:count},()=>({id:crypto.randomUUID(),studioId:studio.id,productId:form.productId,name:form.name.trim(),brand:form.brand.trim(),category:form.category,location:location||'',serial:count===1?form.serial.trim():'',condition:form.condition,status:'Available',ports:form.ports,placement:null}));change(d=>({...d,items:[...d.items,...added]}));setAdd(null);setSelected({kind:'item',id:added[0].id});}
- function place(i){const sz=itemSize(i.category),p=snapPlacement({x:450,y:200,...sz,anchorId:null},studio.furniture);editItem(i.id,{placement:p});}
- function startDrag(e,kind,o){if(saving||e.button!==0)return;e.preventDefault();e.stopPropagation();setSelected({kind,id:o.id});setOther('');setBundleIds([]);const box=scene.current.getBoundingClientRect(),g=kind==='item'?o.placement:o;dragging.current={kind,id:o.id,startX:e.clientX,startY:e.clientY,g,box,last:g};e.currentTarget.setPointerCapture(e.pointerId);}
- function drag(e){const d=dragging.current;if(!d)return;const g=geometry({...d.g,x:d.g.x+(e.clientX-d.startX)*1000/d.box.width,y:d.g.y+(e.clientY-d.startY)*600/d.box.height});d.last=g;setPreview({kind:d.kind,id:d.id,g});}
- function endDrag(e,cancel=false){const d=dragging.current;if(!d)return;dragging.current=null;setPreview(null);if(cancel)return;if(d.last.x===d.g.x&&d.last.y===d.g.y)return;if(d.kind==='furniture')updateFurniture(d.id,d.last);else editItem(d.id,{placement:snapPlacement(d.last,studio.furniture)});}
- function keyboard(e,kind,o){if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const g=kind==='item'?o.placement:o,step=e.shiftKey?1:10,next=geometry({...g,x:g.x+(e.key==='ArrowRight'?step:e.key==='ArrowLeft'?-step:0),y:g.y+(e.key==='ArrowDown'?step:e.key==='ArrowUp'?-step:0)});if(kind==='furniture')updateFurniture(o.id,next);else editItem(o.id,{placement:e.altKey?{...next,anchorId:null}:snapPlacement(next,studio.furniture)});}
- function locationsSubmit(rename=false){const v=locationName.trim();if(!v||studio.locations.some(x=>x.toLowerCase()===v.toLowerCase())||(!rename&&studio.locations.length>=50))return;change(d=>({...d,studios:d.studios.map(s=>s.id===studio.id?{...s,locations:rename?s.locations.map(x=>x===location?v:x):[...s.locations,v]}:s),items:rename?d.items.map(i=>i.studioId===studio.id&&i.location===location?{...i,location:v}:i):d.items}));setLocation(v);setLocationName('');}
- function exportCSV(){const cols=['studio','brand','name','category','serial','location','condition','status'];const safe=v=>{let s=String(v??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};const text=[cols.join(','),...items.map(i=>cols.map(k=>safe(k==='studio'?studio.name:i[k])).join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));a.download='jenlow-studio.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
- const filtered=items.filter(i=>(!location||i.location===location)&&[i.name,i.brand,i.category,i.serial,i.location].join(' ').toLowerCase().includes(search.toLowerCase()));
- const pair=items.find(i=>i.id===other&&i.id!==currentItem?.id);
- const comparison=currentItem&&pair?assess(currentItem,pair):null;
- const recommendations=currentItem?complements(currentItem,products,new Set(items.map(i=>i.productId))):[];
- const bundle=currentItem?assessBundle(currentItem,items.filter(i=>i.id!==currentItem.id&&bundleIds.includes(i.id)&&i.status!=='Sold')):null;
- const manualCurrent=currentItem&&isManual(currentItem,currentProduct);
- const controls=(kind,o)=><div className="studio-geometry">{['x','y','w','h'].map(k=><label key={k}>{({x:'X',y:'Y',w:'W',h:'H'})[k]}<input aria-label={k} type="number" min={k==='w'||k==='h'?20:0} max={k==='x'||k==='w'?1000:600} value={o[k]} onChange={e=>{const n=Number(e.target.value);if(!Number.isFinite(n))return;if(kind==='furniture')updateFurniture(o.id,{[k]:n});else editItem(currentItem.id,{placement:snapPlacement(geometry({...o,[k]:n}),studio.furniture)});}}/></label>)}</div>;
- const statusText=saving?t.saving:dirty?t.dirty:loaded?t.saved:t.loading;
- const errorBox=error&&<div className="studio-error" role="alert">{error==='revision_conflict'?t.conflict:t.failed} <small>({error})</small><button className="studio-text" onClick={()=>{if(!dirtyRef.current||window.confirm(t.reloadConfirm))void load();}}>{t.reload}</button></div>;
- if(!owner)return <section className="studio-landing"><h1>{t.studio}</h1><p>{identity.busy?t.loading:t.login}</p><button className="studio-primary" disabled={identity.busy} onClick={onSignIn}>{t.signin}</button></section>;
- if(!loaded)return <section className="studio-landing"><h1>{t.studio}</h1>{errorBox||<p role="status">{t.loading}</p>}</section>;
- return <section className="studio-shell">
- <header className="studio-head-new"><div><span className="studio-kicker">JENLOW TOOLS / {t.studio.toUpperCase()}</span><h1>{opened&&studio?studio.name:t.studio}</h1><span className="studio-save-status" role="status">{statusText}</span></div><div className="studio-actions">{opened&&<button className="studio-secondary" onClick={()=>setOpened(false)}>{t.back}</button>}<button className="studio-primary" disabled={!dirty||saving||data.studios.some(s=>!s.name.trim()||s.furniture.some(f=>!f.name.trim()))||data.items.some(i=>!i.name.trim())} onClick={save}>{t.save}</button></div></header>
- {errorBox}
- <div className="studio-tabs">{data.studios.map(s=><button key={s.id} className={studio?.id===s.id?'chosen':''} onClick={()=>switchStudio(s.id)}>{s.name}</button>)}<form onSubmit={newStudio}><input required maxLength={120} aria-label={t.name} placeholder={t.new} value={name} onChange={e=>setName(e.target.value)}/><button type="submit" className="studio-secondary" disabled={saving||data.studios.length>=20}>+ {t.create}</button></form></div>
- {!studio?<div className="studio-empty">{t.empty}</div>:!opened?<div className="studio-overview" style={{background:'linear-gradient(90deg,#111a26,#293746)'}}><div><h2>{studio.name}</h2><p>{items.length} · {t.inventory}</p><button className="studio-primary" onClick={()=>setOpened(true)}>{t.open} ↗</button></div></div>:<fieldset disabled={saving} className="studio-edit-fieldset">
- <div className="studio-toolbar"><label>{t.name}<input value={studio.name} maxLength={120} onChange={e=>editStudio(s=>({...s,name:e.target.value}))}/></label><label>{t.style}<select value={studio.style} onChange={e=>editStudio(s=>({...s,style:e.target.value}))}>{Object.entries(STYLES).map(([id,s])=><option key={id} value={id}>{s.label}</option>)}</select></label><div className="studio-furniture-buttons"><span>{t.furniture}</span>{Object.entries(FURNITURE).map(([k,f])=><button className="studio-secondary" key={k} onClick={()=>addFurniture(k)}>+ {f.label}</button>)}</div></div>
- <div className="studio-scene" data-testid="studio-scene" ref={scene} style={{'--wall':STYLES[studio.style].wall,'--floor':STYLES[studio.style].floor,'--trim':STYLES[studio.style].trim}} aria-label="Studio 2D" onClick={()=>{setSelected(null);setOther('');setBundleIds([]);}}>
- <div className={'studio-room-wall style-'+studio.style}><div/><div/><div/></div><div className="studio-room-floor"/>
- {studio.furniture.map(f=>{const g=preview?.kind==='furniture'&&preview.id===f.id?preview.g:f;return <button key={f.id} type="button" className={'studio-object studio-furniture '+(selected?.id===f.id?'selected':'')} style={rectStyle(g)} data-testid={'furniture-'+f.id} aria-label={f.name} title={f.name} onClick={e=>{e.stopPropagation();setSelected({kind:'furniture',id:f.id});}} onPointerDown={e=>startDrag(e,'furniture',f)} onPointerMove={drag} onPointerUp={endDrag} onPointerCancel={e=>endDrag(e,true)} onKeyDown={e=>keyboard(e,'furniture',f)}><FurnitureArt f={f}/><span className="studio-object-label">{f.name}</span></button>;})}
- {items.filter(i=>i.placement&&i.status!=='Sold').map(i=>{let g=preview?.kind==='item'&&preview.id===i.id?preview.g:i.placement;if(preview?.kind==='furniture'&&g.anchorId===preview.id){const f=studio.furniture.find(f=>f.id===preview.id);if(f)g=geometry({...g,x:g.x+preview.g.x-f.x,y:g.y+preview.g.y-f.y});}return <button key={i.id} type="button" className={'studio-object studio-gear '+(selected?.id===i.id?'selected':'')} style={rectStyle(g)} data-testid={'gear-'+i.id} title={i.brand+' '+i.name} aria-label={i.name} onClick={e=>{e.stopPropagation();setSelected({kind:'item',id:i.id});setOther('');setBundleIds([]);}} onPointerDown={e=>startDrag(e,'item',i)} onPointerMove={drag} onPointerUp={endDrag} onPointerCancel={e=>endDrag(e,true)} onKeyDown={e=>keyboard(e,'item',i)}><GearArt item={i} product={byId.get(i.productId)} t={t} scene/><span className="studio-object-label">{i.name}</span></button>;})}
- </div><p className="studio-hint">{t.hint}</p>
- <div className="studio-workspace-columns">
- <section className="studio-panel"><div className="studio-section-head"><h2>{t.inventory} <small>{items.length}</small></h2><button className="studio-primary" onClick={()=>setAdd({})}>+ {t.add}</button></div>
- {add&&<AddGear key={add.product?.id||'custom'} products={products} categories={categories} initial={add.product} onSave={addItems} onClose={()=>setAdd(null)} t={t}/>}
- <div className="studio-form-grid"><input aria-label={t.search} placeholder={t.search} value={search} onChange={e=>setSearch(e.target.value)}/><select aria-label={t.location} value={location} onChange={e=>setLocation(e.target.value)}><option value="">{t.location}: All</option>{studio.locations.map(l=><option key={l}>{l}</option>)}</select></div>
- <div className="studio-location-actions"><input maxLength={80} aria-label={t.locAdd} placeholder={t.locAdd} value={locationName} onChange={e=>setLocationName(e.target.value)}/><button className="studio-secondary" onClick={()=>locationsSubmit()}>+</button>{location&&<button className="studio-secondary" onClick={()=>locationsSubmit(true)}>{t.rename}</button>}</div>
- <div className="studio-inventory-new">{filtered.map(i=><button type="button" key={i.id} className={'studio-item-row '+(selected?.id===i.id?'selected':'')} onClick={()=>{setSelected({kind:'item',id:i.id});setOther('');}}><span className="studio-item-image"><GearArt item={i} product={byId.get(i.productId)} t={t}/></span><span><strong>{i.brand} {i.name}</strong><small>{i.location||t.none} · {i.placement?t.placed:t.unplaced}</small></span><span>{i.status}</span></button>)}</div><button className="studio-secondary" onClick={exportCSV}>{t.export}</button></section>
- <section className="studio-panel"><h2>{t.edit}</h2>{currentFurniture?<><h3>{currentFurniture.name}</h3><label>{t.name}<input maxLength={80} value={currentFurniture.name} onChange={e=>updateFurniture(currentFurniture.id,{name:e.target.value})}/></label><label>{t.color}<input type="color" value={currentFurniture.color} onChange={e=>updateFurniture(currentFurniture.id,{color:e.target.value})}/></label>{controls('furniture',currentFurniture)}<button className="studio-danger" onClick={removeFurniture}>{t.remove}</button></>:currentItem?<><div className="studio-selection-image"><GearArt item={currentItem} product={currentProduct} t={t}/></div><h3>{currentItem.brand} {currentItem.name}</h3>
- {!currentItem.productId&&<div className="studio-form-grid"><label>{t.model}<input maxLength={160} value={currentItem.name} onChange={e=>editItem(currentItem.id,{name:e.target.value})}/></label><label>{t.brand}<input maxLength={100} value={currentItem.brand} onChange={e=>editItem(currentItem.id,{brand:e.target.value})}/></label></div>}
- <div className="studio-form-grid"><label>{t.location}<select value={currentItem.location} onChange={e=>editItem(currentItem.id,{location:e.target.value})}><option value="">{t.none}</option>{studio.locations.map(l=><option key={l}>{l}</option>)}</select></label><label>{t.condition}<select value={currentItem.condition} onChange={e=>editItem(currentItem.id,{condition:e.target.value})}>{conditions.map(v=><option key={v}>{v}</option>)}</select></label><label>{t.status}<select value={currentItem.status} onChange={e=>editItem(currentItem.id,{status:e.target.value,...(e.target.value==='Sold'?{placement:null}:{})})}>{statuses.map(v=><option key={v}>{v}</option>)}</select></label><label>{t.serial}<input maxLength={160} value={currentItem.serial} onChange={e=>editItem(currentItem.id,{serial:e.target.value})}/></label></div>
- {currentItem.placement?<>{controls('item',currentItem.placement)}{currentItem.placement.anchorId&&<button className="studio-secondary" onClick={()=>editItem(currentItem.id,{placement:{...currentItem.placement,anchorId:null}})}>{locale==='fr'?'Détacher du meuble':'Detach from furniture'}</button>}<button className="studio-secondary" onClick={()=>editItem(currentItem.id,{placement:null})}>{t.unplace}</button></>:<button className="studio-primary" disabled={currentItem.status==='Sold'} onClick={()=>place(currentItem)}>{t.place}</button>}
- {manualCurrent&&<p>{t.noSource}</p>}{currentProduct?.sceneImageSource&&<p><a href={currentProduct.sceneImageSource} target="_blank" rel="noreferrer">{currentProduct.imageCredit||'Source image'} · {locale==='fr'?'visuel de face':'front image'} ↗</a></p>}{evidence(currentProduct)?<p><a href={evidence(currentProduct)} target="_blank" rel="noreferrer">{t.source} ↗</a></p>:<p>{t.noSource}</p>}
- <PortsEditor item={currentItem} onChange={ports=>editItem(currentItem.id,{ports})} t={t}/><button className="studio-danger" onClick={()=>{if(window.confirm(t.deleteConfirm)){change(d=>({...d,items:d.items.filter(i=>i.id!==currentItem.id)}));setSelected(null);}}}>{t.remove}</button></>:<p>{t.noPairs}</p>}</section>
- <section className="studio-panel studio-compat-panel"><h2>{t.compat}</h2><p>{t.unverified}</p>{currentItem?<><label>{t.compare}<select aria-label={t.compare} value={other} onChange={e=>setOther(e.target.value)}><option value="">—</option>{items.filter(i=>i.id!==currentItem.id&&i.status!=='Sold').map(i=><option key={i.id} value={i.id}>{i.brand} {i.name}</option>)}</select></label>
- {comparison&&<div className={'studio-compat-result '+comparison.status}><strong>{t[comparison.status]} · {comparison.rule}</strong><p>{comparison.detail}</p>{(manualCurrent||isManual(pair,byId.get(pair.productId)))&&<p>{t.noSource}</p>}{comparison.accessories.map(a=><small key={a}>{a}</small>)}{evidence(byId.get(pair.productId))&&<a href={evidence(byId.get(pair.productId))} target="_blank" rel="noreferrer">{t.source} ↗</a>}</div>}
- <h3>{locale==='fr'?'Vérifier un ensemble simultané':'Check a simultaneous setup'}</h3><p>{locale==='fr'?'Sélectionne les appareils que tu veux relier à cet équipement. Le nombre d’entrées micro nécessaires est comparé aux entrées disponibles.':'Select the devices you want to connect to this equipment. Required microphone inputs are compared with available inputs.'}</p><div className="studio-bundle">{items.filter(i=>i.id!==currentItem.id&&i.status!=='Sold').map(i=><label key={i.id}><input type="checkbox" checked={bundleIds.includes(i.id)} onChange={e=>setBundleIds(ids=>e.target.checked?[...ids,i.id]:ids.filter(x=>x!==i.id))}/>{i.brand} {i.name}</label>)}</div>{bundle?.links.length>0&&<div className="studio-compat-result"><strong>{bundle.micCount} / {bundle.micCapacity??'?'} {locale==='fr'?'entrées micro':'microphone inputs'}</strong>{bundle.micStatus!=='not_applicable'&&<small>{t[bundle.micStatus]}</small>}{bundle.links.map(l=><small key={l.item.id}>{l.item.name} : {t[l.status]}</small>)}</div>}<h3>{t.complement}</h3>{recommendations.length?recommendations.map(r=><article key={r.product.id} className="studio-complement"><span className="studio-item-image"><GearArt item={{name:r.product.model,brand:r.product.brand,category:r.product.category}} product={r.product} t={t}/></span><div><strong>{r.product.brand} {r.product.model}</strong><small>{r.rule} · {r.accessories.join(', ')}</small>{evidence(r.product)&&<a href={evidence(r.product)} target="_blank" rel="noreferrer">{t.source} ↗</a>}</div></article>):<p>{t.noComplements}</p>}</>:<p>{t.noPairs}</p>}</section>
- </div></fieldset>}
- </section>;
+
+function DecorArt({ decor }) {
+  return <div className={'studio-decor-art studio-decor-art--' + decor.kind} style={{'--decor-color':decor.color}}>
+    {decor.kind === 'wood_slats' && <span className="studio-decor-art__slats" />}
+    {decor.kind === 'acoustic_panel' && <span className="studio-decor-art__texture" />}
+    {decor.kind === 'led_bar' && <span className="studio-decor-art__glow" />}
+    {decor.kind === 'wall_mount' && <span className="studio-decor-art__hook" />}
+    {decor.kind === 'ceiling_cloud' && <span className="studio-decor-art__cloud" />}
+    {decor.kind === 'window' && <span className="studio-decor-art__glass" />}
+    {decor.kind === 'diffuser' && <span className="studio-decor-art__diffuser" />}
+    {decor.kind === 'rug' && <span className="studio-decor-art__rug-pattern" />}
+  </div>;
+}
+
+function RoomEnvironment({ style }) {
+  return <div className={'studio-room studio-room--' + style} aria-hidden="true">
+    <div className="studio-room__ceiling"><span /><span /></div>
+    <div className="studio-room__wall">
+      <div className="studio-room__window"><i /><i /><i /></div>
+      <div className="studio-room__wall-light studio-room__wall-light--left" />
+      <div className="studio-room__wall-light studio-room__wall-light--right" />
+      <div className="studio-room__wall-accent" />
+    </div>
+    <div className="studio-room__baseboard" />
+    <div className="studio-room__floor"><span className="studio-room__floor-lines" /></div>
+  </div>;
+}
+
+function Field({ label, value, onChange, type = 'text', min, max, step = 'any', placeholder, disabled = false }) {
+  return <label className="studio-field">
+    <span>{label}</span>
+    <input type={type} value={value ?? ''} min={min} max={max} step={step} placeholder={placeholder} disabled={disabled}
+      onChange={(event) => onChange(type === 'number' ? asNumber(event.target.value) : event.target.value)} />
+  </label>;
+}
+
+export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot }) {
+  const t = copy[locale] || copy.en;
+  const [data,setData] = useState({revision:0,studios:[],items:[],movements:[]});
+  const [catalogue,setCatalogue] = useState({products:[],categories:[],sceneCatalog:[],roomTemplates:[]});
+  const [loading,setLoading] = useState(true);
+  const [saving,setSaving] = useState(false);
+  const [error,setError] = useState('');
+  const [selected,setSelected] = useState(null);
+  const [studioId,setStudioId] = useState('');
+  const [search,setSearch] = useState('');
+  const [statusFilter,setStatusFilter] = useState('all');
+  const [showNewStudio,setShowNewStudio] = useState(false);
+  const [newName,setNewName] = useState('Mon studio');
+  const [newTemplate,setNewTemplate] = useState('standard');
+  const [newStyle,setNewStyle] = useState('minimal');
+  const [customRoom,setCustomRoom] = useState({widthCm:300,heightCm:240,depthCm:300});
+  const [gearForm,setGearForm] = useState({productId:'',name:'',brand:'',category:'other',quantity:1,widthCm:'',heightCm:'',depthCm:'',acquiredAt:'',purchasePrice:'',purchaseCurrency:'EUR',supplier:'',invoiceReference:'',warrantyExpiresAt:''});
+  const [zoneFunction,setZoneFunction] = useState('workstation');
+  const [newZoneName,setNewZoneName] = useState('');
+  const sceneRef = useRef(null);
+  const dragRef = useRef(null);
+  const dragListenersRef = useRef(null);
+
+  const load = async () => {
+    setLoading(true); setError('');
+    try {
+      const result = await identity.studioRequest('GET');
+      setData({revision:result.revision ?? 0,studios:result.studios ?? [],items:result.items ?? [],movements:result.movements ?? []});
+      setCatalogue(result.catalogue ?? {products:[],categories:[],sceneCatalog:[],roomTemplates:[]});
+      const current = (result.studios ?? []).find((s) => !s.archivedAt) || (result.studios ?? [])[0];
+      if (current) setStudioId((previous) => previous || current.id);
+    } catch (e) {
+      setError(e?.message || t.error);
+    } finally { setLoading(false); }
+  };
+
+  useEffect(() => { void load(); }, [identity.account?.id]);
+  useEffect(() => () => dragListenersRef.current?.(), []);
+  const studio = data.studios.find((s) => s.id === studioId) || data.studios.find((s) => !s.archivedAt) || null;
+  const room = studio?.room || null;
+  const itemsForStudio = data.items.filter((item) => item.studioId === studio?.id);
+  const activeItems = itemsForStudio.filter((item) => item.status !== 'Retired');
+  const furnitureCatalog = catalogue.sceneCatalog.filter((asset) => asset.assetType === 'furniture');
+  const decorCatalog = catalogue.sceneCatalog.filter((asset) => asset.assetType === 'decor');
+  const selectedItem = selected?.type === 'item' ? data.items.find((item) => item.id === selected.id) : null;
+  const selectedFurniture = selected?.type === 'furniture' ? studio?.furniture.find((item) => item.id === selected.id) : null;
+  const selectedDecor = selected?.type === 'decor' ? studio?.decor.find((item) => item.id === selected.id) : null;
+  const selectedZone = selected?.type === 'zone' ? studio?.zones.find((item) => item.id === selected.id) : null;
+  const selectedProduct = selectedItem?.productId ? catalogue.products.find((p) => p.id === selectedItem.productId) : null;
+  const selectedAsset = selectedFurniture ? furnitureCatalog.find((a) => a.catalogKey === selectedFurniture.catalogKey) : selectedDecor ? decorCatalog.find((a) => a.catalogKey === selectedDecor.catalogKey) : null;
+  const outOfBounds = useMemo(() => studio ? outOfBoundsObjects({...studio,items:itemsForStudio}) : [], [studio,itemsForStudio]);
+  const visibleItems = activeItems.filter((item) => {
+    const term = search.trim().toLowerCase();
+    const matchesText = !term || [item.name,item.brand,item.category,item.serial].join(' ').toLowerCase().includes(term);
+    const matchesStatus = statusFilter === 'all' || item.status === statusFilter;
+    return matchesText && matchesStatus;
+  });
+
+  useEffect(() => {
+    if (!onSnapshot) return;
+    onSnapshot({studio:studio?.name || null,studioCount:data.studios.length,itemCount:data.items.length,revision:data.revision});
+  }, [studio?.name,data.studios.length,data.items.length,data.revision,onSnapshot]);
+
+  const updateStudio = (updater) => {
+    if (!studio) return;
+    setData((previous) => ({...previous,studios:previous.studios.map((entry) => entry.id === studio.id ? (typeof updater === 'function' ? updater(entry) : {...entry,...updater}) : entry)}));
+  };
+  const updateItem = (id,patch) => setData((previous) => ({...previous,items:previous.items.map((item) => item.id === id ? {...item,...patch} : item)}));
+
+  const save = async () => {
+    if (!studio || saving) return;
+    setSaving(true); setError('');
+    try {
+      const result = await identity.studioRequest('POST',{revision:data.revision,studios:data.studios,items:data.items});
+      setData((previous) => ({...previous,revision:result.revision ?? previous.revision + 1}));
+      await load();
+    } catch (e) { setError(e?.message || t.error); }
+    finally { setSaving(false); }
+  };
+
+  const selectTemplate = (key) => {
+    if (key === 'custom') { updateStudio((s) => ({...s,roomTemplate:null,room:s.room || customRoom})); return; }
+    const template = catalogue.roomTemplates.find((item) => item.key === key);
+    if (!template) return;
+    updateStudio((s) => ({...s,roomTemplate:template.key,room:{widthCm:template.widthCm,heightCm:template.heightCm,depthCm:template.depthCm}}));
+  };
+  const updateRoom = (key,value) => updateStudio((s) => ({...s,room:{...(s.room || customRoom),[key]:value},roomTemplate:null}));
+  const updateStyle = (value) => updateStudio((s) => ({...s,style:value,sceneStyle:value}));
+
+  const addStudio = () => {
+    const template = catalogue.roomTemplates.find((item) => item.key === newTemplate);
+    const roomTemplate = newTemplate === 'custom' ? {...customRoom,key:null} : template;
+    const created = createStudio(newName,roomTemplate,newStyle);
+    setData((previous) => ({...previous,studios:[...previous.studios,created]}));
+    setStudioId(created.id); setSelected(null); setShowNewStudio(false);
+    setNewName('Mon studio');
+  };
+
+  const addFurniture = (key) => {
+    if (!studio || !validRoom(room)) { setError(t.configureRoom); return; }
+    const asset = furnitureCatalog.find((entry) => entry.catalogKey === key);
+    if (!asset) return;
+    const furniture = {
+      id:createId(),kind:asset.kind,name:asset.label,color:'#292d31',catalogKey:asset.catalogKey,
+      xCm:Math.max(0,(room.widthCm-asset.defaultWidthCm)/2),yCm:Math.max(0,room.heightCm-asset.defaultHeightCm-10),
+      widthCm:asset.defaultWidthCm,heightCm:asset.defaultHeightCm,depthCm:asset.defaultDepthCm,
+      finishKey:asset.finishOptions?.[0] || null,finishColor:null,scaleStatus:'manufacturer',
+    };
+    updateStudio((s) => ({...s,furniture:[...s.furniture,furniture]}));
+    setSelected({type:'furniture',id:furniture.id});
+  };
+
+  const addDecor = (key) => {
+    if (!studio || !validRoom(room)) { setError(t.configureRoom); return; }
+    const asset = decorCatalog.find((entry) => entry.catalogKey === key);
+    if (!asset) return;
+    const xCm = Math.max(0,(room.widthCm-asset.defaultWidthCm)/2);
+    const yCm = asset.surface === 'floor' ? Math.max(0,room.heightCm-asset.defaultHeightCm) : asset.surface === 'ceiling' ? 0 : Math.max(5,(room.heightCm-asset.defaultHeightCm)/3);
+    const decor = {id:createId(),catalogKey:asset.catalogKey,kind:asset.kind,name:asset.label,surface:asset.surface,color:asset.kind==='led_bar'?'#19c8ef':'#b68b58',finishKey:asset.finishOptions?.[0] || null,xCm,yCm,widthCm:asset.defaultWidthCm,heightCm:asset.defaultHeightCm,depthCm:asset.defaultDepthCm};
+    updateStudio((s) => ({...s,decor:[...s.decor,decor]}));
+    setSelected({type:'decor',id:decor.id});
+  };
+
+  const addZone = (type) => {
+    if (!studio || !validRoom(room)) { setError(t.configureRoom); return; }
+    const fn = type === 'functional' ? zoneFunction : null;
+    const name = type === 'functional' ? labelForZone(fn,t) : (newZoneName.trim() || 'Zone libre');
+    const zone = {id:createId(),type,functionKey:fn,name,color:type==='functional'?'#b98d52':'#6d8fa8',xCm:24,yCm:Math.max(0,room.heightCm-120),widthCm:140,heightCm:95};
+    updateStudio((s) => ({...s,zones:[...s.zones,zone]}));
+    setSelected({type:'zone',id:zone.id});
+  };
+
+  const updateFurniture = (id,patch) => {
+    setData((previous) => {
+      const currentStudio = previous.studios.find((s) => s.id === studio?.id);
+      const old = currentStudio?.furniture.find((f) => f.id === id);
+      if (!old) return previous;
+      const next = {...old,...patch};
+      const items = moveFurniture(old,next,previous.items);
+      return {...previous,items,studios:previous.studios.map((s) => s.id === studio.id ? {...s,furniture:s.furniture.map((f) => f.id === id ? next : f)} : s)};
+    });
+  };
+  const removeFurniture = (id) => {
+    updateStudio((s) => ({...s,furniture:s.furniture.filter((f) => f.id !== id)}));
+    setData((previous) => ({...previous,items:detachFurniture(previous.items,id)}));
+    setSelected(null);
+  };
+  const removeZone = (id) => {
+    updateStudio((s) => ({...s,zones:s.zones.filter((z) => z.id !== id)}));
+    setData((previous) => ({...previous,items:detachZone(previous.items,id)}));
+    setSelected(null);
+  };
+  const removeDecor = (id) => { updateStudio((s) => ({...s,decor:s.decor.filter((d) => d.id !== id)})); setSelected(null); };
+
+  const placeItem = (item) => {
+    if (!validRoom(room)) { setError(t.configureRoom); return; }
+    const product = catalogue.products.find((p) => p.id === item.productId);
+    const size = itemVisualSize(item,product);
+    const placement = {
+      xCm:Math.max(0,(room.widthCm-size.widthCm)/2),
+      yCm:Math.max(0,(room.heightCm-size.heightCm)/2),
+      widthCm:size.widthCm,heightCm:size.heightCm,anchorId:null,zoneId:null,
+      visualEstimate:size.status === 'unknown',
+    };
+    updateItem(item.id,{placement});
+    setSelected({type:'item',id:item.id});
+  };
+  const removeItemFromScene = (item) => { updateItem(item.id,{placement:null}); };
+  const retireItem = (item) => { updateItem(item.id,{status:'Retired',placement:null,archivedAt:new Date().toISOString().slice(0,10)}); setSelected(null); };
+
+  const startDrag = (event,type,id) => {
+    if (!room || !sceneRef.current) return;
+    event.preventDefault(); event.stopPropagation();
+    const rect = sceneRef.current.getBoundingClientRect();
+    let object;
+    if (type === 'furniture') object = studio.furniture.find((x) => x.id === id);
+    if (type === 'decor') object = studio.decor.find((x) => x.id === id);
+    if (type === 'zone') object = studio.zones.find((x) => x.id === id);
+    if (type === 'item') object = data.items.find((x) => x.id === id)?.placement;
+    if (!object) return;
+    dragRef.current = {type,id,startX:event.clientX,startY:event.clientY,rect,initial:{...object}};
+    setSelected({type,id});
+    const onMove = (moveEvent) => moveDrag(moveEvent);
+    const onUp = () => endDrag();
+    window.addEventListener('pointermove',onMove);
+    window.addEventListener('pointerup',onUp);
+    window.addEventListener('pointercancel',onUp);
+    dragListenersRef.current = () => {
+      window.removeEventListener('pointermove',onMove);
+      window.removeEventListener('pointerup',onUp);
+      window.removeEventListener('pointercancel',onUp);
+    };
+  };
+  const moveDrag = (event) => {
+    const drag = dragRef.current;
+    if (!drag || !room) return;
+    const dx = (event.clientX-drag.startX)/drag.rect.width*room.widthCm;
+    const dy = (event.clientY-drag.startY)/drag.rect.height*room.heightCm;
+    const next = {...drag.initial,xCm:Math.max(0,drag.initial.xCm+dx),yCm:Math.max(0,drag.initial.yCm+dy)};
+    if (drag.type === 'furniture') {
+      setData((previous) => {
+        const s = previous.studios.find((entry) => entry.id === studio?.id);
+        const old = s?.furniture.find((f) => f.id === drag.id);
+        if (!old) return previous;
+        const clamped = {...next,xCm:Math.min(next.xCm,Math.max(0,room.widthCm-old.widthCm)),yCm:Math.min(next.yCm,Math.max(0,room.heightCm-old.heightCm))};
+        return {...previous,items:moveFurniture(old,clamped,previous.items),studios:previous.studios.map((entry) => entry.id === studio.id ? {...entry,furniture:entry.furniture.map((f) => f.id === drag.id ? clamped : f)} : entry)};
+      });
+    } else if (drag.type === 'item') {
+      setData((previous) => ({...previous,items:previous.items.map((item) => item.id === drag.id ? {...item,placement:{...item.placement,xCm:next.xCm,yCm:next.yCm}} : item)}));
+    } else if (drag.type === 'zone') {
+      updateStudio((s) => ({...s,zones:s.zones.map((z) => z.id === drag.id ? next : z)}));
+    } else if (drag.type === 'decor') {
+      updateStudio((s) => ({...s,decor:s.decor.map((d) => d.id === drag.id ? next : d)}));
+    }
+  };
+  const endDrag = () => {
+    const drag = dragRef.current;
+    dragRef.current = null;
+    dragListenersRef.current?.();
+    dragListenersRef.current = null;
+    if (!drag || drag.type !== 'item') return;
+    setData((previous) => {
+      const item = previous.items.find((entry) => entry.id === drag.id);
+      const currentStudio = previous.studios.find((entry) => entry.id === studio?.id);
+      if (!item?.placement || !currentStudio) return previous;
+      const snapped = snapPlacement(item.placement,currentStudio.furniture,currentStudio.zones);
+      return {...previous,items:previous.items.map((entry) => entry.id === drag.id ? {...entry,placement:snapped} : entry)};
+    });
+  };
+
+  const adjustOutOfBounds = () => {
+    if (!validRoom(room) || !studio) return;
+    const clampObject = (object) => {
+      const widthCm = object.widthCm;
+      const heightCm = object.heightCm;
+      return {...object,widthCm,heightCm,xCm:Math.max(0,Math.min(object.xCm,room.widthCm-widthCm)),yCm:Math.max(0,Math.min(object.yCm,room.heightCm-heightCm))};
+    };
+    setData((previous) => ({
+      ...previous,
+      studios:previous.studios.map((s) => s.id === studio.id ? {...s,furniture:s.furniture.map(clampObject),zones:s.zones.map(clampObject),decor:s.decor.map((d) => d.surface === 'wall' ? clampObject(d) : d)} : s),
+      items:previous.items.map((item) => item.studioId === studio.id && item.placement ? {...item,placement:clampObject(item.placement)} : item),
+    }));
+  };
+
+  const addGear = () => {
+    if (!studio) return;
+    const product = catalogue.products.find((p) => String(p.id) === String(gearForm.productId));
+    const name = product?.model || gearForm.name.trim();
+    if (!name) return;
+    const widthCm = asNumber(gearForm.widthCm) ?? product?.dimensions?.widthCm ?? null;
+    const heightCm = asNumber(gearForm.heightCm) ?? product?.dimensions?.heightCm ?? null;
+    const depthCm = asNumber(gearForm.depthCm) ?? product?.dimensions?.depthCm ?? null;
+    const manufacturerDimensions = product?.dimensionsStatus === 'manufacturer' &&
+      Number(gearForm.widthCm) === product.dimensions?.widthCm &&
+      Number(gearForm.heightCm) === product.dimensions?.heightCm &&
+      (gearForm.depthCm === '' || Number(gearForm.depthCm) === product.dimensions?.depthCm);
+    const dimensionsStatus = widthCm && heightCm ? (manufacturerDimensions ? 'manufacturer' : 'user') : 'unknown';
+    const quantity = Math.max(1,Math.min(50,Number(gearForm.quantity)||1));
+    const purchasePriceMinor = gearForm.purchasePrice === '' ? null : Math.max(0,Math.round(Number(gearForm.purchasePrice)*100));
+    const created = Array.from({length:quantity},(_,index)=>({
+      id:createId(),studioId:studio.id,productId:product?.id || null,
+      name,brand:product?.brand || gearForm.brand.trim(),category:product?.category || gearForm.category,
+      serial:'',location:studio.locations?.[0] || '',condition:'Good',status:'Available',
+      ports:product?.specs?.ports || productPorts(product) || {},
+      placement:null,widthCm,heightCm,depthCm,dimensionsStatus,
+      dimensionsSourceUrl:product?.dimensionsSourceUrl || null,dimensionsSourceName:product?.dimensionsSourceName || null,
+      sceneImageUrl:product?.sceneImage || null,sceneImageKind:product?.sceneImageKind || null,
+      acquiredAt:gearForm.acquiredAt || null,purchasePriceMinor,purchaseCurrency:gearForm.purchaseCurrency || 'EUR',
+      supplier:gearForm.supplier.trim(),invoiceReference:gearForm.invoiceReference.trim(),
+      warrantyExpiresAt:gearForm.warrantyExpiresAt || null,archivedAt:null,
+    }));
+    setData((previous) => ({...previous,items:[...previous.items,...created]}));
+    setGearForm({productId:'',name:'',brand:'',category:'other',quantity:1,widthCm:'',heightCm:'',depthCm:'',acquiredAt:'',purchasePrice:'',purchaseCurrency:'EUR',supplier:'',invoiceReference:'',warrantyExpiresAt:''});
+    setSelected({type:'item',id:created[0].id});
+  };
+
+  const changeProduct = (productId) => {
+    const product = catalogue.products.find((p) => String(p.id) === String(productId));
+    setGearForm((previous) => ({...previous,productId,name:product?.model || '',brand:product?.brand || '',category:product?.category || 'other',widthCm:product?.dimensions?.widthCm ?? '',heightCm:product?.dimensions?.heightCm ?? '',depthCm:product?.dimensions?.depthCm ?? ''}));
+  };
+
+  const exportCSV = () => {
+    const rows = [['Nom','Fabricant','Modèle','Catégorie','N° série','Statut','État','Largeur cm','Hauteur cm','Profondeur cm','Échelle','Date achat','Prix minoré','Devise','Fournisseur','Facture','Garantie','Emplacement']];
+    for (const item of itemsForStudio) rows.push([item.name,item.brand,item.name,item.category,item.serial,item.status,item.condition,item.widthCm ?? '',item.heightCm ?? '',item.depthCm ?? '',item.dimensionsStatus,item.acquiredAt ?? '',item.purchasePriceMinor ?? '',item.purchaseCurrency ?? '',item.supplier ?? '',item.invoiceReference ?? '',item.warrantyExpiresAt ?? '',item.location ?? '']);
+    const csv = rows.map((row) => row.map((value) => '"' + String(value ?? '').replaceAll('"','""') + '"').join(';')).join('\n');
+    const blob = new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});
+    const url = URL.createObjectURL(blob); const anchor = document.createElement('a');
+    anchor.href=url;anchor.download='jenlow-mon-studio-inventaire.csv';anchor.click();URL.revokeObjectURL(url);
+  };
+
+  if (loading) return <div className="studio-loading" role="status">{t.loading}</div>;
+  if (error && !data.studios.length) return <div className="studio-error" role="alert">{error}</div>;
+
+  const roomReady = validRoom(room);
+  const assetByKey = (key) => catalogue.sceneCatalog.find((asset) => asset.catalogKey === key);
+  const currentStyle = studio?.sceneStyle || studio?.style || 'minimal';
+  const movementsForItem = (id) => data.movements.filter((movement) => movement.itemId === id).slice(0,12);
+  const selectedComplements = selectedItem ? complements(selectedItem,catalogue.products,new Set(itemsForStudio.map((item) => item.productId).filter(Boolean))) : [];
+  const selectedConnections = selectedItem ? itemsForStudio.filter((item) => item.id !== selectedItem.id && item.status !== 'Retired').map((item) => ({item,result:assess(selectedItem,item)})) : [];
+
+  return <main className="studio-workspace">
+    <header className="studio-page-header">
+      <div><p className="studio-eyebrow">JENLOW TOOLS / MON STUDIO</p><h1>{t.title}</h1><p className="studio-subtitle">{identity.account?.email || ''}</p></div>
+      <div className="studio-header-actions">
+        <button type="button" className="studio-button studio-button--secondary" onClick={exportCSV} disabled={!studio}>{t.export}</button>
+        <button type="button" className="studio-button studio-button--primary" onClick={save} disabled={!studio || saving}>{saving?t.saving:t.save}</button>
+      </div>
+    </header>
+    {error && <div className="studio-inline-error" role="alert">{error}</div>}
+
+    <section className="studio-toolbar">
+      <div className="studio-toolbar__row">
+        <div className="studio-studio-tabs">
+          {data.studios.filter((s) => !s.archivedAt).map((s) => <button key={s.id} type="button" className={s.id===studio?.id?'is-active':''} onClick={()=>{setStudioId(s.id);setSelected(null);}}>{s.name}</button>)}
+          <button type="button" className="studio-button studio-button--small" onClick={()=>setShowNewStudio((v)=>!v)}>+ {t.newStudio}</button>
+        </div>
+      </div>
+      {showNewStudio && <div className="studio-new-studio">
+        <Field label={t.studioName} value={newName} onChange={setNewName} />
+        <label className="studio-field"><span>{t.template}</span><select value={newTemplate} onChange={(e)=>setNewTemplate(e.target.value)}>
+          {catalogue.roomTemplates.map((template)=><option key={template.key} value={template.key}>{template.label} — {template.widthCm} × {template.heightCm} × {template.depthCm} cm</option>)}
+          <option value="custom">{t.custom}</option>
+        </select></label>
+        <label className="studio-field"><span>{t.style}</span><select value={newStyle} onChange={(e)=>setNewStyle(e.target.value)}>{STYLES.map((style)=><option key={style.key} value={style.key}>{style.label}</option>)}</select></label>
+        {newTemplate==='custom' && <div className="studio-room-inputs">
+          <Field label={t.width} type="number" value={customRoom.widthCm} min={120} max={2000} onChange={(v)=>setCustomRoom((p)=>({...p,widthCm:v}))}/>
+          <Field label={t.height} type="number" value={customRoom.heightCm} min={180} max={1000} onChange={(v)=>setCustomRoom((p)=>({...p,heightCm:v}))}/>
+          <Field label={t.depth} type="number" value={customRoom.depthCm} min={100} max={2000} onChange={(v)=>setCustomRoom((p)=>({...p,depthCm:v}))}/>
+        </div>}
+        <button type="button" className="studio-button studio-button--primary" onClick={addStudio}>{t.create}</button>
+      </div>}
+      {studio && <div className="studio-toolbar__row studio-room-toolbar">
+        <Field label={t.studioName} value={studio.name} onChange={(value)=>updateStudio({name:value})}/>
+        <label className="studio-field"><span>{t.style}</span><select value={currentStyle} onChange={(e)=>updateStyle(e.target.value)}>{STYLES.map((style)=><option key={style.key} value={style.key}>{style.label}</option>)}</select></label>
+        <label className="studio-field"><span>{t.template}</span><select value={studio.roomTemplate || 'custom'} onChange={(e)=>selectTemplate(e.target.value)}>
+          <option value="custom">{t.custom}</option>{catalogue.roomTemplates.map((template)=><option key={template.key} value={template.key}>{template.label}</option>)}
+        </select></label>
+        <div className="studio-room-inputs">
+          <Field label={t.width} type="number" min={120} max={2000} value={room?.widthCm ?? ''} onChange={(v)=>updateRoom('widthCm',v)}/>
+          <Field label={t.height} type="number" min={180} max={1000} value={room?.heightCm ?? ''} onChange={(v)=>updateRoom('heightCm',v)}/>
+          <Field label={t.depth} type="number" min={100} max={2000} value={room?.depthCm ?? ''} onChange={(v)=>updateRoom('depthCm',v)}/>
+        </div>
+      </div>}
+      {studio && <div className="studio-toolbar__row studio-add-toolbar">
+        <label className="studio-field studio-field--inline"><span>{t.furniture}</span><select value="" onChange={(e)=>{if(e.target.value)addFurniture(e.target.value);}}>
+          <option value="">{t.selectFurniture}</option>{furnitureCatalog.map((asset)=><option key={asset.catalogKey} value={asset.catalogKey}>{asset.label}</option>)}
+        </select></label>
+        <label className="studio-field studio-field--inline"><span>{t.decor}</span><select value="" onChange={(e)=>{if(e.target.value)addDecor(e.target.value);}}>
+          <option value="">{t.selectDecor}</option>{decorCatalog.map((asset)=><option key={asset.catalogKey} value={asset.catalogKey}>{asset.label}</option>)}
+        </select></label>
+        <button type="button" className="studio-button studio-button--secondary" onClick={()=>addZone('free')}>+ {t.freeZone}</button>
+        <div className="studio-zone-add">
+          <select value={zoneFunction} onChange={(e)=>setZoneFunction(e.target.value)} aria-label={t.function}>{FUNCTIONAL_ZONES.map((z)=><option key={z.key} value={z.key}>{labelForZone(z.key,t)}</option>)}</select>
+          <button type="button" className="studio-button studio-button--secondary" onClick={()=>addZone('functional')}>+ {t.functionalZone}</button>
+        </div>
+      </div>}
+    </section>
+
+    {!studio ? <section className="studio-empty-state"><h2>{t.noStudios}</h2><button className="studio-button studio-button--primary" onClick={()=>setShowNewStudio(true)}>+ {t.newStudio}</button></section> : <>
+      {!roomReady && <div className="studio-room-required" role="status">{t.configureRoom}</div>}
+      {outOfBounds.length>0 && <div className="studio-room-warning" role="alert"><span>{t.roomWarning} ({outOfBounds.length})</span><button type="button" onClick={adjustOutOfBounds}>{t.adjust}</button></div>}
+      <section className="studio-scene-wrap">
+        <div className="studio-scene-meta"><span>{studio.name}</span><span>{roomReady ? room.widthCm+' × '+room.heightCm+' × '+room.depthCm+' cm' : t.custom}</span></div>
+        <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3','--studio-ratio':roomReady ? room.widthCm/room.heightCm : 5/3}}
+          >
+          <RoomEnvironment style={currentStyle}/>
+          {studio.zones.map((zone)=><button key={zone.id} type="button" className={'studio-scene-object studio-scene-zone '+(selected?.id===zone.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===zone.id)?' is-out-of-bounds':'')}
+            style={{...sceneObjectStyle(zone,room), '--zone-color':zone.color}} onPointerDown={(e)=>startDrag(e,'zone',zone.id)} onClick={()=>setSelected({type:'zone',id:zone.id})}>
+            <span>{zone.name}</span><small>{zone.type==='functional'?labelForZone(zone.functionKey,t):t.free}</small>
+          </button>)}
+          {studio.decor.map((decor)=><button key={decor.id} type="button" className={'studio-scene-object studio-scene-decor '+(selected?.id===decor.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===decor.id)?' is-out-of-bounds':'')}
+            style={{...sceneObjectStyle(decor,room),'--decor-color':decor.color}} onPointerDown={(e)=>startDrag(e,'decor',decor.id)} onClick={()=>setSelected({type:'decor',id:decor.id})}>
+            <DecorArt decor={decor}/><span className="studio-scene-object__label">{decor.name}</span>
+          </button>)}
+          {studio.furniture.map((furniture)=><button key={furniture.id} type="button" className={'studio-scene-object studio-scene-furniture '+(selected?.id===furniture.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===furniture.id)?' is-out-of-bounds':'')}
+            style={sceneObjectStyle(furniture,room)} onPointerDown={(e)=>startDrag(e,'furniture',furniture.id)} onClick={()=>setSelected({type:'furniture',id:furniture.id})}>
+            <FurnitureArt furniture={furniture} asset={assetByKey(furniture.catalogKey)}/><span className="studio-scene-object__label">{furniture.name}</span>
+          </button>)}
+          {itemsForStudio.filter((item)=>item.placement && item.status!=='Retired' && item.status!=='Sold' && item.status!=='Lost').map((item)=>{
+            const product=catalogue.products.find((p)=>p.id===item.productId);
+            const p=item.placement;
+            return <button key={item.id} type="button" className={'studio-scene-object studio-scene-gear '+(selected?.id===item.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===item.id)?' is-out-of-bounds':'')}
+              style={sceneObjectStyle({xCm:p.xCm,yCm:p.yCm,widthCm:p.widthCm,heightCm:p.heightCm},room)} onPointerDown={(e)=>startDrag(e,'item',item.id)} onClick={()=>setSelected({type:'item',id:item.id})}>
+              <GearArt item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
+              {item.dimensionsStatus==='unknown' && <span className="studio-scale-flag">≈</span>}
+            </button>;
+          })}
+          {!roomReady && <div className="studio-scene-overlay"><strong>{t.room}</strong><span>{t.width} · {t.height} · {t.depth}</span></div>}
+        </div>
+        <p className="studio-scene-help">Déplace les éléments à la souris ou au toucher. Les équipements accrochés à un meuble suivent son déplacement sans être redimensionnés.</p>
+      </section>
+
+      <section className="studio-workspace-columns">
+        <div className="studio-panel studio-inventory-panel">
+          <div className="studio-panel-heading"><h2>{t.inventory} <span>{itemsForStudio.length}</span></h2><button type="button" className="studio-text-button" onClick={exportCSV}>{t.export}</button></div>
+          <div className="studio-inventory-filters">
+            <input value={search} onChange={(e)=>setSearch(e.target.value)} placeholder={t.search}/>
+            <select value={statusFilter} onChange={(e)=>setStatusFilter(e.target.value)}><option value="all">{t.all}</option>{STATUS_OPTIONS.map((s)=><option key={s} value={s}>{statusText[locale]?.[s] || s}</option>)}</select>
+          </div>
+          <div className="studio-add-gear">
+            <h3>{t.addGear}</h3>
+            <label className="studio-field"><span>{t.product}</span><select value={gearForm.productId} onChange={(e)=>changeProduct(e.target.value)}><option value="">{t.manual}</option>{catalogue.products.map((p)=><option key={p.id} value={p.id}>{p.brand} — {p.model}</option>)}</select></label>
+            {!gearForm.productId && <>
+              <Field label={t.model} value={gearForm.name} onChange={(v)=>setGearForm((p)=>({...p,name:v}))}/>
+              <Field label={t.brand} value={gearForm.brand} onChange={(v)=>setGearForm((p)=>({...p,brand:v}))}/>
+              <label className="studio-field"><span>{t.category}</span><select value={gearForm.category} onChange={(e)=>setGearForm((p)=>({...p,category:e.target.value}))}>{categories.map((c)=><option key={c} value={c}>{c}</option>)}</select></label>
+            </>}
+            <Field label={t.quantity} type="number" min={1} max={50} value={gearForm.quantity} onChange={(v)=>setGearForm((p)=>({...p,quantity:v||1}))}/>
+            <details className="studio-details"><summary>{t.dimensions}</summary>
+              <div className="studio-room-inputs">
+                <Field label={t.widthShort+' (cm)'} type="number" min={0.1} value={gearForm.widthCm} onChange={(v)=>setGearForm((p)=>({...p,widthCm:v??''}))}/>
+                <Field label={t.heightShort+' (cm)'} type="number" min={0.1} value={gearForm.heightCm} onChange={(v)=>setGearForm((p)=>({...p,heightCm:v??''}))}/>
+                <Field label={t.depthShort+' (cm)'} type="number" min={0.1} value={gearForm.depthCm} onChange={(v)=>setGearForm((p)=>({...p,depthCm:v??''}))}/>
+              </div>
+              {gearForm.productId && <p className="studio-help-note">{catalogue.products.find((p)=>String(p.id)===String(gearForm.productId))?.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:t.dimensionsUnknown}</p>}
+            </details>
+            <details className="studio-details"><summary>{t.acquisition}</summary>
+              <div className="studio-form-grid">
+                <Field label={t.acquiredAt} type="date" value={gearForm.acquiredAt} onChange={(v)=>setGearForm((p)=>({...p,acquiredAt:v}))}/>
+                <Field label={t.purchasePrice} type="number" min={0} step="0.01" value={gearForm.purchasePrice} onChange={(v)=>setGearForm((p)=>({...p,purchasePrice:v??''}))}/>
+                <label className="studio-field"><span>{t.currency}</span><select value={gearForm.purchaseCurrency} onChange={(e)=>setGearForm((p)=>({...p,purchaseCurrency:e.target.value}))}>{currencies.map((c)=><option key={c}>{c}</option>)}</select></label>
+                <Field label={t.supplier} value={gearForm.supplier} onChange={(v)=>setGearForm((p)=>({...p,supplier:v}))}/>
+                <Field label={t.invoice} value={gearForm.invoiceReference} onChange={(v)=>setGearForm((p)=>({...p,invoiceReference:v}))}/>
+                <Field label={t.warranty} type="date" value={gearForm.warrantyExpiresAt} onChange={(v)=>setGearForm((p)=>({...p,warrantyExpiresAt:v}))}/>
+              </div>
+            </details>
+            <button type="button" className="studio-button studio-button--primary studio-button--full" onClick={addGear} disabled={!gearForm.productId&&!gearForm.name.trim()}>{t.add}</button>
+          </div>
+          <div className="studio-inventory-list">
+            {visibleItems.length===0 ? <p className="studio-empty-note">{t.emptyInventory}</p> : visibleItems.map((item)=>{
+              const product=catalogue.products.find((p)=>p.id===item.productId);
+              return <div key={item.id} className={'studio-inventory-item '+(selected?.id===item.id?'is-selected':'')+(item.status==='Retired'?' is-archived':'')} onClick={()=>setSelected({type:'item',id:item.id})}>
+                <ProductArt src={product?.image || item.sceneImageUrl} label={item.name} kind={item.category}/>
+                <div className="studio-inventory-item__copy"><strong>{item.brand ? item.brand+' ' : ''}{item.name}</strong><small>{statusText[locale]?.[item.status] || item.status} · {statusText[locale]?.[item.condition] || item.condition}</small><small>{item.widthCm&&item.heightCm?item.widthCm+' × '+item.heightCm+' cm':t.dimensionsUnknown}</small></div>
+                <div className="studio-inventory-item__actions">
+                  {!item.placement && statusesActive.has(item.status) && <button type="button" onClick={(e)=>{e.stopPropagation();placeItem(item);}}>{t.place}</button>}
+                </div>
+              </div>;
+            })}
+          </div>
+        </div>
+
+        <div className="studio-panel studio-selection-panel">
+          <div className="studio-panel-heading"><h2>{t.selection}</h2></div>
+          {!selected && <p className="studio-empty-note">{t.noSelection}</p>}
+          {selectedItem && <div className="studio-selection-content">
+            <ProductArt src={selectedProduct?.image || selectedItem.sceneImageUrl} label={selectedItem.name} kind={selectedItem.category}/>
+            <h3>{selectedItem.brand ? selectedItem.brand+' ' : ''}{selectedItem.name}</h3>
+            <div className="studio-form-grid">
+              <Field label={t.serial} value={selectedItem.serial} onChange={(v)=>updateItem(selectedItem.id,{serial:v})}/>
+              <label className="studio-field"><span>{t.status}</span><select value={selectedItem.status} onChange={(e)=>updateItem(selectedItem.id,{status:e.target.value,placement:['Sold','Lost','Retired'].includes(e.target.value)?null:selectedItem.placement,archivedAt:e.target.value==='Retired'?new Date().toISOString().slice(0,10):null})}>{STATUS_OPTIONS.map((s)=><option key={s} value={s}>{statusText[locale]?.[s]||s}</option>)}</select></label>
+              <label className="studio-field"><span>{t.condition}</span><select value={selectedItem.condition} onChange={(e)=>updateItem(selectedItem.id,{condition:e.target.value})}>{CONDITION_OPTIONS.map((s)=><option key={s} value={s}>{statusText[locale]?.[s]||s}</option>)}</select></label>
+              <Field label={t.location} value={selectedItem.location} onChange={(v)=>updateItem(selectedItem.id,{location:v})}/>
+            </div>
+            <h4>{t.dimensions}</h4>
+            <div className="studio-room-inputs">
+              <Field label={t.widthShort+' (cm)'} type="number" min={0.1} value={selectedItem.widthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{widthCm:v,dimensionsStatus:v&&selectedItem.heightCm?'user':'unknown'})}/>
+              <Field label={t.heightShort+' (cm)'} type="number" min={0.1} value={selectedItem.heightCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{heightCm:v,dimensionsStatus:v&&selectedItem.widthCm?'user':'unknown'})}/>
+              <Field label={t.depthShort+' (cm)'} type="number" min={0.1} value={selectedItem.depthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{depthCm:v,dimensionsStatus:v?'user':selectedItem.dimensionsStatus})}/>
+            </div>
+            <span className={'studio-scale-badge studio-scale-badge--'+(selectedItem.dimensionsStatus||'unknown')}>{selectedItem.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:selectedItem.dimensionsStatus==='user'?t.dimensionsUser:selectedItem.dimensionsStatus==='estimated'?t.dimensionsEstimated:t.dimensionsUnknown}</span>
+            {selectedItem.dimensionsSourceUrl && <a className="studio-source-link" href={selectedItem.dimensionsSourceUrl} target="_blank" rel="noreferrer">{t.source}: {selectedItem.dimensionsSourceName || selectedItem.dimensionsSourceUrl}</a>}
+            <details className="studio-details" open><summary>{t.acquisition}</summary>
+              <div className="studio-form-grid">
+                <Field label={t.acquiredAt} type="date" value={selectedItem.acquiredAt} onChange={(v)=>updateItem(selectedItem.id,{acquiredAt:v})}/>
+                <Field label={t.purchasePrice} type="number" min={0} step="0.01" value={selectedItem.purchasePriceMinor===null||selectedItem.purchasePriceMinor===undefined?'':selectedItem.purchasePriceMinor/100} onChange={(v)=>updateItem(selectedItem.id,{purchasePriceMinor:v===null?null:Math.round(v*100)})}/>
+                <label className="studio-field"><span>{t.currency}</span><select value={selectedItem.purchaseCurrency||'EUR'} onChange={(e)=>updateItem(selectedItem.id,{purchaseCurrency:e.target.value})}>{currencies.map((c)=><option key={c}>{c}</option>)}</select></label>
+                <Field label={t.supplier} value={selectedItem.supplier} onChange={(v)=>updateItem(selectedItem.id,{supplier:v})}/>
+                <Field label={t.invoice} value={selectedItem.invoiceReference} onChange={(v)=>updateItem(selectedItem.id,{invoiceReference:v})}/>
+                <Field label={t.warranty} type="date" value={selectedItem.warrantyExpiresAt} onChange={(v)=>updateItem(selectedItem.id,{warrantyExpiresAt:v})}/>
+              </div>
+            </details>
+            <div className="studio-selection-actions">
+              {selectedItem.placement ? <button type="button" className="studio-button studio-button--secondary" onClick={()=>removeItemFromScene(selectedItem)}>{t.removeScene}</button> : statusesActive.has(selectedItem.status) && <button type="button" className="studio-button studio-button--secondary" onClick={()=>placeItem(selectedItem)}>{t.place}</button>}
+              {selectedItem.status!=='Retired' && <button type="button" className="studio-button studio-button--danger" onClick={()=>retireItem(selectedItem)}>{t.retire}</button>}
+            </div>
+            <div className="studio-movement-history"><h4>{t.history}</h4>
+              {movementsForItem(selectedItem.id).length===0?<p className="studio-empty-note">{t.noHistory}</p>:movementsForItem(selectedItem.id).map((movement)=><div key={movement.id} className="studio-movement-row"><strong>{movement.type.replaceAll('_',' ')}</strong><small>{fmtDate(movement.occurredAt,locale==='fr'?'fr-FR':locale)}</small><small>{movement.fromStatus||'—'} → {movement.toStatus||'—'} · {movement.fromLocation||'—'} → {movement.toLocation||'—'}</small></div>)}
+            </div>
+          </div>}
+          {selectedFurniture && <div className="studio-selection-content">
+            <FurnitureArt furniture={selectedFurniture} asset={selectedAsset}/>
+            <h3>{selectedFurniture.name}</h3>
+            {selectedAsset?.imageSourceUrl && <a className="studio-source-link" href={selectedAsset.imageSourceUrl} target="_blank" rel="noreferrer">{t.source}: {selectedAsset.imageSourceName}</a>}
+            {selectedAsset?.rightsStatus==='review_required' && <p className="studio-help-note">{t.sourceReview}</p>}
+            <div className="studio-form-grid">
+              <Field label={t.furnitureName} value={selectedFurniture.name} onChange={(v)=>updateFurniture(selectedFurniture.id,{name:v})}/>
+              <Field label={t.widthShort+' (cm)'} type="number" min={1} value={selectedFurniture.widthCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{widthCm:v,scaleStatus:'user'})}/>
+              <Field label={t.heightShort+' (cm)'} type="number" min={1} value={selectedFurniture.heightCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{heightCm:v,scaleStatus:'user'})}/>
+              <Field label={t.depthShort+' (cm)'} type="number" min={1} value={selectedFurniture.depthCm} onChange={(v)=>updateFurniture(selectedFurniture.id,{depthCm:v,scaleStatus:'user'})}/>
+              <label className="studio-field"><span>{t.finish}</span><select value={selectedFurniture.finishKey||''} onChange={(e)=>updateFurniture(selectedFurniture.id,{finishKey:e.target.value||null})}><option value="">—</option>{(selectedAsset?.finishOptions||[]).map((v)=><option key={v}>{v}</option>)}</select></label>
+              <label className="studio-field"><span>{t.color}</span><input type="color" value={selectedFurniture.finishColor||selectedFurniture.color||'#292d31'} onChange={(e)=>updateFurniture(selectedFurniture.id,{finishColor:e.target.value})}/></label>
+            </div>
+            <button type="button" className="studio-button studio-button--danger" onClick={()=>removeFurniture(selectedFurniture.id)}>{t.delete}</button>
+          </div>}
+          {selectedZone && <div className="studio-selection-content">
+            <h3>{selectedZone.name}</h3>
+            <div className="studio-form-grid">
+              <Field label={t.name} value={selectedZone.name} onChange={(v)=>updateStudio((s)=>({...s,zones:s.zones.map((z)=>z.id===selectedZone.id?{...z,name:v}:z)}))}/>
+              <Field label={t.widthShort+' (cm)'} type="number" min={1} value={selectedZone.widthCm} onChange={(v)=>updateStudio((s)=>({...s,zones:s.zones.map((z)=>z.id===selectedZone.id?{...z,widthCm:v}:z)}))}/>
+              <Field label={t.heightShort+' (cm)'} type="number" min={1} value={selectedZone.heightCm} onChange={(v)=>updateStudio((s)=>({...s,zones:s.zones.map((z)=>z.id===selectedZone.id?{...z,heightCm:v}:z)}))}/>
+              <label className="studio-field"><span>{t.color}</span><input type="color" value={selectedZone.color} onChange={(e)=>updateStudio((s)=>({...s,zones:s.zones.map((z)=>z.id===selectedZone.id?{...z,color:e.target.value}:z)}))}/></label>
+            </div>
+            <button type="button" className="studio-button studio-button--danger" onClick={()=>removeZone(selectedZone.id)}>{t.delete}</button>
+          </div>}
+          {selectedDecor && <div className="studio-selection-content">
+            <h3>{selectedDecor.name}</h3>
+            <div className="studio-form-grid">
+              <Field label={t.name} value={selectedDecor.name} onChange={(v)=>updateStudio((s)=>({...s,decor:s.decor.map((d)=>d.id===selectedDecor.id?{...d,name:v}:d)}))}/>
+              <Field label={t.widthShort+' (cm)'} type="number" min={1} value={selectedDecor.widthCm} onChange={(v)=>updateStudio((s)=>({...s,decor:s.decor.map((d)=>d.id===selectedDecor.id?{...d,widthCm:v}:d)}))}/>
+              <Field label={t.heightShort+' (cm)'} type="number" min={1} value={selectedDecor.heightCm} onChange={(v)=>updateStudio((s)=>({...s,decor:s.decor.map((d)=>d.id===selectedDecor.id?{...d,heightCm:v}:d)}))}/>
+              <label className="studio-field"><span>{t.surface}</span><select value={selectedDecor.surface} onChange={(e)=>updateStudio((s)=>({...s,decor:s.decor.map((d)=>d.id===selectedDecor.id?{...d,surface:e.target.value}:d)}))}><option value="wall">Mur</option><option value="floor">Sol</option><option value="ceiling">Plafond</option></select></label>
+              <label className="studio-field"><span>{t.color}</span><input type="color" value={selectedDecor.color} onChange={(e)=>updateStudio((s)=>({...s,decor:s.decor.map((d)=>d.id===selectedDecor.id?{...d,color:e.target.value}:d)}))}/></label>
+            </div>
+            <button type="button" className="studio-button studio-button--danger" onClick={()=>removeDecor(selectedDecor.id)}>{t.delete}</button>
+          </div>}
+        </div>
+
+        <div className="studio-panel studio-compatibility-panel">
+          <div className="studio-panel-heading"><h2>{t.compatibility}</h2></div>
+          {!selectedItem && <p className="studio-empty-note">{t.noSelection}</p>}
+          {selectedItem && <>
+            <h3>{selectedItem.name}</h3>
+            <h4>Connexions avec le matériel installé</h4>
+            {selectedConnections.length===0?<p className="studio-empty-note">{t.compatibilityUnknown}</p>:selectedConnections.map(({item,result})=><div key={item.id} className="studio-compat-row"><strong>{item.name}</strong><span className={'studio-compat-status studio-compat-status--'+result.status}>{result.status}</span><small>{result.detail}</small></div>)}
+            <h4>Produits complémentaires confirmés</h4>
+            {selectedComplements.length===0?<p className="studio-empty-note">{t.noComplements}</p>:selectedComplements.map(({product,...result})=><div key={product.id} className="studio-complement-row"><ProductArt src={product.image} label={product.model} kind={product.category}/><div><strong>{product.brand} {product.model}</strong><small>{result.detail}</small></div></div>)}
+          </>}
+        </div>
+      </section>
+    </>}
+  </main>;
 }
