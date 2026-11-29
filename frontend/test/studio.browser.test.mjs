@@ -60,10 +60,10 @@ try{
   await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
   await page.locator('.studio-add-gear button.studio-button--primary').click();
   await page.waitForFunction(()=>window.__studioUiState?.itemCount===1);
-  const newGearCard=page.locator('.studio-inventory-card').last();
+  const newGearCard=page.locator('.studio-inventory-item').last();
   await newGearCard.waitFor();
   await newGearCard.click();
-  await newGearCard.locator('.studio-inventory-card__actions button').click();
+  await newGearCard.locator('.studio-inventory-item__actions button').click();
   assert.equal(await page.locator('.studio-scene-gear').count(),1);
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===2);
@@ -73,7 +73,7 @@ try{
   await page.getByLabel('Modèle catalogue').selectOption('22222222-2222-4222-8222-222222222222');
   await page.locator('.studio-add-gear button.studio-button--primary').click();
   await page.waitForFunction(()=>window.__studioUiState?.itemCount===2);
-  await page.getByText('Connexion micro XLR possible sans alimentation fantôme; gain et niveau restent à vérifier.').waitFor();
+  await page.getByText('Connexion micro XLR possible sans alimentation fantôme; gain et niveau restent à vérifier.',{exact:true}).first().waitFor();
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===3);
 
