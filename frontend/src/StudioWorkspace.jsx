@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  STYLES, STATUS_OPTIONS, CONDITION_OPTIONS, FUNCTIONAL_ZONES,
+  MODUL_DESK, deskSurfaceY, resizeFurniture, STYLES, STATUS_OPTIONS, CONDITION_OPTIONS, FUNCTIONAL_ZONES,
   createId, createStudio, validRoom, sceneObjectStyle, itemVisualSize,
   outOfBoundsObjects, moveFurniture, detachFurniture, detachZone, snapPlacement,
 } from './studio-model.js';
@@ -109,25 +109,20 @@ function ProductArt({ src, label, kind = 'other' }) {
 }
 
 function GearArt({ item, product }) {
-  const image = item.sceneImageUrl || product?.sceneImage;
+  const image = product?.legacyKey === 'focusrite-scarlett-18i20-4th'
+    ? '/assets/studio/scarlett-front.png'
+    : item.sceneImageUrl || product?.sceneImage;
   if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
-  return <div className={'studio-gear-glyph studio-gear-glyph--' + String(item.category || 'other').toLowerCase()}>
-    <span className="studio-gear-glyph__screen" />
-    <span className="studio-gear-glyph__controls" />
-    <small>{item.brand || item.name}</small>
-  </div>;
+  return <span className="studio-missing-photo">{item.name}</span>;
 }
 
 function FurnitureArt({ asset, furniture }) {
+  if (furniture.catalogKey === MODUL_DESK) {
+    return <img className="studio-scene-photo studio-modul-desk" src="/assets/studio/modul-desk.png" alt={furniture.name} />;
+  }
   const usePhoto = asset?.imageUrl && asset.imageKind === 'photo' && asset.imageStatus === 'verified' && asset.frontViewStatus === 'front' && ['cleared','not_applicable'].includes(asset.rightsStatus);
   if (usePhoto) return <img className="studio-scene-photo studio-furniture-photo" src={asset.imageUrl} alt={asset.label} loading="lazy" referrerPolicy="no-referrer" />;
-  return <div className={'studio-furniture-glyph studio-furniture-glyph--' + (asset?.kind || furniture.kind)}>
-    {furniture.kind === 'desk' && <><span className="studio-furniture-glyph__top" /><span className="studio-furniture-glyph__shelf" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--left" /><span className="studio-furniture-glyph__leg studio-furniture-glyph__leg--right" /></>}
-    {furniture.kind === 'rack' && <><span className="studio-furniture-glyph__rack" /><span className="studio-furniture-glyph__rack-rails" /></>}
-    {furniture.kind === 'shelf' && <><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--one" /><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--two" /><span className="studio-furniture-glyph__shelf studio-furniture-glyph__shelf--three" /></>}
-    {furniture.kind === 'stand' && <><span className="studio-furniture-glyph__stand-top" /><span className="studio-furniture-glyph__stand-leg" /><span className="studio-furniture-glyph__stand-foot" /></>}
-    <small>{asset?.label || furniture.name}</small>
-  </div>;
+  return <span className="studio-missing-photo">{furniture.name}</span>;
 }
 
 function DecorArt({ decor }) {
@@ -144,6 +139,7 @@ function DecorArt({ decor }) {
 }
 
 function RoomEnvironment({ style }) {
+  if (style === 'warm') return <div className="studio-room studio-room--warm studio-room-photo" aria-hidden="true" />;
   return <div className={'studio-room studio-room--' + style} aria-hidden="true">
     <div className="studio-room__ceiling"><span /><span /></div>
     <div className="studio-room__wall">
@@ -179,7 +175,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
   const [showNewStudio,setShowNewStudio] = useState(false);
   const [newName,setNewName] = useState('Mon studio');
   const [newTemplate,setNewTemplate] = useState('standard');
-  const [newStyle,setNewStyle] = useState('minimal');
+  const [newStyle,setNewStyle] = useState('warm');
   const [customRoom,setCustomRoom] = useState({widthCm:300,heightCm:240,depthCm:300});
   const [gearForm,setGearForm] = useState({productId:'',name:'',brand:'',category:'other',quantity:1,widthCm:'',heightCm:'',depthCm:'',acquiredAt:'',purchasePrice:'',purchaseCurrency:'EUR',supplier:'',invoiceReference:'',warrantyExpiresAt:''});
   const [zoneFunction,setZoneFunction] = useState('workstation');
@@ -270,7 +266,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
     if (!asset) return;
     const furniture = {
       id:createId(),kind:asset.kind,name:asset.label,color:'#292d31',catalogKey:asset.catalogKey,
-      xCm:Math.max(0,(room.widthCm-asset.defaultWidthCm)/2),yCm:Math.max(0,room.heightCm-asset.defaultHeightCm-10),
+      xCm:Math.max(0,(room.widthCm-asset.defaultWidthCm)/2),yCm:Math.max(0,room.heightCm * 0.93 - asset.defaultHeightCm),
       widthCm:asset.defaultWidthCm,heightCm:asset.defaultHeightCm,depthCm:asset.defaultDepthCm,
       finishKey:asset.finishOptions?.[0] || null,finishColor:null,scaleStatus:'manufacturer',
     };
@@ -303,7 +299,8 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       const currentStudio = previous.studios.find((s) => s.id === studio?.id);
       const old = currentStudio?.furniture.find((f) => f.id === id);
       if (!old) return previous;
-      const next = {...old,...patch};
+      const dimension = ['widthCm','heightCm','depthCm'].find((key) => key in patch);
+      const next = dimension ? resizeFurniture(old, dimension, patch[dimension]) : {...old,...patch};
       const items = moveFurniture(old,next,previous.items);
       return {...previous,items,studios:previous.studios.map((s) => s.id === studio.id ? {...s,furniture:s.furniture.map((f) => f.id === id ? next : f)} : s)};
     });
@@ -330,6 +327,12 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       widthCm:size.widthCm,heightCm:size.heightCm,anchorId:null,zoneId:null,
       visualEstimate:size.status === 'unknown',
     };
+    const desk = studio.furniture.find((f) => f.catalogKey === MODUL_DESK && f.widthCm >= size.widthCm);
+    if (desk && deskSurfaceY(desk) >= size.heightCm) {
+      placement.xCm = desk.xCm + (desk.widthCm - size.widthCm) / 2;
+      placement.yCm = deskSurfaceY(desk) - size.heightCm;
+      placement.anchorId = desk.id;
+    }
     updateItem(item.id,{placement});
     setSelected({type:'item',id:item.id});
   };
@@ -442,6 +445,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
     setSelected({type:'item',id:created[0].id});
   };
 
+  const fixedGearDimensions = catalogue.products.find((p) => String(p.id) === String(gearForm.productId))?.dimensionsStatus === 'manufacturer';
   const changeProduct = (productId) => {
     const product = catalogue.products.find((p) => String(p.id) === String(productId));
     setGearForm((previous) => ({...previous,productId,name:product?.model || '',brand:product?.brand || '',category:product?.category || 'other',widthCm:product?.dimensions?.widthCm ?? '',heightCm:product?.dimensions?.heightCm ?? '',depthCm:product?.dimensions?.depthCm ?? ''}));
@@ -577,9 +581,9 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             <Field label={t.quantity} type="number" min={1} max={50} value={gearForm.quantity} onChange={(v)=>setGearForm((p)=>({...p,quantity:v||1}))}/>
             <details className="studio-details"><summary>{t.dimensions}</summary>
               <div className="studio-room-inputs">
-                <Field label={t.widthShort+' (cm)'} type="number" min={0.1} value={gearForm.widthCm} onChange={(v)=>setGearForm((p)=>({...p,widthCm:v??''}))}/>
-                <Field label={t.heightShort+' (cm)'} type="number" min={0.1} value={gearForm.heightCm} onChange={(v)=>setGearForm((p)=>({...p,heightCm:v??''}))}/>
-                <Field label={t.depthShort+' (cm)'} type="number" min={0.1} value={gearForm.depthCm} onChange={(v)=>setGearForm((p)=>({...p,depthCm:v??''}))}/>
+                <Field label={t.widthShort+' (cm)'} type="number" min={0.1} disabled={fixedGearDimensions} value={gearForm.widthCm} onChange={(v)=>setGearForm((p)=>({...p,widthCm:v??''}))}/>
+                <Field label={t.heightShort+' (cm)'} type="number" min={0.1} disabled={fixedGearDimensions} value={gearForm.heightCm} onChange={(v)=>setGearForm((p)=>({...p,heightCm:v??''}))}/>
+                <Field label={t.depthShort+' (cm)'} type="number" min={0.1} disabled={fixedGearDimensions} value={gearForm.depthCm} onChange={(v)=>setGearForm((p)=>({...p,depthCm:v??''}))}/>
               </div>
               {gearForm.productId && <p className="studio-help-note">{catalogue.products.find((p)=>String(p.id)===String(gearForm.productId))?.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:t.dimensionsUnknown}</p>}
             </details>
@@ -623,9 +627,9 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             </div>
             <h4>{t.dimensions}</h4>
             <div className="studio-room-inputs">
-              <Field label={t.widthShort+' (cm)'} type="number" min={0.1} value={selectedItem.widthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{widthCm:v,dimensionsStatus:v&&selectedItem.heightCm?'user':'unknown'})}/>
-              <Field label={t.heightShort+' (cm)'} type="number" min={0.1} value={selectedItem.heightCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{heightCm:v,dimensionsStatus:v&&selectedItem.widthCm?'user':'unknown'})}/>
-              <Field label={t.depthShort+' (cm)'} type="number" min={0.1} value={selectedItem.depthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{depthCm:v,dimensionsStatus:v?'user':selectedItem.dimensionsStatus})}/>
+              <Field label={t.widthShort+' (cm)'} type="number" min={0.1} disabled={selectedItem.dimensionsStatus==='manufacturer'} value={selectedItem.widthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{widthCm:v,dimensionsStatus:v&&selectedItem.heightCm?'user':'unknown'})}/>
+              <Field label={t.heightShort+' (cm)'} type="number" min={0.1} disabled={selectedItem.dimensionsStatus==='manufacturer'} value={selectedItem.heightCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{heightCm:v,dimensionsStatus:v&&selectedItem.widthCm?'user':'unknown'})}/>
+              <Field label={t.depthShort+' (cm)'} type="number" min={0.1} disabled={selectedItem.dimensionsStatus==='manufacturer'} value={selectedItem.depthCm ?? ''} onChange={(v)=>updateItem(selectedItem.id,{depthCm:v,dimensionsStatus:v?'user':selectedItem.dimensionsStatus})}/>
             </div>
             <span className={'studio-scale-badge studio-scale-badge--'+(selectedItem.dimensionsStatus||'unknown')}>{selectedItem.dimensionsStatus==='manufacturer'?t.dimensionsManufacturer:selectedItem.dimensionsStatus==='user'?t.dimensionsUser:selectedItem.dimensionsStatus==='estimated'?t.dimensionsEstimated:t.dimensionsUnknown}</span>
             {selectedItem.dimensionsSourceUrl && <a className="studio-source-link" href={selectedItem.dimensionsSourceUrl} target="_blank" rel="noreferrer">{t.source}: {selectedItem.dimensionsSourceName || selectedItem.dimensionsSourceUrl}</a>}

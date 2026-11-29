@@ -5,11 +5,11 @@ import StudioWorkspace from '../src/StudioWorkspace.jsx';
 // In-memory fixture only. It tests the UI contract and does not connect to production Core.
 const fixture={revision:0,studios:[],items:[],movements:[]};
 const products=[
- {id:'11111111-1111-4111-8111-111111111111',legacyKey:'focusrite-scarlett-2i2-4th',brand:'Focusrite',model:'Scarlett 2i2 4th Gen',category:'interfaces',image:null,sceneImage:null,sceneImageKind:null,dimensions:{widthCm:18,heightCm:4.75,depthCm:11.7},dimensionsStatus:'manufacturer',specs:{},sources:[]},
+ {id:'11111111-1111-4111-8111-111111111111',legacyKey:'focusrite-scarlett-18i20-4th',brand:'Focusrite',model:'Scarlett 18i20 4th Gen',category:'interfaces',image:null,sceneImage:null,sceneImageKind:null,dimensions:{widthCm:44.2,heightCm:4.655,depthCm:25.973},dimensionsStatus:'manufacturer',specs:{},sources:[]},
  {id:'22222222-2222-4222-8222-222222222222',legacyKey:'shure-sm58',brand:'Shure',model:'SM58',category:'microphones',image:null,sceneImage:null,sceneImageKind:null,dimensions:{widthCm:5.4,heightCm:16.2,depthCm:5.4},dimensionsStatus:'manufacturer',specs:{Type:'Dynamique',Connectique:'XLR 3 broches'},sources:[]}
 ];
 const furniture=[
- ['desk','desk','Bureau de production',180,75,75],
+ ['gear4music-3-tier-desk-black','desk','Bureau studio 3 niveaux Gear4music',152,96,55],
  ['rack','rack','Rack 19 pouces',60,90,55],
  ['shelf','shelf','Étagère',100,140,35],
  ['stand','stand','Support clavier',120,75,45]

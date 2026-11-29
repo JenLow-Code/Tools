@@ -42,10 +42,10 @@ try{
     assert.equal(await page.locator('.studio-room--'+style).count(),1,'missing room style '+style);
   }
   await page.getByLabel('Ambiance').selectOption('warm');
-  await page.getByLabel('Meubles').selectOption('desk');
+  await page.getByLabel('Meubles').selectOption('gear4music-3-tier-desk-black');
   const desk=page.locator('.studio-scene-furniture').first();
   await desk.waitFor();
-  assert.equal(await desk.locator('.studio-furniture-glyph').count(),1,'fallback furniture illustration should render');
+  await desk.locator('img').evaluate(img => img.decode());
   await desk.scrollIntoViewIfNeeded();
   const before=await desk.boundingBox();
   await page.evaluate(()=>{window.__pointerEvents=[];for(const type of ['pointerdown','pointermove','pointerup'])window.addEventListener(type,e=>window.__pointerEvents.push({type,target:e.target?.className?.baseVal||e.target?.className||e.target?.tagName,x:e.clientX,y:e.clientY}),true)});
@@ -81,6 +81,18 @@ try{
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===2);
   await page.getByRole('button',{name:'Recharger le test',exact:true}).click();
   await page.locator('.studio-scene-gear').first().waitFor();
+
+  const gear = page.locator('.studio-scene-gear');
+  await gear.locator('img').evaluate(img => img.decode());
+  const roomWidth = await page.locator('.studio-scene').evaluate(el => el.clientWidth);
+  const gearWidth = (await gear.boundingBox()).width;
+  assert.ok(Math.abs(gearWidth - roomWidth * 44.2 / 420) < 1);
+  await desk.click({position:{x:4,y:4}});
+  const initialDesk = await desk.boundingBox();
+  await page.locator('.studio-selection-panel').getByLabel('Largeur (cm)',{exact:true}).fill('114');
+  const resizedDesk = await desk.boundingBox();
+  assert.ok(Math.abs(resizedDesk.height - initialDesk.height * 0.75) < 1);
+  assert.ok(Math.abs((await gear.boundingBox()).width - gearWidth) < 1);
 
   await page.getByLabel('Modèle catalogue').selectOption('22222222-2222-4222-8222-222222222222');
   await page.locator('.studio-add-gear button.studio-button--primary').click();

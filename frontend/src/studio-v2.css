@@ -172,3 +172,27 @@
 @media(max-width:1120px){.studio-workspace-columns{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-compatibility-panel{grid-column:1/-1}}
 @media(max-width:720px){.studio-workspace{padding:16px 12px 44px}.studio-page-header{align-items:flex-start;flex-direction:column}.studio-toolbar{padding:12px}.studio-toolbar__row.studio-room-toolbar>.studio-field{max-width:none;flex:1 1 28%}.studio-workspace-columns{grid-template-columns:1fr}.studio-compatibility-panel{grid-column:auto}.studio-panel{padding:12px}.studio-inventory-list{max-height:360px}.studio-scene-meta{font-size:9px}.studio-form-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.studio-toolbar__row.studio-room-toolbar>.studio-field{flex:1 1 42%}.studio-button{padding:8px 10px}}
+
+.studio-room-photo {
+  background: url('/assets/studio/blush-room.jpg') center / 100% 100% no-repeat;
+}
+.studio-scene-furniture:has(.studio-modul-desk),
+.studio-scene-gear:has(.studio-scene-photo) {
+  border: 0;
+}
+.studio-modul-desk {
+  object-fit: fill;
+  filter: drop-shadow(0 1px 1px #32180970);
+}
+.studio-scene-furniture:has(.studio-modul-desk)::before {
+  content: '';
+  position: absolute;
+  inset: 98% 4% -1%;
+  background: radial-gradient(ellipse, #311c1240, transparent 72%);
+  pointer-events: none;
+}
+.studio-missing-photo {
+  font-size: 0.7rem;
+  background: #fff;
+  color: #303030;
+}
