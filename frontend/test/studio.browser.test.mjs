@@ -1,6 +1,12 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
+import {frontFurnitureImage} from '../src/studio-art.js';
+
+for (const catalogKey of ['studio-chair', 'speaker-stand-front', 'guitar-stand-front', 'machine-table', 'keyboard-stand-front']) {
+  assert.equal(frontFurnitureImage({catalogKey}), null, `No substitute photo for ${catalogKey}`);
+}
+
 
 const server=spawn('npm',['run','dev','--','--host','127.0.0.1','--port','4179'],{stdio:'inherit'});
 let browser;
