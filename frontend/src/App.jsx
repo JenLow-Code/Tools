@@ -109,7 +109,7 @@ function App() {
   useEffect(()=>{const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path+window.location.search+window.location.hash);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route]);
 
   // ---- studios, locations, items ----
-  const verifiedSnapshot=studioSnapshot.owner===identity.account?.id?studioSnapshot:{studios:[],items:[]};
+  const verifiedSnapshot=identity.account?.id && studioSnapshot.owner===identity.account.id && studioSnapshot.profileId===identity.account.profileId && Array.isArray(studioSnapshot.studios) && Array.isArray(studioSnapshot.items)?studioSnapshot:{studios:[],items:[]};
   const studios=verifiedSnapshot.studios;
   const studio=studios.find(s=>s.id===studioId)||studios[0]||{id:"",name:"",locations:[]};
   const locations=studio.locations;

@@ -15,6 +15,16 @@ try{
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
   const errors=[];
   page.on('pageerror',e=>errors.push(String(e)));
+  // Exercise the actual application entrypoint, not only the isolated workspace.
+  await page.route('https://ldliraxelqftisjofwgv.supabase.co/**',route=>route.abort());
+  await page.goto('http://127.0.0.1:4179/studio');
+  await page.locator('.studio-empty-state').getByRole('button',{name:'Se connecter',exact:true}).click();
+  await page.getByRole('dialog').getByRole('button',{name:'Continuer avec Google'}).waitFor();
+  assert.equal(await page.locator('.app-shell').count(),1);
+  assert.deepEqual(errors,[],'anonymous application shell must not crash');
+  await page.goto('http://127.0.0.1:4179/equipment');
+  await page.locator('.page-equipment').waitFor();
+  assert.deepEqual(errors,[],'navigation must not crash after studio publishes its snapshot');
   await page.goto('http://127.0.0.1:4179/test/studio-harness.html');
   await page.getByRole('button',{name:/Nouveau studio/}).first().click();
   await page.getByLabel('Nom du studio').fill('Studio test physique');

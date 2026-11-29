@@ -165,7 +165,7 @@ function Field({ label, value, onChange, type = 'text', min, max, step = 'any', 
   </label>;
 }
 
-export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot }) {
+export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, onSignIn }) {
   const t = copy[locale] || copy.en;
   const [data,setData] = useState({revision:0,studios:[],items:[],movements:[]});
   const [catalogue,setCatalogue] = useState({products:[],categories:[],sceneCatalog:[],roomTemplates:[]});
@@ -190,6 +190,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
 
   const load = async () => {
     setLoading(true); setError('');
+    if (!identity.account?.id) { setLoading(false); return; }
     try {
       const result = await identity.studioRequest('GET');
       setData({revision:result.revision ?? 0,studios:result.studios ?? [],items:result.items ?? [],movements:result.movements ?? []});
@@ -225,8 +226,8 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
 
   useEffect(() => {
     if (!onSnapshot) return;
-    onSnapshot({studio:studio?.name || null,studioCount:data.studios.length,itemCount:data.items.length,revision:data.revision});
-  }, [studio?.name,data.studios.length,data.items.length,data.revision,onSnapshot]);
+    onSnapshot({owner:identity.account?.id ?? null,profileId:identity.account?.profileId ?? null,studios:identity.account?.id ? data.studios : [],items:identity.account?.id ? data.items : [],studio:studio?.name || null,studioCount:data.studios.length,itemCount:data.items.length,revision:data.revision});
+  }, [identity.account?.id,identity.account?.profileId,studio?.name,data.studios,data.items,data.revision,onSnapshot]);
 
   const updateStudio = (updater) => {
     if (!studio) return;
@@ -455,7 +456,8 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
     anchor.href=url;anchor.download='jenlow-mon-studio-inventaire.csv';anchor.click();URL.revokeObjectURL(url);
   };
 
-  if (loading) return <div className="studio-loading" role="status">{t.loading}</div>;
+  if (identity.busy || loading) return <div className="studio-loading" role="status">{t.loading}</div>;
+  if (!identity.account?.id) return <section className="studio-workspace"><h1>{t.title}</h1><div className="studio-empty-state"><h2>{locale==='fr'?'Connecte-toi pour ouvrir ton studio':'Sign in to open your studio'}</h2><p>{locale==='fr'?'Ton matériel et tes studios sont sauvegardés dans ton compte JenLow Tools.':'Your equipment and studios are saved in your JenLow Tools account.'}</p><button type="button" className="studio-button studio-button--primary" onClick={onSignIn}>{locale==='fr'?'Se connecter':'Sign in'}</button></div></section>;
   if (error && !data.studios.length) return <div className="studio-error" role="alert">{error}</div>;
 
   const roomReady = validRoom(room);
