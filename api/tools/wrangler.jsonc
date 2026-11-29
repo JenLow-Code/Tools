@@ -4,6 +4,7 @@
   "compatibility_date": "2026-11-29",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
+  // Preview binds only the canonical Core D1 and the shared security Worker.
   "previews": {
     "vars": {
       "ALLOWED_ORIGIN": "https://mon-studio-v2-tools.jenlow-production.workers.dev"
