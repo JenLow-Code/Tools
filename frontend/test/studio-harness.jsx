@@ -5,6 +5,8 @@ import StudioWorkspace from '../src/StudioWorkspace.jsx';
 // In-memory fixture only. It tests the UI contract and does not connect to production Core.
 const fixture={revision:0,studios:[],items:[],movements:[]};
 const products=[
+ {id:'33333333-3333-4333-8333-333333333333',legacyKey:'focusrite-scarlett-2i2-4th',brand:'Focusrite',model:'Scarlett 2i2 4th Gen',category:'interfaces',sceneImage:'/assets/products/focusrite-scarlett-2i2-4th.png',dimensions:{widthCm:18,heightCm:4.75},dimensionsStatus:'manufacturer',specs:{},sources:[]},
+
  {id:'11111111-1111-4111-8111-111111111111',legacyKey:'focusrite-scarlett-18i20-4th',brand:'Focusrite',model:'Scarlett 18i20 4th Gen',category:'interfaces',image:null,sceneImage:null,sceneImageKind:null,dimensions:{widthCm:44.2,heightCm:4.655,depthCm:25.973},dimensionsStatus:'manufacturer',specs:{},sources:[]},
  {id:'22222222-2222-4222-8222-222222222222',legacyKey:'shure-sm58',brand:'Shure',model:'SM58',category:'microphones',image:null,sceneImage:null,sceneImageKind:null,dimensions:{widthCm:5.4,heightCm:16.2,depthCm:5.4},dimensionsStatus:'manufacturer',specs:{Type:'Dynamique',Connectique:'XLR 3 broches'},sources:[]}
 ];

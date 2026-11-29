@@ -28,9 +28,20 @@ export function frontFurnitureImage(asset, furniture) {
   return null;
 }
 
+// Catalogue thumbnails may have an opaque backdrop. Scene art uses cutouts
+// whose outer edges and transparent margins have been checked separately.
+const gearCutouts = new Map([
+  ['focusrite-scarlett-18i20-4th', studioAssets + 'scarlett-front.png'],
+  ['focusrite-scarlett-2i2-4th', studioAssets + 'scarlett-2i2-front.png'],
+  ['kali-lp6-v2', studioAssets + 'kali-lp6-v2-front.png'],
+  ['kali-in8-v2', studioAssets + 'kali-in8-v2-front.png'],
+  ['neumann-kh120-ii', studioAssets + 'neumann-kh120-ii-front.png'],
+  ['motu-m4', '/assets/products/motu-m4.png'],
+  ['sennheiser-hd490-pro', '/assets/products/sennheiser-hd490-pro.webp'],
+]);
+
 export function frontGearImage(product) {
-  if (product?.legacyKey === 'focusrite-scarlett-18i20-4th') return studioAssets + 'scarlett-front.png';
-  return product?.sceneImage ?? null;
+  return gearCutouts.get(product?.legacyKey) ?? null;
 }
 
 export const FURNITURE_FINISHES = [
