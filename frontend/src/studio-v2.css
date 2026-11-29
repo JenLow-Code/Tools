@@ -163,3 +163,36 @@
   background: #fff;
   color: #303030;
 }
+
+.studio-catalogue-drag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #526876;
+}
+.studio-gear-grab {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.studio-gear-grab > * { pointer-events: none; }
+.studio-gear-grab:active { cursor: grabbing; }
+.studio-scene.is-drop-target { outline: 2px solid #4d9ce0; outline-offset: 2px; }
+.studio-gear-drag-preview {
+  position: fixed;
+  min-width: 24px;
+  max-width: 50vw;
+  padding: 3px;
+  background: #fffffff0;
+  color: #263e4d;
+  font: 600 11px system-ui,sans-serif;
+  pointer-events: none;
+  z-index: 10000;
+  text-align: center;
+  transform: translate(-50%,-50%);
+}
+.studio-gear-drag-preview img { display: block; width: 100%; max-height: 110px; object-fit: contain; }

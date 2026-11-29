@@ -5,6 +5,7 @@ import {
   outOfBoundsObjects, moveFurniture, detachFurniture, detachZone, snapPlacement,
 } from './studio-model.js';
 import { assess, complements, productPorts } from './studio-compatibility.js';
+import { createPortal } from 'react-dom';
 import { FURNITURE_FINISHES, ROOM_IMAGES, frontFurnitureImage, frontGearImage } from './studio-art.js';
 import './studio-v2.css';
 
@@ -21,6 +22,7 @@ const copy = {
     configureRoom: 'Configure d’abord les dimensions de ta pièce pour placer les éléments.',
     roomWarning: 'Certains éléments dépassent les limites de la pièce. Rien n’a été déplacé automatiquement.',
     adjust: 'Repositionner explicitement les éléments', noSelection: 'Sélectionne un élément dans la scène ou l’inventaire.',
+    dragGear: 'Glisser le matériel dans le studio',
     search: 'Rechercher du matériel…', addGear: 'Ajouter du matériel', product: 'Modèle catalogue',
     manual: 'Matériel absent du catalogue', quantity: 'Quantité', brand: 'Fabricant', model: 'Modèle',
     category: 'Catégorie', serial: 'Numéro de série', location: 'Emplacement de rangement',
@@ -58,6 +60,7 @@ const copy = {
     configureRoom: 'Set your room dimensions before placing objects.',
     roomWarning: 'Some objects are outside the room. Nothing was moved automatically.',
     adjust: 'Explicitly reposition objects', noSelection: 'Select an object in the scene or inventory.',
+    dragGear: 'Drag equipment into the studio',
     search: 'Search equipment…', addGear: 'Add equipment', product: 'Catalogue model',
     manual: 'Equipment not in catalogue', quantity: 'Quantity', brand: 'Manufacturer', model: 'Model',
     category: 'Category', serial: 'Serial number', location: 'Storage location',
@@ -180,6 +183,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
   const t = copy[locale] || copy.en;
   const [data,setData] = useState({revision:0,studios:[],items:[],movements:[]});
   const [catalogue,setCatalogue] = useState({products:[],categories:[],sceneCatalog:[],roomTemplates:[]});
+  const [gearDrag,setGearDrag] = useState(null);
   const [loading,setLoading] = useState(true);
   const [saving,setSaving] = useState(false);
   const [error,setError] = useState('');
@@ -355,7 +359,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
   const retireItem = (item) => { updateItem(item.id,{status:'Retired',placement:null,archivedAt:new Date().toISOString().slice(0,10)}); setSelected(null); };
 
   const startDrag = (event,type,id) => {
-    if (!room || !sceneRef.current) return;
+    if (!room || !sceneRef.current || event.button !== 0 || dragListenersRef.current) return;
     event.preventDefault(); event.stopPropagation();
     const rect = sceneRef.current.getBoundingClientRect();
     let object;
@@ -428,11 +432,11 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
     }));
   };
 
-  const addGear = () => {
-    if (!studio) return;
+  const makeGear = (quantity) => {
+    if (!studio) return [];
     const product = catalogue.products.find((p) => String(p.id) === String(gearForm.productId));
     const name = product?.model || gearForm.name.trim();
-    if (!name) return;
+    if (!name) return [];
     const widthCm = asNumber(gearForm.widthCm) ?? product?.dimensions?.widthCm ?? null;
     const heightCm = asNumber(gearForm.heightCm) ?? product?.dimensions?.heightCm ?? null;
     const depthCm = asNumber(gearForm.depthCm) ?? product?.dimensions?.depthCm ?? null;
@@ -441,9 +445,8 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       Number(gearForm.heightCm) === product.dimensions?.heightCm &&
       (gearForm.depthCm === '' || Number(gearForm.depthCm) === product.dimensions?.depthCm);
     const dimensionsStatus = widthCm && heightCm ? (manufacturerDimensions ? 'manufacturer' : 'user') : 'unknown';
-    const quantity = Math.max(1,Math.min(50,Number(gearForm.quantity)||1));
     const purchasePriceMinor = gearForm.purchasePrice === '' ? null : Math.max(0,Math.round(Number(gearForm.purchasePrice)*100));
-    const created = Array.from({length:quantity},(_,index)=>({
+    return Array.from({length:quantity},()=>({
       id:createId(),studioId:studio.id,productId:product?.id || null,
       name,brand:product?.brand || gearForm.brand.trim(),category:product?.category || gearForm.category,
       serial:'',location:studio.locations?.[0] || '',condition:'Good',status:'Available',
@@ -455,12 +458,82 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       supplier:gearForm.supplier.trim(),invoiceReference:gearForm.invoiceReference.trim(),
       warrantyExpiresAt:gearForm.warrantyExpiresAt || null,archivedAt:null,
     }));
+  };
+
+  const addGear = () => {
+    const created = makeGear(Math.max(1,Math.min(50,Number(gearForm.quantity)||1)));
+    if (!created.length) return;
     setData((previous) => ({...previous,items:[...previous.items,...created]}));
     setGearForm({productId:'',name:'',brand:'',category:'other',quantity:1,widthCm:'',heightCm:'',depthCm:'',acquiredAt:'',purchasePrice:'',purchaseCurrency:'EUR',supplier:'',invoiceReference:'',warrantyExpiresAt:''});
     setSelected({type:'item',id:created[0].id});
   };
 
-  const fixedGearDimensions = catalogue.products.find((p) => String(p.id) === String(gearForm.productId))?.dimensionsStatus === 'manufacturer';
+  const formProduct = catalogue.products.find((p) => String(p.id) === String(gearForm.productId));
+  const fixedGearDimensions = formProduct?.dimensionsStatus === 'manufacturer';
+
+  const startGearDrag = (event, item, product, isNew = false) => {
+    if (!item || !roomReady || event.button !== 0 || dragListenersRef.current) return;
+    event.preventDefault();
+    const pointerId = event.pointerId;
+    const size = itemVisualSize(item,product);
+    const label = item.name;
+    const image = frontGearImage(product) || product?.image;
+    let point = {x:event.clientX,y:event.clientY};
+    let frame;
+    const move = (next) => {
+      if (next.pointerId !== pointerId) return;
+      point = {x:next.clientX,y:next.clientY};
+      const rect = sceneRef.current?.getBoundingClientRect();
+      setGearDrag({label,image,...point,width:rect ? size.widthCm / room.widthCm * rect.width : undefined});
+    };
+    const scroll = () => {
+      const edge = 72;
+      const up = Math.max(0,edge-point.y);
+      const down = Math.max(0,point.y-window.innerHeight+edge);
+      if (up || down) window.scrollBy({top:(down-up)*0.25,behavior:'instant'});
+      frame = requestAnimationFrame(scroll);
+    };
+    const cleanup = () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('pointermove',move);
+      window.removeEventListener('pointerup',drop);
+      window.removeEventListener('pointercancel',cancel);
+      window.removeEventListener('blur',cancel);
+      window.removeEventListener('keydown',escape);
+      dragListenersRef.current = null;
+    };
+    const cancel = (next) => {
+      if (next.pointerId !== undefined && next.pointerId !== pointerId) return;
+      cleanup();
+      setGearDrag(null);
+    };
+    const escape = (next) => { if (next.key === 'Escape') cancel(next); };
+    const drop = (next) => {
+      if (next.pointerId !== pointerId) return;
+      cancel(next);
+      const rect = sceneRef.current?.getBoundingClientRect();
+      if (!rect || next.clientX < rect.left || next.clientX > rect.right ||
+          next.clientY < rect.top || next.clientY > rect.bottom) return;
+      const clamp = (position, limit, length) => Math.max(0,Math.min(position,limit-length));
+      const placement = snapPlacement({
+        xCm:clamp((next.clientX-rect.left)/rect.width*room.widthCm-size.widthCm/2,room.widthCm,size.widthCm),
+        yCm:clamp((next.clientY-rect.top)/rect.height*room.heightCm-size.heightCm/2,room.heightCm,size.heightCm),
+        widthCm:size.widthCm,heightCm:size.heightCm,visualEstimate:size.status==='unknown',
+      },studio.furniture,studio.zones);
+      if (isNew) setData((previous)=>({...previous,items:[...previous.items,{...item,placement}]}));
+      else updateItem(item.id,{placement});
+      setSelected({type:'item',id:item.id});
+    };
+    dragListenersRef.current = cleanup;
+    window.addEventListener('pointermove',move);
+    window.addEventListener('pointerup',drop);
+    window.addEventListener('pointercancel',cancel);
+    window.addEventListener('blur',cancel);
+    window.addEventListener('keydown',escape);
+    move(event);
+    frame = requestAnimationFrame(scroll);
+  };
+
   const changeProduct = (productId) => {
     const product = catalogue.products.find((p) => String(p.id) === String(productId));
     setGearForm((previous) => ({...previous,productId,name:product?.model || '',brand:product?.brand || '',category:product?.category || 'other',widthCm:product?.dimensions?.widthCm ?? '',heightCm:product?.dimensions?.heightCm ?? '',depthCm:product?.dimensions?.depthCm ?? ''}));
@@ -544,12 +617,17 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
       </div>}
     </section>
 
+    {gearDrag && createPortal(
+      <div className="studio-gear-drag-preview" style={{left:gearDrag.x,top:gearDrag.y,width:gearDrag.width}} aria-hidden="true">
+        {gearDrag.image ? <img src={gearDrag.image} alt="" draggable={false}/> : gearDrag.label}
+      </div>, document.body
+    )}
     {!studio ? <section className="studio-empty-state"><h2>{t.noStudios}</h2><button className="studio-button studio-button--primary" onClick={()=>setShowNewStudio(true)}>+ {t.newStudio}</button></section> : <>
       {!roomReady && <div className="studio-room-required" role="status">{t.configureRoom}</div>}
       {outOfBounds.length>0 && <div className="studio-room-warning" role="alert"><span>{t.roomWarning} ({outOfBounds.length})</span><button type="button" onClick={adjustOutOfBounds}>{t.adjust}</button></div>}
       <section className="studio-scene-wrap">
         <div className="studio-scene-meta"><span>{studio.name}</span><span>{roomReady ? room.widthCm+' × '+room.heightCm+' × '+room.depthCm+' cm' : t.custom}</span></div>
-        <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3','--studio-ratio':roomReady ? room.widthCm/room.heightCm : 5/3}}
+        <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle+(gearDrag?' is-drop-target':'')} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3','--studio-ratio':roomReady ? room.widthCm/room.heightCm : 5/3}}
           >
           <RoomEnvironment style={currentStyle}/>
           {studio.zones.map((zone)=><button key={zone.id} type="button" className={'studio-scene-object studio-scene-zone '+(selected?.id===zone.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===zone.id)?' is-out-of-bounds':'')}
@@ -588,6 +666,13 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
           <div className="studio-add-gear">
             <h3>{t.addGear}</h3>
             <label className="studio-field"><span>{t.product}</span><select value={gearForm.productId} onChange={(e)=>changeProduct(e.target.value)}><option value="">{t.manual}</option>{catalogue.products.map((p)=><option key={p.id} value={p.id}>{p.brand} — {p.model}</option>)}</select></label>
+            {formProduct && roomReady && <div className="studio-catalogue-drag">
+              <div className="studio-gear-grab" title={t.dragGear}
+                onPointerDown={(event)=>startGearDrag(event,makeGear(1)[0],formProduct,true)}>
+                <ProductArt src={frontGearImage(formProduct) || formProduct.image} label={formProduct.model} kind={formProduct.category}/>
+              </div>
+              <small>{t.dragGear}</small>
+            </div>}
             {!gearForm.productId && <>
               <Field label={t.model} value={gearForm.name} onChange={(v)=>setGearForm((p)=>({...p,name:v}))}/>
               <Field label={t.brand} value={gearForm.brand} onChange={(v)=>setGearForm((p)=>({...p,brand:v}))}/>
@@ -618,7 +703,11 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             {visibleItems.length===0 ? <p className="studio-empty-note">{t.emptyInventory}</p> : visibleItems.map((item)=>{
               const product=catalogue.products.find((p)=>p.id===item.productId);
               return <div key={item.id} className={'studio-inventory-item '+(selected?.id===item.id?'is-selected':'')+(item.status==='Retired'?' is-archived':'')} onClick={()=>setSelected({type:'item',id:item.id})}>
-                <ProductArt src={product?.image || item.sceneImageUrl} label={item.name} kind={item.category}/>
+                <div className={roomReady && statusesActive.has(item.status) ? 'studio-gear-grab' : undefined}
+                  title={roomReady && statusesActive.has(item.status) ? t.dragGear : undefined}
+                  onPointerDown={(event)=>{if (statusesActive.has(item.status)) startGearDrag(event,item,product);}}>
+                  <ProductArt src={product?.image || item.sceneImageUrl} label={item.name} kind={item.category}/>
+                </div>
                 <div className="studio-inventory-item__copy"><strong>{item.brand ? item.brand+' ' : ''}{item.name}</strong><small>{statusText[locale]?.[item.status] || item.status} · {statusText[locale]?.[item.condition] || item.condition}</small><small>{item.widthCm&&item.heightCm?item.widthCm+' × '+item.heightCm+' cm':t.dimensionsUnknown}</small></div>
                 <div className="studio-inventory-item__actions">
                   {!item.placement && statusesActive.has(item.status) && <button type="button" onClick={(e)=>{e.stopPropagation();placeItem(item);}}>{t.place}</button>}

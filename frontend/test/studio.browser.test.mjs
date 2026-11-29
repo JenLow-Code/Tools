@@ -116,11 +116,56 @@ try{
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===3);
 
+  await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
+  await page.getByLabel('Quantité').fill('2');
+  const catalogueHandle = page.locator('.studio-catalogue-drag .studio-gear-grab');
+  await catalogueHandle.scrollIntoViewIfNeeded();
+  const catalogueBox = await catalogueHandle.boundingBox();
+  await page.mouse.move(catalogueBox.x+catalogueBox.width/2,catalogueBox.y+catalogueBox.height/2);
+  await page.mouse.down();
+  await page.locator('.studio-gear-drag-preview').waitFor();
+  await page.keyboard.press('Escape');
+  await page.mouse.up();
+  assert.equal(await page.locator('.studio-inventory-item').count(),2,'cancelled catalogue drag must not add gear');
+
+  await page.mouse.down();
+  const desktopScene = await page.locator('.studio-scene').boundingBox();
+  await page.mouse.move(desktopScene.x+desktopScene.width*0.2,Math.max(10,desktopScene.y+desktopScene.height-35),{steps:8});
+  await page.mouse.up();
+  assert.equal(await page.locator('.studio-inventory-item').count(),3,'a catalogue drag adds one instance');
+  assert.equal(await page.locator('.studio-scene-gear').count(),2,'catalogue drag places the new instance directly');
+
+  const phone = await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+  const touchPage = await phone.newPage();
+  await touchPage.goto('http://127.0.0.1:4179/test/studio-harness.html');
+  await touchPage.getByRole('button',{name:/Nouveau studio/}).first().click();
+  await touchPage.getByRole('button',{name:'Créer',exact:true}).click();
+  await touchPage.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
+  await touchPage.locator('.studio-add-gear button.studio-button--primary').click();
+  const handle = touchPage.locator('.studio-inventory-item .studio-gear-grab');
+  await handle.evaluate(el=>el.scrollIntoView({block:'center'}));
+  const handleBox = await handle.boundingBox();
+  const cdp = await phone.newCDPSession(touchPage);
+  const touch = (type,x,y) => cdp.send('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x,y}]});
+  await touch('touchStart',handleBox.x+handleBox.width/2,handleBox.y+handleBox.height/2);
+  await touchPage.locator('.studio-gear-drag-preview').waitFor();
+  await touch('touchMove',150,20);
+  await touchPage.waitForFunction(()=>{
+    const rect=document.querySelector('.studio-scene').getBoundingClientRect();
+    return rect.top>80 && rect.bottom<720;
+  });
+  const phoneScene = await touchPage.locator('.studio-scene').boundingBox();
+  await touch('touchMove',phoneScene.x+phoneScene.width*0.6,phoneScene.y+phoneScene.height*0.5);
+  await touch('touchEnd');
+  await touchPage.locator('.studio-scene-gear').waitFor();
+  assert.equal(await touchPage.locator('.studio-inventory-item').count(),1,'inventory drag must reuse the existing item');
+  await phone.close();
+
   await page.setViewportSize({width:390,height:844});
   assert.ok(Math.abs(await physicalRatio()-420/260)<0.03,'mobile must preserve the physical room ratio');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile layout overflow');
   assert.deepEqual(errors,[]);
-  console.log('Mon Studio v2 browser harness passed: room dimensions, five styles, furniture drag, decor, zones, Core-contract save/reload, equipment placement, compatibility and responsive layout');
+  console.log('Mon Studio v2 browser harness passed: room dimensions, five styles, furniture drag, decor, zones, Core-contract save/reload, equipment placement, mouse and touch drag-and-drop, compatibility and responsive layout');
 }finally{
   await browser?.close();
   server.kill();
