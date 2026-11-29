@@ -6,7 +6,7 @@ import {
 } from './studio-model.js';
 import { assess, complements, productPorts } from './studio-compatibility.js';
 import { createPortal } from 'react-dom';
-import { FURNITURE_FINISHES, ROOM_IMAGES, frontFurnitureImage, frontGearImage } from './studio-art.js';
+import { FURNITURE_FINISHES, ROOM_IMAGES, frontFurnitureImage, frontGearImage, frontGearLookalike } from './studio-art.js';
 import './studio-v2.css';
 
 const copy = {
@@ -22,6 +22,7 @@ const copy = {
     configureRoom: 'Configure d’abord les dimensions de ta pièce pour placer les éléments.',
     roomWarning: 'Certains éléments dépassent les limites de la pièce. Rien n’a été déplacé automatiquement.',
     adjust: 'Repositionner explicitement les éléments', noSelection: 'Sélectionne un élément dans la scène ou l’inventaire.',
+    lookalikePhoto: 'Visuel de substitution',
     missingPhoto: 'Photo frontale manquante',
     dragGear: 'Glisser le matériel dans le studio',
     search: 'Rechercher du matériel…', addGear: 'Ajouter du matériel', product: 'Modèle catalogue',
@@ -61,6 +62,7 @@ const copy = {
     configureRoom: 'Set your room dimensions before placing objects.',
     roomWarning: 'Some objects are outside the room. Nothing was moved automatically.',
     adjust: 'Explicitly reposition objects', noSelection: 'Select an object in the scene or inventory.',
+    lookalikePhoto: 'Representative image',
     missingPhoto: 'Front photo missing',
     dragGear: 'Drag equipment into the studio',
     search: 'Search equipment…', addGear: 'Add equipment', product: 'Catalogue model',
@@ -114,9 +116,15 @@ function ProductArt({ src, label, kind = 'other' }) {
       </div>;
 }
 
-function GearArt({ item, product, missingPhoto }) {
+function GearArt({ item, product, missingPhoto, lookalikePhoto }) {
   const image = frontGearImage(product);
-  if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
+  if (image) {
+    const isLookalike = image === frontGearLookalike(product);
+    return <>
+      <img className="studio-scene-photo" src={image} alt={isLookalike ? item.name + ' · ' + lookalikePhoto : item.name} loading="lazy" referrerPolicy="no-referrer" />
+      {isLookalike && <span className="studio-scale-flag" title={lookalikePhoto} aria-label={lookalikePhoto}>*</span>}
+    </>;
+  }
   return <span className="studio-missing-photo studio-gear-name">{item.name} · {missingPhoto}</span>;
 }
 
@@ -648,7 +656,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             const p=item.placement;
             return <button key={item.id} type="button" className={'studio-scene-object studio-scene-gear '+(selected?.id===item.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===item.id)?' is-out-of-bounds':'')}
               style={sceneObjectStyle({xCm:p.xCm,yCm:p.yCm,widthCm:p.widthCm,heightCm:p.heightCm},room)} onPointerDown={(e)=>startDrag(e,'item',item.id)} onClick={()=>setSelected({type:'item',id:item.id})}>
-              <GearArt missingPhoto={t.missingPhoto} item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
+              <GearArt missingPhoto={t.missingPhoto} lookalikePhoto={t.lookalikePhoto} item={item} product={product}/><span className="studio-scene-object__label">{item.name}</span>
               {item.dimensionsStatus==='unknown' && <span className="studio-scale-flag">≈</span>}
             </button>;
           })}
