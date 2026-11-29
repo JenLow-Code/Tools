@@ -25,6 +25,7 @@
     {
       "binding": "SECURITY",
       "service": "jenlow-security",
+      "entrypoint": "ToolsSecurity",
       "environment": "production"
     }
   ]
