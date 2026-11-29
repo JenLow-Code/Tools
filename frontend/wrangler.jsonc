@@ -15,6 +15,7 @@
     { "binding": "DB", "database_name": "jenlow-tools", "database_id": "4027373e-8055-41cc-8cd0-3f107e16b299" }
   ],
   // Branch previews intentionally do not inherit the legacy production D1 binding.
+  // The preview uses the isolated API gateway URL injected by Cloudflare Builds.
   // Mon Studio preview uses the API gateway and canonical Core D1 only.
   "previews": {}
 }
