@@ -9,7 +9,7 @@ test('only approved frontal photos with dimensions are placeable',()=>{
 });
 test('scale and rotation remain independent of centimetre coordinates',()=>{
  const l=edit(add(empty,a,'a',10,20),'a',{scale:2,rotationDeg:90});
- assert.deepEqual(l.objects[0],{id:'a',assetId:a.id,xCm:10,yCm:20,scale:2,rotationDeg:90,z:1});
+ assert.deepEqual(l.objects[0],{id:'a',assetId:a.id,widthCm:44.2,heightCm:4.655,xCm:10,yCm:20,scale:2,rotationDeg:90,z:1});
  assert.equal(a.widthCm,44.2);assert.equal(a.heightCm,4.655);
 });
 test('duplicate, topmost hit, layers and removal',()=>{
