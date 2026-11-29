@@ -45,6 +45,6 @@ const identity={
 };
 function Harness(){
  const [key,setKey]=useState(0);
- return <><button type="button" onClick={()=>setKey(k=>k+1)}>Recharger le test</button><StudioWorkspace key={key} identity={identity} locale="fr" onSnapshot={()=>{}}/></>;
+ return <><button type="button" onClick={()=>setKey(k=>k+1)}>Recharger le test</button><StudioWorkspace key={key} identity={identity} locale="fr" onSnapshot={(state)=>{window.__studioUiState=state;}}/></>;
 }
 createRoot(document.getElementById('root')).render(<Harness/>);
