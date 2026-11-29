@@ -25,6 +25,8 @@ try{
   await page.locator('.studio-room-toolbar').getByLabel('Hauteur (cm)').fill('260');
   await page.locator('.studio-room-toolbar').getByLabel('Profondeur (cm)').fill('360');
   assert.equal(await page.locator('.studio-room--neon').count(),1);
+  const physicalRatio = async () => page.locator('.studio-scene').evaluate(e=>e.clientWidth/e.clientHeight);
+  assert.ok(Math.abs(await physicalRatio()-420/260)<0.03,'desktop must use the physical room ratio');
   for(const style of ['minimal','industrial','neon','warm','live']){
     await page.getByLabel('Ambiance').selectOption(style);
     assert.equal(await page.locator('.studio-room--'+style).count(),1,'missing room style '+style);
@@ -78,6 +80,7 @@ try{
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===3);
 
   await page.setViewportSize({width:390,height:844});
+  assert.ok(Math.abs(await physicalRatio()-420/260)<0.03,'mobile must preserve the physical room ratio');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile layout overflow');
   assert.deepEqual(errors,[]);
   console.log('Mon Studio v2 browser harness passed: room dimensions, five styles, furniture drag, decor, zones, Core-contract save/reload, equipment placement, compatibility and responsive layout');
