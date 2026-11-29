@@ -18,6 +18,15 @@ assert.equal(frontGearImage({...newProduct, sceneImage: '/assets/products/thumbn
 assert.equal(frontGearImage({...newProduct, sceneImage: null}), null);
 assert.equal(frontGearImage({legacyKey: 'kali-lp6-v2'}), '/assets/studio/kali-lp6-v2-front.png');
 
+const lookalike = {
+  legacyKey: 'new-catalogue-product',
+  sceneImageKind: 'illustration',
+  sceneImage: '/assets/studio/lookalikes/similar-product.webp',
+};
+assert.equal(frontGearImage(lookalike), lookalike.sceneImage);
+assert.equal(frontGearImage({...lookalike, legacyKey: 'kali-lp6-v2'}), '/assets/studio/kali-lp6-v2-front.png');
+assert.equal(frontGearImage({...lookalike, sceneImage: '/assets/products/thumbnail.png'}), null);
+
 const server=spawn('npm',['run','dev','--','--host','127.0.0.1','--port','4179'],{stdio:'inherit'});
 let browser;
 try{
