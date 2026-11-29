@@ -1,6 +1,22 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
+import {frontFurnitureImage, frontGearImage} from '../src/studio-art.js';
+
+for (const catalogKey of ['studio-chair', 'speaker-stand-front', 'guitar-stand-front', 'machine-table', 'keyboard-stand-front']) {
+  assert.equal(frontFurnitureImage({catalogKey}), null, `No substitute photo for ${catalogKey}`);
+}
+
+const newProduct = {
+  legacyKey: 'new-catalogue-product',
+  sceneImageKind: 'photo',
+  sceneImage: '/assets/studio/equipment/new-catalogue-product.png',
+};
+assert.equal(frontGearImage(newProduct), newProduct.sceneImage);
+assert.equal(frontGearImage({...newProduct, sceneImageKind: 'illustration'}), null);
+assert.equal(frontGearImage({...newProduct, sceneImage: '/assets/products/thumbnail.png'}), null);
+assert.equal(frontGearImage({...newProduct, sceneImage: null}), null);
+assert.equal(frontGearImage({legacyKey: 'kali-lp6-v2'}), '/assets/studio/kali-lp6-v2-front.png');
 
 const server=spawn('npm',['run','dev','--','--host','127.0.0.1','--port','4179'],{stdio:'inherit'});
 let browser;

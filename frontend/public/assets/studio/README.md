@@ -1,14 +1,16 @@
-# Generic furniture visual assets
-Four original AI-generated photorealistic generic furniture illustrations, isolated and optimized for a frontal 2D studio scene. These do not depict identified commercial products or claim to be real product photographs. The equipment catalogue retains its separate real-product imagery policy. Custom finishes are rendered with a non-destructive color filter. Free zones remain schematic.
+# Mon Studio photo assets
 
-The room backdrops are generated interior images. The desk, rack, shelving and
-keyboard stand are frontal cutouts adapted from product photos from Gear4music,
-Blu Dot and Thomann. The chair, speaker stand, guitar stand and sampler table
-are generated visual references for generic furniture. The finish control
-changes the appearance of the cutout in the scene.
+Use an eye-level, straight-on photograph of the exact model for each catalogue
+product that can be placed in the scene. Remove the background completely,
+including visible gaps inside the silhouette, and keep the product details and
+original aspect ratio. Export a tightly cropped PNG or WebP with real alpha.
 
-Catalogue equipment uses its reviewed frontal image. Prepare new scene images
-from an eye-level source when possible. For a slightly elevated source, retain
-the frontal surfaces, rectify the front plane and mask the background, exposed
-top surfaces and openings. A photo taken far off-axis requires another source
-to preserve details that the camera could not see.
+Put new equipment cutouts in `frontend/public/assets/studio/equipment/` using
+a lowercase slug. In the catalogue record, point `scene_image_url` to that
+asset, record the photo source, and set `scene_image_kind` to `photo`. Set
+`scene_image_review_status` to `front_verified` after checking the model,
+angle, transparency and image quality. Record verified dimensions for scale.
+Select and place the model in Mon Studio to verify the result.
+
+Room backdrops are separate from product images. Furniture has its own cutout
+library. Objects awaiting a reviewed photo display a missing-photo label.
