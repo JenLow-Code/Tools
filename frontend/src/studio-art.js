@@ -33,6 +33,13 @@ const gearCutouts = new Map([
 ]);
 
 export function frontGearImage(product) {
+  // The API exposes sceneImage only after the source has passed front-view review.
+  // The dedicated directory contains prepared cutouts, separate from catalogue thumbnails.
+  const sceneImage = product?.sceneImage;
+  if (product?.sceneImageKind === 'photo' &&
+      /^\/assets\/studio\/equipment\/[a-z0-9][a-z0-9-]*\.(png|webp)$/.test(sceneImage ?? '')) {
+    return sceneImage;
+  }
   return gearCutouts.get(product?.legacyKey) ?? null;
 }
 
