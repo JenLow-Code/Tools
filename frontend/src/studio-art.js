@@ -1,17 +1,12 @@
 import { MODUL_DESK } from './studio-model.js';
 
 const studioAssets = '/assets/studio/';
-const furnitureFiles = {
-  [MODUL_DESK]: 'modul-desk.png',
-  'gear4music-8u-rack-black': 'rack-front.png',
-  'bludot-needwant-shelf': 'shelf-front.png',
-  'km-omega-pro-18820': 'stand-front.png',
-  'keyboard-stand-front': 'stand-front.png',
-  'studio-chair': 'chair-front.png',
-  'speaker-stand-front': 'speaker-stand-front.png',
-  'guitar-stand-front': 'guitar-stand-front.png',
-  'machine-table': 'sampler-table-front.png',
-};
+const furnitureCutouts = new Map([
+  [MODUL_DESK, 'modul-desk.png'],
+  ['gear4music-8u-rack-black', 'rack-front.png'],
+  ['bludot-needwant-shelf', 'shelf-front.png'],
+  ['km-omega-pro-18820', 'stand-front.png'],
+]);
 
 export const ROOM_IMAGES = Object.fromEntries(
   ['minimal', 'industrial', 'neon', 'live', 'warm'].map((style) => [
@@ -19,13 +14,10 @@ export const ROOM_IMAGES = Object.fromEntries(
   ]),
 );
 
-// Scene art is prepared as a frontal cutout before being added to the library.
-export function frontFurnitureImage(asset, furniture) {
-  const file = furnitureFiles[furniture.catalogKey];
-  if (file) return studioAssets + file;
-  if (asset?.imageKind === 'photo' && asset.imageStatus === 'verified' && asset.frontViewStatus === 'front' &&
-      ['cleared', 'not_applicable'].includes(asset.rightsStatus)) return asset.imageUrl;
-  return null;
+// Only model-specific, transparent photographic assets belong in the scene.
+export function frontFurnitureImage(furniture) {
+  const file = furnitureCutouts.get(furniture.catalogKey);
+  return file ? studioAssets + file : null;
 }
 
 // Catalogue thumbnails may have an opaque backdrop. Scene art uses cutouts
