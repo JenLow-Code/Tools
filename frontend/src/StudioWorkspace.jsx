@@ -398,8 +398,8 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
   const adjustOutOfBounds = () => {
     if (!validRoom(room) || !studio) return;
     const clampObject = (object) => {
-      const widthCm = Math.min(object.widthCm,room.widthCm);
-      const heightCm = Math.min(object.heightCm,room.heightCm);
+      const widthCm = object.widthCm;
+      const heightCm = object.heightCm;
       return {...object,widthCm,heightCm,xCm:Math.max(0,Math.min(object.xCm,room.widthCm-widthCm)),yCm:Math.max(0,Math.min(object.yCm,room.heightCm-heightCm))};
     };
     setData((previous) => ({
@@ -528,7 +528,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot })
       {outOfBounds.length>0 && <div className="studio-room-warning" role="alert"><span>{t.roomWarning} ({outOfBounds.length})</span><button type="button" onClick={adjustOutOfBounds}>{t.adjust}</button></div>}
       <section className="studio-scene-wrap">
         <div className="studio-scene-meta"><span>{studio.name}</span><span>{roomReady ? room.widthCm+' × '+room.heightCm+' × '+room.depthCm+' cm' : t.custom}</span></div>
-        <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3'}}
+        <div ref={sceneRef} className={'studio-scene studio-scene--'+currentStyle} style={{aspectRatio:roomReady ? room.widthCm+' / '+room.heightCm : '5 / 3','--studio-ratio':roomReady ? room.widthCm/room.heightCm : 5/3}}
           >
           <RoomEnvironment style={currentStyle}/>
           {studio.zones.map((zone)=><button key={zone.id} type="button" className={'studio-scene-object studio-scene-zone '+(selected?.id===zone.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===zone.id)?' is-out-of-bounds':'')}
