@@ -1,27 +1,31 @@
 {
   "name": "api-tools",
   "main": "src/index.ts",
-  "compatibility_date": "2026-11-29",
-  "compatibility_flags": ["nodejs_compat"],
-  "workers_dev": true,
-  // Preview binds only the canonical Core D1 and the shared security Worker.
-  "previews": {
-    "vars": {
-      "ALLOWED_ORIGIN": "https://mon-studio-v2-tools.jenlow-production.workers.dev"
-    },
-    "d1_databases": [
-      {
-        "binding": "CORE_DB",
-        "database_name": "jenlow-core",
-        "database_id": "849e6b04-0672-4240-8eeb-35ad3acb8dcf"
-      }
-    ],
-    "services": [
-      {
-        "binding": "SECURITY",
-        "service": "jenlow-security",
-        "environment": "production"
-      }
-    ]
-  }
+  "compatibility_date": "2026-10-25",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "routes": [
+    {
+      "pattern": "api-tools.jenlow.net",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGIN": "https://tools.jenlow-production.workers.dev,https://tools.jenlow.net"
+  },
+  "d1_databases": [
+    {
+      "binding": "CORE_DB",
+      "database_name": "jenlow-core",
+      "database_id": "849e6b04-0672-4240-8eeb-35ad3acb8dcf"
+    }
+  ],
+  "services": [
+    {
+      "binding": "SECURITY",
+      "service": "jenlow-security",
+      "environment": "production"
+    }
+  ]
 }
