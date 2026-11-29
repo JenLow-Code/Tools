@@ -2,7 +2,7 @@ export const STYLES = [
   { key: 'minimal', label: 'Minimaliste', description: 'Clair, épuré et fonctionnel' },
   { key: 'industrial', label: 'Industriel', description: 'Bois, métal et matières brutes' },
   { key: 'neon', label: 'Néon', description: 'Lumières magenta, cyan et violet' },
-  { key: 'warm', label: 'Chaleureux', description: 'Bois, tapis et lumière ambrée' },
+  { key: 'warm', label: 'Chaleureux · Rose', description: 'Parquet, cadres et éclairage rose' },
   { key: 'live', label: 'Live', description: 'Répétition, instruments et performance' },
 ];
 
@@ -126,6 +126,28 @@ export function detachZone(items, zoneId) {
     : item);
 }
 
+export const MODUL_DESK = 'gear4music-3-tier-desk-black';
+
+export function deskSurfaceY(furniture) {
+  // The working surface is 76 cm high on the 96 cm Modul desk.
+  const inset = furniture.catalogKey === MODUL_DESK ? 20 / 96 : 0;
+  return furniture.yCm + furniture.heightCm * inset;
+}
+
+export function resizeFurniture(furniture, dimension, value) {
+  if (!(value > 0 && furniture[dimension] > 0)) return furniture;
+  const factor = value / furniture[dimension];
+  const heightCm = furniture.heightCm * factor;
+  return {
+    ...furniture,
+    widthCm: furniture.widthCm * factor,
+    heightCm,
+    depthCm: furniture.depthCm * factor,
+    yCm: furniture.yCm + furniture.heightCm - heightCm,
+    scaleStatus: 'user',
+  };
+}
+
 export function moveFurniture(previous, next, items) {
   const dx = next.xCm - previous.xCm;
   const dy = next.yCm - previous.yCm;
@@ -136,7 +158,7 @@ export function moveFurniture(previous, next, items) {
     const heightCm = placement.heightCm;
     const relativeX = placement.xCm - previous.xCm;
     const xCm = next.xCm + relativeX;
-    const yCm = next.yCm - heightCm;
+    const yCm = deskSurfaceY(next) - heightCm;
     const fits = Number.isFinite(widthCm) && Number.isFinite(heightCm) &&
       widthCm <= next.widthCm && xCm >= next.xCm &&
       xCm + widthCm <= next.xCm + next.widthCm &&
@@ -160,7 +182,7 @@ export function snapPlacement(placement, furniture, zones = [], snapDistanceCm =
     .filter((f) => f.kind !== 'zone' && next.widthCm <= f.widthCm)
     .map((f) => {
       const proposedX = Math.max(f.xCm, Math.min(next.xCm, f.xCm + f.widthCm - next.widthCm));
-      const proposedY = f.yCm - next.heightCm;
+      const proposedY = deskSurfaceY(f) - next.heightCm;
       const horizontalOverlap = next.xCm + next.widthCm > f.xCm && next.xCm < f.xCm + f.widthCm;
       return { f, proposedX, proposedY, distance: Math.abs(next.yCm - proposedY) + Math.abs(next.xCm - proposedX), horizontalOverlap };
     })
