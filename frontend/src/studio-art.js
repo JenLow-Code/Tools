@@ -40,7 +40,16 @@ export function frontGearImage(product) {
       /^\/assets\/studio\/equipment\/[a-z0-9][a-z0-9-]*\.(png|webp)$/.test(sceneImage ?? '')) {
     return sceneImage;
   }
-  return gearCutouts.get(product?.legacyKey) ?? null;
+  return gearCutouts.get(product?.legacyKey) ?? frontGearLookalike(product);
+}
+
+export function frontGearLookalike(product) {
+  const sceneImage = product?.sceneImage;
+  if (product?.sceneImageKind === 'illustration' &&
+      /^\/assets\/studio\/lookalikes\/[a-z0-9][a-z0-9-]*\.(png|webp)$/.test(sceneImage ?? '')) {
+    return sceneImage;
+  }
+  return null;
 }
 
 export const FURNITURE_FINISHES = [
