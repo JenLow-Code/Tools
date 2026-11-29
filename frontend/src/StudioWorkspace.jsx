@@ -118,9 +118,9 @@ function GearArt({ item, product }) {
   return <span className="studio-missing-photo studio-gear-name">{item.name}</span>;
 }
 
-function FurnitureArt({ asset, furniture }) {
+function FurnitureArt({ furniture }) {
   const filterId = useId();
-  const image = frontFurnitureImage(asset, furniture);
+  const image = frontFurnitureImage(furniture);
   const finish = FURNITURE_FINISHES.find(({key}) => key === furniture.finishKey);
   if (!image) return <span className="studio-missing-photo">{furniture.name}</span>;
   const channel = (hex, offset) => parseInt(hex.slice(offset, offset + 2), 16) / 255;
@@ -640,7 +640,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
           </button>)}
           {studio.furniture.map((furniture)=><button key={furniture.id} type="button" className={'studio-scene-object studio-scene-furniture '+(selected?.id===furniture.id?'is-selected':'')+(outOfBounds.some((o)=>o.id===furniture.id)?' is-out-of-bounds':'')}
             style={sceneObjectStyle(furniture,room)} onPointerDown={(e)=>startDrag(e,'furniture',furniture.id)} onClick={()=>setSelected({type:'furniture',id:furniture.id})}>
-            <FurnitureArt furniture={furniture} asset={assetByKey(furniture.catalogKey)}/><span className="studio-scene-object__label">{furniture.name}</span>
+            <FurnitureArt furniture={furniture}/><span className="studio-scene-object__label">{furniture.name}</span>
           </button>)}
           {itemsForStudio.filter((item)=>item.placement && item.status!=='Retired' && item.status!=='Sold' && item.status!=='Lost').map((item)=>{
             const product=catalogue.products.find((p)=>p.id===item.productId);
@@ -756,7 +756,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
             </div>
           </div>}
           {selectedFurniture && <div className="studio-selection-content">
-            <FurnitureArt furniture={selectedFurniture} asset={selectedAsset}/>
+            <FurnitureArt furniture={selectedFurniture}/>
             <h3>{selectedFurniture.name}</h3>
             {selectedAsset?.imageSourceUrl && <a className="studio-source-link" href={selectedAsset.imageSourceUrl} target="_blank" rel="noreferrer">{t.source}: {selectedAsset.imageSourceName}</a>}
             {selectedAsset?.rightsStatus==='review_required' && <p className="studio-help-note">{t.sourceReview}</p>}
