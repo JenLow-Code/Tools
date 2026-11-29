@@ -116,7 +116,7 @@ try{
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===3);
 
-  await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
+  await page.getByLabel('Modèle catalogue').selectOption('33333333-3333-4333-8333-333333333333');
   await page.getByLabel('Quantité').fill('2');
   const catalogueHandle = page.locator('.studio-catalogue-drag .studio-gear-grab');
   await catalogueHandle.scrollIntoViewIfNeeded();
@@ -134,6 +134,17 @@ try{
   await page.mouse.up();
   assert.equal(await page.locator('.studio-inventory-item').count(),3,'a catalogue drag adds one instance');
   assert.equal(await page.locator('.studio-scene-gear').count(),2,'catalogue drag places the new instance directly');
+
+  const placedCutout=page.locator('.studio-scene-gear img[src$="scarlett-2i2-front.png"]');
+  assert.deepEqual(await placedCutout.evaluate(async img=>{
+    await img.decode();
+    const canvas=document.createElement('canvas');
+    canvas.width=img.naturalWidth;
+    canvas.height=img.naturalHeight;
+    const ctx=canvas.getContext('2d');
+    ctx.drawImage(img,0,0);
+    return [ctx.getImageData(0,0,1,1).data[3],ctx.getImageData(canvas.width/2,canvas.height/2,1,1).data[3]];
+  }),[0,255],'equipment corners must be transparent while the product remains opaque');
 
   const phone = await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
   const touchPage = await phone.newPage();

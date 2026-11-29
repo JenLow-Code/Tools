@@ -115,7 +115,7 @@ function ProductArt({ src, label, kind = 'other' }) {
 function GearArt({ item, product }) {
   const image = frontGearImage(product);
   if (image) return <img className="studio-scene-photo" src={image} alt={item.name} loading="lazy" referrerPolicy="no-referrer" />;
-  return <span className="studio-missing-photo">{item.name}</span>;
+  return <span className="studio-missing-photo studio-gear-name">{item.name}</span>;
 }
 
 function FurnitureArt({ asset, furniture }) {
@@ -477,7 +477,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
     const pointerId = event.pointerId;
     const size = itemVisualSize(item,product);
     const label = item.name;
-    const image = frontGearImage(product) || product?.image;
+    const image = frontGearImage(product);
     let point = {x:event.clientX,y:event.clientY};
     let frame;
     const move = (next) => {
@@ -618,7 +618,7 @@ export default function StudioWorkspace({ identity, locale = 'fr', onSnapshot, o
     </section>
 
     {gearDrag && createPortal(
-      <div className="studio-gear-drag-preview" style={{left:gearDrag.x,top:gearDrag.y,width:gearDrag.width}} aria-hidden="true">
+      <div className={'studio-gear-drag-preview'+(gearDrag.image?' has-cutout':'')} style={{left:gearDrag.x,top:gearDrag.y,width:gearDrag.width}} aria-hidden="true">
         {gearDrag.image ? <img src={gearDrag.image} alt="" draggable={false}/> : gearDrag.label}
       </div>, document.body
     )}

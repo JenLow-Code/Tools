@@ -196,3 +196,14 @@
   transform: translate(-50%,-50%);
 }
 .studio-gear-drag-preview img { display: block; width: 100%; max-height: 110px; object-fit: contain; }
+
+.studio-gear-name,
+.studio-gear-drag-preview {
+  color: #fff;
+  background: #18252ed9;
+}
+.studio-gear-drag-preview.has-cutout {
+  padding: 0;
+  background: transparent;
+  filter: drop-shadow(0 3px 5px #0006);
+}
