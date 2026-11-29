@@ -59,7 +59,10 @@ try{
 
   await page.getByLabel('Modèle catalogue').selectOption('11111111-1111-4111-8111-111111111111');
   await page.getByRole('button',{name:'Ajouter',exact:true}).click();
-  await page.getByRole('button',{name:'Placer dans la scène',exact:true}).click();
+  const newGearCard=page.locator('.studio-inventory-item').last();
+  await newGearCard.waitFor();
+  await newGearCard.click();
+  await newGearCard.locator('.studio-inventory-item__actions button').click();
   assert.equal(await page.locator('.studio-scene-gear').count(),1);
   await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
   await page.waitForFunction(()=>window.__studioFixtureState?.().revision===2);
