@@ -1,5 +1,7 @@
 import React,{useEffect,useRef,useState,useCallback} from "react";
 import {createClient} from "@supabase/supabase-js";
+import {isToolsAuthEntry,validToolsOAuthDestination} from "./auth-route.js";
+export const initialAuthEntry=typeof window!=="undefined"&&isToolsAuthEntry(window.location.href);
 import {CORE_API,identityRequest,verifyToolsSession} from "./identity-api.js";
 const supabase=createClient("https://ldliraxelqftisjofwgv.supabase.co","sb_publishable_cpxxQyXcEYEy3mwWAaTG9w_QNFg9tC9",{auth:{flowType:"pkce",detectSessionInUrl:true,persistSession:true,autoRefreshToken:true,storageKey:"jenlow-tools-auth-v1"}});
 export function useToolsIdentity(){
@@ -40,34 +42,23 @@ export function useToolsIdentity(){
     return()=>{mounted=false;generation.current++;data.subscription.unsubscribe();clearInterval(timer);document.removeEventListener("visibilitychange",visible);window.removeEventListener("pointerdown",activity);window.removeEventListener("keydown",activity);};
   },[clear,refresh,verify]);
   async function signIn(email,password){setBusy(true);setError("");try{const {data,error}=await supabase.auth.signInWithPassword({email:email.trim(),password});if(error)throw Error("sign_in_failed");await verify(data.session);}catch(e){setError(e.message||"sign_in_failed");setBusy(false);}}
-  async function google(){setBusy(true);setError("");try{const {error}=await supabase.auth.signInWithOAuth({provider:"google",options:{redirectTo:window.location.origin+"/"}});if(error)throw Error("google_sign_in_failed");}catch(e){setError(e.message||"google_sign_in_failed");setBusy(false);}}
+  async function google(){setBusy(true);setError("");try{
+    const callback=window.location.origin+"/";
+    const {data,error}=await supabase.auth.signInWithOAuth({provider:"google",options:{redirectTo:callback,skipBrowserRedirect:true}});
+    if(error||!data?.url||!validToolsOAuthDestination(data.url,"https://ldliraxelqftisjofwgv.supabase.co",callback))throw Error("google_sign_in_failed");
+    window.location.assign(data.url);
+  }catch(e){setError(e.message||"google_sign_in_failed");setBusy(false);}}
+  async function register(name,email,password){
+    setBusy(true);setError("");
+    try{const {data,error}=await supabase.auth.signUp({email:email.trim().toLowerCase(),password,options:{data:{display_name:name.trim()},emailRedirectTo:window.location.origin+"/"}});
+      if(error)throw Error("registration_failed");if(data.session)await verify(data.session);return {confirmation:!data.session};
+    }catch(e){setError(e.message||"registration_failed");return null;}finally{setBusy(false);}
+  }
   async function signOut(){loggingOut.current=true;setBusy(true);const current=token.current;clear();let ok=!current;
     try{if(current)ok=(await identityRequest("/core/session/revoke",current,"POST")).ok===true;}catch{ok=false;}
     try{const r=await supabase.auth.signOut({scope:"local"});if(r.error)ok=false;}catch{ok=false;}
     loggingOut.current=false;setBusy(false);setError(ok?"":"remote_revocation_unconfirmed");
   }
   async function studioRequest(method,body){if(!account||!token.current||tokenOwner.current!==account.id)throw Error('not_authenticated');const r=await fetch(CORE_API+'/tools/studios/workspace',{method,headers:{Authorization:'Bearer '+token.current,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),cache:'no-store',signal:AbortSignal.timeout(15000)});const result=await r.json().catch(()=>({}));if(!r.ok||!result.data)throw Error(result.error?.code||'studio_http_'+r.status);return result.data;}
-  return {account,error,busy,signIn,google,signOut,studioRequest};
-}
-const copy={
- fr:{email:"Adresse e-mail",password:"Mot de passe",login:"Se connecter",google:"Continuer avec Google",logout:"Se déconnecter",local:"Mon Studio utilise Core lorsqu’il est disponible. Les autres brouillons ne sont pas encore synchronisés.",failure:"Connexion non confirmée. Réessayez.",revocation:"Session locale fermée ; révocation serveur non confirmée.",pending:"Vérification en cours…"},
- en:{email:"Email address",password:"Password",login:"Sign in",google:"Continue with Google",logout:"Sign out",local:"My Studio uses Core when available. Other drafts are not synchronized yet.",failure:"Sign-in not confirmed. Please try again.",revocation:"Local session closed; server revocation was not confirmed.",pending:"Verifying…"},
- de:{email:"E-Mail-Adresse",password:"Passwort",login:"Anmelden",google:"Mit Google fortfahren",logout:"Abmelden",local:"Mein Studio nutzt Core, wenn verfügbar. Andere Entwürfe werden noch nicht synchronisiert.",failure:"Anmeldung nicht bestätigt. Bitte erneut versuchen.",revocation:"Lokale Sitzung beendet; Server-Widerruf nicht bestätigt.",pending:"Überprüfung läuft…"},
- pt:{email:"Endereço de e-mail",password:"Palavra-passe",login:"Iniciar sessão",google:"Continuar com Google",logout:"Terminar sessão",local:"O Meu Estúdio utiliza Core quando disponível. Outros rascunhos ainda não são sincronizados.",failure:"Sessão não confirmada. Tente novamente.",revocation:"Sessão local encerrada; revogação no servidor não confirmada.",pending:"A verificar…"}
-};
-export function AccountForm({identity,locale}){
- const c=copy[locale]||copy.en,[email,setEmail]=useState(""),[password,setPassword]=useState("");
- const error=identity.error?(identity.error==="remote_revocation_unconfirmed"?c.revocation:c.failure):"";
- return <div className="form-grid">
-   <p className="form-note full">{c.local}</p>
-   {identity.busy&&<p role="status" className="full">{c.pending}</p>}
-   {error&&<p role="alert" className="full">{error}</p>}
-   {identity.account?<><p className="full">{identity.account.email}</p><button className="secondary-button full" disabled={identity.busy} onClick={()=>void identity.signOut()}>{c.logout}</button></>:<>
-     <button className="secondary-button full" disabled={identity.busy} onClick={()=>void identity.google()}>{c.google}</button>
-     <form className="form-grid full" onSubmit={e=>{e.preventDefault();const p=password;setPassword("");void identity.signIn(email,p);}}>
-       <label className="full">{c.email}<input type="email" autoComplete="email" required value={email} onChange={e=>setEmail(e.target.value)}/></label>
-       <label className="full">{c.password}<input type="password" autoComplete="current-password" required value={password} onChange={e=>setPassword(e.target.value)}/></label>
-       <button className="primary-button full" disabled={identity.busy} type="submit">{c.login}</button>
-     </form></>}
- </div>;
+  return {account,error,busy,signIn,google,register,signOut,studioRequest,retry:refresh};
 }
