@@ -1,0 +1,61 @@
+name: Material production smoke
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'frontend/public/assets/material-normalized/**'
+      - 'frontend/src/seed.json'
+      - 'frontend/material-image-review.json'
+      - 'frontend/src/material-images.js'
+      - 'frontend/src/App.jsx'
+      - 'frontend/src/premium.css'
+      - '.github/workflows/material-live-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm deployed image bytes, frontend registry and protected catalogue
+        run: |
+          python - <<'PY'
+          import concurrent.futures, hashlib, json, re, time
+          from urllib.request import urlopen, Request
+          from urllib.error import HTTPError
+          from urllib.parse import urljoin
+          base='https://tools.jenlow.net'
+          seed=json.load(open('frontend/src/seed.json'))['products']
+          reviews={r['id']:r for r in json.load(open('frontend/material-image-review.json'))}
+          def get(path):
+              with urlopen(Request(urljoin(base,path),headers={'Cache-Control':'no-cache','User-Agent':'JenLow-Material-CI'}),timeout=15) as response:
+                  return response.read(),response.headers.get_content_type()
+          def verify(p):
+              data,kind=get(p['materialImage'])
+              assert kind=='image/webp',(p['id'],kind)
+              assert hashlib.sha256(data).hexdigest()==reviews[p['id']]['output_sha256'],p['id']+' SHA-256 mismatch'
+              return p['id']
+          for attempt in range(24):
+              try:
+                  html=get('/')[0].decode()
+                  scripts=re.findall(r'<script[^>]+src="([^"]+)"',html)
+                  js=b''.join(get(s)[0] for s in scripts if s.startswith('/'))
+                  assert b'/assets/material-normalized/' in js,'production bundle still old'
+                  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+                      checked=list(pool.map(verify,seed))
+                  assert len(checked)==len(seed)
+                  try:
+                      get('/api/catalogue')
+                  except HTTPError as e:
+                      assert e.code==401,('catalogue auth',e.code)
+                  else:
+                      raise AssertionError('Anonymous catalogue must be rejected')
+                  print('LIVE PASS:',len(checked),'WebP files with exact approved SHA-256; new bundle; catalogue remains protected.',flush=True)
+                  break
+              except Exception as e:
+                  print('Attempt',attempt+1,repr(e),flush=True)
+                  if attempt==23:raise
+                  time.sleep(12)
+          PY

@@ -1,6 +1,8 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
+import fs from 'node:fs';
+const materialSeed=JSON.parse(fs.readFileSync(new URL('../src/seed.json',import.meta.url),'utf8'));
 import {frontFurnitureImage, frontGearImage} from '../src/studio-art.js';
 
 for (const catalogKey of ['studio-chair', 'speaker-stand-front', 'guitar-stand-front', 'machine-table', 'keyboard-stand-front']) {
@@ -92,7 +94,11 @@ try{
     if(path.endsWith('/revoke'))revocations++;
     return route.fulfill({json:path.endsWith('/workspace')?{data:{revision:0,studios:[],items:[]}}:{ok:true},headers:cors});
   });
-  await accountPage.route('**/api/**',route=>route.fulfill({json:[]}));
+  await accountPage.route('**/api/**',route=>{
+    const path=new URL(route.request().url()).pathname;
+    if(path==='/api/catalogue')return route.fulfill({json:{categories:materialSeed.categories,products:[...materialSeed.products.map(({materialImage,materialImageCredit,...p})=>p),{id:'unreviewed-fixture',brand:'Unreviewed',model:'Fixture',category:'interfaces',image:'/assets/products/focusrite-scarlett-2i2-4th.png'}]}});
+    return route.fulfill({json:[]});
+  });
   await accountPage.addInitScript(({session})=>{
     if(!sessionStorage.getItem('fixture-initialized')){
       localStorage.setItem('jenlow-tools-auth-v1',JSON.stringify(session));
@@ -106,6 +112,29 @@ try{
   coreProduct='tools';
   await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Réessayer la vérification'}).click();
   await accountPage.locator('.app-shell').waitFor();
+  await accountPage.waitForFunction(count=>document.querySelectorAll('.product-photo img').length===count,materialSeed.products.length);
+  const images=await accountPage.locator('.product-photo img').evaluateAll(async imgs=>{
+    for(const im of imgs)im.loading='eager';
+    await Promise.all(imgs.map(im=>im.decode()));
+    return imgs.map(im=>({path:new URL(im.src).pathname,w:im.naturalWidth,h:im.naturalHeight,fit:getComputedStyle(im).objectFit}));
+  });
+  assert.deepEqual(images.map(im=>im.path).sort(),materialSeed.products.map(p=>p.materialImage).sort());
+  assert.ok(images.every(im=>im.w===1200&&im.h===984&&im.fit==='contain'));
+  assert.equal(await accountPage.getByText('Unreviewed Fixture',{exact:true}).count(),0);
+  await accountPage.locator('.product-photo').first().click();
+  assert.match(await accountPage.locator('.pd-media img').getAttribute('src'),/^\/assets\/material-normalized\//);
+  await accountPage.keyboard.press('Escape');
+  if(await accountPage.locator('.pd-media').count())await accountPage.locator('.modal-head button').click();
+  await accountPage.locator('.product-card .compare-pick').nth(0).click();
+  await accountPage.locator('.product-card .compare-pick').nth(1).click();
+  await accountPage.locator('.compare-submit').click();
+  assert.equal(await accountPage.locator('.multi-compare-product img').count(),2);
+  assert.ok((await accountPage.locator('.multi-compare-product img').evaluateAll(imgs=>imgs.map(im=>im.getAttribute('src')))).every(p=>p.startsWith('/assets/material-normalized/')));
+  await accountPage.goto('http://127.0.0.1:4179/equipment');
+  await accountPage.locator('.product-photo').first().waitFor();
+  await accountPage.setViewportSize({width:390,height:844});
+  assert.ok(await accountPage.locator('.product-photo').first().evaluate(el=>Math.abs(el.clientWidth/el.clientHeight-1200/984)<0.035),'material tile preserves canvas ratio on mobile');
+  await accountPage.setViewportSize({width:1440,height:1000});
   assert.ok(await accountPage.evaluate(()=>!JSON.parse(localStorage.getItem('jenlow-tools-front-v1:fixture-account:fixture-profile')||'{}').wishlist?.includes('private-legacy-draft')),'unowned legacy drafts cannot be assigned to a different user');
   await accountPage.locator('.premium-avatar').click();
   await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Se déconnecter'}).click();
