@@ -18,7 +18,7 @@ export function LoginPage({identity,locale,onBack}){
  }
  const toggle=()=>{setRegister(v=>!v);setPassword("");setConfirm("");setMessage("");setConfirmed(false);};
  return <main className="tools-auth-page">
-   <button type="button" className="tools-auth-back" onClick={onBack}>‹ {c[13]}</button>
+   {onBack&&identity.account&&<button type="button" className="tools-auth-back" onClick={onBack}>‹ {c[13]}</button>}
    <div className="tools-auth-outer"><section className="tools-auth-panel" aria-label="JenLow Tools">
      <div className="tools-auth-brand" aria-label="JenLow Tools"><span>JenLow</span><strong>Tools</strong></div>
      {identity.account?<><h1>{c[18]}</h1><p className="tools-auth-lead">{c[19]}</p><p>{identity.account.email}</p><button className="tools-auth-button secondary" disabled={identity.busy} onClick={()=>void identity.signOut()}>{c[20]}</button></>:

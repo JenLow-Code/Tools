@@ -58,13 +58,13 @@ function Carousel({slides, goTo}) {
   </section>;
 }
 
-export default function NewsPage({notify}) {
+export default function NewsPage({notify,identity}) {
   const { t } = useT();
   const [tab, setTab] = useState(()=>{try{const saved=localStorage.getItem("jenlow-tools-news-tab");return TABS.some(x=>x.id===saved)?saved:"all";}catch{return "all";}});
   useEffect(()=>{try{localStorage.setItem("jenlow-tools-news-tab",tab);}catch{}},[tab]);
   const [alerts, setAlerts] = useState({});
   const [data, setData] = useState({news: seedNews, releases: seedReleases, events: seedEvents});
-  useEffect(() => { fetchNews().then((d) => { if (d && Array.isArray(d.news)) setData(d); }); }, []);
+  useEffect(() => { fetchNews(identity.apiToken()).then((d) => { if (d && Array.isArray(d.news)) setData(d); }); }, []);
 
   const reviews = data.news.filter((n) => n.section === "Tests");
   const articles = data.news.filter((n) => n.section !== "Tests");

@@ -33,9 +33,18 @@ try{
   page.on('pageerror',e=>errors.push(String(e)));
   // Exercise the actual application entrypoint, not only the isolated workspace.
   await page.route('https://ldliraxelqftisjofwgv.supabase.co/**',route=>route.abort());
-  await page.goto('http://127.0.0.1:4179/studio');
-  await page.locator('.studio-empty-state').getByRole('button',{name:'Se connecter',exact:true}).click();
+  const protectedRequests=[];
+  await page.route('**/api/**',route=>{protectedRequests.push(route.request().url());return route.abort();});
   const login=page.locator('.tools-auth-page');
+  for(const path of ['/','/studio','/studio/workspace','/equipment','/equipment/compare','/news','/market','/tools']){
+    await page.goto('http://127.0.0.1:4179'+path);
+    await page.waitForURL('**/login');
+    await login.getByRole('button',{name:'Continuer avec Google'}).waitFor();
+    assert.equal(await page.locator('.app-shell').count(),0,'protected app must never mount anonymously');
+    assert.equal(await login.locator('.tools-auth-back').count(),0,'no unauthenticated back to app');
+  }
+  await page.reload();
+  await login.waitFor();
   await login.getByRole('button',{name:'Continuer avec Google'}).waitFor();
   assert.equal(new URL(page.url()).pathname,'/login');
   assert.equal(await page.getByRole('dialog').count(),0,'login must not use the former modal');
@@ -51,15 +60,13 @@ try{
   await page.setViewportSize({width:390,height:844});
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile login must not overflow');
   await page.setViewportSize({width:1440,height:1000});
-  await login.getByRole('button',{name:'‹ Accueil'}).click();
-  await page.locator('.app-shell').waitFor();
-  assert.equal(new URL(page.url()).pathname,'/studio');
-  await page.goto('http://127.0.0.1:4179/login');
-  await page.locator('.tools-auth-page').getByRole('button',{name:'Continuer avec Google'}).waitFor();
-  assert.deepEqual(errors,[],'anonymous application shell and login must not crash');
-  await page.goto('http://127.0.0.1:4179/equipment');
-  await page.locator('.page-equipment').waitFor();
-  assert.deepEqual(errors,[],'navigation must not crash after studio publishes its snapshot');
+  await page.goBack();
+  await page.waitForURL('**/login');
+  await login.waitFor();
+  assert.equal(await page.locator('.app-shell').count(),0);
+  assert.deepEqual(protectedRequests,[],'no protected API request before verified session');
+  assert.deepEqual(errors,[],'anonymous navigation and login must not crash');
+  await page.unroute('**/api/**');
   await page.goto('http://127.0.0.1:4179/test/studio-harness.html');
   await page.getByRole('button',{name:/Nouveau studio/}).first().click();
   await page.getByLabel('Nom du studio').fill('Studio test physique');

@@ -6,3 +6,8 @@ export function isToolsAuthEntry(href){
 export function validToolsOAuthDestination(href,providerOrigin,callback){
  try{const u=new URL(href);return u.protocol==='https:'&&u.origin===new URL(providerOrigin).origin&&u.pathname==='/auth/v1/authorize'&&u.searchParams.get('provider')==='google'&&u.searchParams.get('redirect_to')===callback;}catch{return false;}
 }
+
+// Allow only internal Tools routes when restoring the page after authentication.
+export function protectedDestination(path){
+ return /^\/(studio(?:\/[^/]+)?|equipment(?:\/compare)?|news|market|tools)$/.test(path)?path:"/studio";
+}

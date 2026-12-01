@@ -6,9 +6,9 @@ import {
   ShoppingBag, SlidersHorizontal, Sparkles, Trash2, X
 } from "lucide-react";
 import PageHero from "./PageHero.jsx";
-import {useToolsIdentity, initialAuthEntry} from "./identity.jsx";
+import {useToolsIdentity} from "./identity.jsx";
 import {LoginPage} from "./LoginPage.jsx";
-import {isToolsAuthEntry} from "./auth-route.js";
+import {isToolsAuthEntry,protectedDestination} from "./auth-route.js";
 import NewsPage from "./NewsPage.jsx";
 import StudioWorkspace from "./StudioWorkspace.jsx";
 import ToolsPage from "./ToolsPage.jsx";
@@ -38,8 +38,8 @@ const marketLabel = (m) => m.direction==="request"
   ? ({borrow:"Wants to borrow", lend:"Wants to borrow", rent:"Wants to rent", sell:"Wants to buy"}[m.type] || "Wanted")
   : m.type==="sell" ? "For sale" : m.type==="rent" ? "For rent" : "Free lending";
 const uid = () => "jl-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2,8);
-function readStore() {
-  let raw={};try{raw=JSON.parse(localStorage.getItem(KEY)||"{}");}catch{}
+function readStore(key) {
+  let raw={};try{raw=JSON.parse(localStorage.getItem(key)||"{}");}catch{}
   return {wishlist:Array.isArray(raw.wishlist)?raw.wishlist:[],listings:Array.isArray(raw.listings)?raw.listings:[],requests:Array.isArray(raw.requests)?raw.requests:[]};
 }
 function ProductGlyph({kind="mic"}) {
@@ -60,10 +60,30 @@ function Modal({title,subtitle,onClose,children}) {
     </div>
   </div>;
 }
-function App() {
-  const { t, locale, setLocale } = useT();
+function App(){
+  const {locale}=useT();
   const identity=useToolsIdentity();
-  const [store,setStore]=useState(readStore);
+  const destination=useRef(protectedDestination(window.location.pathname));
+  const allowed=Boolean(identity.account?.id&&identity.account?.profileId);
+  useEffect(()=>{
+    if(allowed)return;
+    const lock=()=>{
+      const next=protectedDestination(window.location.pathname);
+      if(next!=="/studio"||!isToolsAuthEntry(window.location.href))destination.current=next;
+      // Preserve the root PKCE callback until Supabase has finished exchanging it.
+      if(identity.busy&&isToolsAuthEntry(window.location.href))return;
+      if(window.location.pathname!=="/login"||window.location.search||window.location.hash)window.history.replaceState(null,"","/login");
+    };
+    lock();window.addEventListener("popstate",lock);
+    return()=>window.removeEventListener("popstate",lock);
+  },[allowed,identity.busy]);
+  if(!allowed)return <LoginPage identity={identity} locale={locale}/>;
+  return <ProtectedTools key={identity.account.id+":"+identity.account.profileId} identity={identity} destination={destination.current}/>;
+}
+function ProtectedTools({identity,destination}) {
+  const { t, locale, setLocale } = useT();
+  const storageKey=KEY+":"+identity.account.id+":"+identity.account.profileId;
+  const [store,setStore]=useState(()=>readStore(storageKey));
   const [studioSnapshot,setStudioSnapshot]=useState({owner:null,studios:[],items:[]});
   const [studioAddRequest,setStudioAddRequest]=useState(null);
   // Catalogue and marketplace come from the bundled seed, overlaid by the live API when present.
@@ -71,10 +91,10 @@ function App() {
   const [marketData,setMarketData]=useState(seedMarket);
   const categories=catalog.categories;
   const products=catalog.products;
-  useEffect(()=>{fetchCatalogue().then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
-  useEffect(()=>{fetchMarket().then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
-  const [restored]=useState(()=>readNavigation());
-  const [route,setRoute]=useState(()=>routeFromPath(window.location.pathname,restored));
+  useEffect(()=>{fetchCatalogue(identity.apiToken()).then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
+  useEffect(()=>{fetchMarket(identity.apiToken()).then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
+  const [restored]=useState(()=>readNavigation({getItem:key=>localStorage.getItem(key+":"+identity.account.id+":"+identity.account.profileId)}));
+  const [route,setRoute]=useState(()=>routeFromPath(isToolsAuthEntry(window.location.href)?destination:window.location.pathname,restored));
   const {page,studioId,studioOpen,exploreTab}=route;
   const setPage=page=>setRoute(r=>({...r,page}));
   const setStudioId=studioId=>setRoute(r=>({...r,studioId}));
@@ -83,7 +103,7 @@ function App() {
   const previousPage=useRef(page);
   const initialRoute=useRef(true);
   const [modal,setModal]=useState(null);
-  const [authView,setAuthView]=useState(initialAuthEntry);
+  const [authView,setAuthView]=useState(false);
   const [profileView,setProfileView]=useState(false);
   const openAccount=()=>{setModal(null);setProfileView(Boolean(identity.account));setAuthView(true);if(window.location.pathname!=="/login")window.history.pushState(null,"","/login");};
   const closeAccount=()=>{setAuthView(false);setProfileView(false);window.history.replaceState(null,"",pathForNavigation(route));};
@@ -107,14 +127,14 @@ function App() {
   const [offerForm,setOfferForm]=useState({type:"rent",price:"",location:"",availability:"Available",itemId:"",newName:"",newBrand:"",newCategory:"microphones"});
   const [requestForm,setRequestForm]=useState({title:"",category:"microphones",location:"",type:"borrow"});
 
-  useEffect(()=>{try{const old=JSON.parse(localStorage.getItem(KEY)||'{}');localStorage.setItem(KEY,JSON.stringify({...old,wishlist:store.wishlist,listings:store.listings,requests:store.requests}));}catch{}},[store]);
+  useEffect(()=>{try{const old=JSON.parse(localStorage.getItem(storageKey)||'{}');localStorage.setItem(storageKey,JSON.stringify({...old,wishlist:store.wishlist,listings:store.listings,requests:store.requests}));}catch{}},[store]);
   useEffect(()=>{if(toast){const h=setTimeout(()=>setToast(""),3800);return()=>clearTimeout(h);}},[toast]);
   const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
   useEffect(()=>{document.title="JenLow Tools — "+pageTitle;},[pageTitle]);
   useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
-  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
+  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed},{setItem:(key,value)=>localStorage.setItem(key+":"+identity.account.id+":"+identity.account.profileId,value)});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
   useEffect(()=>{const onPop=()=>{const auth=isToolsAuthEntry(window.location.href);setAuthView(auth);setProfileView(false);if(!auth)setRoute(r=>routeFromPath(window.location.pathname,r));};window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
-  useEffect(()=>{if(authView)return;const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path+window.location.search+window.location.hash);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route,authView]);
+  useEffect(()=>{if(authView)return;const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route,authView]);
 
   // ---- studios, locations, items ----
   const verifiedSnapshot=identity.account?.id && studioSnapshot.owner===identity.account.id && studioSnapshot.profileId===identity.account.profileId && Array.isArray(studioSnapshot.studios) && Array.isArray(studioSnapshot.items)?studioSnapshot:{studios:[],items:[]};
@@ -165,10 +185,10 @@ function App() {
     setStore(s=>({...s,listings:[offer,...s.listings]}));
     setModal(null);
     notify(isNew?"Draft offer created · not added to My Studio or published online":"Draft offer created locally · not published online");
-    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability}).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
+    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability},identity.apiToken()).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
   };
   const createRequest=(e)=>{e.preventDefault();if(!requestForm.title.trim())return;setStore(s=>({...s,requests:[{id:uid(),title:requestForm.title.trim(),category:requestForm.category,location:requestForm.location.trim()||"Location not set",type:requestForm.type,price:0,availability:"Flexible"},...s.requests]}));setModal(null);notify("Request saved locally · not visible to others");
-    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"}).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
+    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"},identity.apiToken()).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
   const productCard=(p)=><article className="product-card" key={p.id}>
     <button className="product-photo" onClick={()=>setModal({type:"product",id:p.id})} aria-label={"Details for "+p.brand+" "+p.model}>{p.image?<img src={p.image} alt={p.brand+" "+p.model} loading="lazy"/>:<ProductArt/>}</button>
     <div className="product-card-body">
@@ -238,7 +258,7 @@ function App() {
           </aside>}
         </div>}
 
-        {page==="news"&&<NewsPage notify={notify}/>}
+        {page==="news"&&<NewsPage notify={notify} identity={identity}/>}
 
         {page==="market"&&<div className="page-market">
           <PageHero
@@ -274,7 +294,7 @@ function App() {
           <div className="market-footnote"><ShieldCheck size={17}/> {t("Lending, renting and selling use different terms. Insurance, payment processing and identity verification are not implemented in this prototype.")}</div>
         </div>}
 
-        {page==="tools"&&<ToolsPage notify={notify}/>}
+        {page==="tools"&&<ToolsPage notify={notify} identity={identity}/>}
       </main>
     </div>
 

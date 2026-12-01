@@ -11,6 +11,7 @@
     "binding": "ASSETS",
     "not_found_handling": "single-page-application"
   },
+  "services": [{"binding":"SECURITY","service":"jenlow-security","entrypoint":"ToolsSecurity","environment":"production"}],
   "d1_databases": [
     { "binding": "DB", "database_name": "jenlow-tools", "database_id": "4027373e-8055-41cc-8cd0-3f107e16b299" }
   ],
