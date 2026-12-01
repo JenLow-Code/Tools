@@ -1,0 +1,45 @@
+name: Fetch Focusrite Control 2 official mixer image
+on:
+  push:
+    branches: [work/material-image-cutouts]
+    paths: ['.github/workflows/material-focusrite-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests pillow beautifulsoup4
+      - run: |
+          python - <<'PY'
+          import requests, io, pathlib, json
+          from PIL import Image,ImageOps
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          out=pathlib.Path('focusrite-source');out.mkdir()
+          page='https://userguides.focusrite.com/hc/fr/articles/21616746033810-Utiliser-Focusrite-Control-2-avec-votre-18i16-4th-Gen'
+          urls=['https://userguides.focusrite.com/hc/article_attachments/37291246453138']
+          try:
+            r=requests.get(page,timeout=20);r.raise_for_status()
+            for im in BeautifulSoup(r.text,'html.parser').find_all('img'):
+              alt=im.get('alt','').lower()
+              if ('mixer for the scarlett 18i16' in alt or '18i16' in alt and 'mixer' in alt):
+                urls.append(urljoin(page,im.get('src','')))
+          except Exception as e: print(e)
+          records=[]
+          for i,url in enumerate(dict.fromkeys(urls)):
+            try:
+              r=requests.get(url,timeout=20);r.raise_for_status();im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGBA')
+              if min(im.size)<200:raise ValueError('image too small')
+              im.thumbnail((1800,1800));fn=f'focusrite-control-2-{i:02}.png';im.save(out/fn);records.append({'url':url,'file':fn,'size':im.size})
+            except Exception as e: print(url,e)
+          (out/'sources.json').write_text(json.dumps(records,indent=2))
+          if not records: raise SystemExit('No official mixer screenshot downloaded')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: focusrite-control-2-source
+          path: focusrite-source/
