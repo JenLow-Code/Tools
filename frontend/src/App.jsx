@@ -6,7 +6,9 @@ import {
   ShoppingBag, SlidersHorizontal, Sparkles, Trash2, X
 } from "lucide-react";
 import PageHero from "./PageHero.jsx";
-import {useToolsIdentity, AccountForm} from "./identity.jsx";
+import {useToolsIdentity} from "./identity.jsx";
+import {LoginPage} from "./LoginPage.jsx";
+import {isToolsAuthEntry,protectedDestination} from "./auth-route.js";
 import NewsPage from "./NewsPage.jsx";
 import StudioWorkspace from "./StudioWorkspace.jsx";
 import ToolsPage from "./ToolsPage.jsx";
@@ -36,8 +38,8 @@ const marketLabel = (m) => m.direction==="request"
   ? ({borrow:"Wants to borrow", lend:"Wants to borrow", rent:"Wants to rent", sell:"Wants to buy"}[m.type] || "Wanted")
   : m.type==="sell" ? "For sale" : m.type==="rent" ? "For rent" : "Free lending";
 const uid = () => "jl-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2,8);
-function readStore() {
-  let raw={};try{raw=JSON.parse(localStorage.getItem(KEY)||"{}");}catch{}
+function readStore(key) {
+  let raw={};try{raw=JSON.parse(localStorage.getItem(key)||"{}");}catch{}
   return {wishlist:Array.isArray(raw.wishlist)?raw.wishlist:[],listings:Array.isArray(raw.listings)?raw.listings:[],requests:Array.isArray(raw.requests)?raw.requests:[]};
 }
 function ProductGlyph({kind="mic"}) {
@@ -58,10 +60,30 @@ function Modal({title,subtitle,onClose,children}) {
     </div>
   </div>;
 }
-function App() {
-  const { t, locale, setLocale } = useT();
+function App(){
+  const {locale}=useT();
   const identity=useToolsIdentity();
-  const [store,setStore]=useState(readStore);
+  const destination=useRef(protectedDestination(window.location.pathname));
+  const allowed=Boolean(identity.account?.id&&identity.account?.profileId);
+  useEffect(()=>{
+    if(allowed)return;
+    const lock=()=>{
+      const next=protectedDestination(window.location.pathname);
+      if(next!=="/studio"||!isToolsAuthEntry(window.location.href))destination.current=next;
+      // Preserve the root PKCE callback until Supabase has finished exchanging it.
+      if(identity.busy&&isToolsAuthEntry(window.location.href))return;
+      if(window.location.pathname!=="/login"||window.location.search||window.location.hash)window.history.replaceState(null,"","/login");
+    };
+    lock();window.addEventListener("popstate",lock);
+    return()=>window.removeEventListener("popstate",lock);
+  },[allowed,identity.busy]);
+  if(!allowed)return <LoginPage identity={identity} locale={locale}/>;
+  return <ProtectedTools key={identity.account.id+":"+identity.account.profileId} identity={identity} destination={destination.current}/>;
+}
+function ProtectedTools({identity,destination}) {
+  const { t, locale, setLocale } = useT();
+  const storageKey=KEY+":"+identity.account.id+":"+identity.account.profileId;
+  const [store,setStore]=useState(()=>readStore(storageKey));
   const [studioSnapshot,setStudioSnapshot]=useState({owner:null,studios:[],items:[]});
   const [studioAddRequest,setStudioAddRequest]=useState(null);
   // Catalogue and marketplace come from the bundled seed, overlaid by the live API when present.
@@ -69,10 +91,10 @@ function App() {
   const [marketData,setMarketData]=useState(seedMarket);
   const categories=catalog.categories;
   const products=catalog.products;
-  useEffect(()=>{fetchCatalogue().then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
-  useEffect(()=>{fetchMarket().then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
-  const [restored]=useState(()=>readNavigation());
-  const [route,setRoute]=useState(()=>routeFromPath(window.location.pathname,restored));
+  useEffect(()=>{fetchCatalogue(identity.apiToken(),identity.apiDenied).then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
+  useEffect(()=>{fetchMarket(identity.apiToken(),identity.apiDenied).then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
+  const [restored]=useState(()=>readNavigation({getItem:key=>localStorage.getItem(key+":"+identity.account.id+":"+identity.account.profileId)}));
+  const [route,setRoute]=useState(()=>routeFromPath(isToolsAuthEntry(window.location.href)?destination:window.location.pathname,restored));
   const {page,studioId,studioOpen,exploreTab}=route;
   const setPage=page=>setRoute(r=>({...r,page}));
   const setStudioId=studioId=>setRoute(r=>({...r,studioId}));
@@ -81,6 +103,12 @@ function App() {
   const previousPage=useRef(page);
   const initialRoute=useRef(true);
   const [modal,setModal]=useState(null);
+  const [authView,setAuthView]=useState(false);
+  const [profileView,setProfileView]=useState(false);
+  const openAccount=()=>{setModal(null);setProfileView(Boolean(identity.account));setAuthView(true);if(window.location.pathname!=="/login")window.history.pushState(null,"","/login");};
+  const closeAccount=()=>{setAuthView(false);setProfileView(false);window.history.replaceState(null,"",pathForNavigation(route));};
+  useEffect(()=>{if(authView&&!profileView&&identity.account&&!identity.busy)closeAccount();},[authView,profileView,identity.account,identity.busy]);
+  useEffect(()=>{if(authView)document.title="JenLow Tools — "+(locale==="fr"?"Connexion":"Account");},[authView,locale]);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
@@ -99,14 +127,14 @@ function App() {
   const [offerForm,setOfferForm]=useState({type:"rent",price:"",location:"",availability:"Available",itemId:"",newName:"",newBrand:"",newCategory:"microphones"});
   const [requestForm,setRequestForm]=useState({title:"",category:"microphones",location:"",type:"borrow"});
 
-  useEffect(()=>{try{const old=JSON.parse(localStorage.getItem(KEY)||'{}');localStorage.setItem(KEY,JSON.stringify({...old,wishlist:store.wishlist,listings:store.listings,requests:store.requests}));}catch{}},[store]);
+  useEffect(()=>{try{const old=JSON.parse(localStorage.getItem(storageKey)||'{}');localStorage.setItem(storageKey,JSON.stringify({...old,wishlist:store.wishlist,listings:store.listings,requests:store.requests}));}catch{}},[store]);
   useEffect(()=>{if(toast){const h=setTimeout(()=>setToast(""),3800);return()=>clearTimeout(h);}},[toast]);
   const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
   useEffect(()=>{document.title="JenLow Tools — "+pageTitle;},[pageTitle]);
   useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
-  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
-  useEffect(()=>{const onPop=()=>setRoute(r=>routeFromPath(window.location.pathname,r));window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
-  useEffect(()=>{const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path+window.location.search+window.location.hash);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route]);
+  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed},{setItem:(key,value)=>localStorage.setItem(key+":"+identity.account.id+":"+identity.account.profileId,value)});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
+  useEffect(()=>{const onPop=()=>{const auth=isToolsAuthEntry(window.location.href);setAuthView(auth);setProfileView(false);if(!auth)setRoute(r=>routeFromPath(window.location.pathname,r));};window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
+  useEffect(()=>{if(authView)return;const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route,authView]);
 
   // ---- studios, locations, items ----
   const verifiedSnapshot=identity.account?.id && studioSnapshot.owner===identity.account.id && studioSnapshot.profileId===identity.account.profileId && Array.isArray(studioSnapshot.studios) && Array.isArray(studioSnapshot.items)?studioSnapshot:{studios:[],items:[]};
@@ -157,10 +185,10 @@ function App() {
     setStore(s=>({...s,listings:[offer,...s.listings]}));
     setModal(null);
     notify(isNew?"Draft offer created · not added to My Studio or published online":"Draft offer created locally · not published online");
-    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability}).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
+    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability},identity.apiToken(),identity.apiDenied).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
   };
   const createRequest=(e)=>{e.preventDefault();if(!requestForm.title.trim())return;setStore(s=>({...s,requests:[{id:uid(),title:requestForm.title.trim(),category:requestForm.category,location:requestForm.location.trim()||"Location not set",type:requestForm.type,price:0,availability:"Flexible"},...s.requests]}));setModal(null);notify("Request saved locally · not visible to others");
-    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"}).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
+    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"},identity.apiToken(),identity.apiDenied).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
   const productCard=(p)=><article className="product-card" key={p.id}>
     <button className="product-photo" onClick={()=>setModal({type:"product",id:p.id})} aria-label={"Details for "+p.brand+" "+p.model}>{p.image?<img src={p.image} alt={p.brand+" "+p.model} loading="lazy"/>:<ProductArt/>}</button>
     <div className="product-card-body">
@@ -173,6 +201,7 @@ function App() {
   const cmpSpecs=[...new Set(compared.flatMap(p=>Object.keys(p.specs||{})))];
   const detail=modal?.type==="product"?products.find(p=>p.id===modal.id):null;
 
+  if(authView)return <LoginPage identity={identity} locale={locale} onBack={closeAccount}/>;
   return <div className="app-shell">
     <div className="app-main">
       <header className="topbar">
@@ -184,12 +213,12 @@ function App() {
           <label className="lang-select" title={t("Language")}><Globe size={16}/><select value={locale} onChange={e=>setLocale(e.target.value)} aria-label={t("Language")}>{LOCALES.map(([code,name])=><option key={code} value={code}>{code.toUpperCase()}</option>)}</select></label>
           <button className="premium-icon" title={t("Add equipment")} onClick={()=>openAdd()} aria-label={t("Add equipment")}><Plus size={19}/></button>
           <button className="premium-icon" title={t("Notifications")} onClick={()=>notify(t("Notifications need a backend connection."))} aria-label={t("Notifications")}><Bell size={18}/></button>
-          <button className="premium-avatar" onClick={()=>setModal({type:"account"})} title={t("Account")}>{identity.account?"✓":"JL"}</button>
+          <button className="premium-avatar" onClick={openAccount} title={t("Account")}>{identity.account?"✓":"JL"}</button>
           <a className="ecosystem-link" href="https://jenlow.net" target="_blank" rel="noreferrer" title="JenLow ecosystem"><LayoutGrid size={17}/></a>
         </div>
       </header>
       <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
-        <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={()=>setModal({type:"account"})} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
+        <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={openAccount} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
           <PageHero
@@ -229,7 +258,7 @@ function App() {
           </aside>}
         </div>}
 
-        {page==="news"&&<NewsPage notify={notify}/>}
+        {page==="news"&&<NewsPage notify={notify} identity={identity}/>}
 
         {page==="market"&&<div className="page-market">
           <PageHero
@@ -265,10 +294,10 @@ function App() {
           <div className="market-footnote"><ShieldCheck size={17}/> {t("Lending, renting and selling use different terms. Insurance, payment processing and identity verification are not implemented in this prototype.")}</div>
         </div>}
 
-        {page==="tools"&&<ToolsPage notify={notify}/>}
+        {page==="tools"&&<ToolsPage notify={notify} identity={identity}/>}
       </main>
     </div>
-    {modal?.type==="account"&&<Modal title={t("Account")} subtitle="JenLow · Tools" onClose={()=>setModal(null)}><AccountForm identity={identity} locale={locale}/></Modal>}
+
     {modal?.type==="offer"&&<Modal title="Offer equipment" subtitle="Pick an item from My Studio, or describe one here. Its inventory record stays private." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createOffer}><label className="full">Equipment<select required value={offerForm.itemId} onChange={e=>setOfferForm(f=>({...f,itemId:e.target.value}))}>{allActive.map(i=><option key={i.id} value={i.id}>{i.name} · {i.location||"No location"}{studios.length>1?" · "+(studios.find(s=>s.id===i.studioId)?.name||""):""} · {i.id.slice(-5)}</option>)}<option value="__new">+ Something not in My Studio yet…</option></select></label>{offerForm.itemId==="__new"&&<><label className="full">Equipment model / name<input required autoFocus value={offerForm.newName} onChange={e=>setOfferForm(f=>({...f,newName:e.target.value}))} list="suggested-models" placeholder="e.g. Shure SM58"/><datalist id="suggested-models">{products.map(p=><option value={p.model} key={p.id}/>)}</datalist></label><label>Brand<input value={offerForm.newBrand} onChange={e=>setOfferForm(f=>({...f,newBrand:e.target.value}))} placeholder="e.g. Shure"/></label><label>Category<select value={offerForm.newCategory} onChange={e=>setOfferForm(f=>({...f,newCategory:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label></>}<label className="full">Transaction<select value={offerForm.type} onChange={e=>setOfferForm(f=>({...f,type:e.target.value}))}><option value="rent">Rent out (paid, return expected)</option><option value="lend">Lend (free, return expected)</option><option value="sell">Sell (ownership transfer)</option></select></label>{offerForm.type!=="lend"&&<label>Price (€) {offerForm.type==="rent"?"per day":""}<input required min="0" type="number" value={offerForm.price} onChange={e=>setOfferForm(f=>({...f,price:e.target.value}))} placeholder="0"/></label>}<label>Location<input value={offerForm.location} onChange={e=>setOfferForm(f=>({...f,location:e.target.value}))} placeholder="City or region"/></label><label className="full">Availability<select value={offerForm.availability} onChange={e=>setOfferForm(f=>({...f,availability:e.target.value}))}><option>Available</option><option>Flexible</option><option>By request</option></select></label><div className="form-note full"><Info size={16}/>{offerForm.itemId==="__new"?"Local offer draft only. It does not create an inventory item or publish an offer.":"This creates a local draft only. Online bookings, payments, deposits and insurance are not enabled."}</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button className="primary-button" type="submit">Save offer draft <ArrowRight size={16}/></button></div></form></Modal>}
     {modal?.type==="request"&&<Modal title="Post an equipment request" subtitle="Looking to borrow, buy or rent something? Start with a simple request." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createRequest}><label className="full">What equipment do you need?<input required autoFocus placeholder="e.g. Two condenser microphones" value={requestForm.title} onChange={e=>setRequestForm(f=>({...f,title:e.target.value}))}/></label><label>Category<select value={requestForm.category} onChange={e=>setRequestForm(f=>({...f,category:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Request type<select value={requestForm.type} onChange={e=>setRequestForm(f=>({...f,type:e.target.value}))}><option value="borrow">Borrow for free</option><option value="rent">Looking to rent</option><option value="sell">Looking to buy</option></select></label><label className="full">Location<input placeholder="City or region" value={requestForm.location} onChange={e=>setRequestForm(f=>({...f,location:e.target.value}))}/></label><div className="form-note full"><Info size={16}/>Saved in your browser only. Publishing to other people requires a backend.</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button type="submit" className="primary-button">Save request draft <ArrowRight size={16}/></button></div></form></Modal>}
     {detail&&<Modal title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}><div className="product-detail">

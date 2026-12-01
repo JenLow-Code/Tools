@@ -40,7 +40,10 @@ jobs:
                   assert b[:4]==b'RIFF' and b[8:12]==b'WEBP',(base,kind)
                 for kind in ['offers','requests']:
                   code,body=request(base+'/api/market/'+kind,'POST',['Content-Type: application/json'],'{}')
-                  assert code==503 and json.loads(body)['error']=='market_publication_not_available',(base,kind,code)
+                  assert code==401 and json.loads(body)['error']=='not_authenticated',(base,kind,code)
+                for endpoint in ['catalogue','categories','products','news','tools','market']:
+                  code,body=request(base+'/api/'+endpoint)
+                  assert code==401 and json.loads(body)['error']=='not_authenticated',(base,endpoint,code)
                 print('Live frontend confirmed:',base,'new workspace bundle + four WEBP assets')
               health=json.loads(get(api+'/health'))
               assert health['functionalBackend']=='studio_configured' and health['security']=='bound',health

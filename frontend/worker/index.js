@@ -16,9 +16,10 @@ const JSON_FIELDS = {
 
 // ---- middleware helpers ----
 const CORS = {
-  "Access-Control-Allow-Origin": "*",
+  "Cache-Control": "no-store",
+  "X-Content-Type-Options": "nosniff",
   "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Authorization,Content-Type",
 };
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -50,13 +51,26 @@ async function all(db, table, sql, params = []) {
 }
 
 // ---- API routes ----
+// Use the same private ToolsSecurity entrypoint as api-tools. Never trust a client-supplied account or product header.
+async function authorize(request,env){
+ const auth=request.headers.get("Authorization");
+ if(!auth||!/^Bearer [^\s]+$/i.test(auth))return err("not_authenticated",401);
+ if(!env.SECURITY)return err("security_service_unavailable",503);
+ try{
+  const result=await env.SECURITY.fetch(new Request("https://middleware.internal/v1/auth/me",{headers:{Authorization:auth,Accept:"application/json"}}));
+  if(!result.ok)return err(result.status===401?"not_authenticated":result.status===403?"forbidden":"security_service_unavailable",result.status===401||result.status===403?result.status:503);
+  const {user}=await result.json();
+  if(!user?.id||!user.profile_id||user.product!=="tools"||user.account_status!=="active")return err("forbidden",403);
+  return null;
+ }catch{return err("security_service_unavailable",503);}
+}
 async function api(request, env, url) {
-  const db = env.DB;
-  if (!db) return err("Database not configured. See frontend/SETUP.md.", 503);
   const p = url.pathname.replace(/\/+$/, "");
   const method = request.method;
-
-  if (p === "/api/health") return json({ ok: true, time: new Date().toISOString() });
+  if (p === "/api/health" && method === "GET") return json({ ok: true, time: new Date().toISOString() });
+  const denied=await authorize(request,env);if(denied)return denied;
+  const db = env.DB;
+  if (!db) return err("Database not configured. See frontend/SETUP.md.", 503);
 
   if (p === "/api/catalogue" && method === "GET") {
     const [categories, products, guides, configurations] = await Promise.all([

@@ -1,0 +1,21 @@
+@font-face{font-family:BiroScript;src:url('/assets/fonts/Biro_Script_reduced.ttf') format('truetype');font-display:swap;font-weight:400}
+.tools-auth-page{min-height:100vh;min-height:100dvh;background:#fff;color:#28232c;display:flex;flex-direction:column;font-family:Arial,sans-serif}
+.tools-auth-back{align-self:flex-start;border:0;background:transparent;color:#28232c;padding:16px;min-height:44px;font-size:14px;cursor:pointer}
+.tools-auth-outer{flex:1;display:grid;place-items:center;padding:24px}
+.tools-auth-panel{box-sizing:border-box;width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center;gap:12px;padding:32px 0}
+.tools-auth-brand{height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:148px}
+.tools-auth-brand span{font-size:23px;font-weight:700;line-height:30px}
+.tools-auth-brand strong{font:400 38px/40px BiroScript,cursive;color:#1d73b8;margin-top:-13px;transform:rotate(-4deg)}
+.tools-auth-panel h1{font-size:25px;line-height:1.3;letter-spacing:normal;font-weight:700;margin:16px 0 0;text-align:center}
+.tools-auth-panel p{margin:0;text-align:center;overflow-wrap:anywhere;max-width:100%}
+.tools-auth-panel .tools-auth-lead{font-size:14px;line-height:22px;color:#726a75;margin-bottom:15px}
+.tools-auth-form{display:grid;gap:12px;width:100%}
+.tools-auth-panel input{box-sizing:border-box;width:100%;min-height:50px;border:1px solid #dce3e9;background:#fff;border-radius:8px;padding:0 14px;font:400 16px Arial,sans-serif;color:#28232c}
+.tools-auth-button{width:100%;min-height:48px;display:flex;justify-content:center;align-items:center;gap:10px;border:1px solid #1d73b8;background:#1d73b8;color:#fff;border-radius:8px;font:600 14px Arial,sans-serif;padding:0 12px;cursor:pointer}
+.tools-auth-button.secondary{background:#fff;border-color:#dce3e9;color:#28232c}
+.tools-auth-link{border:0;background:transparent;color:#1d73b8;font-size:13px;padding:8px;min-height:36px;cursor:pointer}
+.tools-auth-separator{display:flex;align-items:center;gap:12px;width:100%;color:#726a75;font-size:14px;margin:6px 0}
+.tools-auth-separator span{height:1px;background:#dce3e9;flex:1}
+.tools-auth-panel .tools-auth-error{color:#a23b55;font-size:13px;line-height:20px;text-align:left;align-self:flex-start}
+.tools-auth-page :disabled{opacity:.55;cursor:not-allowed}
+.tools-auth-page :focus-visible{outline:2px solid #1d73b8;outline-offset:3px}

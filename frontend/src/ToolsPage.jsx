@@ -7,10 +7,10 @@ import { useT } from "./i18n.jsx";
 
 const ICONS = {phone: Smartphone, split: Scissors, music: Music, qr: QrCode};
 
-export default function ToolsPage({notify}) {
+export default function ToolsPage({notify,identity}) {
   const { t } = useT();
   const [labTools, setLabTools] = useState(seedTools);
-  useEffect(() => { fetchTools().then((d) => { if (Array.isArray(d) && d.length) setLabTools(d); }); }, []);
+  useEffect(() => { fetchTools(identity.apiToken(),identity.apiDenied).then((d) => { if (Array.isArray(d) && d.length) setLabTools(d); }); }, []);
   return <div className="page-tools">
     <PageHero
       kicker={t("MEMBERSHIP · PLANNED")} title={t("One membership,")} accent={t("all the tools.")}

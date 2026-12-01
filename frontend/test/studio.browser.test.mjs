@@ -33,14 +33,93 @@ try{
   page.on('pageerror',e=>errors.push(String(e)));
   // Exercise the actual application entrypoint, not only the isolated workspace.
   await page.route('https://ldliraxelqftisjofwgv.supabase.co/**',route=>route.abort());
-  await page.goto('http://127.0.0.1:4179/studio');
-  await page.locator('.studio-empty-state').getByRole('button',{name:'Se connecter',exact:true}).click();
-  await page.getByRole('dialog').getByRole('button',{name:'Continuer avec Google'}).waitFor();
-  assert.equal(await page.locator('.app-shell').count(),1);
-  assert.deepEqual(errors,[],'anonymous application shell must not crash');
-  await page.goto('http://127.0.0.1:4179/equipment');
-  await page.locator('.page-equipment').waitFor();
-  assert.deepEqual(errors,[],'navigation must not crash after studio publishes its snapshot');
+  const protectedRequests=[];
+  await page.route('**/api/**',route=>{protectedRequests.push(route.request().url());return route.abort();});
+  const login=page.locator('.tools-auth-page');
+  for(const path of ['/','/studio','/studio/workspace','/equipment','/equipment/compare','/news','/market','/tools']){
+    await page.goto('http://127.0.0.1:4179'+path);
+    await page.waitForURL('**/login');
+    await login.getByRole('button',{name:'Continuer avec Google'}).waitFor();
+    assert.equal(await page.locator('.app-shell').count(),0,'protected app must never mount anonymously');
+    assert.equal(await login.locator('.tools-auth-back').count(),0,'no unauthenticated back to app');
+  }
+  await page.reload();
+  await login.waitFor();
+  await login.getByRole('button',{name:'Continuer avec Google'}).waitFor();
+  assert.equal(new URL(page.url()).pathname,'/login');
+  assert.equal(await page.getByRole('dialog').count(),0,'login must not use the former modal');
+  assert.equal(await page.locator('.app-shell').count(),0,'login must be a dedicated page');
+  await login.getByRole('button',{name:'Première fois ? Créer un compte'}).click();
+  await login.getByRole('textbox',{name:'Nom',exact:true}).fill('Test');
+  await login.getByRole('textbox',{name:'Adresse e-mail'}).fill('fixture@example.test');
+  await login.getByLabel('Mot de passe',{exact:true}).fill('fixture-password');
+  await login.getByLabel('Confirmer le mot de passe').fill('different-password');
+  await login.getByRole('button',{name:'Créer mon compte',exact:true}).click();
+  await login.getByRole('alert').filter({hasText:'au moins 8 caractères'}).waitFor();
+  await login.getByRole('button',{name:'Déjà un compte ? Se connecter'}).click();
+  await page.setViewportSize({width:390,height:844});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile login must not overflow');
+  await page.setViewportSize({width:1440,height:1000});
+  await page.goBack();
+  await page.waitForURL('**/login');
+  await login.waitFor();
+  assert.equal(await page.locator('.app-shell').count(),0);
+  assert.deepEqual(protectedRequests,[],'no protected API request before verified session');
+  assert.deepEqual(errors,[],'anonymous navigation and login must not crash');
+  await page.unroute('**/api/**');
+  // Authenticated and revoked flows use an isolated mock provider + Core gateway,
+  // never real user credentials or production writes.
+  const accountPage=await browser.newPage({viewport:{width:1440,height:1000}});
+  const fixtureUser={id:'11111111-1111-4111-8111-111111111111',email:'fixture@example.test',aud:'authenticated',role:'authenticated',app_metadata:{provider:'email'},user_metadata:{},created_at:'2026-01-01T00:00:00Z'};
+  const expiry=Math.floor(Date.now()/1000)+3600;
+  const encode=x=>Buffer.from(JSON.stringify(x)).toString('base64url');
+  const providerToken=encode({alg:'HS256',typ:'JWT'})+'.'+encode({sub:fixtureUser.id,aud:'authenticated',exp:expiry,iat:expiry-3600})+'.fixture';
+  const session={access_token:providerToken,refresh_token:'fixture-refresh',expires_at:expiry,expires_in:3600,token_type:'bearer',user:fixtureUser};
+  const cors={'access-control-allow-origin':'*','access-control-allow-headers':'*','access-control-allow-methods':'GET,POST,OPTIONS'};
+  let coreProduct='network', revocations=0;
+  await accountPage.route('https://ldliraxelqftisjofwgv.supabase.co/**',async route=>{
+    const req=route.request(),path=new URL(req.url()).pathname;
+    if(req.method()==='OPTIONS')return route.fulfill({status:204,headers:cors});
+    if(path.endsWith('/user'))return route.fulfill({json:fixtureUser,headers:cors});
+    if(path.endsWith('/logout'))return route.fulfill({status:204,headers:cors});
+    return route.fulfill({json:session,headers:cors});
+  });
+  await accountPage.route('https://api-tools.jenlow.net/**',async route=>{
+    const req=route.request(),path=new URL(req.url()).pathname;
+    if(req.method()==='OPTIONS')return route.fulfill({status:204,headers:cors});
+    if(path.endsWith('/exchange'))return route.fulfill({json:{accessToken:'fixture-core-token',user:{id:'fixture-account',profileId:'fixture-profile'}},headers:cors});
+    if(path.endsWith('/identity'))return route.fulfill({json:{user:{id:'fixture-account',profile_id:'fixture-profile',email:fixtureUser.email,product:coreProduct,account_status:'active'}},headers:cors});
+    if(path.endsWith('/revoke'))revocations++;
+    return route.fulfill({json:path.endsWith('/workspace')?{data:{revision:0,studios:[],items:[]}}:{ok:true},headers:cors});
+  });
+  await accountPage.route('**/api/**',route=>route.fulfill({json:[]}));
+  await accountPage.addInitScript(({session})=>{
+    if(!sessionStorage.getItem('fixture-initialized')){
+      localStorage.setItem('jenlow-tools-auth-v1',JSON.stringify(session));
+      localStorage.setItem('jenlow-tools-front-v1',JSON.stringify({wishlist:['private-legacy-draft']}));
+      sessionStorage.setItem('fixture-initialized','yes');
+    }
+  },{session});
+  await accountPage.goto('http://127.0.0.1:4179/equipment');
+  await accountPage.locator('.tools-auth-page').getByRole('alert').waitFor();
+  assert.equal(await accountPage.locator('.app-shell').count(),0,'wrong Core product cannot enter');
+  coreProduct='tools';
+  await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Réessayer la vérification'}).click();
+  await accountPage.locator('.app-shell').waitFor();
+  assert.ok(await accountPage.evaluate(()=>!JSON.parse(localStorage.getItem('jenlow-tools-front-v1:fixture-account:fixture-profile')||'{}').wishlist?.includes('private-legacy-draft')),'unowned legacy drafts cannot be assigned to a different user');
+  await accountPage.locator('.premium-avatar').click();
+  await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Se déconnecter'}).click();
+  await accountPage.waitForURL('**/login');
+  await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Continuer avec Google'}).waitFor();
+  await accountPage.waitForFunction(()=>!localStorage.getItem('jenlow-tools-auth-v1'));
+  assert.equal(revocations,1);
+  await accountPage.goBack();
+  await accountPage.waitForURL('**/login');
+  assert.equal(await accountPage.locator('.app-shell').count(),0,'browser Back must not restore private UI');
+  await accountPage.goto('http://127.0.0.1:4179/market');
+  await accountPage.waitForURL('**/login');
+  assert.equal(await accountPage.locator('.app-shell').count(),0);
+  await accountPage.close();
   await page.goto('http://127.0.0.1:4179/test/studio-harness.html');
   await page.getByRole('button',{name:/Nouveau studio/}).first().click();
   await page.getByLabel('Nom du studio').fill('Studio test physique');
