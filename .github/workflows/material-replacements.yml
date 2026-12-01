@@ -1,0 +1,94 @@
+name: Retrieve exact-model replacement sources
+on:
+  push:
+    branches: [work/material-image-cutouts]
+    paths: ['.github/workflows/material-replacements.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests pillow beautifulsoup4
+      - name: Fetch replacement source photographs
+        run: |
+          python - <<'PY'
+          import requests, json, pathlib, re, io
+          from urllib.parse import urljoin
+          from PIL import Image,ImageOps,ImageDraw
+          from bs4 import BeautifulSoup
+          from concurrent.futures import ThreadPoolExecutor
+          out=pathlib.Path('replacement-sources');out.mkdir(exist_ok=True)
+          direct={
+            'shure-sm57':['https://products.shureweb.eu/cdn-cgi/image/width%3D770%2Cheight%3D1400%2Cformat%3Dauto/shure_product_db/product_images/files/179/4ce/9a-/header_transparent/8c80cb144e8a6494c5e10517dc121683.png','https://products.shureweb.eu/shure_product_db/product_images/files/179/4ce/9a-/header_transparent/8c80cb144e8a6494c5e10517dc121683.png'],
+            'shure-sm58':['https://tamsta.com/img/c/1004.webp'],
+            'zoom-livetrak-l20r':['https://www.altomusic.com/cdn/shop/files/L-20R_front_A_72cd9182-5ec5-4545-80a7-dc19f00d65ee.jpg?v=1709139083'],
+            'ssl-umd192':['https://www.audiosaurus.co.za/cdn/shop/files/ASR-SSL-UMD19201.jpg?v=1769080101&width=2048','https://www.solidstatelogic.com/assets/components/phpthumbof/cache/UMD_Front%20-%20v1.8abb84fcb8e51268196a8c3c17b6cbda.jpg'],
+            'focusrite-control-2':['https://support.focusrite.com/hc/article_attachments/15866561533970'],
+            'sonarworks-soundid-reference':['https://support.sonarworks.com/hc/article_attachments/10322157435538','https://store.minet.jp/client_info/MINET/itemimage/7396/SoundID_Reference_for_Speakers_Headphones_with_Mic3.png'],
+            'izotope-rx-11-standard':['https://media.sweetwater.com/m/products/image/e23e6c46adJLNGzTpc08m6nct3Qlv6dhendy9rLF.png?canvas=1080%2C1080&fit=bounds&ha=e23e6c46ad2d83e3&height=1080&quality=82&width=1080'],
+            'adam-control':['https://cdn.prod.website-files.com/5fa29946453b43ec09cad89c/65366c4d4f96df15501133e3_adam-audio-a-control-remote-software-v1-0.png']
+          }
+          pages={
+            'adam-h715-reference':['https://shop.adam-audio.com/products/h715-reference.js','https://us.adam-audio.com/products/h715-reference.js','https://www.adam-audio.com/en/headphones/h715-reference/'],
+            'focusrite-klevgrand-altitude-harmony':['https://klevgrand.com/products/altitudeharmony','https://focusrite.com/products/klevgrand-altitude-harmony'],
+            'adam-control':['https://www.adam-audio.com/en/technology/adam-control-remote-software/'],
+            'shure-sm58':['https://www.shure.com/en-US/products/microphones/sm58']
+          }
+          headers={'User-Agent':'Mozilla/5.0 (compatible; JenLow Tools editorial review)'}
+          def get(u):return requests.get(u,headers=headers,timeout=15)
+          def discover(key, urls):
+            found=[]
+            for page in urls:
+              try:
+                r=get(page);r.raise_for_status()
+                if page.endswith('.js'):
+                  found.extend(urljoin(page,x) for x in r.json().get('images',[]) if isinstance(x,str))
+                else:
+                  soup=BeautifulSoup(r.text,'html.parser')
+                  for x in soup.find_all(['img','source','meta']):
+                    for a in ['src','data-src','srcset','data-srcset','content']:
+                      v=x.get(a,'')
+                      if not isinstance(v,str):continue
+                      for part in v.split(','):
+                        u=part.strip().split(' ')[0]
+                        if not u or u.startswith('data:'):continue
+                        if not re.search(r'\.(?:jpg|jpeg|png|webp)(?:\?|$)',u,re.I):continue
+                        if key=='adam-h715-reference' and not re.search(r'h715',u,re.I):continue
+                        if key=='focusrite-klevgrand-altitude-harmony' and not re.search(r'altitude|harmony',u,re.I):continue
+                        if key=='adam-control' and not re.search(r'control',u,re.I):continue
+                        if key=='shure-sm58' and not re.search(r'product_images|sm58',u,re.I):continue
+                        found.append(urljoin(page,u))
+              except Exception as e: print('page error',key,page,str(e))
+            return list(dict.fromkeys(found))[:12]
+          for k,v in pages.items(): direct.setdefault(k,[]).extend(discover(k,v))
+          tasks=[(k,i,u) for k,urls in direct.items() for i,u in enumerate(dict.fromkeys(urls))]
+          def fetch(task):
+            k,i,u=task
+            try:
+              r=get(u);r.raise_for_status();im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGBA')
+              if min(im.size)<140: raise ValueError('image too small')
+              im.thumbnail((1800,1800))
+              fn=f'{k}-{i:02}.png';im.save(out/fn);print('OK',k,fn,im.size,u)
+              return {'id':k,'file':fn,'url':u,'size':im.size}
+            except Exception as e:
+              print('error',k,u,str(e));return {'id':k,'url':u,'error':str(e)}
+          with ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(fetch,tasks))
+          (out/'sources.json').write_text(json.dumps(rows,indent=2))
+          good=[r for r in rows if 'file' in r]
+          for j in range(0,len(good),12):
+            sheet=Image.new('RGB',(960,((len(good[j:j+12])+2)//3)*245),'#e9edf0');d=ImageDraw.Draw(sheet)
+            for i,r in enumerate(good[j:j+12]):
+              x=(i%3)*320;y=(i//3)*245;im=Image.open(out/r['file']);im.thumbnail((300,210));sheet.paste(im,(x+(320-im.width)//2,y+25+(210-im.height)//2),im);d.text((x+4,y+4),r['file'],fill='black')
+            sheet.save(out/f'contact-{j//12+1}.jpg',quality=90)
+          print('Sources downloaded:',len(good),'of',len(tasks))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material-replacement-sources
+          path: replacement-sources/
+          retention-days: 30
