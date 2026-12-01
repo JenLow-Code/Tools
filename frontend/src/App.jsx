@@ -91,8 +91,8 @@ function ProtectedTools({identity,destination}) {
   const [marketData,setMarketData]=useState(seedMarket);
   const categories=catalog.categories;
   const products=catalog.products;
-  useEffect(()=>{fetchCatalogue(identity.apiToken()).then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
-  useEffect(()=>{fetchMarket(identity.apiToken()).then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
+  useEffect(()=>{fetchCatalogue(identity.apiToken(),identity.apiDenied).then(d=>{if(d&&Array.isArray(d.products)&&d.products.length)setCatalog({categories:d.categories,products:d.products});});},[]);
+  useEffect(()=>{fetchMarket(identity.apiToken(),identity.apiDenied).then(d=>{if(Array.isArray(d)&&d.length)setMarketData(d);});},[]);
   const [restored]=useState(()=>readNavigation({getItem:key=>localStorage.getItem(key+":"+identity.account.id+":"+identity.account.profileId)}));
   const [route,setRoute]=useState(()=>routeFromPath(isToolsAuthEntry(window.location.href)?destination:window.location.pathname,restored));
   const {page,studioId,studioOpen,exploreTab}=route;
@@ -185,10 +185,10 @@ function ProtectedTools({identity,destination}) {
     setStore(s=>({...s,listings:[offer,...s.listings]}));
     setModal(null);
     notify(isNew?"Draft offer created · not added to My Studio or published online":"Draft offer created locally · not published online");
-    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability},identity.apiToken()).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
+    postListing("offers",{title:item.name,category:item.category,productId:productByModel(item.name)?.id||null,type:offerForm.type,price:Number(offerForm.price)||0,location:offerForm.location.trim()||null,availability:offerForm.availability},identity.apiToken(),identity.apiDenied).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Offer published to Gear Exchange.");}});
   };
   const createRequest=(e)=>{e.preventDefault();if(!requestForm.title.trim())return;setStore(s=>({...s,requests:[{id:uid(),title:requestForm.title.trim(),category:requestForm.category,location:requestForm.location.trim()||"Location not set",type:requestForm.type,price:0,availability:"Flexible"},...s.requests]}));setModal(null);notify("Request saved locally · not visible to others");
-    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"},identity.apiToken()).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
+    postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"},identity.apiToken(),identity.apiDenied).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
   const productCard=(p)=><article className="product-card" key={p.id}>
     <button className="product-photo" onClick={()=>setModal({type:"product",id:p.id})} aria-label={"Details for "+p.brand+" "+p.model}>{p.image?<img src={p.image} alt={p.brand+" "+p.model} loading="lazy"/>:<ProductArt/>}</button>
     <div className="product-card-body">

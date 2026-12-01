@@ -1,7 +1,6 @@
 import React,{useEffect,useRef,useState,useCallback} from "react";
 import {createClient} from "@supabase/supabase-js";
-import {isToolsAuthEntry,validToolsOAuthDestination} from "./auth-route.js";
-export const initialAuthEntry=typeof window!=="undefined"&&isToolsAuthEntry(window.location.href);
+import {validToolsOAuthDestination} from "./auth-route.js";
 import {CORE_API,identityRequest,verifyToolsSession} from "./identity-api.js";
 const supabase=createClient("https://ldliraxelqftisjofwgv.supabase.co","sb_publishable_cpxxQyXcEYEy3mwWAaTG9w_QNFg9tC9",{auth:{flowType:"pkce",detectSessionInUrl:true,persistSession:true,autoRefreshToken:true,storageKey:"jenlow-tools-auth-v1"}});
 export function useToolsIdentity(){
@@ -65,6 +64,7 @@ export function useToolsIdentity(){
     loggingOut.current=false;setBusy(false);setError(ok?"":"remote_revocation_unconfirmed");
   }
   function apiToken(){return account&&tokenOwner.current===account.id?token.current:null;}
-  async function studioRequest(method,body){if(!apiToken())throw Error('not_authenticated');const r=await fetch(CORE_API+'/tools/studios/workspace',{method,headers:{Authorization:'Bearer '+token.current,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),cache:'no-store',signal:AbortSignal.timeout(15000)});const result=await r.json().catch(()=>({}));if(r.status===401||r.status===403){clear();setError("identity_unavailable");}if(!r.ok||!result.data)throw Error(result.error?.code||'studio_http_'+r.status);return result.data;}
-  return {account,error,busy,signIn,google,register,signOut,studioRequest,apiToken,retry:refresh};
+  function apiDenied(usedToken){if(usedToken&&token.current===usedToken){clear();setError("identity_unavailable");}}
+  async function studioRequest(method,body){const usedToken=apiToken();if(!usedToken)throw Error('not_authenticated');const r=await fetch(CORE_API+'/tools/studios/workspace',{method,headers:{Authorization:'Bearer '+usedToken,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),cache:'no-store',signal:AbortSignal.timeout(15000)});const result=await r.json().catch(()=>({}));if(r.status===401||r.status===403)apiDenied(usedToken);if(!r.ok||!result.data)throw Error(result.error?.code||'studio_http_'+r.status);return result.data;}
+  return {account,error,busy,signIn,google,register,signOut,studioRequest,apiToken,apiDenied,retry:refresh};
 }
