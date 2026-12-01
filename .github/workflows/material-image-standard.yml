@@ -5,13 +5,28 @@ on:
       - 'frontend/src/seed.json'
       - 'frontend/public/assets/products/**'
       - 'frontend/public/assets/material-normalized/**'
-      - 'frontend/material-image-review.json'
+      - 'frontend/material-image-review*.json'
       - 'frontend/scripts/material_images.py'
+      - 'frontend/scripts/validate-material.mjs'
+      - 'frontend/src/material-images.js'
       - '.github/workflows/material-image-standard.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pillow numpy
+      - run: python frontend/scripts/material_images.py validate
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node frontend/scripts/validate-material.mjs
   prepare:
     runs-on: ubuntu-latest
     steps:
@@ -26,12 +41,3 @@ jobs:
         with:
           name: material-preview
           path: material-preview/
-  validate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - run: pip install pillow numpy
-      - run: python frontend/scripts/material_images.py validate

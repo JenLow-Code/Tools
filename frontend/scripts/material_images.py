@@ -63,11 +63,21 @@ def prepare(args):
     out=args.output_dir
     out.mkdir(parents=True,exist_ok=True)
     records=[]; session=None
+    existing={r['id']:r for r in json.loads(args.manifest.read_text())} if args.manifest.is_file() else {}
     for p in load_catalogue(args.catalogue):
-        row={'id':p['id'],'standard':STANDARD,'review':'pending'}
+        row={'id':p['id'],'brand':p['brand'],'model':p['model'],'standard':STANDARD,'review':'pending'}
         try:
             src=source_for(p,args.source_dir)
-            row.update(source=str(src.name),source_sha256=sha(src))
+            row.update(source=str(src.name),source_sha256=sha(src),original_sha256=sha(src))
+            previous=existing.get(p['id'],{})
+            approved_file=ROOT/'public/assets/material-normalized'/(p['id']+'.webp')
+            if previous.get('review')=='approved' and previous.get('brand')==p['brand'] and previous.get('model')==p['model'] and previous.get('original_sha256',previous.get('source_sha256'))==sha(src) and approved_file.is_file() and previous.get('output_sha256')==sha(approved_file):
+                check_image(approved_file)
+                dest=out/(p['id']+'.webp')
+                if approved_file.resolve()!=dest.resolve(): dest.write_bytes(approved_file.read_bytes())
+                records.append({**previous,'output':dest.name})
+                print(p['id'],'approved image preserved',flush=True)
+                continue
             with Image.open(src) as source:
                 im=ImageOps.exif_transpose(source).convert('RGBA')
             a=np.asarray(im.getchannel('A'))
@@ -106,15 +116,20 @@ def prepare(args):
 def validate(args):
     records=json.loads(args.manifest.read_text())
     by_id={x['id']:x for x in records}
+    items=load_catalogue(args.catalogue)
+    if len(by_id)!=len(records) or set(by_id)!={p['id'] for p in items}:
+        raise SystemExit('Review manifest must match catalogue IDs exactly')
     errors=[]
-    for p in load_catalogue(args.catalogue):
+    for p in items:
         try:
             row=by_id[p['id']]
             if row.get('standard')!=STANDARD or row.get('review')!='approved' or not row.get('reviewer'):
                 raise ValueError('No documented visual approval')
             src=source_for(p,args.source_dir)
             f=args.output_dir/(p['id']+'.webp')
-            if row['source_sha256']!=sha(src) or row['output_sha256']!=sha(f):
+            if row.get('brand')!=p['brand'] or row.get('model')!=p['model'] or p.get('materialImage')!='/assets/material-normalized/'+p['id']+'.webp':
+                raise ValueError('Product identity or material image path differs from approval')
+            if row.get('original_sha256',row.get('source_sha256'))!=sha(src) or row['output_sha256']!=sha(f):
                 raise ValueError('Source or output changed after review')
             check_image(f)
         except Exception as e:
