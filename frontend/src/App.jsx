@@ -78,6 +78,7 @@ function App(){
     lock();window.addEventListener("popstate",lock);
     return()=>window.removeEventListener("popstate",lock);
   },[allowed,identity.busy]);
+  useEffect(()=>{if(!allowed)document.title=locale==="fr"?"Connexion":"Sign in";},[allowed,locale]);
   if(!allowed)return <LoginPage identity={identity} locale={locale}/>;
   return <ProtectedTools key={identity.account.id+":"+identity.account.profileId} identity={identity} destination={destination.current}/>;
 }
@@ -109,7 +110,6 @@ function ProtectedTools({identity,destination}) {
   const openAccount=()=>{setModal(null);setProfileView(Boolean(identity.account));setAuthView(true);if(window.location.pathname!=="/login")window.history.pushState(null,"","/login");};
   const closeAccount=()=>{setAuthView(false);setProfileView(false);window.history.replaceState(null,"",pathForNavigation(route));};
   useEffect(()=>{if(authView&&!profileView&&identity.account&&!identity.busy)closeAccount();},[authView,profileView,identity.account,identity.busy]);
-  useEffect(()=>{if(authView)document.title="JenLow Tools — "+(locale==="fr"?"Connexion":"Account");},[authView,locale]);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
@@ -131,7 +131,7 @@ function ProtectedTools({identity,destination}) {
   useEffect(()=>{try{const old=JSON.parse(localStorage.getItem(storageKey)||'{}');localStorage.setItem(storageKey,JSON.stringify({...old,wishlist:store.wishlist,listings:store.listings,requests:store.requests}));}catch{}},[store]);
   useEffect(()=>{if(toast){const h=setTimeout(()=>setToast(""),3800);return()=>clearTimeout(h);}},[toast]);
   const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
-  useEffect(()=>{document.title="JenLow Tools — "+pageTitle;},[pageTitle]);
+  useEffect(()=>{document.title=authView?t(profileView?"Account":"Sign in"):page==="equipment"&&exploreTab==="compare"?t("Compare products"):pageTitle;},[authView,profileView,locale,page,exploreTab,pageTitle]);
   useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
   useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed},{setItem:(key,value)=>localStorage.setItem(key+":"+identity.account.id+":"+identity.account.profileId,value)});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
   useEffect(()=>{const onPop=()=>{const auth=isToolsAuthEntry(window.location.href);setAuthView(auth);setProfileView(false);if(!auth)setRoute(r=>routeFromPath(window.location.pathname,r));};window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
