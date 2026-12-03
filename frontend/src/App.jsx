@@ -19,6 +19,8 @@ import {
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import MaterialPrice from "./MaterialPrice.jsx";
+import {materialPrice,isPriceStale} from "./material-prices.js";
+import "./material-filters.css";
 import { useT, LOCALES } from "./i18n.jsx";
 import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE, routeFromPath, pathForNavigation } from "./ui-state.js";
 import "./styles.css";
@@ -115,6 +117,12 @@ function ProtectedTools({identity,destination}) {
   const [exploreSaved,setExploreSaved]=useState(false);
   const [exploreCategory,setExploreCategory]=useState("all");
   const [fitOnly,setFitOnly]=useState(false);
+  const [filters,setFilters]=useState({});
+  const [filterOpen,setFilterOpen]=useState(false);
+  const [brandSearch,setBrandSearch]=useState("");
+  const setFacet=(key,value)=>setFilters(f=>({...f,[key]:value}));
+  const toggleFacet=(key,value)=>setFilters(f=>({...f,[key]:(f[key]||[]).includes(value)?f[key].filter(x=>x!==value):[...(f[key]||[]),value]}));
+  const resetMaterial=()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreCategory("all");setExploreSaved(false);setFitOnly(false);};
   const [compareIds,setCompareIds]=useState(restored.compareIds);
   const [trayCollapsed,setTrayCollapsed]=useState(restored.trayCollapsed);
   const [marketTab,setMarketTab]=useState("all");
@@ -161,10 +169,29 @@ function ProtectedTools({identity,destination}) {
   const productCategories=orderedMaterialCategories(seedCategories);
   const ownedCategories=new Set(allActive.map(x=>x.category));
   const displayProducts=materialProducts.filter(p=>((p.brand+" "+p.model+" "+catName(p.category)+" "+(p.sub||"")).toLowerCase().includes(exploreSearch.trim().toLowerCase()))&&(exploreCategory==="all"||p.category===exploreCategory)&&(!exploreSaved||store.wishlist.includes(p.id))&&(!fitOnly||!ownedCategories.has(p.category)));
-  const materialSections=groupMaterialProducts(productCategories,displayProducts);
+  const fr=locale==="fr";
+  const fl=(en,frText)=>fr?frText:en;
+  const facetProducts=materialProducts.filter(p=>exploreCategory==="all"||p.category===exploreCategory);
+  const values=(fn,source=facetProducts)=>[...new Set(source.map(fn).filter(v=>v!==null&&v!==undefined&&v!==""))].sort((a,b)=>String(a).localeCompare(String(b),locale));
+  const matchesFacet=(key,value)=>!(filters[key]?.length)||filters[key].includes(value);
+  const isOwned=p=>allActive.some(i=>i.productId===p.id||i.legacyKey===p.id||((i.brand||"").trim().toLowerCase()===p.brand.trim().toLowerCase()&&[i.model,i.name].some(v=>[p.model,p.brand+" "+p.model].some(n=>String(v||"").trim().toLowerCase()===n.trim().toLowerCase()))));
+  const filteredProducts=displayProducts.filter(p=>{
+    const offer=materialPrice(p.id);
+    return matchesFacet("brand",p.brand)&&matchesFacet("sub",p.sub)&&matchesFacet("unit",offer?.unit)&&matchesFacet("seller",offer?.seller)
+      &&(!filters.min||(offer?.amount!=null&&offer.amount>=Number(filters.min)))
+      &&(!filters.max||(offer?.amount!=null&&offer.amount<=Number(filters.max)))
+      &&(!filters.available||(offer?.status==="available"&&!isPriceStale(offer)))
+      &&(!filters.owned||isOwned(p))
+      &&Object.entries(filters.specs||{}).every(([key,selected])=>!selected.length||selected.includes(String(p.specs?.[key]??"")));
+  });
+  const materialSections=groupMaterialProducts(productCategories,filteredProducts);
+  const specKeys=exploreCategory==="all"?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
+  const chooseMaterialCategory=id=>{setExploreCategory(id);setFilters(f=>({...f,sub:[],specs:{},brand:[],seller:[],unit:[]}));};
+  const facetChecks=(key,options,label=v=>v)=>options.map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters[key]||[]).includes(v)} onChange={()=>toggleFacet(key,v)}/><span>{label(v)}</span></label>);
+  const unitLabel=v=>({single:fl("Per unit","À l’unité"),pair:fl("Per pair","À la paire"),bundle:fl("Bundle","Pack"),license:fl("License","Licence")}[v]||v);
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
-  const pickCategory=(c)=>{setExploreCategory(c);setExploreTab("browse");goToList();};
+  const pickCategory=(c)=>{chooseMaterialCategory(c);setExploreTab("browse");goToList();};
   const compareProduct=(p)=>{
     if(!compareIds.includes(p.id)&&compareIds.length>=MAX_COMPARE){notify(t("You can compare up to six products."));return;}
     if(compareIds.length===0)setTrayCollapsed(false);
@@ -239,7 +266,24 @@ function ProtectedTools({identity,destination}) {
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
               <button type="button" className="saved-toggle" onClick={openComparison}><GitCompareArrows size={15}/> {t("Compare")}{compared.length?` (${compared.length})`:""}</button></div>
-            <div className="category-chips" role="group" aria-label={t("Filter by category")}><button type="button" aria-pressed={exploreCategory==="all"} className={exploreCategory==="all"?"active":""} onClick={()=>setExploreCategory("all")}>{t("All categories")}</button>{productCategories.map(c=><button type="button" key={c.id} aria-pressed={exploreCategory===c.id} className={exploreCategory===c.id?"active":""} onClick={()=>setExploreCategory(c.id)}>{c.name}</button>)}</div>
+            <div className="material-filter-layout">
+              <aside className="material-filter-sidebar" aria-label={t("Filters")}>
+                <button type="button" className="material-filter-mobile" aria-expanded={filterOpen} aria-controls="material-filter-body" onClick={()=>setFilterOpen(v=>!v)}><Filter size={17}/> {t("Filters")} <ChevronDown size={16}/></button>
+                <div id="material-filter-body" className={filterOpen?"material-filter-body is-open":"material-filter-body"}>
+                  <div className="material-filter-heading"><strong>{t("Filters")}</strong><button type="button" onClick={resetMaterial}>{t("Reset")}</button></div>
+                  <details open><summary>{fl("Categories","Catégories")}</summary><label className="material-filter-check"><input type="radio" name="material-category" checked={exploreCategory==="all"} onChange={()=>chooseMaterialCategory("all")}/>{t("All categories")}</label>{productCategories.map(c=><label className="material-filter-check" key={c.id}><input type="radio" name="material-category" checked={exploreCategory===c.id} onChange={()=>chooseMaterialCategory(c.id)}/>{c.name}</label>)}</details>
+                  <details><summary>{fl("Subcategories","Sous-catégories")}</summary>{facetChecks("sub",values(p=>p.sub))}</details>
+                  <details open><summary>{fl("Brands","Marques")}</summary><input className="material-filter-input" aria-label={fl("Search brands","Rechercher une marque")} placeholder={fl("Search brands","Rechercher une marque")} value={brandSearch} onChange={e=>setBrandSearch(e.target.value)}/><div className="material-filter-options">{facetChecks("brand",values(p=>p.brand).filter(v=>v.toLowerCase().includes(brandSearch.toLowerCase())))}</div></details>
+                  <details open><summary>{fl("Price (€)","Prix (€)")}</summary><div className="material-price-inputs">{["min","max"].map(k=><label key={k}>{k==="min"?"Min":"Max"}<input type="number" min="0" step="any" value={filters[k]||""} onChange={e=>setFacet(k,e.target.value)}/></label>)}</div></details>
+                  <details><summary>{fl("Packaging","Conditionnement")}</summary>{facetChecks("unit",values(p=>materialPrice(p.id)?.unit),unitLabel)}</details>
+                  <details><summary>{fl("Retailers","Revendeurs")}</summary>{facetChecks("seller",values(p=>materialPrice(p.id)?.seller))}</details>
+                  <details><summary>{fl("Availability","Disponibilité")}</summary><label className="material-filter-check"><input type="checkbox" checked={!!filters.available} onChange={e=>setFacet("available",e.target.checked)}/>{fl("Observed in stock (not live)","En stock lors du relevé (non temps réel)")}</label></details>
+                  <details><summary>{fl("My equipment","Mon matériel")}</summary><label className="material-filter-check"><input type="checkbox" checked={exploreSaved} onChange={e=>setExploreSaved(e.target.checked)}/>{t("Saved")}</label><label className="material-filter-check"><input type="checkbox" checked={!!filters.owned} onChange={e=>setFacet("owned",e.target.checked)}/>{fl("Owned equipment","Matériel possédé")}</label></details>
+                  {specKeys.length>0&&<details><summary>{fl("Specifications","Caractéristiques techniques")}</summary>{specKeys.map(k=><details key={k}><summary>{k}</summary>{values(p=>p.specs?.[k]).map(v=>String(v)).filter((v,i,a)=>a.indexOf(v)===i).map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters.specs?.[k]||[]).includes(v)} onChange={()=>setFilters(f=>{const old=f.specs?.[k]||[];return {...f,specs:{...f.specs,[k]:old.includes(v)?old.filter(x=>x!==v):[...old,v]}}})}/>{v}</label>)}</details>)}</details>}
+                </div>
+              </aside>
+              <div className="material-filter-results">
+                <div className="material-result-count" aria-live="polite">{filteredProducts.length} {fl("products","produits")} <span>/ {materialProducts.length}</span></div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
             <div className="material-sections">{materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
@@ -249,9 +293,11 @@ function ProtectedTools({identity,destination}) {
                 </header>
                 <div className="product-grid">{sectionProducts.map(productCard)}</div>
               </section>)}</div>
-            {!displayProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
+            {!filteredProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
             <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: lowest among the offers reviewed, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
             <p className="catalogue-note"><Info size={14}/> {t("{n} products across {m} categories, compiled from manufacturer and press sources. Last checked {date}.",{n:materialProducts.length,m:productCategories.length,date:CHECKED_AT})}</p>
+              </div>
+            </div>
           </>}
           {exploreTab==="compare"&&<div className="panel compare-panel">
             <div className="compare-title"><GitCompareArrows size={24}/><div><h2>{t("Compare products")}</h2><p>{t("Side-by-side specifications from the catalogue.")}</p></div></div>
