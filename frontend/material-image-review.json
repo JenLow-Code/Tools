@@ -1616,5 +1616,685 @@
     "model": "Carbonphone RU-80",
     "reviewer": "JenLow founder — 2026-12-01",
     "approvalNote": "Founder accepted all 64 visuals."
+  },
+  {
+    "id": "ua-apollo-twin-x-gen2-duo",
+    "source": "ua-apollo-twin-x-gen2-duo-2.png",
+    "brand": "Universal Audio",
+    "model": "Apollo Twin X Gen 2 DUO",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/86f6f7ecb042fca821e55e8fd58248e3d4980949_UA_APTXDG2ESS.jpg?v=1795961204",
+      "page": "https://woodbrass.com/products/universal-audio-apollo-twin-x-duo-gen2-analog-classics-399429"
+    },
+    "original_sha256": "733e25aec864ba43e766bf7dbf74e2a261b4f8415a102540a8deede319fa0c95",
+    "source_sha256": "733e25aec864ba43e766bf7dbf74e2a261b4f8415a102540a8deede319fa0c95",
+    "output_sha256": "f77edb391e0ba57bcddc6f60f857e48be5fe80f93c5ac6a4167132b4d86b8773",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "rme-fireface-ufx-iii",
+    "source": "rme-fireface-ufx-iii-1.png",
+    "brand": "RME",
+    "model": "Fireface UFX III",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/4b1d48973a8fc07d241e51a8e49e740a46cc3a29_1RME_FIREFACE_UFXIII.jpg?v=1795995138",
+      "page": "https://woodbrass.com/products/rme-fireface-ufx-iii-373903"
+    },
+    "original_sha256": "4418b04881edc03be27e3a6524b69a1f813f561603fd8a90910a5d4d5c2335bf",
+    "source_sha256": "4418b04881edc03be27e3a6524b69a1f813f561603fd8a90910a5d4d5c2335bf",
+    "output_sha256": "9db9efd92c2d2b537f7bd5b612def80b318e663d2f6791a338802d7b9a7661da",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "arturia-audiofuse-16rig",
+    "source": "arturia-audiofuse-16rig-1.png",
+    "brand": "Arturia",
+    "model": "AudioFuse 16Rig",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/13b62823e1f0c1b1db27c8107b9334731dc1f25e_OAR_AUDIOFUSE16RIG_1.png?v=1796304708",
+      "page": "https://woodbrass.com/products/arturia-audiofuse-16rig-382115"
+    },
+    "original_sha256": "5e013d25ea0ad14897d26ae3714991c7b79891a936fda4883e4b103d22cece9e",
+    "source_sha256": "5e013d25ea0ad14897d26ae3714991c7b79891a936fda4883e4b103d22cece9e",
+    "output_sha256": "bcbe218257193f644cdebcab4d11b9f3b3270f50371ba668d163826864c25b63",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ssl-18",
+    "source": "ssl-18-2.png",
+    "brand": "Solid State Logic",
+    "model": "SSL 18",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/46cb200696c67680af8e4e7134f4090874a7c6d0_RSL_SSL18_2.jpg?v=1795966297",
+      "page": "https://woodbrass.com/products/solid-state-logic-ssl-18-404934"
+    },
+    "original_sha256": "0c45970b420c25450ecc03fe0fc2b95ddc92a7f2a37373efbeaa7a14865d2a2c",
+    "source_sha256": "0c45970b420c25450ecc03fe0fc2b95ddc92a7f2a37373efbeaa7a14865d2a2c",
+    "output_sha256": "d9327c23bda130e1dfbff8a7b521ad644957b8810b2f18388c66e899a43b7e50",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "beyerdynamic-dt770-pro-x",
+    "source": "beyerdynamic-dt770-pro-x-1.png",
+    "brand": "Beyerdynamic",
+    "model": "DT 770 PRO X",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9ac9e9f52f0962957a61ec8c52886932f26ae717_BEYERDYNAMIC_DT770PROX.jpg?v=1795985664",
+      "page": "https://woodbrass.com/products/beyerdynamic-dt-770-pro-x-389255"
+    },
+    "original_sha256": "a7f64c0566b0e1274aedde90acf074c2239192a6c60cf8bfac61da5804634b8b",
+    "source_sha256": "a7f64c0566b0e1274aedde90acf074c2239192a6c60cf8bfac61da5804634b8b",
+    "output_sha256": "35777213ec5debebcf58e7524144e717cd58dcf90975b285ce6c62bd52830e22",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "beyerdynamic-dt900-pro-x",
+    "source": "beyerdynamic-dt900-pro-x-1.png",
+    "brand": "Beyerdynamic",
+    "model": "DT 900 PRO X",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/f9cc9ec059e316782617efcc44e04bd4b34b2390_2BEYERDYNAMIC_DT900_PROX.jpg?v=1795961367",
+      "page": "https://woodbrass.com/products/beyerdynamic-dt-900-pro-x-354700"
+    },
+    "original_sha256": "e05688418283d0336e3fba0f9714b3b7c306b3fcc23698c7ebb7b5169888c37b",
+    "source_sha256": "e05688418283d0336e3fba0f9714b3b7c306b3fcc23698c7ebb7b5169888c37b",
+    "output_sha256": "91d7715bad58f302608c2179bb10ad6730d763ec6e7bdbf1f6e667ea33b2ce77",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "sennheiser-hd650",
+    "source": "sennheiser-hd650-1.png",
+    "brand": "Sennheiser",
+    "model": "HD 650",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/a152942c2c6d38a46eeb91e2ce84589b323311be_SENNHEISER_508825.jpg?v=1795939868",
+      "page": "https://woodbrass.com/products/sennheiser-hd-650-82426"
+    },
+    "original_sha256": "602f68bc4da5c268e4168f9078541b0b97eb8a72d5a63640633e522a4d83bdfb",
+    "source_sha256": "602f68bc4da5c268e4168f9078541b0b97eb8a72d5a63640633e522a4d83bdfb",
+    "output_sha256": "573bbddc618e731eb0d40f71dc97bd4ead92e3baf758f564950a3ea6a19eed62",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "spl-phonitor-x",
+    "source": "spl-phonitor-x-0.png",
+    "brand": "SPL",
+    "model": "Phonitor x",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://spl.audio/wp-content/uploads/Phonitor_x_front_black_2560-1536x589.png",
+      "page": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en"
+    },
+    "original_sha256": "58064938c530603d431a07bb2c7879b9b04cb4ef5ed7fb95ef0edb81c4d9d629",
+    "source_sha256": "58064938c530603d431a07bb2c7879b9b04cb4ef5ed7fb95ef0edb81c4d9d629",
+    "output_sha256": "c2cac341697e46009acf140dc0bc2d90f2a702cf188937c0eb8dc97b4bed3cae",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "yamaha-hs5",
+    "source": "yamaha-hs5-2.png",
+    "brand": "Yamaha",
+    "model": "HS5",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/e070b38c3c57d5acb72ceec56446b09b9d37dcc4_1YAMAHA_HS5_BK_1.jpg?v=1795985597",
+      "page": "https://woodbrass.com/products/yamaha-hs5-158015"
+    },
+    "original_sha256": "3ae02ead29d799ea4007d42cfc26da40561ecfdbd6053306ffc8d2616844b857",
+    "source_sha256": "3ae02ead29d799ea4007d42cfc26da40561ecfdbd6053306ffc8d2616844b857",
+    "output_sha256": "a537dbd2c00665fd289d6a95187699fd801fee9910d31e2a718c876ae075055f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "yamaha-hs8",
+    "source": "yamaha-hs8-2.png",
+    "brand": "Yamaha",
+    "model": "HS8",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/43d7be65a769f901af71c456194134a37bf62c3b_4YAMAHA_HS8_BK_1.jpg?v=1795995199",
+      "page": "https://woodbrass.com/products/yamaha-hs8-158017"
+    },
+    "original_sha256": "f563e3d17e8223444546f5dbe0a158de8a811a691e70e562ea2c75ef11b545db",
+    "source_sha256": "f563e3d17e8223444546f5dbe0a158de8a811a691e70e562ea2c75ef11b545db",
+    "output_sha256": "03f34fa968cf539dfa709ca6b7d8c1ba884cd413806ef29f10ebb0f0657dbf61",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "krk-rokit-rp5-g5",
+    "source": "krk-rokit-rp5-g5-1.png",
+    "brand": "KRK",
+    "model": "ROKIT 5 G5",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/668c193cdbee52b15802ff6e795148b18eb34486_RKR_RP5G5.png?v=1795966189",
+      "page": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346"
+    },
+    "original_sha256": "5552d8622756341ec9242e0f0c228303028d24e80f57c84088bfa1cd5ca633ff",
+    "source_sha256": "5552d8622756341ec9242e0f0c228303028d24e80f57c84088bfa1cd5ca633ff",
+    "output_sha256": "d0bd74e5a77648b1bc0080dce27fb1d06520cb48605872c06f40d0ba8998e717",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-shape-65",
+    "source": "focal-shape-65-1.png",
+    "brand": "Focal",
+    "model": "Shape 65",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/193dec74398f541375879696414f6a6a7e145970_RFC_SHAPE65_2.png?v=1796230089",
+      "page": "https://woodbrass.com/products/focal-shape-65-248532"
+    },
+    "original_sha256": "a2404e1f8cbf60b33ef3c78d275fc844f5fe1576727b63b821d05f0179233a26",
+    "source_sha256": "a2404e1f8cbf60b33ef3c78d275fc844f5fe1576727b63b821d05f0179233a26",
+    "output_sha256": "95532f531db093facff89a1d8e3b23f6dd70739f5376555472b34d1bf858106e",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "shure-sm7b",
+    "source": "shure-sm7b-1.png",
+    "brand": "Shure",
+    "model": "SM7B",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/8a7412c09a56a18d7fbe0dbe86a1c1a4cebbf104_SSF_SM7B.png?v=1796314761",
+      "page": "https://woodbrass.com/products/shure-sm7b-9415"
+    },
+    "original_sha256": "b316614650c544ef9801c18480fc491d7ad2a8953f3afa196c489dde2bab73bd",
+    "source_sha256": "b316614650c544ef9801c18480fc491d7ad2a8953f3afa196c489dde2bab73bd",
+    "output_sha256": "17839a41518c778c18deca8a741f8e0d8f18d10b727b1139378267dacd8aa2a8",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "akg-c414-xlii",
+    "source": "akg-c414-xlii-1.png",
+    "brand": "AKG",
+    "model": "C414 XLII",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/99a1062a1034bc9c21db969a85c9969092c4ee5c_1AKG_C414_XLII.jpg?v=1795942205",
+      "page": "https://woodbrass.com/products/akg-c414-xlii-17290"
+    },
+    "original_sha256": "7c5f0473e54bc6f9d205146f65a50f9b2d3dc01dd8455af1a0d30327b1b95682",
+    "source_sha256": "7c5f0473e54bc6f9d205146f65a50f9b2d3dc01dd8455af1a0d30327b1b95682",
+    "output_sha256": "9736da14ea4915fb7e0c92ca87bc68a2a14a046c5986af0b77436dca206fed66",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focusrite-isa-one",
+    "source": "focusrite-isa-one-2.png",
+    "brand": "Focusrite",
+    "model": "ISA One",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/5821e5dfcc9fff5da3d12a3cb57a226a36a16abb_RFO_ISA_ONE_2.png?v=1796024016",
+      "page": "https://woodbrass.com/products/focusrite-isa-one-138562"
+    },
+    "original_sha256": "d39fcf4b39c9e219c6ee74f5c3d749fecc68152e9aa1bf71698137270ecf75a1",
+    "source_sha256": "d39fcf4b39c9e219c6ee74f5c3d749fecc68152e9aa1bf71698137270ecf75a1",
+    "output_sha256": "72c02460e82a1000d6844d5271b21b0057905917ec107d4ff0878455c805f26f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ams-neve-1073spx",
+    "source": "ams-neve-1073spx-1.png",
+    "brand": "AMS Neve",
+    "model": "1073SPX",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/7c7f34aa364bb8df5ee00310d31e3345c4f9841d_AMSNEVE_1073SPX.jpg?v=1795963690",
+      "page": "https://woodbrass.com/products/ams-neve-1073spx-350482"
+    },
+    "original_sha256": "ab8d968f089b9e1ad05afdd58624cb791f179f28a9247237b103546e1d824bfc",
+    "source_sha256": "ab8d968f089b9e1ad05afdd58624cb791f179f28a9247237b103546e1d824bfc",
+    "output_sha256": "9c141a25508c7c7e480dfaec871166091df6c5e4861af41485f0a4b865d8cb15",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "warm-audio-wa76-d",
+    "source": "warm-audio-wa76-d-1.png",
+    "brand": "Warm Audio",
+    "model": "WA76-D",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/96e63ac823b5e007493b8ea0ccd50fcc9cb4f78f_1WARM_7248301W16007.jpg?v=1795995221",
+      "page": "https://woodbrass.com/products/warm-audio-wa76-d-402393"
+    },
+    "original_sha256": "bcd6a0f5d5887c157c7a924cc9e3e737cf5fcf8b9e6a4d492e12194b5134726b",
+    "source_sha256": "bcd6a0f5d5887c157c7a924cc9e3e737cf5fcf8b9e6a4d492e12194b5134726b",
+    "output_sha256": "ad9ca338c635db7549a7f8681fe3c13bd348101b50502588f18284e052378a99",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "empirical-labs-el8-x",
+    "source": "empirical-labs-el8-x-0.png",
+    "brand": "Empirical Labs",
+    "model": "EL8-X Distressor",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://www.milkaudiostore.com/uploads/2024/05/15/thumb/s/empirical-labs-el8-x-distressor-front-view-75552-v1.jpg",
+      "page": "https://www.milkaudiostore.com/fr/shop/empirical-labs-el8x-distressor/"
+    },
+    "original_sha256": "5479b4cb1f179b813a16e1218f4af997c19d26e2b56b551c653ad35c97809c8e",
+    "source_sha256": "5479b4cb1f179b813a16e1218f4af997c19d26e2b56b551c653ad35c97809c8e",
+    "output_sha256": "f6365f4af58073f2b1a1026b349f6d7d2eeb477ae4a3838abf31d2d241654616",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ableton-live12-suite",
+    "source": "ableton-live12-suite-2.png",
+    "brand": "Ableton",
+    "model": "Live 12 Suite",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9ffbe8b444bbe3a6d899ace14584d19b776ed2cf_ABLETON_LIVE_12_SUITE_1.jpg?v=1795985525",
+      "page": "https://woodbrass.com/products/ableton-live-12-suite-390098"
+    },
+    "original_sha256": "fd025e4551dd5482e95f47596135215019eadcc7a76f26de94bd3a366d40f342",
+    "source_sha256": "fd025e4551dd5482e95f47596135215019eadcc7a76f26de94bd3a366d40f342",
+    "output_sha256": "be6319607dca14ff6fa7b37fbade900377b009eeec50d03e3f8fa5992119fc15",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "apple-logic-pro",
+    "source": "apple-logic-pro-2.png",
+    "brand": "Apple",
+    "model": "Logic Pro",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/3f/4c/c03f4c14-c6a2-9598-41a7-1045f48c2305/FR_03_20261005__U007c_Logic_Pro_Mac__U007c_MBP16__U007c_Unified_Browser__U0028Loop_U0029__U00282880x1800_No_Alpha_U0029.png/626x392bb.webp",
+      "page": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12"
+    },
+    "original_sha256": "2feb97316b6c21de00b89333151052a8ff5f54d41ba4105c371cda6b82327a23",
+    "source_sha256": "2feb97316b6c21de00b89333151052a8ff5f54d41ba4105c371cda6b82327a23",
+    "output_sha256": "6af617c532e1c9cc9ce71c7e84837fb5c339aa971f1a9758dfd01dfbf01e364c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "akai-mpk-mini-iv",
+    "source": "akai-mpk-mini-iv-1.png",
+    "brand": "Akai Professional",
+    "model": "MPK Mini IV",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/f0d67e4d1f6372be411e507846b14db76c66e368_KAP_MPKMINI4_B.jpg?v=1796282282",
+      "page": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297"
+    },
+    "original_sha256": "003bb1226eafe01ae909be2ea1284d338995d961f7ee4cc83b22bfe9a14c0396",
+    "source_sha256": "003bb1226eafe01ae909be2ea1284d338995d961f7ee4cc83b22bfe9a14c0396",
+    "output_sha256": "f67f3f1bc2b335e8cf8a0499af1eb089f0dd9ac9d2a9567ffdc6884a5aef320f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "arturia-keystep-pro",
+    "source": "arturia-keystep-pro-1.png",
+    "brand": "Arturia",
+    "model": "KeyStep Pro",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c3e4b22c214d98e60b49fca8004047c9ee2c5799_OAR_KEYSTEP_PRO.png?v=1796227354",
+      "page": "https://woodbrass.com/products/arturia-keystep-pro-313874"
+    },
+    "original_sha256": "a9900eef91320d36642028baf17e74b2ea89123b134d7a1afc1c6b104aacdcd3",
+    "source_sha256": "a9900eef91320d36642028baf17e74b2ea89123b134d7a1afc1c6b104aacdcd3",
+    "output_sha256": "871f230fdfdc1b11adcb77cb8d363bc76505a901829612189620e03cf5f301ab",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ssl-uf8",
+    "source": "ssl-uf8-1.png",
+    "brand": "Solid State Logic",
+    "model": "UF8",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9bf12e19c2d8fd3cc3fd1a6e1bdc4b1f14047312_RSL_UF8.png?v=1796282254",
+      "page": "https://woodbrass.com/products/solid-state-logic-uf8-344510"
+    },
+    "original_sha256": "c79637d45c64383ca7d20a6f69ccabbfa6971555e00e186bbdc2ad347e996c96",
+    "source_sha256": "c79637d45c64383ca7d20a6f69ccabbfa6971555e00e186bbdc2ad347e996c96",
+    "output_sha256": "0417a826074e7b260a9968fe3e219104f3d58ff057ee1d759635c1f73181efc0",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zoom-h6essential",
+    "source": "zoom-h6essential-2.png",
+    "brand": "Zoom",
+    "model": "H6essential",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/08f06de1748e2f4f10f76d016fd8ab17d3b1eb4a_ZOOM_H6E_1.jpg?v=1795988092",
+      "page": "https://woodbrass.com/products/zoom-h6essential-388568"
+    },
+    "original_sha256": "b5c788d1c4d4b735e0fecf7b1ee256e76efcfcd76ff564c2436a8ae73430d066",
+    "source_sha256": "b5c788d1c4d4b735e0fecf7b1ee256e76efcfcd76ff564c2436a8ae73430d066",
+    "output_sha256": "ad0d3f57376d7b7a875543091c6d10b682a30a3c1d589692d4aa855fbdd05095",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zoom-f6",
+    "source": "zoom-f6-1.png",
+    "brand": "Zoom",
+    "model": "F6",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/dd7bdf261af3c6e304f17ea0e3680a568edbdbc1_ZOOM_F6.jpg?v=1795930532",
+      "page": "https://woodbrass.com/products/zoom-f6-305977"
+    },
+    "original_sha256": "ecd2598d2055b45e2d206ca9227a3878f6af390f87add7904844d9dfb39575fe",
+    "source_sha256": "ecd2598d2055b45e2d206ca9227a3878f6af390f87add7904844d9dfb39575fe",
+    "output_sha256": "7392b53767d8e057bef850750df5c40149f04290611b3466a7a800570c5504f9",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "tascam-portacapture-x8",
+    "source": "tascam-portacapture-x8-1.png",
+    "brand": "Tascam",
+    "model": "Portacapture X8",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c8495ce947ea6ea42b12dcb7fe2c4eaaae80ece4_TASCAM_PORTACAPTURE_X8_7ec848f7-39fd-4f86-a5a5-bd368a0bc34f.jpg?v=1795935132",
+      "page": "https://woodbrass.com/products/tascam-portacapture-x8-355331"
+    },
+    "original_sha256": "0aff9c0fccc56315ca9a297d921b8ed24d5944d844fb25c6f78b28ba47cfe123",
+    "source_sha256": "0aff9c0fccc56315ca9a297d921b8ed24d5944d844fb25c6f78b28ba47cfe123",
+    "output_sha256": "304565838ca0dc5f32cad6743fe12349cc1465e4239660107338fc01101e28c2",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "sound-devices-mixpre6-ii",
+    "source": "sound-devices-mixpre6-ii-1.png",
+    "brand": "Sound Devices",
+    "model": "MixPre-6 II",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c19a00352be2b1d84b407d782861416991cd2806_SS_MIXPRE6II.jpg?v=1795919075",
+      "page": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561"
+    },
+    "original_sha256": "f1aec2fbfd9020dd304ae9169fbb71ca676277dc7e1af90c6139be1bec9f17b5",
+    "source_sha256": "f1aec2fbfd9020dd304ae9169fbb71ca676277dc7e1af90c6139be1bec9f17b5",
+    "output_sha256": "776cbe5902fc5bf634563beda9a46e9b2efdcb79b0beed6cc1813e7fa3528692",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ssl-big-six",
+    "source": "ssl-big-six-1.png",
+    "brand": "Solid State Logic",
+    "model": "BiG SiX",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/a139029478ee2dce542af55708bccd584242310e_RSL_BIG_SIX.png?v=1796110371",
+      "page": "https://woodbrass.com/products/solid-state-logic-big-six-355439"
+    },
+    "original_sha256": "08019d68f87662d6ae88fbe6c09a987ec22ff0c96a5686d56b1d28a52b78a748",
+    "source_sha256": "08019d68f87662d6ae88fbe6c09a987ec22ff0c96a5686d56b1d28a52b78a748",
+    "output_sha256": "09493c83bf861416cb1f89541c13d6722a84a787af6f523fa52af0600f56108b",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "tascam-model12",
+    "source": "tascam-model12-2.png",
+    "brand": "Tascam",
+    "model": "Model 12",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/dd021c1e236c250cab6cdf99553004d7467517d4_1TASCAM_MODEL_12_1.jpg?v=1795939802",
+      "page": "https://woodbrass.com/products/tascam-model-12-314718"
+    },
+    "original_sha256": "318c4e475c129b2c609f02abf5d362e70a0853d990053d9f0e7efbb60e5d758e",
+    "source_sha256": "318c4e475c129b2c609f02abf5d362e70a0853d990053d9f0e7efbb60e5d758e",
+    "output_sha256": "16c80a6f221592821f7119e5903ad3c32b71a4c92aec25ffbf4c7985deedb118",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "yamaha-dm3",
+    "source": "yamaha-dm3-1.png",
+    "brand": "Yamaha",
+    "model": "DM3",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/6d1c6b4c16e6dc92c41e9791040918f90d4d95b8_YAMAHA_DM3.jpg?v=1795914249",
+      "page": "https://woodbrass.com/products/yamaha-dm3-377123"
+    },
+    "original_sha256": "cdd3428ddfe33ca4eaee005eedd98504c9255cfd64fc5a36fd1d0678699219fb",
+    "source_sha256": "cdd3428ddfe33ca4eaee005eedd98504c9255cfd64fc5a36fd1d0678699219fb",
+    "output_sha256": "96af2ca80550720e92aaa562693cd180df9fde53d85dc141b9c6693c0ca7ba5a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "allen-heath-cq18t",
+    "source": "allen-heath-cq18t-0.png",
+    "brand": "Allen & Heath",
+    "model": "CQ-18T",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/8935c598381108def9d51d1f2ac8c6f1363de9d4_SAH_CQ_18T.png?height=1200&pad_color=ffffff&v=1796204832&width=1200",
+      "page": "https://woodbrass.com/products/allen-heath-cq-18t-382004"
+    },
+    "original_sha256": "fe75eb7ea78636e5a38e6af94c607a51fb5ac8a62ffefb3f46dac019610d08d9",
+    "source_sha256": "fe75eb7ea78636e5a38e6af94c607a51fb5ac8a62ffefb3f46dac019610d08d9",
+    "output_sha256": "b01f7b8d4f38d8215742cca4d98acbf76c9c65c1884d4cce394a9224f0578312",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ssl-alpha8",
+    "source": "ssl-alpha8-2.png",
+    "brand": "Solid State Logic",
+    "model": "Alpha 8",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/aa509232cb75767a7d27a405c4d2c60f7e1920f1_RSL_SSLALPHA8_2.jpg?v=1795949454",
+      "page": "https://woodbrass.com/products/solid-state-logic-ssl-alpha-8-404935"
+    },
+    "original_sha256": "d818a54340aace0057d40f201cf28427badd3fa21d045e2f7e9a3f9649fbe617",
+    "source_sha256": "d818a54340aace0057d40f201cf28427badd3fa21d045e2f7e9a3f9649fbe617",
+    "output_sha256": "b6c11c0e08f719af775dbd74a1b308d996943109f5850f12e10bc5d3e8f20a68",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focusrite-clarett-plus-octopre",
+    "source": "focusrite-clarett-plus-octopre-0.png",
+    "brand": "Focusrite",
+    "model": "Clarett+ OctoPre",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://cdn11.bigcommerce.com/s-7exlzlf13h/images/stencil/1280x1280/products/145/526/Clarett_OctoPre-frontelevated-2400-2400__59799.1676374979.png?c=3",
+      "page": "https://us.focusrite.com/products/clarett-plus-octopre"
+    },
+    "original_sha256": "19fd987e2da9093019d5cbc9ef877962e56b618aeed9f7d67a6df4c9c30fe19e",
+    "source_sha256": "19fd987e2da9093019d5cbc9ef877962e56b618aeed9f7d67a6df4c9c30fe19e",
+    "output_sha256": "9ccf02f2cd73c305bc382b3d11a8fa0eed8c8e562fa05e4adf449671c709bbf2",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "lynx-hilo2",
+    "source": "lynx-hilo2-0.png",
+    "brand": "Lynx",
+    "model": "Hilo 2",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — assistant visual review, 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public manufacturer or retailer product photograph, credited source; independent reproduction licence not verified. Publisher requested use of retailer product pages.",
+    "source_catalogue": {
+      "url": "https://wrdtunes.com/cdn/shop/files/LynxStudioHilo2USB1.jpg?v=1755091688&width=1920",
+      "page": "https://wrdtunes.com/fr/products/lynx-studio-hilo-2-usb"
+    },
+    "original_sha256": "273066d2dace65b8cc6b963becbf9e571568e9a0ef90b647d607dbbb4392886d",
+    "source_sha256": "273066d2dace65b8cc6b963becbf9e571568e9a0ef90b647d607dbbb4392886d",
+    "output_sha256": "c26a1c2e2f321f80dd2c973c07457f7ff709e0a0ebfe55f07ca5624a6293b69c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]
