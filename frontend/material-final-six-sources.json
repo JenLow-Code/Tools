@@ -1,0 +1,117 @@
+{
+  "direct": {
+    "universal-audio-volt-1": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/universal_audio_volt_1.htm",
+        "title": "Universal Audio Volt 1 USB Recording Studio"
+      }
+    ],
+    "akai-professional-mpd226": [
+      {
+        "vendor": "Cultura",
+        "url": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+        "title": "Akai MPD226"
+      }
+    ],
+    "lynx-aurora-n-16": [
+      {
+        "vendor": "Music Store",
+        "url": "https://www.musicstore.com/fr_FR/EUR/Lynx-Studio-Technology-Auroran-16-USB/art-REC0013406-000",
+        "title": "Lynx Aurora(n) 16 USB"
+      },
+      {
+        "vendor": "Audiofanzine",
+        "url": "https://fr.audiofanzine.com/can-cna/lynx-studio-technology/aurora-n-16-usb/",
+        "title": "Lynx Aurora(n) 16 USB"
+      }
+    ],
+    "apogee-symphony-i-o-mkii-2x6se": [
+      {
+        "vendor": "Professional Audio Design",
+        "url": "https://www.proaudiodesign.com/products/apogee-symphony-io-mkii-chassis-with-2x6-analog-io-8x8-optical-aes-io-2-ch-spdif",
+        "title": "Apogee Symphony I/O MkII 2x6 SE"
+      },
+      {
+        "vendor": "Andertons",
+        "url": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/",
+        "title": "Apogee Symphony I/O MkII 2x6 SE"
+      }
+    ]
+  },
+  "official": {
+    "universal-audio-volt-1": [
+      "https://www.uaudio.com/products/volt-1-usb-audio-interface"
+    ],
+    "cockos-reaper": [
+      "https://www.reaper.fm/"
+    ],
+    "akai-professional-mpd226": [
+      "https://reverb.com/fr/p/akai-mpd226"
+    ],
+    "prism-sound-dream-ada-128": [
+      "https://www.prismsound.io/products/ada-128/"
+    ],
+    "lynx-aurora-n-16": [
+      "https://www.lynxstudio.com/products/aurora-n/"
+    ]
+  },
+  "explicit": {
+    "universal-audio-volt-1": [
+      [
+        "https://www.uaudio.com/cdn/shop/files/volt_1_gallery_1_30b92327-a92a-4229-9edd-0334553091b9.png?v=1776197133&width=2048",
+        "https://www.uaudio.com/products/volt-1-usb-audio-interface",
+        "Volt 1 USB Audio Interface",
+        "manufacturer"
+      ],
+      [
+        "https://www.uaudio.com/cdn/shop/files/volt_1_gallery_2_57957ec2-32ad-45d8-a162-136fd27114d9.png?v=1776197133&width=2048",
+        "https://www.uaudio.com/products/volt-1-usb-audio-interface",
+        "Volt 1 USB Audio Interface",
+        "manufacturer"
+      ]
+    ],
+    "prism-sound-dream-ada-128": [
+      [
+        "https://www.prismsound.io/wp-content/uploads/2022/05/product-hdr-ada128-front-v3.png",
+        "https://www.prismsound.io/products/ada-128/",
+        "DREAM ADA-128",
+        "manufacturer"
+      ],
+      [
+        "https://www.prismsound.io/wp-content/uploads/2023/03/dream-ada-128-front-view-download-768x211.png",
+        "https://www.prismsound.io/products/ada-128/",
+        "DREAM ADA-128",
+        "manufacturer"
+      ]
+    ],
+    "cockos-reaper": [
+      [
+        "https://www.reaper.fm/v7img/lanes.gif",
+        "https://www.reaper.fm/",
+        "REAPER 7",
+        "manufacturer"
+      ],
+      [
+        "https://www.reaper.fm/v7img/usability.gif",
+        "https://www.reaper.fm/",
+        "REAPER 7",
+        "manufacturer"
+      ]
+    ],
+    "akai-professional-mpd226": [
+      [
+        "https://rvb-img.reverb.com/i/s--inBYiEiI--/quality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain/ihoejvgzgy1pq05wm4rj.jpg",
+        "https://reverb.com/fr/p/akai-mpd226",
+        "Akai MPD226",
+        "merchant"
+      ],
+      [
+        "https://rvb-img.reverb.com/i/s--vg6emT37--/quality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain/rj7gssfkjd01q1kfx9wc.jpg",
+        "https://reverb.com/fr/p/akai-mpd226",
+        "Akai MPD226",
+        "merchant"
+      ]
+    ]
+  }
+}
