@@ -1,0 +1,25 @@
+name: Material remaining 35 contact review
+on:
+  push:
+    branches: [feat/material-second-lot-remaining-35]
+    paths: ['.github/workflows/material-remaining-35-contact-review.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-35
+          run-id: 47207121014
+          github-token: ${{ github.token }}
+          path: review
+      - name: Expose contact sheets for review
+        run: |
+          python - <<'PY'
+          import base64,pathlib
+          for p in sorted(pathlib.Path('review').glob('sheet-*.jpg')):
+              print('CONTACT '+p.name+' '+base64.b64encode(p.read_bytes()).decode())
+          PY
