@@ -299,7 +299,7 @@ function ProtectedTools({identity,destination}) {
                 <div className="product-grid">{sectionProducts.map(productCard)}</div>
               </section>)}</div>
             {!filteredProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
-            <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: lowest among the offers reviewed, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
+            <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: seller observations, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
             <p className="catalogue-note"><Info size={14}/> {t("{n} products across {m} categories, compiled from manufacturer and press sources. Last checked {date}.",{n:materialProducts.length,m:productCategories.length,date:CHECKED_AT})}</p>
               </div>
             </div>
