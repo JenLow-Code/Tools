@@ -42,7 +42,13 @@
         "url": "https://www.sonovente.com/focal-listen-professional-p60457.html"
       }
     ],
-    "lake-people-g103-d-4": [],
+    "lake-people-g103-d-4": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/lake_people_g103_d4_dante.htm?type=manufacturer",
+        "title": "direct candidate"
+      }
+    ],
     "pmc-result6": [
       {
         "vendor": "Thomann",
@@ -237,6 +243,11 @@
     ],
     "tascam-model-2400": [
       {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/tascam_model_2400.htm",
+        "title": "direct candidate"
+      },
+      {
         "vendor": "Woodbrass",
         "url": "https://woodbrass.com/products/tascam-model-2400-407588",
         "title": "Model 2400"
@@ -251,6 +262,11 @@
       }
     ],
     "soundcraft-notepad-12fx": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/soundcraft_notepad_12fx.htm",
+        "title": "direct candidate"
+      },
       {
         "vendor": "Woodbrass",
         "url": "https://woodbrass.com/products/soundcraft-notepad-12fx-255897",
@@ -270,6 +286,11 @@
       }
     ],
     "cranborne-audio-500adat": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/cranborne_audio_500adat.htm",
+        "title": "direct candidate"
+      },
       {
         "vendor": "Woodbrass",
         "url": "https://woodbrass.com/products/cranborne-audio-500adat-353073",
