@@ -1,0 +1,689 @@
+{
+  "purpose": "Editorial intake only; never a runtime catalogue source",
+  "approval": "User approved selection, not visual assets or publication",
+  "market": "FR",
+  "currency": "EUR",
+  "checkedAt": "2026-12-03",
+  "entries": [
+    {
+      "id": "ua-apollo-twin-x-gen2-duo",
+      "category": "interfaces",
+      "brand": "Universal Audio",
+      "model": "Apollo Twin X Gen 2 DUO",
+      "manufacturerUrl": "https://www.uaudio.com/products/apollo-twin-x",
+      "merchantCandidate": "https://www.thomann.fr/universal_audio_apollo_twin_x_duo_gen2_ess.htm",
+      "specDraft": "Thunderbolt 3; 10 × 6; 2 préamplis Unison; DSP DUO; 24 bits/192 kHz",
+      "variant": "Pack Analog Classics standard, pas AC Pro ni QUAD",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "rme-fireface-ufx-iii",
+      "category": "interfaces",
+      "brand": "RME",
+      "model": "Fireface UFX III",
+      "manufacturerUrl": "https://rme-audio.de/fireface-ufx-3.html",
+      "merchantCandidate": "https://www.thomann.fr/rme_fireface_ufx_iii.htm",
+      "specDraft": "USB 3; 94 entrées/94 sorties; MADI 64 canaux; TotalMix FX; 24 bits/192 kHz",
+      "variant": "Ne pas confondre avec UFX II ou UFX+",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "arturia-audiofuse-16rig",
+      "category": "interfaces",
+      "brand": "Arturia",
+      "model": "AudioFuse 16Rig",
+      "manufacturerUrl": "https://www.arturia.com/fr/products/audio/audiofuse-16rig/details",
+      "merchantCandidate": "https://www.thomann.fr/arturia_audiofuse_16rig.htm",
+      "specDraft": "16 entrées/12 sorties analogiques; audio/MIDI; usage autonome",
+      "variant": "Version standard",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ssl-18",
+      "category": "interfaces",
+      "brand": "Solid State Logic",
+      "model": "SSL 18",
+      "manufacturerUrl": "https://solidstatelogic.com/products/ssl-18",
+      "merchantCandidate": "https://www.thomann.fr/ssl_18.htm",
+      "specDraft": "Interface USB en rack; extension ADAT; sortie Word Clock",
+      "variant": "Pas SSL 12",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "category": "casques",
+      "brand": "Beyerdynamic",
+      "model": "DT 770 PRO X",
+      "manufacturerUrl": "https://global.beyerdynamic.com/p/dt-770-pro-x",
+      "merchantCandidate": "https://www.thomann.fr/beyerdynamic_dt_770_pro_x.htm",
+      "specDraft": "Fermé; 48 Ω; 5–40000 Hz; câble amovible",
+      "variant": "Pas DT 770 PRO classique ni édition différente",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "beyerdynamic-dt900-pro-x",
+      "category": "casques",
+      "brand": "Beyerdynamic",
+      "model": "DT 900 PRO X",
+      "manufacturerUrl": "https://europe.beyerdynamic.com/p/dt-900-pro-x",
+      "merchantCandidate": "https://www.thomann.fr/beyerdynamic_dt_900_pro_x.htm",
+      "specDraft": "Ouvert; transducteurs STELLAR.45",
+      "variant": "Casque seul",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "sennheiser-hd650",
+      "category": "casques",
+      "brand": "Sennheiser",
+      "model": "HD 650",
+      "manufacturerUrl": "https://eu.sennheiser-hearing.com/fr-fr/collections/wired-headphones/products/hd-650",
+      "merchantCandidate": "https://www.thomann.fr/sennheiser_hd_650_new_version_2019.htm",
+      "specDraft": "Ouvert; 300 Ω",
+      "variant": "Casque seul",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "spl-phonitor-x",
+      "category": "casques",
+      "brand": "SPL",
+      "model": "Phonitor x",
+      "manufacturerUrl": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en",
+      "merchantCandidate": "https://www.thomann.fr/spl_phonitor_x.htm",
+      "specDraft": "Amplificateur casque analogique; Phonitor Matrix",
+      "variant": "Version sans DAC; noir si disponible; ne pas comparer avec DAC768xs",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "yamaha-hs5",
+      "category": "monitoring",
+      "brand": "Yamaha",
+      "model": "HS5",
+      "manufacturerUrl": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/",
+      "merchantCandidate": "https://www.thomann.fr/yamaha_hs_5.htm",
+      "specDraft": "Actif deux voies; 5 pouces; 70 W; 54 Hz–30 kHz (-10 dB)",
+      "variant": "Noir, enceinte seule",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "yamaha-hs8",
+      "category": "monitoring",
+      "brand": "Yamaha",
+      "model": "HS8",
+      "manufacturerUrl": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/",
+      "merchantCandidate": "https://www.thomann.fr/yamaha_hs_8.htm",
+      "specDraft": "Actif deux voies; 8 pouces; 120 W; 38 Hz–30 kHz (-10 dB)",
+      "variant": "Noir, enceinte seule",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "krk-rokit-rp5-g5",
+      "category": "monitoring",
+      "brand": "KRK",
+      "model": "ROKIT 5 G5",
+      "manufacturerUrl": "https://www.krkmusic.com/products/rokit-5-generation-five-powered-studio-monitor",
+      "merchantCandidate": "https://www.thomann.fr/krk_rokit_rp5_g5.htm",
+      "specDraft": "Monitoring actif; génération 5; 25 réglages EQ",
+      "variant": "Enceinte seule, pas G4 ni paire",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focal-shape-65",
+      "category": "monitoring",
+      "brand": "Focal",
+      "model": "Shape 65",
+      "manufacturerUrl": "https://www.focal.com/products/shape-65",
+      "merchantCandidate": "https://www.thomann.fr/focal_shape_65.htm",
+      "specDraft": "Monitoring actif deux voies; 6,5 pouces",
+      "variant": "Enceinte seule, pas Shape Twin",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "shure-sm7b",
+      "category": "microphones",
+      "brand": "Shure",
+      "model": "SM7B",
+      "manufacturerUrl": "https://www.shure.com/fr-FR/produits/microphones/sm7b",
+      "merchantCandidate": "https://www.thomann.fr/shure_sm_7b.htm",
+      "specDraft": "Dynamique vocal; réglages de réponse; blindage",
+      "variant": "Micro seul, pas SM7dB ni kit bras",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "neumann-tlm103",
+      "category": "microphones",
+      "brand": "Neumann",
+      "model": "TLM 103",
+      "manufacturerUrl": "https://www.neumann.com/en-gb/products/microphones/tlm-103/",
+      "merchantCandidate": "https://www.thomann.fr/neumann_tlm_103.htm",
+      "specDraft": "Condensateur cardioïde; 20 Hz–20 kHz; bruit 7 dB-A; SPL 138 dB",
+      "variant": "Nickel, un micro; vérifier variante et accessoires",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "neumann-u87-ai",
+      "category": "microphones",
+      "brand": "Neumann",
+      "model": "U 87 Ai",
+      "manufacturerUrl": "https://www.neumann.com/en/products/microphones/u-87-ai",
+      "merchantCandidate": "https://www.thomann.fr/neumann_u87_ai.htm",
+      "specDraft": "Condensateur studio à directivités multiples",
+      "variant": "Nickel, un micro; pas paire ni Studio Set",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "akg-c414-xlii",
+      "category": "microphones",
+      "brand": "AKG",
+      "model": "C414 XLII",
+      "manufacturerUrl": "https://global.akg.com/3059X00060.html",
+      "merchantCandidate": "https://www.thomann.fr/akg_c414_xlii.htm",
+      "specDraft": "Condensateur; 9 directivités; atténuateurs -6/-12/-18 dB",
+      "variant": "Un micro; exclure paire stéréo et XLS",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focusrite-isa-one",
+      "category": "traitement",
+      "brand": "Focusrite",
+      "model": "ISA One",
+      "manufacturerUrl": "https://focusrite.com/products/isa-one",
+      "merchantCandidate": "https://www.thomann.fr/focusrite_isa_one.htm",
+      "specDraft": "Préampli micro et DI indépendante; conversion A/N optionnelle",
+      "variant": "Version analogique, sans carte numérique additionnelle",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ams-neve-1073spx",
+      "category": "traitement",
+      "brand": "AMS Neve",
+      "model": "1073SPX",
+      "manufacturerUrl": "https://www.ams-neve.com/outboard/1073spx/",
+      "merchantCandidate": "https://www.thomann.fr/ams_neve_1073spx.htm",
+      "specDraft": "Préampli classe A; gain micro jusqu’à 80 dB; EQ 3 bandes; rack 1U",
+      "variant": "Pas SPX-D",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "warm-audio-wa76-d",
+      "category": "traitement",
+      "brand": "Warm Audio",
+      "model": "WA76-D",
+      "manufacturerUrl": "https://warmaudio.com/wa76-d",
+      "merchantCandidate": "https://www.thomann.fr/warm_audio_wa76_d.htm",
+      "specDraft": "Compresseur FET mono; mix parallèle; filtre sidechain",
+      "variant": "Pas WA76-D2 deux canaux",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "empirical-labs-el8-x",
+      "category": "traitement",
+      "brand": "Empirical Labs",
+      "model": "EL8-X Distressor",
+      "manufacturerUrl": "https://www.empiricallabs.com/distressor/",
+      "merchantCandidate": "https://www.thomann.fr/empirical_labs_el8_x.htm",
+      "specDraft": "Compresseur mono; version X à confirmer par fiche fabricant",
+      "variant": "Pas EL8 standard, paire stéréo ni édition anniversaire",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ableton-live12-suite",
+      "category": "logiciels",
+      "brand": "Ableton",
+      "model": "Live 12 Suite",
+      "manufacturerUrl": "https://www.ableton.com/fr/live/",
+      "merchantCandidate": "https://www.thomann.fr/ableton_live_12_suite.htm",
+      "specDraft": "DAW; vues Session/Arrangement; édition Suite; Max for Live",
+      "variant": "Licence complète non EDU, non upgrade; préciser éventuelle mise à niveau vers Live 13",
+      "unit": "license",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "apple-logic-pro",
+      "category": "logiciels",
+      "brand": "Apple",
+      "model": "Logic Pro",
+      "manufacturerUrl": "https://www.apple.com/fr/logic-pro/",
+      "merchantCandidate": "https://apps.apple.com/fr/app/logic-pro/id634148309",
+      "specDraft": "DAW Mac; enregistrement audio/MIDI; instruments et effets",
+      "variant": "Achat autonome Mac, pas abonnement Apple Creator Studio ni iPad",
+      "unit": "license",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "avid-pro-tools-studio",
+      "category": "logiciels",
+      "brand": "Avid",
+      "model": "Pro Tools Studio",
+      "manufacturerUrl": "https://www.avid.com/pro-tools",
+      "merchantCandidate": "https://www.thomann.fr/avid_pro_tools_studio_perpetual.htm",
+      "specDraft": "DAW; 512 pistes audio, 1024 MIDI; mixage immersif selon fiche actuelle",
+      "variant": "Licence perpétuelle complète, pas abonnement ni renouvellement; vérifier édition",
+      "unit": "license",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "steinberg-cubase-pro15",
+      "category": "logiciels",
+      "brand": "Steinberg",
+      "model": "Cubase Pro 15",
+      "manufacturerUrl": "https://www.steinberg.net/cubase/new-features/new-in-15/",
+      "merchantCandidate": "https://www.thomann.fr/steinberg_cubase_pro_15.htm",
+      "specDraft": "DAW; édition Pro 15; séquenceur de motifs et séparation de stems",
+      "variant": "Licence complète 15; ne pas substituer Cubase 16",
+      "unit": "license",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "akai-mpk-mini-iv",
+      "category": "midi",
+      "brand": "Akai Professional",
+      "model": "MPK Mini IV",
+      "manufacturerUrl": "https://www.akaipro.com/mpk-mini-4/",
+      "merchantCandidate": "https://www.thomann.fr/akai_mpk_mini_iv.htm",
+      "specDraft": "Clavier MIDI compact; modèle IV",
+      "variant": "Pas MK3 ni Mini Plus; caractéristiques détaillées à confirmer",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "arturia-keystep-pro",
+      "category": "midi",
+      "brand": "Arturia",
+      "model": "KeyStep Pro",
+      "manufacturerUrl": "https://www.arturia.com/products/hybrid-synths/keystep-pro/details",
+      "merchantCandidate": "https://www.thomann.fr/arturia_keystep_pro.htm",
+      "specDraft": "Clavier séquenceur; séquences polyrythmiques; pilotage matériel",
+      "variant": "Version blanche standard, pas Chroma",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ableton-push3-controller",
+      "category": "midi",
+      "brand": "Ableton",
+      "model": "Push 3 (contrôleur)",
+      "manufacturerUrl": "https://www.ableton.com/fr/push/manual/",
+      "merchantCandidate": "https://www.ableton.com/fr/shop/push/",
+      "specDraft": "Contrôleur connecté à ordinateur; pads MPE; audio 2 entrées/2 sorties analogiques + ADAT",
+      "variant": "Configuration sans processeur/batterie/SSD; offre sans licence supplémentaire",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ssl-uf8",
+      "category": "midi",
+      "brand": "Solid State Logic",
+      "model": "UF8",
+      "manufacturerUrl": "https://solidstatelogic.com/products/uf8",
+      "merchantCandidate": "https://www.thomann.fr/ssl_uf8.htm",
+      "specDraft": "Surface DAW; 8 faders motorisés 100 mm; USB; 8 encodeurs",
+      "variant": "Une surface seule; pas pack avec UF1/UC1",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-h6essential",
+      "category": "enregistreurs",
+      "brand": "Zoom",
+      "model": "H6essential",
+      "manufacturerUrl": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h6essential/",
+      "merchantCandidate": "https://www.thomann.fr/zoom_h6essential.htm",
+      "specDraft": "Enregistreur portable 6 pistes; 32 bits flottants; capsule interchangeable",
+      "variant": "Pas H6studio ni kit accessoires",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-f6",
+      "category": "enregistreurs",
+      "brand": "Zoom",
+      "model": "F6",
+      "manufacturerUrl": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f6/",
+      "merchantCandidate": "https://www.thomann.fr/zoom_f6.htm",
+      "specDraft": "6 entrées; 32 bits flottants; double conversion A/N; timecode",
+      "variant": "Un appareil",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "tascam-portacapture-x8",
+      "category": "enregistreurs",
+      "brand": "Tascam",
+      "model": "Portacapture X8",
+      "manufacturerUrl": "https://www.tascam.eu/en/portacapture_x8",
+      "merchantCandidate": "https://www.thomann.fr/tascam_portacapture_x8.htm",
+      "specDraft": "8 pistes (6 + mix stéréo); jusqu’à 192 kHz/32 bits flottants; 4 XLR/TRS",
+      "variant": "Un appareil, microphones d'origine inclus",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "sound-devices-mixpre6-ii",
+      "category": "enregistreurs",
+      "brand": "Sound Devices",
+      "model": "MixPre-6 II",
+      "manufacturerUrl": "https://store.sounddevices.com/product/mixpre-6-ii/",
+      "merchantCandidate": "https://www.thomann.fr/sound_devices_mixpre_6_ii.htm",
+      "specDraft": "4 préamplis; 8 pistes; 32 bits flottants; timecode",
+      "variant": "Pas première génération, ni MixPre-10 II",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ssl-big-six",
+      "category": "consoles",
+      "brand": "Solid State Logic",
+      "model": "BiG SiX",
+      "manufacturerUrl": "https://solidstatelogic.com/products/big-six",
+      "merchantCandidate": "https://www.thomann.fr/ssl_big_six.htm",
+      "specDraft": "Console analogique hybride; intégration USB",
+      "variant": "Pas SiX ni pack",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "tascam-model12",
+      "category": "consoles",
+      "brand": "Tascam",
+      "model": "Model 12",
+      "manufacturerUrl": "https://www.tascam.eu/en/model12",
+      "merchantCandidate": "https://www.thomann.fr/tascam_model_12.htm",
+      "specDraft": "10 entrées; enregistrement SD 12 pistes; USB 12 entrées/10 sorties; 24 bits/48 kHz",
+      "variant": "Un appareil",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "yamaha-dm3",
+      "category": "consoles",
+      "brand": "Yamaha",
+      "model": "DM3",
+      "manufacturerUrl": "https://fr.yamaha.com/fr/audio/portable-pa/products/mixers/dm3/",
+      "merchantCandidate": "https://www.thomann.fr/yamaha_dm3.htm",
+      "specDraft": "Console numérique avec Dante; 16 entrées/8 sorties analogiques; 96 kHz",
+      "variant": "Dante, exclure DM3 Standard",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "allen-heath-cq18t",
+      "category": "consoles",
+      "brand": "Allen & Heath",
+      "model": "CQ-18T",
+      "manufacturerUrl": "https://www.allen-heath.com/hardware/cq/cq-18t/",
+      "merchantCandidate": "https://www.thomann.fr/allen_heath_cq_18t.htm",
+      "specDraft": "Numérique 18 entrées/8 sorties; Wi-Fi; USB 24×22 à 48/96 kHz; 7 pouces",
+      "variant": "Pas CQ-12T ni CQ-20B",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ssl-alpha8",
+      "category": "conversion",
+      "brand": "Solid State Logic",
+      "model": "Alpha 8",
+      "manufacturerUrl": "https://solidstatelogic.com/products/alpha8",
+      "merchantCandidate": "https://www.thomann.fr/ssl_alpha_8.htm",
+      "specDraft": "AD/DA 8×8; ADAT; S/PDIF; Word Clock",
+      "variant": "Un appareil",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ferrofish-pulse8-ae",
+      "category": "conversion",
+      "brand": "Ferrofish",
+      "model": "Pulse 8 AE",
+      "manufacturerUrl": "https://www.ferrofish.com/de/product/pulse8-ae/?v=aa01b945a3b8",
+      "merchantCandidate": "https://www.thomann.fr/ferrofish_pulse8_ae.htm",
+      "specDraft": "8×8 E/S analogiques; ADAT jusqu’à 192 kHz selon mode",
+      "variant": "Pas Pulse16 AE; vente directe DE réservée B2B hors Allemagne",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focusrite-clarett-plus-octopre",
+      "category": "conversion",
+      "brand": "Focusrite",
+      "model": "Clarett+ OctoPre",
+      "manufacturerUrl": "https://us.focusrite.com/products/clarett-plus-octopre",
+      "merchantCandidate": "https://www.thomann.fr/focusrite_clarett_octopre.htm",
+      "specDraft": "8 préamplis; 8×8 ADAT; Air analogique",
+      "variant": "Version Clarett+, pas Scarlett ni Clarett première génération",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "lynx-hilo2",
+      "category": "conversion",
+      "brand": "Lynx",
+      "model": "Hilo 2",
+      "manufacturerUrl": "https://www.lynxstudio.com/products/hilo2/",
+      "merchantCandidate": "https://www.thomann.fr/lynx_hilo_2_usb.htm",
+      "specDraft": "Convertisseur avec LSlot; jusqu’à 192 kHz; écran tactile; Word Clock",
+      "variant": "Version USB proposée, à distinguer de Thunderbolt et Dante",
+      "unit": "single",
+      "review": {
+        "specs": "draft_verify_source",
+        "photo": "pending_exact_asset_and_rights",
+        "price": "pending_direct_page",
+        "publication": "blocked"
+      }
+    }
+  ]
+}
