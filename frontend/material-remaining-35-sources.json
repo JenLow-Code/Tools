@@ -1,0 +1,305 @@
+{
+  "direct": {
+    "universal-audio-volt-1": [],
+    "akg-k712-pro": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/a-k-g-k712-pro-p40093.html"
+      },
+      {
+        "vendor": "www.thomann.fr",
+        "title": "direct candidate",
+        "url": "https://www.thomann.fr/akg_k_712_pro.htm"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/akg_k_712_pro.htm",
+        "title": "AKG K-712 Pro 646 Ouvert Dynamique Circum-aural"
+      }
+    ],
+    "focal-lensys-professional": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/focal-lensys-p98169.html"
+      },
+      {
+        "vendor": "store.sonatek-group.fr",
+        "title": "direct candidate",
+        "url": "https://store.sonatek-group.fr/casque-studio/51531-casque-stereo-ferme-de-studio-focal-lensys-professional.html"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/focal_lensys_professional.htm",
+        "title": "Focal Lensys Professional 14 Filaire Circum-aural Fermé"
+      }
+    ],
+    "focal-listen-professional": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/focal-listen-professional-p60457.html"
+      }
+    ],
+    "lake-people-g103-d-4": [],
+    "pmc-result6": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/pmc_result_6.htm",
+        "title": "PMC Result 6 2 Haut-parleur grave 6,5\" (170 mm), 100 Watt RMS Tweeter à dôme souple de 27 mm, 65 Watt RMS Réponse en fréquence: 45 - 22000 Hz"
+      }
+    ],
+    "audio-technica-at4040": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/audio-technica-at4040-69641",
+        "title": "AT4040"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/audiotechnica_at4040.htm",
+        "title": "Audio-Technica AT4040 116 Directivité: cardioïde Réponse en fréquence: 20 Hz - 20 kHz Filtre coupe bas 80 Hz"
+      }
+    ],
+    "warm-audio-wa-47": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/warm-audio-wa-47-p61088.html"
+      }
+    ],
+    "solid-state-logic-the-bus-plus": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/ssl-bus-p82920.html"
+      },
+      {
+        "vendor": "www.sonowest.fr",
+        "title": "direct candidate",
+        "url": "https://www.sonowest.fr/produit/bus-ssl/"
+      }
+    ],
+    "api-512c": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/api-audio-512c-mic-pre-149964",
+        "title": "512C Mic Pre"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/api_audio_512c_mic_pre.htm",
+        "title": "API Audio 512c Mic Pre 15 Canal micro: 65 dB de gain Canal ligne/instrument: 50 dB de gain Accès aux connecteurs en façade et à l'arrière"
+      }
+    ],
+    "grace-design-m101": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/grace-design-m101-p57363.html"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/grace-design-m101-185003",
+        "title": "M101"
+      }
+    ],
+    "rupert-neve-designs-shelford-channel": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/rupert-neve-designs-shelford-channel-230911",
+        "title": "Shelford Channel"
+      }
+    ],
+    "warm-audio-eqp-wa": [
+      {
+        "vendor": "www.sonovente.com",
+        "title": "direct candidate",
+        "url": "https://www.sonovente.com/warm-audio-eqp-wa-eq-style-pultec-p58670.html"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+        "title": "EQP-WA"
+      }
+    ],
+    "elysia-channex-studio": [
+      {
+        "vendor": "wrdtunes.com",
+        "title": "direct candidate",
+        "url": "https://wrdtunes.com/fr/products/elysia-channex-studio"
+      },
+      {
+        "vendor": "www.thomann.fr",
+        "title": "direct candidate",
+        "url": "https://www.thomann.fr/elysia_channexstudio.htm?type=manufacturer"
+      }
+    ],
+    "image-line-fl-studio-2026-producer-edition": [],
+    "cockos-reaper": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/schecter-reaper-6-deep-blue-ocean-383265",
+        "title": "Reaper 6 Deep Blue Ocean"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/schecter-reaper-6-sky-burst-309605",
+        "title": "Reaper 6 Sky Burst"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/schecter-reaper-6-charcoal-burst-309603",
+        "title": "Reaper 6 Charcoal Burst"
+      }
+    ],
+    "bitwig-studio-6": [],
+    "reason-studios-reason-14": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/reason-studios-reason-14-433582",
+        "title": "Reason 14"
+      },
+      {
+        "vendor": "Soundium",
+        "url": "https://soundium.fr/products/reason-studios-reason-14",
+        "title": "Reason Studios Reason 14"
+      }
+    ],
+    "fabfilter-pro-q-4": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/fabfilter-pro-q-4-403372",
+        "title": "Pro-Q 4"
+      }
+    ],
+    "oeksound-soothe3": [],
+    "novation-launchkey-mini-37-mk4": [
+      {
+        "vendor": "www.musicstore.com",
+        "title": "direct candidate",
+        "url": "https://www.musicstore.com/fr_FR/EUR/Novation-Launchkey-Mini-37-MK4/art-SYN0009051-000"
+      },
+      {
+        "vendor": "www.thomann.fr",
+        "title": "direct candidate",
+        "url": "https://www.thomann.fr/novation_launchkey_mini_37_mk4.htm"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/novation-launchkey-mini-37-mk4-398909",
+        "title": "Launchkey Mini 37 MK4"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/novation-launchkey-mini-37-mk4-white-409857",
+        "title": "Launchkey Mini 37 MK4 White"
+      }
+    ],
+    "nektar-impact-lx88-plus": [],
+    "akai-professional-mpd226": [],
+    "tascam-dp-24sd": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/tascam-dp-24-sd-206796",
+        "title": "DP-24 SD"
+      }
+    ],
+    "sound-devices-mixpre-10-ii": [
+      {
+        "vendor": "www.thomann.fr",
+        "title": "direct candidate",
+        "url": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/sound-devices-mixpre-10-ii-373423",
+        "title": "MixPre-10 II"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm",
+        "title": "Sound Devices MixPre-10 II 15 12 pistes : mixage stéréo + 10 pistes isolées Résolution : 32 Bit -Flottant / 192 kHz Plage dynamique : 142 dB (A pondéré, gain = 10 dB, fader = 0 dB)"
+      }
+    ],
+    "solid-state-logic-six": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/solid-state-logic-six-302408",
+        "title": "Six"
+      },
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/solid-state-logic-six-channel-500-371251",
+        "title": "Six Channel 500"
+      }
+    ],
+    "tascam-model-2400": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/tascam-model-2400-407588",
+        "title": "Model 2400"
+      }
+    ],
+    "soundcraft-signature-22-mtk": [],
+    "zoom-livetrak-l6": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/zoom-livetrak-l6-400309",
+        "title": "Livetrak L6"
+      }
+    ],
+    "soundcraft-notepad-12fx": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/soundcraft-notepad-12fx-255897",
+        "title": "NOTEPAD-12fx"
+      }
+    ],
+    "ferrofish-pulse-16-dx": [
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+        "title": "Ferrofish Pulse16 DX 5 Convertisseur 24 bits / 96 kHz 2 écrans TFT pour les niveaux et les réglages pour une vue ... Prises Jack pour un câblage simple et rapide"
+      },
+      {
+        "vendor": "Thomann",
+        "url": "https://www.thomann.fr/ferrofish_sfp_module_coax.htm",
+        "title": "Ferrofish SFP Module Coax 2 Pour Pulse16 MX, Pulse16 DX, A32pro, A32pro Dante ou Verto MX Câble de dérivation incl."
+      }
+    ],
+    "cranborne-audio-500adat": [
+      {
+        "vendor": "Woodbrass",
+        "url": "https://woodbrass.com/products/cranborne-audio-500adat-353073",
+        "title": "500ADAT"
+      }
+    ],
+    "lynx-aurora-n-16": [],
+    "apogee-symphony-i-o-mkii-2x6se": [],
+    "prism-sound-dream-ada-128": []
+  },
+  "official": {
+    "focal-lensys-professional": [
+      "https://www.focal.com/fr/produits/lensys-professional"
+    ],
+    "focal-listen-professional": [
+      "https://www.focal.com/fr/produits/listen-professional"
+    ],
+    "oeksound-soothe3": [
+      "https://oeksound.com/plugins/soothe3/"
+    ],
+    "reason-studios-reason-14": [
+      "https://www.reasonstudios.com/press/reason-14-available-worldwide"
+    ],
+    "cockos-reaper": [
+      "https://www.reaper.fm/purchase.php?l=1",
+      "https://www.cockos.com/reaper/download.php"
+    ],
+    "image-line-fl-studio-2026-producer-edition": [
+      "https://www.image-line.com/fl-studio/pricing",
+      "https://www.image-line.com/fl-studio/editions/producer-edition"
+    ]
+  }
+}
