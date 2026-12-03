@@ -1,0 +1,23 @@
+name: Material second lot review
+on:
+  push:
+    branches: [feat/material-selection-second-lot]
+    paths: ['frontend/material-intake-60.json','frontend/scripts/merchant-intake-60.py','.github/workflows/material-second-lot-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python frontend/scripts/merchant-intake-60.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: merchant-review-60
+          path: frontend/merchant-review-60/
