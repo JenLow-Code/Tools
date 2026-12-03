@@ -1,0 +1,604 @@
+{
+  "ua-apollo-twin-x-gen2-duo": {
+    "sub": "Thunderbolt",
+    "description": "Interface de bureau Thunderbolt pour la prise de son et le traitement UAD en temps réel.",
+    "usage": "Voix, guitare et production avec plugins UAD.",
+    "strengths": [
+      "DSP DUO et deux préamplis Unison",
+      "Contrôle de monitoring intégré"
+    ],
+    "limitations": [
+      "Ordinateur compatible Thunderbolt nécessaire",
+      "Comparer le même pack Analog Classics"
+    ],
+    "specs": {
+      "Connexion": "Thunderbolt 3",
+      "Entrées / sorties": "10 × 6 (total)",
+      "Préamplis": "2 Unison",
+      "Numérique": "ADAT / S/PDIF optique"
+    }
+  },
+  "rme-fireface-ufx-iii": {
+    "sub": "Rack",
+    "description": "Interface professionnelle multicanal avec routage TotalMix FX et MADI.",
+    "usage": "Enregistrement de groupes et studios multicanaux.",
+    "strengths": [
+      "94 entrées et 94 sorties au total",
+      "Extension MADI et routage TotalMix FX"
+    ],
+    "limitations": [
+      "Configuration numérique à adapter à la fréquence",
+      "Format rack"
+    ],
+    "specs": {
+      "Connexion": "USB 3",
+      "Entrées / sorties": "94 × 94 (total, selon fréquence)",
+      "Préamplis": "4 micro/instrument",
+      "Numérique": "MADI · ADAT · AES/EBU · Word Clock"
+    }
+  },
+  "arturia-audiofuse-16rig": {
+    "sub": "USB",
+    "description": "Interface à nombreuses entrées ligne avec deux mixeurs internes autonomes.",
+    "usage": "Studio de synthétiseurs et configuration hybride.",
+    "strengths": [
+      "16 entrées analogiques",
+      "Mixage autonome et sorties couplées DC"
+    ],
+    "limitations": [
+      "Deux préamplis micro seulement",
+      "Nombre de canaux ADAT variable selon fréquence"
+    ],
+    "specs": {
+      "Connexion": "USB-C",
+      "Entrées / sorties": "16 entrées / 12 sorties analogiques",
+      "Préamplis": "2",
+      "Numérique": "ADAT · Word Clock"
+    }
+  },
+  "ssl-18": {
+    "sub": "Rack",
+    "description": "Interface audio USB-C en rack à huit préamplis pour les prises multipistes.",
+    "usage": "Enregistrement multicanal et intégration de matériel analogique.",
+    "strengths": [
+      "26 entrées / 28 sorties au total",
+      "Niveaux ligne professionnels et extension numérique"
+    ],
+    "limitations": [
+      "Format rack",
+      "Canaux numériques variables selon fréquence"
+    ],
+    "specs": {
+      "Connexion": "USB-C",
+      "Entrées / sorties": "26 × 28 (total)",
+      "Préamplis": "8",
+      "Numérique": "ADAT · S/PDIF · Word Clock"
+    }
+  },
+  "beyerdynamic-dt770-pro-x": {
+    "sub": "Fermés",
+    "description": "Casque studio fermé avec transducteurs STELLAR.45 et câble détachable.",
+    "usage": "Prise de son et écoute de contrôle.",
+    "strengths": [
+      "Isolation liée à la conception fermée",
+      "Câble détachable"
+    ],
+    "limitations": [
+      "La restitution dépend du placement et du couplage",
+      "Ne pas confondre avec DT 770 PRO classique"
+    ],
+    "specs": {
+      "Conception": "Fermé, circum-aural",
+      "Impédance": "48 Ω",
+      "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+    }
+  },
+  "beyerdynamic-dt900-pro-x": {
+    "sub": "Ouverts",
+    "description": "Casque ouvert conçu pour l'écoute critique et le mixage.",
+    "usage": "Mixage et mastering au casque.",
+    "strengths": [
+      "Transducteurs STELLAR.45",
+      "Câble détachable"
+    ],
+    "limitations": [
+      "Fuite sonore en raison de la conception ouverte",
+      "Écoute en environnement calme"
+    ],
+    "specs": {
+      "Conception": "Ouvert, circum-aural",
+      "Impédance": "48 Ω",
+      "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+    }
+  },
+  "sennheiser-hd650": {
+    "sub": "Ouverts",
+    "description": "Casque dynamique ouvert destiné à l'écoute attentive.",
+    "usage": "Mixage et contrôle tonal.",
+    "strengths": [
+      "Conception circum-aurale ouverte",
+      "Câble remplaçable"
+    ],
+    "limitations": [
+      "Faible isolation",
+      "Amplification adaptée à 300 Ω"
+    ],
+    "specs": {
+      "Conception": "Ouvert, dynamique",
+      "Impédance": "300 Ω",
+      "Connectique": "Jack 6,3 mm / adaptateur 3,5 mm"
+    }
+  },
+  "spl-phonitor-x": {
+    "sub": "Amplificateurs",
+    "description": "Amplificateur casque analogique avec matrice Phonitor.",
+    "usage": "Écoute critique et contrôle du panorama au casque.",
+    "strengths": [
+      "Matrice de crossfeed",
+      "Entrées analogiques"
+    ],
+    "limitations": [
+      "Offre sans DAC optionnel",
+      "Prix TTC à confirmer"
+    ],
+    "specs": {
+      "Conception": "Amplificateur analogique",
+      "Impédance": "Selon casque et configuration",
+      "Connectique": "XLR · RCA · sorties casque"
+    }
+  },
+  "yamaha-hs5": {
+    "sub": "Actives",
+    "description": "Enceinte active deux voies compacte avec woofer de cinq pouces.",
+    "usage": "Monitoring de proximité dans une petite pièce.",
+    "strengths": [
+      "Amplification intégrée",
+      "Réglages de compensation de pièce"
+    ],
+    "limitations": [
+      "Grave limité par le format",
+      "Prix à l'unité"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies · 70 W",
+      "Haut-parleur": "5 pouces + tweeter 1 pouce",
+      "Connexions": "XLR · TRS",
+      "Conditionnement": "Unité, noire"
+    }
+  },
+  "yamaha-hs8": {
+    "sub": "Actives",
+    "description": "Enceinte active deux voies avec woofer de huit pouces.",
+    "usage": "Monitoring de proximité dans une pièce adaptée.",
+    "strengths": [
+      "Amplification intégrée",
+      "Extension du grave supérieure à la HS5"
+    ],
+    "limitations": [
+      "Placement et acoustique à soigner",
+      "Prix à l'unité"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies · 120 W",
+      "Haut-parleur": "8 pouces + tweeter 1 pouce",
+      "Connexions": "XLR · TRS",
+      "Conditionnement": "Unité, noire"
+    }
+  },
+  "krk-rokit-rp5-g5": {
+    "sub": "Actives",
+    "description": "Moniteur actif de cinquième génération avec égalisation intégrée.",
+    "usage": "Production et mixage de proximité.",
+    "strengths": [
+      "Réglages d'égalisation intégrés",
+      "Woofer cinq pouces"
+    ],
+    "limitations": [
+      "Prix à l'unité",
+      "Ne pas confondre avec génération G4"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies",
+      "Haut-parleur": "5 pouces",
+      "Connexions": "XLR / TRS",
+      "Conditionnement": "Unité"
+    }
+  },
+  "focal-shape-65": {
+    "sub": "Actives",
+    "description": "Enceinte active deux voies à radiateurs passifs latéraux.",
+    "usage": "Mixage de proximité et contrôle du grave.",
+    "strengths": [
+      "Woofer 6,5 pouces",
+      "Réglages acoustiques intégrés"
+    ],
+    "limitations": [
+      "Prévoir du dégagement latéral",
+      "Prix à l'unité"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies",
+      "Haut-parleur": "6,5 pouces + tweeter",
+      "Connexions": "XLR · RCA",
+      "Conditionnement": "Unité"
+    }
+  },
+  "shure-sm7b": {
+    "sub": "Dynamiques",
+    "description": "Microphone dynamique cardioïde pour la voix, avec réglages de réponse.",
+    "usage": "Chant, voix parlée et broadcast.",
+    "strengths": [
+      "Blindage et suspension intégrée",
+      "Réglages de réponse"
+    ],
+    "limitations": [
+      "Préampli à gain suffisant recommandé",
+      "Pas de préampli actif intégré comme le SM7dB"
+    ],
+    "specs": {
+      "Type": "Dynamique",
+      "Directivité": "Cardioïde",
+      "Connectique": "XLR"
+    }
+  },
+  "akg-c414-xlii": {
+    "sub": "Condensateur",
+    "description": "Microphone à condensateur large membrane à neuf directivités.",
+    "usage": "Voix, instruments et prises de son polyvalentes.",
+    "strengths": [
+      "Neuf directivités",
+      "Atténuation commutable"
+    ],
+    "limitations": [
+      "Alimentation fantôme nécessaire",
+      "Version XLII, pas XLS"
+    ],
+    "specs": {
+      "Type": "Condensateur large membrane",
+      "Directivité": "9 positions",
+      "Connectique": "XLR · 48 V"
+    }
+  },
+  "focusrite-isa-one": {
+    "sub": "Préamplis",
+    "description": "Préampli micro analogique de bureau avec entrée instrument indépendante.",
+    "usage": "Prise de voix et instruments.",
+    "strengths": [
+      "Préampli à transformateur",
+      "DI indépendante"
+    ],
+    "limitations": [
+      "Conversion numérique optionnelle",
+      "Version analogique"
+    ],
+    "specs": {
+      "Type": "Préampli micro / DI",
+      "Format": "Bureau · mono"
+    }
+  },
+  "ams-neve-1073spx": {
+    "sub": "Channel strips",
+    "description": "Préamplificateur et égaliseur analogique inspirés du circuit 1073.",
+    "usage": "Chaîne vocale et enregistrement instrumental.",
+    "strengths": [
+      "Gain micro jusqu'à 80 dB",
+      "Égaliseur trois bandes"
+    ],
+    "limitations": [
+      "Un canal",
+      "Version SPX sans extension numérique"
+    ],
+    "specs": {
+      "Type": "Préampli / EQ",
+      "Format": "Rack 1U · mono"
+    }
+  },
+  "warm-audio-wa76-d": {
+    "sub": "Compresseurs",
+    "description": "Compresseur FET mono avec fonctions modernes de traitement parallèle.",
+    "usage": "Compression de voix, basse et batterie.",
+    "strengths": [
+      "Contrôle de mix parallèle",
+      "Filtrage de sidechain"
+    ],
+    "limitations": [
+      "Mono",
+      "Ne pas confondre avec WA76-D2"
+    ],
+    "specs": {
+      "Type": "Compresseur FET",
+      "Format": "Rack · mono"
+    }
+  },
+  "empirical-labs-el8-x": {
+    "sub": "Compresseurs",
+    "description": "Compresseur analogique Distressor dans sa version EL8-X.",
+    "usage": "Compression de voix, batterie et instruments.",
+    "strengths": [
+      "Plusieurs ratios de compression",
+      "Fonctions spécifiques de la version X"
+    ],
+    "limitations": [
+      "Un canal",
+      "Délai de commande à vérifier"
+    ],
+    "specs": {
+      "Type": "Compresseur analogique",
+      "Format": "Rack · mono"
+    }
+  },
+  "ableton-live12-suite": {
+    "sub": "DAW",
+    "description": "Station de production musicale avec vues Session et Arrangement, édition Suite 12.",
+    "usage": "Composition, performance et production électronique.",
+    "strengths": [
+      "Max for Live inclus",
+      "Flux de travail Session et Arrangement"
+    ],
+    "limitations": [
+      "Version 12, pas 13",
+      "Vérifier compatibilité système et droits de mise à jour"
+    ],
+    "specs": {
+      "Système": "macOS / Windows",
+      "Formats": "DAW · VST3 · AU sur macOS",
+      "Licence": "Suite 12 complète · non EDU"
+    }
+  },
+  "apple-logic-pro": {
+    "sub": "DAW",
+    "description": "Station de production musicale Apple pour Mac avec instruments et effets intégrés.",
+    "usage": "Composition, enregistrement et mixage.",
+    "strengths": [
+      "Environnement audio et MIDI intégré",
+      "Instruments et effets inclus"
+    ],
+    "limitations": [
+      "Mac uniquement pour cette offre",
+      "Achat autonome, distinct de l'abonnement"
+    ],
+    "specs": {
+      "Système": "macOS",
+      "Formats": "DAW · Audio Units",
+      "Licence": "Achat unique Mac"
+    }
+  },
+  "akai-mpk-mini-iv": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier MIDI compact de quatrième génération avec pads et commandes.",
+    "usage": "Beatmaking et pilotage d'instruments virtuels.",
+    "strengths": [
+      "Format compact",
+      "Pads et commandes assignables"
+    ],
+    "limitations": [
+      "Pas de générateur sonore autonome",
+      "Version IV"
+    ],
+    "specs": {
+      "Connexion": "USB MIDI",
+      "Commandes": "Clavier compact · pads · encodeurs"
+    }
+  },
+  "arturia-keystep-pro": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier séquenceur pour contrôler des synthétiseurs et des systèmes modulaires.",
+    "usage": "Composition et séquençage hardware.",
+    "strengths": [
+      "Séquenceur multicanal",
+      "Connexions MIDI et CV/Gate"
+    ],
+    "limitations": [
+      "Pas de générateur sonore",
+      "Version standard blanche"
+    ],
+    "specs": {
+      "Connexion": "USB · MIDI · CV/Gate",
+      "Commandes": "37 touches · séquenceur 4 pistes"
+    }
+  },
+  "ssl-uf8": {
+    "sub": "Surfaces de contrôle",
+    "description": "Surface de contrôle DAW à huit faders motorisés.",
+    "usage": "Pilotage du mixage dans une station audio.",
+    "strengths": [
+      "8 faders motorisés",
+      "Commandes et affichages par canal"
+    ],
+    "limitations": [
+      "Pas une console audio autonome",
+      "Compatibilité DAW à vérifier"
+    ],
+    "specs": {
+      "Connexion": "USB",
+      "Commandes": "8 faders 100 mm motorisés · encodeurs"
+    }
+  },
+  "zoom-h6essential": {
+    "sub": "Portables",
+    "description": "Enregistreur portable multipiste à capture 32 bits flottants.",
+    "usage": "Prises mobiles, répétitions et podcast.",
+    "strengths": [
+      "Six pistes",
+      "Capsule micro interchangeable"
+    ],
+    "limitations": [
+      "Supports et alimentation à prévoir",
+      "Version essential, pas H6studio"
+    ],
+    "specs": {
+      "Type": "Portable · 32 bits flottants",
+      "Pistes": "6"
+    }
+  },
+  "zoom-f6": {
+    "sub": "Multipistes",
+    "description": "Enregistreur de terrain six entrées à double conversion et timecode.",
+    "usage": "Captation multicanal et tournage.",
+    "strengths": [
+      "Six entrées micro",
+      "32 bits flottants et timecode"
+    ],
+    "limitations": [
+      "Microphones et alimentation à prévoir",
+      "Format terrain"
+    ],
+    "specs": {
+      "Type": "Enregistreur de terrain",
+      "Pistes": "6 entrées + mix stéréo selon mode"
+    }
+  },
+  "tascam-portacapture-x8": {
+    "sub": "Portables",
+    "description": "Enregistreur portable à écran tactile et capture 32 bits flottants.",
+    "usage": "Prise de son mobile et instruments.",
+    "strengths": [
+      "Quatre entrées XLR/TRS",
+      "Enregistrement jusqu'à huit pistes"
+    ],
+    "limitations": [
+      "Alimentation et carte mémoire à prévoir",
+      "Modes variables selon fréquence"
+    ],
+    "specs": {
+      "Type": "Portable · 32 bits flottants",
+      "Pistes": "8 (6 + mix stéréo)"
+    }
+  },
+  "sound-devices-mixpre6-ii": {
+    "sub": "Multipistes",
+    "description": "Enregistreur de terrain avec quatre préamplis micro et timecode.",
+    "usage": "Captation exigeante et production audiovisuelle.",
+    "strengths": [
+      "Quatre préamplis",
+      "32 bits flottants"
+    ],
+    "limitations": [
+      "Alimentation adaptée à prévoir",
+      "Deuxième génération"
+    ],
+    "specs": {
+      "Type": "Enregistreur de terrain",
+      "Pistes": "8"
+    }
+  },
+  "ssl-big-six": {
+    "sub": "Analogiques",
+    "description": "Console analogique hybride avec interface audio USB.",
+    "usage": "Sommation, mixage et enregistrement hybride.",
+    "strengths": [
+      "Traitement analogique intégré",
+      "Connexion USB multicanal"
+    ],
+    "limitations": [
+      "Pas de rappel intégral des réglages",
+      "Format bureau"
+    ],
+    "specs": {
+      "Architecture": "Analogique hybride · USB",
+      "Canaux": "16 × 16 USB ; 4 canaux mono et 4 stéréo"
+    }
+  },
+  "tascam-model12": {
+    "sub": "Analogiques",
+    "description": "Console hybride intégrant un enregistreur sur carte SD et une interface USB.",
+    "usage": "Studio autonome et enregistrement de groupes.",
+    "strengths": [
+      "Enregistrement multipiste autonome",
+      "Interface USB intégrée"
+    ],
+    "limitations": [
+      "Fréquence et formats selon mode",
+      "Pas de rappel complet des réglages analogiques"
+    ],
+    "specs": {
+      "Architecture": "Analogique hybride · USB / SD",
+      "Canaux": "10 entrées · 12 pistes SD"
+    }
+  },
+  "yamaha-dm3": {
+    "sub": "Numériques",
+    "description": "Console numérique compacte avec connectivité réseau Dante.",
+    "usage": "Mixage, enregistrement et régie live.",
+    "strengths": [
+      "Traitement 96 kHz",
+      "Dante intégré"
+    ],
+    "limitations": [
+      "Version DM3, non DM3 Standard",
+      "Stock fournisseur à confirmer"
+    ],
+    "specs": {
+      "Architecture": "Numérique · 96 kHz · Dante",
+      "Canaux": "16 entrées / 8 sorties analogiques"
+    }
+  },
+  "allen-heath-cq18t": {
+    "sub": "Numériques",
+    "description": "Console numérique compacte avec écran tactile et Wi-Fi.",
+    "usage": "Mixage de groupes, répétitions et captation multipiste.",
+    "strengths": [
+      "16 entrées micro/ligne + entrée stéréo",
+      "USB 24 × 22 et enregistrement SD"
+    ],
+    "limitations": [
+      "Pas de faders physiques motorisés",
+      "Contrôle tactile et distant"
+    ],
+    "specs": {
+      "Architecture": "Numérique · 96 kHz",
+      "Canaux": "18 entrées analogiques · 8 sorties principales/aux"
+    }
+  },
+  "ssl-alpha8": {
+    "sub": "A/N",
+    "description": "Convertisseur AD/DA à huit canaux analogiques avec extension numérique.",
+    "usage": "Intégrer du matériel analogique et étendre les interfaces.",
+    "strengths": [
+      "Conversion analogique 8 × 8",
+      "ADAT, S/PDIF et USB"
+    ],
+    "limitations": [
+      "Entrées ligne, pas de préamplis micro",
+      "Canaux ADAT selon fréquence"
+    ],
+    "specs": {
+      "Conversion": "A/N et N/A · 8 × 8 analogique",
+      "Numérique": "ADAT · S/PDIF · Word Clock · USB"
+    }
+  },
+  "focusrite-clarett-plus-octopre": {
+    "sub": "Extensions numériques",
+    "description": "Extension de huit préamplis micro avec conversion et ADAT.",
+    "usage": "Enregistrement multipiste et extension d'interface.",
+    "strengths": [
+      "Huit préamplis",
+      "Air analogique et ADAT"
+    ],
+    "limitations": [
+      "Interface hôte avec ADAT nécessaire pour extension numérique",
+      "Nombre de canaux selon fréquence"
+    ],
+    "specs": {
+      "Conversion": "8 préamplis · A/N et N/A",
+      "Numérique": "ADAT · Word Clock"
+    }
+  },
+  "lynx-hilo2": {
+    "sub": "A/N",
+    "description": "Convertisseur AD/DA Hilo 2 avec écran tactile, configuration USB.",
+    "usage": "Mastering et écoute de référence.",
+    "strengths": [
+      "Écran de contrôle tactile",
+      "Architecture modulaire LSlot"
+    ],
+    "limitations": [
+      "Version USB seulement pour cette offre",
+      "Prix et disponibilité à reconfirmer"
+    ],
+    "specs": {
+      "Conversion": "A/N et N/A · jusqu'à 192 kHz",
+      "Numérique": "USB via LSlot · Word Clock"
+    }
+  }
+}
