@@ -1,0 +1,40 @@
+name: Material integrate reviewed photos
+on:
+  push:
+    branches: [feat/material-40-reference-intake]
+    paths: ['.github/workflows/material-integrate-reviewed.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review
+          run-id: 47164951021
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review
+      - run: python frontend/scripts/integrate-reviewed-material.py
+      - run: python frontend/scripts/material_images.py validate
+      - run: node frontend/scripts/validate-material.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: frontend
+      - name: Save reviewed catalogue and exact image bytes to staging branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          if test -f frontend/material-price-sources.json; then git add frontend/material-price-sources.json; fi
+          git commit -m 'Material: publish reviewed 34 product records and images to staging'
+          git push origin HEAD:feat/material-40-reference-intake
