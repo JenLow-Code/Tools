@@ -1,0 +1,1438 @@
+{
+  "run": 47210362883,
+  "artifact": 15774774109,
+  "rows": [
+    {
+      "id": "universal-audio-volt-1",
+      "model": "Universal Audio Volt 1",
+      "assets": [],
+      "offers": [
+        {
+          "seller": "www.musicstore.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "universal-audio-volt-1",
+            "previous": null,
+            "url": "https://www.musicstore.com/fr_FR/EUR/Universal-Audio-VOLT-1/art-PCM0017062-000",
+            "candidates": [],
+            "http": 403,
+            "finalUrl": "https://www.musicstore.com/fr_FR/EUR/Universal-Audio-VOLT-1/art-PCM0017062-000",
+            "error": "403 Client Error: Forbidden for url: https://www.musicstore.com/fr_FR/EUR/Universal-Audio-VOLT-1/art-PCM0017062-000"
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "akg-k712-pro",
+      "model": "AKG K712 PRO",
+      "assets": [
+        {
+          "file": "akg-k712-pro-0",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2023/02/K-712-PRO-AKG-1.jpg",
+          "page": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+          "pageTitle": "K 712 PRO AKG",
+          "kind": "merchant",
+          "original_sha256": "434a6ad836c85de67030f13f6ec46ee74e8d69d71d526d6e3620d0257eca6cbb",
+          "output_sha256": "e66ff6a1d10190332b6ef940abfe52d14f1f2a6e04f9276e7813d34d1fb1a3e8"
+        },
+        {
+          "file": "akg-k712-pro-1",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2023/02/K-712-PRO-AKG-2.jpg",
+          "page": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+          "pageTitle": "K 712 PRO AKG",
+          "kind": "merchant",
+          "original_sha256": "84a5715d97ab5833ff76d4451ca5f7ced58f126d4165d836416580521534dc05",
+          "output_sha256": "5c691a04a7d92751c1cdc7665e450996fa533071fd32af8ffaa5b44af4de10f8"
+        },
+        {
+          "file": "akg-k712-pro-2",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2023/02/K-712-PRO-AKG-3.jpg",
+          "page": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+          "pageTitle": "K 712 PRO AKG",
+          "kind": "merchant",
+          "original_sha256": "849b41f39d98b3b8ffc8af03860c4c5626716defc9592de5d890225728e9241d",
+          "output_sha256": "a82d99ef140c155bb85bc5fa58295b03257cdf201c2a46e81dc252185d3142cc"
+        },
+        {
+          "file": "akg-k712-pro-3",
+          "url": "https://static.sonovente.com/img/library/zoom/40/450/40093_1.jpg",
+          "page": "https://www.sonovente.com/a-k-g-k712-pro-p40093.html",
+          "pageTitle": "AKG - K712 PRO",
+          "kind": "merchant",
+          "original_sha256": "a114a0b4129cda46080d574d1c4fb50f903404be92350f8034c376ce1a2c2515",
+          "output_sha256": "c189a728fc6de9af0da980b838150e494a24d81dc5334ef217a5b3d6eb395258"
+        },
+        {
+          "file": "akg-k712-pro-4",
+          "url": "https://static.sonovente.com/img/library/zoom/40/450/40093_2.jpg",
+          "page": "https://www.sonovente.com/a-k-g-k712-pro-p40093.html",
+          "pageTitle": "AKG - K712 PRO",
+          "kind": "merchant",
+          "original_sha256": "877969035f6c025bf4d4a4eeea0c68421975da27c1c006b238a592346556ac49",
+          "output_sha256": "26b0f6e8b9919e5013f87e666edec240f4dd2e0ef30107c946c73af55f66be46"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.sonowest.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "akg-k712-pro",
+            "previous": null,
+            "url": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+            "candidates": [
+              {
+                "title": "K 712 PRO AKG",
+                "brand": null,
+                "price": "289.00",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "https://schema.org/OutOfStock",
+                "url": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+                "sku": "K712",
+                "description": "Casque supra-aural ouvert"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+            "heading": "K 712 PRO AKG",
+            "visibleEvidence": [
+              "Skip to content Black Friday : jusqu'à -100 € avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au ",
+              "avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au 4 décembre Black Month : jusqu'à -75 % Casques",
+              "ennes Alternatives disponibles K 72 AKG 49,00 € Audio-Technica ATH-M50X 148,00 € DT-770 PRO 250 OHMS Beyerdynami",
+              " 72 AKG 49,00 € Audio-Technica ATH-M50X 148,00 € DT-770 PRO 250 OHMS Beyerdynamic 149,00 € Expédition 24/48h, com",
+              "8,00 € DT-770 PRO 250 OHMS Beyerdynamic 149,00 € Expédition 24/48h, commandé avant 15h Retrait au magasin à Renne",
+              "dio Casques Studio | Casques monitoring 99,00 € Stock Web Stock Rennes Voir la fiche Pioneer DJ HRM-5 Pioneer Ca",
+              "eer Casques Studio | Casques monitoring 129,00 € Stock Web Stock Rennes Voir la fiche Alesis DRP100 Alesis Casque",
+              "sis Casques Studio | Casques monitoring 69,00 € Stock Web Stock Rennes Ajouter au panier Beyerdynamic DT900PRO X",
+              "PRO X Beyerdynamic Casques Beyerdynamic 229,00 € Stock Web Stock Rennes Ajouter au panier X Bienvenue à notre mag"
+            ]
+          }
+        },
+        {
+          "seller": "www.sonovente.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "akg-k712-pro",
+            "previous": null,
+            "url": "https://www.sonovente.com/a-k-g-k712-pro-p40093.html",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.sonovente.com/a-k-g-k712-pro-p40093.html",
+            "heading": "AKG - K712 PRO",
+            "visibleEvidence": [
+              "712 PRO Bons Plans ( 5 ) Prix conseillé 430 € 277 € dont éco-part : 0,10 € En Stock Livraison Gratuite Satisfa",
+              "O Bons Plans ( 5 ) Prix conseillé 430 € 277 € dont éco-part : 0,10 € En Stock Livraison Gratuite Satisfait ou ",
+              "x conseillé 430 € 277 € dont éco-part : 0,10 € En Stock Livraison Gratuite Satisfait ou remboursé jusqu'au 15/0",
+              "illé 430 € 277 € dont éco-part : 0,10 € En Stock Livraison Gratuite Satisfait ou remboursé jusqu'au 15/01/2027* H",
+              "au (91) +changer Payer en 3x 4x 10x 12x 92 ,33 € / mois Apport initial : 92.33 € Mensualités : 2 x 92.33 € Coût d",
+              "0x 12x 92 ,33 € / mois Apport initial : 92.33 € Mensualités : 2 x 92.33 € Coût de financement : 0 € TAEG fixe : ",
+              "ort initial : 92.33 € Mensualités : 2 x 92.33 € Coût de financement : 0 € TAEG fixe : 0 % Loading... Garantie 3 ",
+              "tés : 2 x 92.33 € Coût de financement : 0 € TAEG fixe : 0 % Loading... Garantie 3 ans Eligible à la Garantie",
+              "712 PRO Bons Plans ( 5 ) Prix conseillé 430 € 277 € dont éco-part : 0,10 € Ajouter au panier En Stock Livraiso",
+              "O Bons Plans ( 5 ) Prix conseillé 430 € 277 € dont éco-part : 0,10 € Ajouter au panier En Stock Livraison Grat",
+              "x conseillé 430 € 277 € dont éco-part : 0,10 € Ajouter au panier En Stock Livraison Gratuite Satisfait ou rembo",
+              "ont éco-part : 0,10 € Ajouter au panier En Stock Livraison Gratuite Satisfait ou remboursé jusqu'au 15/01/2027* H"
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "403 Client Error: Forbidden for url: https://fr.akg.com/professional-headphones/K712PRO.html",
+        "low resolution",
+        "low resolution",
+        "404 Client Error: Not Found for url: https://static.sonovente.com/dist/img/library/250/40/40093.jpg",
+        "low resolution"
+      ]
+    },
+    {
+      "id": "focal-listen-professional",
+      "model": "Focal Listen Professional",
+      "assets": [
+        {
+          "file": "focal-listen-professional-0",
+          "url": "https://www.michenaud.com/upDATA/p/44000/43850/img1521283117-fvnJDYYg/500medium.jpg",
+          "page": "https://www.michenaud.com/p43850/listen-professional.php",
+          "pageTitle": "Focal Listen Professional",
+          "kind": "merchant",
+          "original_sha256": "05abc69acc00af310e828e9a460dbf0da33b77a5ae18dd460fd088037459c738",
+          "output_sha256": "1c2ce681ae98b671ca589dc471bfc5428144552e0144559a76b0f0be9b28b82d"
+        },
+        {
+          "file": "focal-listen-professional-1",
+          "url": "https://www.musik-produktiv.fr/media/99/e9/79/1662753561/Focal_Listen_Professional_10005877-0.jpg?ts=1662753561",
+          "page": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+          "pageTitle": "Focal Listen Professional",
+          "kind": "merchant",
+          "original_sha256": "086e2e7dac4dfc01e7c742c4cb74b0b2d2d69b464bedcee0b4ea5759672dca72",
+          "output_sha256": "fbc2603d9d8a9359c10cd96547811da378cd30ef92d6ec634d0ebd92786317f5"
+        },
+        {
+          "file": "focal-listen-professional-2",
+          "url": "https://www.espaceclaviers.com/project/resources/img/type9/listen-pro-focal-casque.jpg",
+          "page": "https://www.espaceclaviers.com/focal-listen-professional-casques-monitoring_p8309.htm",
+          "pageTitle": "Focal Listen Professional",
+          "kind": "merchant",
+          "original_sha256": "6d354a9db226a8d51b3541eebad451b5dba34ee2fbf382ccca596b18aaf8590b",
+          "output_sha256": "90d6186e3467abc0031701e6483de3d19490e7739cc12b3be7eb071f0fe3697b"
+        },
+        {
+          "file": "focal-listen-professional-3",
+          "url": "https://www.espaceclaviers.com/project/resources/img/type9/listen-pro-focal-casque-emballage-malette.jpg",
+          "page": "https://www.espaceclaviers.com/focal-listen-professional-casques-monitoring_p8309.htm",
+          "pageTitle": "Focal Listen Professional",
+          "kind": "merchant",
+          "original_sha256": "d76398d08ab87e399581aa9ae9ab2324d77dbb9e315f4bcbf865a5f0c412c789",
+          "output_sha256": "e7f241ee350430e0f63bceaa9b751b95c459336885d2cbd46539e5a2cc0d0504"
+        },
+        {
+          "file": "focal-listen-professional-4",
+          "url": "https://www.espaceclaviers.com/project/resources/img/type9/listen-pro-plie-transport-voyage-casque.jpg",
+          "page": "https://www.espaceclaviers.com/focal-listen-professional-casques-monitoring_p8309.htm",
+          "pageTitle": "Focal Listen Professional",
+          "kind": "merchant",
+          "original_sha256": "fd28ea28d418ffb9ad060fda84a327182398b5a5a1cb7117f41af945b503368d",
+          "output_sha256": "8bf2944adef1938361463cbba3286e305a490ec2fd111335e00db7c78f3c833b"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.michenaud.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "focal-listen-professional",
+            "previous": null,
+            "url": "https://www.michenaud.com/p43850/listen-professional.php",
+            "candidates": [
+              {
+                "title": "Focal Listen Professional",
+                "brand": {
+                  "@type": "Thing",
+                  "name": "Focal"
+                },
+                "price": "198.00",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "http://schema.org/InStock",
+                "url": null,
+                "sku": null,
+                "description": ""
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.michenaud.com/p43850/listen-professional.php",
+            "heading": "Focal Listen Professional",
+            "visibleEvidence": [
+              "RÉF. MICHENAUD : 43850 Stock Internet : En stock Magasin Nantes : En stock Livraison : Offerte à partir de 69 (e",
+              "ck Internet : En stock Magasin Nantes : En stock Livraison : Offerte à partir de 69 (en France métropolitaine) C"
+            ]
+          }
+        },
+        {
+          "seller": "www.musik-produktiv.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "focal-listen-professional",
+            "previous": null,
+            "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+            "candidates": [
+              {
+                "title": "Focal Listen Professional",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "Focal"
+                },
+                "price": 195,
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": "https://schema.org/NewCondition",
+                "availability": "https://schema.org/LimitedAvailability",
+                "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+                "sku": "10005877",
+                "description": ""
+              },
+              {
+                "title": "Focal Listen Professional",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "Focal"
+                },
+                "price": 195,
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": "https://schema.org/NewCondition",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+                "sku": "10005877",
+                "description": ""
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+            "heading": "Focal Listen Professional",
+            "visibleEvidence": [
+              "rofessional Ignorer la galerie d'images 195 , 00 € TVA incl. frais de port en sus Disponible immédiatement en ligne",
+              " Ignorer la galerie d'images 195 , 00 € TVA incl. frais de port en sus Disponible immédiatement en ligne Ajouter ",
+              "5 , 00 € TVA incl. frais de port en sus Disponible immédiatement en ligne Ajouter au panier Vérifier la disponibilité en magasin ",
+              "er 26085 Einhand Mikrofonstativ Schwarz 54,00 € Abonnement Ajouter au panier Microphone polyvalent Neumann TLM 1",
+              "olyvalent Neumann TLM 103 Studio Set MT 1 299,00 € Abonnement Ajouter au panier Clavier maître Arturia KeyLab Essen",
+              "e Arturia KeyLab Essential 49 mk3 Black 169,00 € Abonnement Ajouter au panier"
+            ]
+          }
+        },
+        {
+          "seller": "www.espaceclaviers.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "focal-listen-professional",
+            "previous": null,
+            "url": "https://www.espaceclaviers.com/focal-listen-professional-casques-monitoring_p8309.htm",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.espaceclaviers.com/focal-listen-professional-casques-monitoring_p8309.htm",
+            "heading": "Focal Listen Professional",
+            "visibleEvidence": [
+              "FOCAL Listen Professional - 199,00€   - Espace Claviers Mon panier Mon compte 05.56.79.34.06 05.56.7",
+              "es Monitoring Focal Listen Professional 199,00€ Notre Prix 199,00€ Prix public Tarif de livraison OFFERTE Frais ",
+              " Listen Professional 199,00€ Notre Prix 199,00€ Prix public Tarif de livraison OFFERTE Frais de ports OFFERTS Ga",
+              "3 an(s) Disponibilité : Stock principal En stock La livraison sous 24/48h signifie que le produit est en stock. 1",
+              "sous 24/48h signifie que le produit est en stock. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 ",
+              "2 Grâce au Pass Culture, tu disposes de 300 € pour acquérir un instrument de musique ! Livraison offerte 08/08",
+              "ivraison offerte 08/08/2025 à partir de 89 € d'achat Rejoignez-nous sur Facebook ! 17/09/2015 Toutes les nouv",
+              "lear MG Professional Casques Monitoring 999,00€ Focal Lensys Professional Casques Monitoring 590,00€ Focal Alpha",
+              " Lensys Professional Casques Monitoring 590,00€ Focal Alpha Evo 50 Enceintes de monitoring 249,00€ Focal Alpha 8",
+              "al Alpha Evo 50 Enceintes de monitoring 249,00€ Focal Alpha 80 EVO Enceintes de monitoring 329,00€ Focal Shape 5",
+              "al Alpha 80 EVO Enceintes de monitoring 329,00€ Focal Shape 50 Enceintes de monitoring 499,00€ Dans la même gamm",
+              " Focal Shape 50 Enceintes de monitoring 499,00€ Dans la même gamme Yamaha HPH-MT7 Casques Monitoring 189,00€ AKG"
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "low resolution"
+      ]
+    },
+    {
+      "id": "lake-people-g103-d-4",
+      "model": "Lake People G103-D-4",
+      "assets": [
+        {
+          "file": "lake-people-g103-d-4-0",
+          "url": "https://wrdtunes.com/cdn/shop/files/LakePeoplePhone-AmpG103-D4Dante1.jpg?v=1758393695&width=1920",
+          "page": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+          "pageTitle": "Lake People Phone-Amp G103-D4 Dante",
+          "kind": "merchant",
+          "original_sha256": "7bc6943ee4234098ce91c1753c45fe8e8248f0dd6d82d8c04d73334c39e49957",
+          "output_sha256": "25cbb0d99c0a528ab80c8083161e4e8927010f437a679a8607e6b51b73278226"
+        },
+        {
+          "file": "lake-people-g103-d-4-1",
+          "url": "https://wrdtunes.com/cdn/shop/files/LakePeoplePhone-AmpG103-D4Dante1.jpg?v=1758393695&width=1200",
+          "page": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+          "pageTitle": "Lake People Phone-Amp G103-D4 Dante",
+          "kind": "merchant",
+          "original_sha256": "7bc6943ee4234098ce91c1753c45fe8e8248f0dd6d82d8c04d73334c39e49957",
+          "output_sha256": "25cbb0d99c0a528ab80c8083161e4e8927010f437a679a8607e6b51b73278226"
+        },
+        {
+          "file": "lake-people-g103-d-4-2",
+          "url": "https://wrdtunes.com/cdn/shop/files/LakePeoplePhone-AmpG103-D4Dante2.jpg?v=1758393696&width=1200",
+          "page": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+          "pageTitle": "Lake People Phone-Amp G103-D4 Dante",
+          "kind": "merchant",
+          "original_sha256": "fb6a5fb59487dbd42395dd13a9e692d391a22dab0eb4caa54e4a24af4b06421b",
+          "output_sha256": "25783aa5b44fc8a653bfb9e22e4c6c93ccc15dc8a97036f2d558ef0130c157e8"
+        },
+        {
+          "file": "lake-people-g103-d-4-3",
+          "url": "https://www.thomann.de/thumb/opengraph/pics/prod/615756.jpg",
+          "page": "https://www.thomann.fr/lake_people_g103_d4_dante.htm?type=manufacturer",
+          "pageTitle": "Lake People G103-D4 Dante",
+          "kind": "merchant",
+          "original_sha256": "53981f450dd276fb05fd793838b92e4a01a1f315344c724387715ed91f45d609",
+          "output_sha256": "b870c751153fc9de751877c7089c6127297e25ac909644130d96ffdbb6122138"
+        },
+        {
+          "file": "lake-people-g103-d-4-4",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_61/615756/20019384_800.jpg",
+          "page": "https://www.thomann.fr/lake_people_g103_d4_dante.htm?type=manufacturer",
+          "pageTitle": "Lake People G103-D4 Dante",
+          "kind": "merchant",
+          "original_sha256": "bf1b0083fd3a8f10642be21d75bf35b6fff34e7f2347cfe686aefd143acfd825",
+          "output_sha256": "9fc5c011b6a7a4f3af6aaaf9d79ef35492672d32e817746bbb777ad2f6e5bd76"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "wrdtunes.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "lake-people-g103-d-4",
+            "previous": null,
+            "url": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+            "candidates": [
+              {
+                "title": "Lake People Phone-Amp G103-D4 Dante",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "Lake People"
+                },
+                "price": "549.00",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "http://schema.org/InStock",
+                "url": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante?variant=51737526239569",
+                "sku": "57998",
+                "description": "\nLake People Phone-Amp G103-D4 Dante – compact desktop headphone amplifier for Dante® networks with a 4/4 Dante input (RJ45), dual independent stereo amplifier sections and 24-bit/192 kHz D/A converters (SNR &gt;105 dB, THD+N 0.002%). Each amp sectio"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+            "heading": "Lake People Phone-Amp G103-D4 Dante",
+            "visibleEvidence": [
+              "e Phone-Amp G103-D4 Dante Prix de vente €549,00 Taxe incluse Frais d'envoi calculés à la caisse 0 avis 0 avis SK"
+            ]
+          }
+        },
+        {
+          "seller": "www.thomann.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "lake-people-g103-d-4",
+            "previous": null,
+            "url": "https://www.thomann.fr/lake_people_g103_d4_dante.htm?type=manufacturer",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.thomann.fr/lake_people_g103_d4_dante.htm?type=manufacturer",
+            "heading": "Lake People G103-D4 Dante",
+            "visibleEvidence": [
+              "anal Oui Nombre d'entrée 4 Rackable Non 611 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponibl",
+              "trée 4 Rackable Non 611 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet art",
+              "able Non 611 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article e",
+              "Non 611 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et ",
+              "VA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et peut être envoyé immédiat",
+              "mmédiatement Cet article est disponible en stock et peut être envoyé immédiatement. Informations sur l'expédition",
+              " & articles appropriés 513 Tesa 4671 GN 8,70 € 116 Rycote Invision INV-7-HG-Mark III 62 € Meilleur prix sur 30 ",
+              "€ 116 Rycote Invision INV-7-HG-Mark III 62 € Meilleur prix sur 30 jours:\n                                68 €",
+              " jours:\n                                68 € -9% 27 Lake People G103-P MKII 325 € 8 Lake People G111 MKII Pho",
+              "    68 € -9% 27 Lake People G103-P MKII 325 € 8 Lake People G111 MKII Phone-Amp 639 € 6 Lake People G101 235 €",
+              "325 € 8 Lake People G111 MKII Phone-Amp 639 € 6 Lake People G101 235 € 474 K&M 19685 22,90 € 22 Lake People G1",
+              "111 MKII Phone-Amp 639 € 6 Lake People G101 235 € 474 K&M 19685 22,90 € 22 Lake People G103-S MKII 266 € 4 Lake Pe"
+            ]
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "pmc-result6",
+      "model": "PMC result6",
+      "assets": [
+        {
+          "file": "pmc-result6-0",
+          "url": "https://www.thomann.de/thumb/opengraph/pics/prod/569184.jpg",
+          "page": "https://www.thomann.fr/pmc_result_6.htm",
+          "pageTitle": "PMC Result 6",
+          "kind": "merchant",
+          "original_sha256": "e23590f73cae07c693361e94d50e69ae95d8216cb9be48fab88c610eb538bed4",
+          "output_sha256": "f1022901db2d181953302bdb509a3258ed1642576cb745af3735ff498b3f7e67"
+        },
+        {
+          "file": "pmc-result6-1",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421922_800.jpg",
+          "page": "https://www.thomann.fr/pmc_result_6.htm",
+          "pageTitle": "PMC Result 6",
+          "kind": "merchant",
+          "original_sha256": "16c42a95bb4560a6093a1c2f10483a0273814b076af719a3f621070d881902d6",
+          "output_sha256": "ca5389083f311991c4615bc1ae6f49b56ace6123e2b442dc8043a3add0180b43"
+        },
+        {
+          "file": "pmc-result6-2",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421942_800.jpg",
+          "page": "https://www.thomann.fr/pmc_result_6.htm",
+          "pageTitle": "PMC Result 6",
+          "kind": "merchant",
+          "original_sha256": "db0e253bd19666927e26c162e28e71e3c1220f19f758253b7bdd91042f06eba3",
+          "output_sha256": "af91bb0350b0a140e6c0262b43785aa78543aa7d67608c0aaadf863e0e78c50c"
+        },
+        {
+          "file": "pmc-result6-3",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421927_800.jpg",
+          "page": "https://www.thomann.fr/pmc_result_6.htm",
+          "pageTitle": "PMC Result 6",
+          "kind": "merchant",
+          "original_sha256": "f606a7a6b13c746b05b2bb3f5146df899f3256613943bedf53e912c56390bf9f",
+          "output_sha256": "cd29939e86ec55f2316a750b5a558db7303a6da967b6b5b08aa6367624eb53d0"
+        },
+        {
+          "file": "pmc-result6-4",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421932_800.jpg",
+          "page": "https://www.thomann.fr/pmc_result_6.htm",
+          "pageTitle": "PMC Result 6",
+          "kind": "merchant",
+          "original_sha256": "390a6b55ee4bf48a7629fadb5bf6ef534aa3015f15e7da45d73f0d27ecdf8a75",
+          "output_sha256": "25fc75e02959cee78ebe0ce0474bf52ba15a80a464dab01d982571681ffc79ff"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "Thomann",
+          "discoveryTitle": "PMC Result 6 2 Haut-parleur grave 6,5\" (170 mm), 100 Watt RMS Tweeter à dôme souple de 27 mm, 65 Watt RMS Réponse en fréquence: 45 - 22000 Hz",
+          "direct": {
+            "id": "pmc-result6",
+            "previous": null,
+            "url": "https://www.thomann.fr/pmc_result_6.htm",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.thomann.fr/pmc_result_6.htm",
+            "heading": "PMC Result 6",
+            "visibleEvidence": [
+              "fondeur 360 mm Poids 8 kg Afficher plus 2.555 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponibl",
+              " kg Afficher plus 2.555 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet art",
+              "r plus 2.555 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article e",
+              "s 2.555 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et ",
+              "VA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et peut être envoyé immédiat",
+              "mmédiatement Cet article est disponible en stock et peut être envoyé immédiatement. Informations sur l'expédition",
+              "87 convient à coup sûr IsoAcoustics ISO-200 157 € 159 convient à coup sûr K&M 26740 116 € 12 convient à coup sûr K",
+              "O-200 157 € 159 convient à coup sûr K&M 26740 116 € 12 convient à coup sûr K&M 26776 78 € 19 Neumann KH 150 1.449 € ",
+              " 26740 116 € 12 convient à coup sûr K&M 26776 78 € 19 Neumann KH 150 1.449 € 2743 t.akustik ISO-Pad 6 15,70 € 89 AD",
+              "à coup sûr K&M 26776 78 € 19 Neumann KH 150 1.449 € 2743 t.akustik ISO-Pad 6 15,70 € 89 ADAM Audio T10S 419 € Neuman",
+              "n KH 150 1.449 € 2743 t.akustik ISO-Pad 6 15,70 € 89 ADAM Audio T10S 419 € Neumann KH 310 II Left 2.979 € 223 pro ",
+              "ik ISO-Pad 6 15,70 € 89 ADAM Audio T10S 419 € Neumann KH 310 II Left 2.979 € 223 pro snake 17582/3,0 SW Audio "
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "HTTPSConnectionPool(host='pmc-speakers.com', port=443): Max retries exceeded with url: /studio/active/result6/ (Caused by SSLError(SSLCertVerification"
+      ]
+    },
+    {
+      "id": "warm-audio-wa-47",
+      "model": "Warm Audio WA-47",
+      "assets": [
+        {
+          "file": "warm-audio-wa-47-0",
+          "url": "https://www.energyson.fr/154367-home_default/wa-47.jpg",
+          "page": "https://www.energyson.fr/wa-47.html",
+          "pageTitle": "Warm Audio WA-47",
+          "kind": "merchant",
+          "original_sha256": "1650a287e0aebff13acd0ab44df5e2ead0c3dea200f2fe01fff00aff83c47fc8",
+          "output_sha256": "2a8d3dfcbba4fd05e1055069f9a8f251af9dbd5512f5d88f23c244d15662ada6"
+        },
+        {
+          "file": "warm-audio-wa-47-1",
+          "url": "https://www.energyson.fr/154367-medium_default/wa-47.jpg",
+          "page": "https://www.energyson.fr/wa-47.html",
+          "pageTitle": "Warm Audio WA-47",
+          "kind": "merchant",
+          "original_sha256": "e9b33d64f1a0c9915c2ce41402c5e17bf4981072a2cd52b3605db239bb3351c8",
+          "output_sha256": "984f200cfcdd23c938b6163b73b1c68930a2b4a4c118eb47eb53c375e76b5198"
+        },
+        {
+          "file": "warm-audio-wa-47-2",
+          "url": "https://www.energyson.fr/154367-zoom_default/wa-47.jpg",
+          "page": "https://www.energyson.fr/wa-47.html",
+          "pageTitle": "Warm Audio WA-47",
+          "kind": "merchant",
+          "original_sha256": "763cf656a4ba3fe7d5b7212cab7eb52e71d4609526c3713ec3f0af8e94dff036",
+          "output_sha256": "62e911d2adeee74cef33049783adfeb48e615ecb1cd127c6f4b7d63a9ae6789d"
+        },
+        {
+          "file": "warm-audio-wa-47-3",
+          "url": "https://www.energyson.fr/154367-large_default/wa-47.jpg",
+          "page": "https://www.energyson.fr/wa-47.html",
+          "pageTitle": "Warm Audio WA-47",
+          "kind": "merchant",
+          "original_sha256": "1e2441c88b76f3656d15e0ec7389681c2538a7d7fdbb3d5619aa83199d9182ef",
+          "output_sha256": "50a63148eda7642eacd3370f8cf9bc5d9cb25bbca1b98ab0e2a63a738c58e30f"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "distriscenes.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "warm-audio-wa-47",
+            "previous": null,
+            "url": "https://distriscenes.com/fr/microphone-statique/warm-audio/5147-warm-audio-wa-47-micro-statique-a-lampe-713541493117.html",
+            "candidates": [],
+            "http": 403,
+            "finalUrl": "https://distriscenes.com/fr/microphone-statique/warm-audio/5147-warm-audio-wa-47-micro-statique-a-lampe-713541493117.html",
+            "error": "403 Client Error: Forbidden for url: https://distriscenes.com/fr/microphone-statique/warm-audio/5147-warm-audio-wa-47-micro-statique-a-lampe-713541493117.html"
+          }
+        },
+        {
+          "seller": "www.musicstore.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "warm-audio-wa-47",
+            "previous": null,
+            "url": "https://www.musicstore.com/fr_FR/EUR/Warm-Audio-WA-47/art-REC0013491-000",
+            "candidates": [],
+            "http": 403,
+            "finalUrl": "https://www.musicstore.com/fr_FR/EUR/Warm-Audio-WA-47/art-REC0013491-000",
+            "error": "403 Client Error: Forbidden for url: https://www.musicstore.com/fr_FR/EUR/Warm-Audio-WA-47/art-REC0013491-000"
+          }
+        },
+        {
+          "seller": "www.energyson.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "warm-audio-wa-47",
+            "previous": null,
+            "url": "https://www.energyson.fr/wa-47.html",
+            "candidates": [
+              {
+                "title": "WA-47",
+                "brand": {
+                  "@type": "Thing",
+                  "name": "Warm Audio"
+                },
+                "price": "895",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "http://schema.org/InStock",
+                "url": "https://www.energyson.fr/wa-47.html",
+                "sku": null,
+                "description": "Découvrez dès maintenant nos Micros studio WA-47 ! Garantie 3 ans et Livraison 24h/48h !"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.energyson.fr/wa-47.html",
+            "heading": "Warm Audio WA-47",
+            "visibleEvidence": [
+              "instruments électriques ou acoustiques. 895,00 € 12x 24x 36x 48x 60x 36 x 32.14 € (dont 0 € de frais de financeme",
+              "ques. 895,00 € 12x 24x 36x 48x 60x 36 x 32.14 € (dont 0 € de frais de financement) (without fees) Attention ! Un",
+              " 12x 24x 36x 48x 60x 36 x 32.14 € (dont 0 € de frais de financement) (without fees) Attention ! Un crédit co",
+              " en 36 fois sans frais, pour fois, pour 32.14 € par mois. 0 € aujourd'hui, puis 36 paiements de 32.14 € chaque m",
+              "rais, pour fois, pour 32.14 € par mois. 0 € aujourd'hui, puis 36 paiements de 32.14 € chaque mois. Total 115",
+              ". 0 € aujourd'hui, puis 36 paiements de 32.14 € chaque mois. Total 1156.93 € Dont frais de financement 0 € Pour ",
+              "paiements de 32.14 € chaque mois. Total 1156.93 € Dont frais de financement 0 € Pour un montant de crédit de 895 €",
+              "tal 1156.93 € Dont frais de financement 0 € Pour un montant de crédit de 895 € , auxquelles s’ajoutent 261.9",
+              "cement 0 € Pour un montant de crédit de 895 € , auxquelles s’ajoutent 261.93 € 0 € frais de financement, d'int",
+              "crédit de 895 € , auxquelles s’ajoutent 261.93 € 0 € frais de financement, d'intérêts, soit un montant total dû d",
+              " 895 € , auxquelles s’ajoutent 261.93 € 0 € frais de financement, d'intérêts, soit un montant total dû de 11",
+              "d'intérêts, soit un montant total dû de 1156.93 € . Le TAEG fixe est de 18.99 % hors assurance facultative et le t"
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "HTTPSConnectionPool(host='www.energyson.frhttps', port=443): Max retries exceeded with url: //www.energyson.fr/img/energyson-logo-1567152016.jpg (Caus"
+      ]
+    },
+    {
+      "id": "solid-state-logic-the-bus-plus",
+      "model": "Solid State Logic THE BUS+",
+      "assets": [
+        {
+          "file": "solid-state-logic-the-bus-plus-0",
+          "url": "https://espaceartsmusique.fr/wp-content/uploads/ssl_bus_sslbus.webp",
+          "page": "https://espaceartsmusique.fr/produit/ssl-bus/",
+          "pageTitle": "SSL BUS+",
+          "kind": "merchant",
+          "original_sha256": "1f4903942833074a9375d381ea8be25616e03cbe58d14008971170dd989c18b4",
+          "output_sha256": "92b7c42cc70dd26cb7b076e106b6ecea856a8d8b4df9d9946ebfbb84b3250eab"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.sonowest.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "solid-state-logic-the-bus-plus",
+            "previous": null,
+            "url": "https://www.sonowest.fr/produit/bus-ssl/",
+            "candidates": [
+              {
+                "title": "BUS+ SSL",
+                "brand": null,
+                "price": "1849.00",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.sonowest.fr/produit/bus-ssl/",
+                "sku": "RSL BUS+",
+                "description": "Compresseur de bus stéréo et EQ 2-bandes"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.sonowest.fr/produit/bus-ssl/",
+            "heading": "BUS+ SSL",
+            "visibleEvidence": [
+              "Skip to content Black Friday : jusqu'à -100 € avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au ",
+              "avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au 4 décembre Black Month : jusqu'à -75 % Home St",
+              "cordées d'un rien, exprès. SSL BUS+ SSL 1 849,00 € Compresseur de bus stéréo et EQ 2-bandes Stock Web Expédition 24",
+              "ts similaires Art SCL2 Art Compresseurs 249,00 € Stock Web Stock Rennes Voir la fiche SSL E-DYNAMICS-500 SSL Comp",
+              "che SSL E-DYNAMICS-500 SSL Compresseurs 599,00 € Stock Web Stock Rennes Ajouter au panier Warm Audio WA-2A Warm A",
+              "arm Audio WA-2A Warm Audio Compresseurs 899,00 € Stock Web Stock Rennes Voir la fiche SSL FUSION SSL Compresseurs",
+              "ir la fiche SSL FUSION SSL Compresseurs 1 519,00 € Stock Web Stock Rennes Ajouter au panier ● En stock 1 849,00 € A",
+              "ck Web Stock Rennes Ajouter au panier ● En stock 1 849,00 € Ajouter au panier X Bienvenue à notre magasin en lign",
+              "ock Rennes Ajouter au panier ● En stock 1 849,00 € Ajouter au panier X Bienvenue à notre magasin en ligne. Veuillez"
+            ]
+          }
+        },
+        {
+          "seller": "espaceartsmusique.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "solid-state-logic-the-bus-plus",
+            "previous": null,
+            "url": "https://espaceartsmusique.fr/produit/ssl-bus/",
+            "candidates": [
+              {
+                "title": "SSL BUS+",
+                "brand": null,
+                "price": null,
+                "currency": null,
+                "type": "Offer",
+                "condition": null,
+                "availability": "http://schema.org/InStock",
+                "url": "https://espaceartsmusique.fr/produit/ssl-bus/",
+                "sku": "SSLBUS+",
+                "description": "• Circuit 100 % analogique, contrôlé numériquement à l'aide de potentiomètres étagés en façade.• Grande réserve de puissance de +27,5 dBu• Ordre de traitement configurable - Compresseur de bus pré D-EQ (par défaut) ou post.• Boutons CH 1 IN et CH 2 I"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://espaceartsmusique.fr/produit/ssl-bus/",
+            "heading": "SSL BUS+",
+            "visibleEvidence": [
+              "ite sur toutes les commandes de plus de 30 € ! Vente! SSL BUS+ 1835,00 € Le prix initial était : 1835,00 €. 1",
+              "andes de plus de 30 € ! Vente! SSL BUS+ 1835,00 € Le prix initial était : 1835,00 €. 199,35 € Le prix actuel est :",
+              " BUS+ 1835,00 € Le prix initial était : 1835,00 €. 199,35 € Le prix actuel est : 199,35 €. quantité de SSL BUS+ Aj",
+              "00 € Le prix initial était : 1835,00 €. 199,35 € Le prix actuel est : 199,35 €. quantité de SSL BUS+ Ajouter au p",
+              "835,00 €. 199,35 € Le prix actuel est : 199,35 €. quantité de SSL BUS+ Ajouter au panier UGS : SSLBUS+ Catégories",
+              "Produits similaires Vente! Kappa 15 LFA 204,00 € Le prix initial était : 204,00 €. 102,00 € Le prix actuel est : ",
+              "15 LFA 204,00 € Le prix initial était : 204,00 €. 102,00 € Le prix actuel est : 102,00 €. Ajouter au panier Vente",
+              ",00 € Le prix initial était : 204,00 €. 102,00 € Le prix actuel est : 102,00 €. Ajouter au panier Vente! Kilomax ",
+              "204,00 €. 102,00 € Le prix actuel est : 102,00 €. Ajouter au panier Vente! Kilomax Pro 15 A 396,00 € Le prix init",
+              "outer au panier Vente! Kilomax Pro 15 A 396,00 € Le prix initial était : 396,00 €. 198,00 € Le prix actuel est : ",
+              "o 15 A 396,00 € Le prix initial était : 396,00 €. 198,00 € Le prix actuel est : 198,00 €. Ajouter au panier Vente",
+              ",00 € Le prix initial était : 396,00 €. 198,00 € Le prix actuel est : 198,00 €. Ajouter au panier Vente! 18 PS 10"
+            ]
+          }
+        },
+        {
+          "seller": "store.sonatek-group.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "solid-state-logic-the-bus-plus",
+            "previous": null,
+            "url": "https://store.sonatek-group.fr/processeur/43550-ref-BUS--0878076001500.html",
+            "candidates": [],
+            "http": 404,
+            "finalUrl": "https://store.sonatek-group.fr/processeur/43550-ref-BUS--0878076001500.html",
+            "error": "404 Client Error: Not Found for url: https://store.sonatek-group.fr/processeur/43550-ref-BUS--0878076001500.html"
+          }
+        }
+      ],
+      "errors": [
+        "non-white background requires manual mask"
+      ]
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "model": "Image-Line FL Studio 2026 Producer Edition",
+      "assets": [
+        {
+          "file": "image-line-fl-studio-2026-producer-edition-0",
+          "url": "https://www.image-line.com/static/assets/fl-studio-app-icon-512.png",
+          "page": "https://www.image-line.com/?p=2792",
+          "pageTitle": "Save up to 50% on FL Studio Black Friday",
+          "kind": "manufacturer",
+          "original_sha256": "9053968aabe0ccb470eed5acf24c99b1b8702f94559932b09a7cb8e6d8738494",
+          "output_sha256": "40f6217eafe53154da4ad8af60c05b056eea8fbc7458b21a85855e8693d05917"
+        },
+        {
+          "file": "image-line-fl-studio-2026-producer-edition-1",
+          "url": "https://www.image-line.com/static/assets/fl-studio-screen-demo-poster.626d38c.jpg",
+          "page": "https://www.image-line.com/?p=2792",
+          "pageTitle": "Save up to 50% on FL Studio Black Friday",
+          "kind": "manufacturer",
+          "original_sha256": "180b5d85732f7e067bc7438274441ab8cd0e2fbfb50e46c63bf8fb9da39bcfb1",
+          "output_sha256": "75bc88207c3678de32a02cf369f1a5c19e2c797a3ca97613de852ab841538755"
+        },
+        {
+          "file": "image-line-fl-studio-2026-producer-edition-2",
+          "url": "https://www.image-line.com/static/assets/fl-studio-2026-2-web-news-item-768x512.8415d76.png",
+          "page": "https://www.image-line.com/?p=2792",
+          "pageTitle": "Save up to 50% on FL Studio Black Friday",
+          "kind": "manufacturer",
+          "original_sha256": "ac8bf37e50ea5d588808b5a6077c6a5458e70bbc1075330775af6c1a6bb8b051",
+          "output_sha256": "b34c6c9b95476e55a0373fa1574f7817d42376d808eec573e26fff85413c4bd1"
+        },
+        {
+          "file": "image-line-fl-studio-2026-producer-edition-3",
+          "url": "https://www.image-line.com/static/assets/fl-studio-og-image.ace8e42.jpg",
+          "page": "https://www.image-line.com/?p=2792",
+          "pageTitle": "Save up to 50% on FL Studio Black Friday",
+          "kind": "manufacturer",
+          "original_sha256": "747b036cbaffb8af52521d0027e602de6eeadfcf84b26cc7fc4b3fb5ac145f8a",
+          "output_sha256": "aa48bac4316f5cb5d8944334aa6e5e11723a91050251573faafbff83d4c20cf9"
+        },
+        {
+          "file": "image-line-fl-studio-2026-producer-edition-4",
+          "url": "https://www.image-line.com/static/assets/cover-producer.8fe4837.webp",
+          "page": "https://www.image-line.com/fl-studio/editions/producer-edition",
+          "pageTitle": "Producer Edition",
+          "kind": "manufacturer",
+          "original_sha256": "d306a9f705c4a46a74560c57836af51c3ef522abbcde81d2d1f68f15bbd163a5",
+          "output_sha256": "6a46431f8125a97d55b208f578b15d507d262101750d60370f85d10a13f2070b"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.image-line.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "image-line-fl-studio-2026-producer-edition",
+            "previous": null,
+            "url": "https://www.image-line.com/fl-studio/pricing",
+            "candidates": [
+              {
+                "title": "FL Studio",
+                "brand": {
+                  "@id": "https://www.image-line.com/#organization"
+                },
+                "price": null,
+                "currency": "USD",
+                "type": "AggregateOffer",
+                "condition": null,
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.image-line.com/fl-studio/pricing",
+                "sku": null,
+                "description": "FL Studio is a complete digital audio workstation (DAW) for Windows and macOS. Download the full-featured free trial with no time limit, 80+ instruments & effects, and audio export capabilities."
+              },
+              {
+                "title": "FL Studio Fruity Edition",
+                "brand": {
+                  "@id": "https://www.image-line.com/#fl-studio-brand"
+                },
+                "price": null,
+                "currency": null,
+                "type": null,
+                "condition": null,
+                "availability": null,
+                "url": null,
+                "sku": null,
+                "description": "The entry-level FL Studio edition: a lifetime FL Studio license and 81 instruments and effects. It does not include audio recording or stem separation — those start at Producer Edition."
+              },
+              {
+                "title": "FL Studio Producer Edition",
+                "brand": {
+                  "@id": "https://www.image-line.com/#fl-studio-brand"
+                },
+                "price": null,
+                "currency": null,
+                "type": null,
+                "condition": null,
+                "availability": null,
+                "url": null,
+                "sku": null,
+                "description": "The FL Studio edition above Fruity: a lifetime FL Studio license and 93 instruments and effects, and the first edition to include audio recording and stem separation."
+              },
+              {
+                "title": "FL Studio Signature Bundle",
+                "brand": {
+                  "@id": "https://www.image-line.com/#fl-studio-brand"
+                },
+                "price": null,
+                "currency": null,
+                "type": null,
+                "condition": null,
+                "availability": null,
+                "url": null,
+                "sku": null,
+                "description": "The FL Studio edition above Producer: a lifetime FL Studio license and 103 instruments and effects, including audio recording and stem separation."
+              },
+              {
+                "title": "FL Studio All Plugins Edition",
+                "brand": {
+                  "@id": "https://www.image-line.com/#fl-studio-brand"
+                },
+                "price": null,
+                "currency": null,
+                "type": null,
+                "condition": null,
+                "availability": null,
+                "url": null,
+                "sku": null,
+                "description": "The most complete FL Studio edition: a lifetime FL Studio license and 119 instruments and effects, the largest of the four, including audio recording and stem separation."
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.image-line.com/fl-studio/pricing",
+            "heading": "Buy FL Studio",
+            "visibleEvidence": []
+          }
+        }
+      ],
+      "errors": [
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution"
+      ]
+    },
+    {
+      "id": "cockos-reaper",
+      "model": "Cockos REAPER",
+      "assets": [],
+      "offers": [
+        {
+          "seller": "www.reaper.fm",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "cockos-reaper",
+            "previous": null,
+            "url": "https://www.reaper.fm/purchase.php?l=1",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.reaper.fm/purchase.php?l=1",
+            "heading": "",
+            "visibleEvidence": []
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "bitwig-studio-6",
+      "model": "Bitwig Studio 6",
+      "assets": [
+        {
+          "file": "bitwig-studio-6-0",
+          "url": "https://assets.bitwig.net/media/image/bitwig-studio_bws6_full-gui-hero/Bitwig-Studio_BWS6_Full-GUI-Hero-LG-SD.png?v=AUnG3FE6bi",
+          "page": "https://www.bitwig.com/overview/",
+          "pageTitle": "Freedom to Create Your Way",
+          "kind": "manufacturer",
+          "original_sha256": "9854ff94205262dafe81669ab8492117ca7081b6fd894abb5e8db74aa8810f52",
+          "output_sha256": "c7663c9dbebcbff3fd51bafb11f53ed414692d95fcc31c4ee18246521ffd8d3c"
+        },
+        {
+          "file": "bitwig-studio-6-1",
+          "url": "https://assets.bitwig.net/media/image/bitwig-studio_bws6_full-gui-hero-shadow-only/Bitwig-Studio_BWS6_Full-GUI-Hero-Shadow-Only.png?v=4Tgsm25C2v",
+          "page": "https://www.bitwig.com/overview/",
+          "pageTitle": "Freedom to Create Your Way",
+          "kind": "manufacturer",
+          "original_sha256": "214f5e12c489c801a772711722aca772754df90edb1339e7903667aa67e5906c",
+          "output_sha256": "9ebf27d529b88eb1b84dd049776de6f39d240e86eb3444c1c8298ce24e37fe5c"
+        },
+        {
+          "file": "bitwig-studio-6-2",
+          "url": "https://assets.bitwig.net/media/image/bitwig-promo_2611_winter-sale_type-2/Bitwig-Promo_2611_Winter-Sale_Type-2.png?v=2bLQR9MTcc",
+          "page": "https://www.bitwig.com/overview/",
+          "pageTitle": "Freedom to Create Your Way",
+          "kind": "manufacturer",
+          "original_sha256": "9cb586b01fb6ebc00e57db485d68e089c959ef1ab14c9433dbc0c4ad5d26a9f0",
+          "output_sha256": "d4dedadd4e62090dce9f97b386431d13260f7a4fd6bf08701d24a2540c23c5f4"
+        },
+        {
+          "file": "bitwig-studio-6-3",
+          "url": "https://assets.bitwig.net/media/image/bitwig-promo_2611_winter-sale_25-off-type-2/Bitwig-Promo_2611_Winter-Sale_25-Off-Type-2.png?v=6GapJ0KHz4",
+          "page": "https://www.bitwig.com/overview/",
+          "pageTitle": "Freedom to Create Your Way",
+          "kind": "manufacturer",
+          "original_sha256": "7a18c65049aba0b20458ea7497603cc3c9ac7a011efa8a4da45e293bf6e48b47",
+          "output_sha256": "c7993166eb014e753940a9b36db9bb8726d4deefa8ff6114ff9f14eabd2c89b3"
+        },
+        {
+          "file": "bitwig-studio-6-4",
+          "url": "https://assets.bitwig.net/media/image/bitwig-studio_bws6_gui-arranger-browser/Bitwig-Studio_BWS6_GUI-Arranger-Browser-SD.png?v=2Uyjv0oP1O",
+          "page": "https://www.bitwig.com/overview/",
+          "pageTitle": "Freedom to Create Your Way",
+          "kind": "manufacturer",
+          "original_sha256": "1fc0ee5bc8b0b7fbf221183d80d46e9dd90b8dce4ad88b8820a5abe9642484d6",
+          "output_sha256": "be702d2efd746f8236b0165e771fdac0767fd91f81af482b3c4fc83f67ce2844"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.bitwig.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "bitwig-studio-6",
+            "previous": null,
+            "url": "https://www.bitwig.com/buy/",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.bitwig.com/buy/",
+            "heading": "Hardware Products",
+            "visibleEvidence": []
+          }
+        }
+      ],
+      "errors": [
+        "cannot identify image file <_io.BytesIO object at 0x7e98140bf2e0>",
+        "cannot identify image file <_io.BytesIO object at 0x7e980f382ed0>",
+        "cannot identify image file <_io.BytesIO object at 0x7e980f33ff10>",
+        "cannot identify image file <_io.BytesIO object at 0x7e982375b970>"
+      ]
+    },
+    {
+      "id": "oeksound-soothe3",
+      "model": "oeksound soothe3",
+      "assets": [
+        {
+          "file": "oeksound-soothe3-0",
+          "url": "https://oeksound.com/_astro/soothe3-screencap.DbBHXx3T_1sNlum.png",
+          "page": "https://oeksound.com/plugins/soothe3/",
+          "pageTitle": "oeksound: soothe3",
+          "kind": "manufacturer",
+          "original_sha256": "0b5aad1a3ed8cf21ab82490f044d2cc6da0a62af427cdeb16871ef984d6fd64c",
+          "output_sha256": "6b88d5260d12f4db32b9843d470506d4d020990a1e3d44c45c1185b2738c7280"
+        },
+        {
+          "file": "oeksound-soothe3-1",
+          "url": "https://oeksound.com/_astro/dynamic-resonance-supressor.DCj3aezk_Z1me9v8.webp",
+          "page": "https://oeksound.com/plugins/soothe3/",
+          "pageTitle": "oeksound: soothe3",
+          "kind": "manufacturer",
+          "original_sha256": "9d3642daf8fb191109c42beace3875fff71cd96c5c62740e09bf5518b98204df",
+          "output_sha256": "e84b66fcdc7bdad4c6a3c9f1b4bce1ebb3c8270b87971c5b9fcb6166df8976d6"
+        },
+        {
+          "file": "oeksound-soothe3-2",
+          "url": "https://oeksound.com/_astro/soothe3-thomas-warren.BG-raTVC_4ysp1.jpg",
+          "page": "https://oeksound.com/plugins/soothe3/",
+          "pageTitle": "oeksound: soothe3",
+          "kind": "manufacturer",
+          "original_sha256": "1803044edaa7d92609848828362b63a9f8861ade3eb2b71263b4898616ff7dfa",
+          "output_sha256": "f0b60ee48bee4367c3c0c1aa992f906d0488182079fbe129bccfdcf4b266d77a"
+        },
+        {
+          "file": "oeksound-soothe3-3",
+          "url": "https://oeksound.com/_astro/tame-vocal-harshness.BiaZV8ZI_Zj7tpd.webp",
+          "page": "https://oeksound.com/plugins/soothe3/",
+          "pageTitle": "oeksound: soothe3",
+          "kind": "manufacturer",
+          "original_sha256": "90f57256ca828dd43444f41c9d0cc3ed85ba72241c1af5cf1c46b9725dfacd08",
+          "output_sha256": "c21d940e3c826a0c4e89155934b3438ae198134ea0718ceff3caf10ecba81c16"
+        },
+        {
+          "file": "oeksound-soothe3-4",
+          "url": "https://oeksound.com/_astro/og-image-soothe3.DfkQ5UO5.jpg",
+          "page": "https://oeksound.com/plugins/soothe3/",
+          "pageTitle": "oeksound: soothe3",
+          "kind": "manufacturer",
+          "original_sha256": "99bfc9541a1c41ce1bfdf18818a91120df29a3839a3e6218fca4f7778bd7673f",
+          "output_sha256": "2b70bc14015e6f542679c1bec88211c831f7d8f30afe16efa3cff94f49145e8f"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "oeksound.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "oeksound-soothe3",
+            "previous": null,
+            "url": "https://oeksound.com/plugins/soothe3/",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://oeksound.com/plugins/soothe3/",
+            "heading": "",
+            "visibleEvidence": []
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "model": "Nektar Impact LX88+",
+      "assets": [
+        {
+          "file": "nektar-impact-lx88-plus-0",
+          "url": "https://detalhes.egitana.pt/nektar-impact-lx88-_591c2c82a9d58.jpg",
+          "page": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+          "pageTitle": "Nektar Impact LX88+ Clavier de contrôle professionnel MIDI USB",
+          "kind": "merchant",
+          "original_sha256": "e7923b9f3650efd24a46cb5ac488a3d948e2624c4ec9f010c8606b16e11ad715",
+          "output_sha256": "9110ee0ad43971e2f699ffa9bb97ceda73d8bf3e8840c5a98523fb5393fbe2b5"
+        },
+        {
+          "file": "nektar-impact-lx88-plus-1",
+          "url": "https://detalhes.egitana.pt/nektar-impact-lx88-_591c2c82a9d58.jpg?v=2026-12-03%2013:00:21",
+          "page": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+          "pageTitle": "Nektar Impact LX88+ Clavier de contrôle professionnel MIDI USB",
+          "kind": "merchant",
+          "original_sha256": "e7923b9f3650efd24a46cb5ac488a3d948e2624c4ec9f010c8606b16e11ad715",
+          "output_sha256": "9110ee0ad43971e2f699ffa9bb97ceda73d8bf3e8840c5a98523fb5393fbe2b5"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.egitana.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "nektar-impact-lx88-plus",
+            "previous": null,
+            "url": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+            "heading": "Nektar Impact LX88+ Clavier de contrôle professionnel MIDI USB",
+            "visibleEvidence": [
+              "rôle professionnel MIDI USB Ver produto € 258 En stock Livraison prévue  Vendredi 11/12 Nektar Impact GX 61 Te",
+              "rofessionnel MIDI USB Ver produto € 258 En stock Livraison prévue  Vendredi 11/12 Nektar Impact GX 61 Teclado Con",
+              "ontrolador MIDI USB B-Stock Ver produto € 104 En stock Livraison prévue  Vendredi 11/12 Nektar Impact GX 61 Co",
+              "ador MIDI USB B-Stock Ver produto € 104 En stock Livraison prévue  Vendredi 11/12 Nektar Impact GX 61 Contrôleur ",
+              "Contrôleur clavier MIDI USB Ver produto € 108 En stock Livraison prévue  Vendredi 11/12 -77€ Remise SE TERMINE",
+              "leur clavier MIDI USB Ver produto € 108 En stock Livraison prévue  Vendredi 11/12 -77€ Remise SE TERMINE à: Promo",
+              "stock Livraison prévue  Vendredi 11/12 -77€ Remise SE TERMINE à: Promotion -23% € 335,00 € 258 Seulement 1 e",
+              "77€ Remise SE TERMINE à: Promotion -23% € 335,00 € 258 Seulement 1 en stock 4 visiteurs intéressés au cours des d",
+              "e SE TERMINE à: Promotion -23% € 335,00 € 258 Seulement 1 en stock 4 visiteurs intéressés au cours des dernièr",
+              "omotion -23% € 335,00 € 258 Seulement 1 en stock 4 visiteurs intéressés au cours des dernières 24h Livraison grat",
+              "sicnomad Pack Limpeza Pianos e Teclados € 25 En stock [+] Informations Ajouter au panier Roland RMIDI-B10 Câb",
+              "mad Pack Limpeza Pianos e Teclados € 25 En stock [+] Informations Ajouter au panier Roland RMIDI-B10 Câble MIDI s"
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "low resolution",
+        "low resolution",
+        "low resolution"
+      ]
+    },
+    {
+      "id": "akai-professional-mpd226",
+      "model": "Akai Professional MPD226",
+      "assets": [],
+      "offers": [
+        {
+          "seller": "www.cultura.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "akai-professional-mpd226",
+            "previous": null,
+            "url": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+            "candidates": [],
+            "http": 403,
+            "finalUrl": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+            "error": "403 Client Error: Forbidden for url: https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html"
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "soundcraft-signature-22-mtk",
+      "model": "Soundcraft Signature 22 MTK",
+      "assets": [
+        {
+          "file": "soundcraft-signature-22-mtk-0",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2021/12/SIGNATURE-22-MTK-3394033.jpg",
+          "page": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+          "pageTitle": "SIGNATURE 22 MTK Soundcraft",
+          "kind": "merchant",
+          "original_sha256": "096b330fc27d4b16151a33e8e9645a50f808b1d829e3b5dd2b8cbbdf55cdf80e",
+          "output_sha256": "23b95cde533f29a9bfad383fd2f307a87e5be3bb2331911b880078939738f4aa"
+        },
+        {
+          "file": "soundcraft-signature-22-mtk-1",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2021/12/3394033-1.jpg",
+          "page": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+          "pageTitle": "SIGNATURE 22 MTK Soundcraft",
+          "kind": "merchant",
+          "original_sha256": "93854884834a620b1d270bd906617661321ab0dd8aac048d381ec73d373d1d04",
+          "output_sha256": "c464d3f82a86d3ae22b9342e14e1f20d6e3523effe0722fe985a1ae5887ece6d"
+        },
+        {
+          "file": "soundcraft-signature-22-mtk-2",
+          "url": "https://www.sonowest.fr/wp-content/uploads/2021/12/3394033-2.jpg",
+          "page": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+          "pageTitle": "SIGNATURE 22 MTK Soundcraft",
+          "kind": "merchant",
+          "original_sha256": "7e16c9f5533abdee359fafd24deaf48ebf46fee531453d8066ab22813f78c2a3",
+          "output_sha256": "e50bdb969bb4d23ca8ceabce95d27a4676ec7e1090c981b70165b098d430d460"
+        },
+        {
+          "file": "soundcraft-signature-22-mtk-3",
+          "url": "https://www.videoplusfrance.com/362567-medium_default/soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.jpg",
+          "page": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+          "pageTitle": "Soundcraft SIGNATURE 22 MTK - Console live 22 voies - USB MulTi Track",
+          "kind": "merchant",
+          "original_sha256": "62aceae8c0c889ba54797beaabfd0aeaf9a4a0dce9a3b9a01a9d2e229979f1c1",
+          "output_sha256": "8104b999756e5fd8dc077201d173168f447029239fd8f3208ac0b25247538b63"
+        },
+        {
+          "file": "soundcraft-signature-22-mtk-4",
+          "url": "https://www.videoplusfrance.com/362567-product_full/soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.jpg",
+          "page": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+          "pageTitle": "Soundcraft SIGNATURE 22 MTK - Console live 22 voies - USB MulTi Track",
+          "kind": "merchant",
+          "original_sha256": "ee2ed72035051ed7b768e8d26619a449ed3b2fa2d4cc5b38f65f8d60d31e20a5",
+          "output_sha256": "1f104f559faadcf2559b69988463ef9c1531122808be272553e5a0bf69931ca5"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.sonowest.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "soundcraft-signature-22-mtk",
+            "previous": null,
+            "url": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+            "candidates": [
+              {
+                "title": "SIGNATURE 22 MTK Soundcraft",
+                "brand": null,
+                "price": "1099.00",
+                "currency": "EUR",
+                "type": "Offer",
+                "condition": null,
+                "availability": "https://schema.org/OutOfStock",
+                "url": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+                "sku": "SIGNATURE 22 MTK",
+                "description": "Table De mixage 22 Voies avec effets intégrés et carte son USB multicanal pour enregistrement multipiste"
+              }
+            ],
+            "http": 200,
+            "finalUrl": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+            "heading": "SIGNATURE 22 MTK Soundcraft",
+            "visibleEvidence": [
+              "Skip to content Black Friday : jusqu'à -100 € avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au ",
+              "avec les codes BF15 BF30 BF60 BF100 dès 199 € d'achat, jusqu'au 4 décembre Black Month : jusqu'à -75 % Sonoris",
+              "s Alternatives disponibles MG12X Yamaha 372,00 € MM10WL Alesis 369,00 € MG20XU Yamaha 789,00 € Expédition 24/48h,",
+              "les MG12X Yamaha 372,00 € MM10WL Alesis 369,00 € MG20XU Yamaha 789,00 € Expédition 24/48h, commandé avant 15h Ret",
+              " € MM10WL Alesis 369,00 € MG20XU Yamaha 789,00 € Expédition 24/48h, commandé avant 15h Retrait au magasin à Renne",
+              "ha MG06 Yamaha Petites tables de mixage 138,00 € Stock Web Stock Rennes Ajouter au panier Presonus AR12C Presonus",
+              "nus AR12C Presonus Consoles analogiques 468,00 € Stock Web Stock Rennes Voir la fiche Yamaha MG16 Yamaha Tables d",
+              "aha MG16 Yamaha Tables de mixage Yamaha 479,00 € Stock Web Stock Rennes Ajouter au panier Yamaha MG06X Yamaha Pet",
+              "a MG06X Yamaha Petites tables de mixage 179,00 € Stock Web Stock Rennes Ajouter au panier X Bienvenue à notre mag"
+            ]
+          }
+        },
+        {
+          "seller": "www.videoplusfrance.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "soundcraft-signature-22-mtk",
+            "previous": null,
+            "url": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+            "heading": "Soundcraft SIGNATURE 22 MTK - Console live 22 voies - USB MulTi Track",
+            "visibleEvidence": [
+              "e 12 voies - Effets - USB GARANTIE 1 AN 5049556 622,80 € TTC 519,00 € HT sur devis file_download Sur commande Soundcraft ",
+              "ts - USB GARANTIE 1 AN 5049556 622,80 € TTC 519,00 € HT sur devis file_download Sur commande Soundcraft SIGN",
+              " USB GARANTIE 1 AN 5049556 622,80 € TTC 519,00 € HT sur devis file_download Sur commande Soundcraft SIGNATURE 16 ",
+              "e 16 voies - Effets - USB GARANTIE 1 AN 5049558 942,00 € TTC 785,00 € HT sur devis file_download Sur commande Soundcraft ",
+              "ts - USB GARANTIE 1 AN 5049558 942,00 € TTC 785,00 € HT sur devis file_download Sur commande Soundcraft SIGN",
+              " USB GARANTIE 1 AN 5049558 942,00 € TTC 785,00 € HT sur devis file_download Sur commande Soundcraft SIGNATURE 22 ",
+              "2 voies - USB MulTi Track GARANTIE 1 AN 5049564 1 594,80 € TTC 1 329,00 € HT sur devis file_download Sur commande Soundcraf",
+              " Track GARANTIE 1 AN 5049564 1 594,80 € TTC 1 329,00 € HT sur devis file_download Sur commande Soundcraft SI",
+              "ck GARANTIE 1 AN 5049564 1 594,80 € TTC 1 329,00 € HT sur devis file_download Sur commande Soundcraft SIGNATURE 22 ",
+              "e 22 voies - Effets - USB GARANTIE 1 AN 5049561 924,43 € TTC 770,36 € HT 1 222,80 € TTC 1 019,00 € HT sur devis refresh S",
+              "ts - USB GARANTIE 1 AN 5049561 924,43 € TTC 770,36 € HT 1 222,80 € TTC 1 019,00 € HT sur devis refresh Sur c",
+              " USB GARANTIE 1 AN 5049561 924,43 € TTC 770,36 € HT 1 222,80 € TTC 1 019,00 € HT sur devis refresh Sur commande 1"
+            ]
+          }
+        },
+        {
+          "seller": "www.musicaudioshop.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "soundcraft-signature-22-mtk",
+            "previous": null,
+            "url": "https://www.musicaudioshop.com/soundcraft-console-analogique-signature22mtk-avec-effets-et-usb-multicanal-tables-de-mixage-analogique_p25592.htm",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.musicaudioshop.com/soundcraft-console-analogique-signature22mtk-avec-effets-et-usb-multicanal-tables-de-mixage-analogique_p25592.htm",
+            "heading": "Soundcraft Console analogique Signature22MTK avec effets et USB multicanal",
+            "visibleEvidence": [
+              "effets et USB multicanal Signature22MTK 1639,00€ écotaxe 0,30€ Prix Music Audio Shop 1639,00€ Prix public 1790,00",
+              "ticanal Signature22MTK 1639,00€ écotaxe 0,30€ Prix Music Audio Shop 1639,00€ Prix public 1790,00€ -151,00€ Tar",
+              "00€ écotaxe 0,30€ Prix Music Audio Shop 1639,00€ Prix public 1790,00€ -151,00€ Tarif de livraison OFFERTE Frais d",
+              "x Music Audio Shop 1639,00€ Prix public 1790,00€ -151,00€ Tarif de livraison OFFERTE Frais de ports OFFERTS Garan",
+              "dio Shop 1639,00€ Prix public 1790,00€ -151,00€ Tarif de livraison OFFERTE Frais de ports OFFERTS Garantie : 2 a",
+              " 5/10 jours signifie que le produit est en stock chez notre fournisseur. Ajouter au panier Caractéristiques Conso",
+              "éréo, 8 aux Tables de mixage analogique 4679,00€ Soundcraft Console GB4 32 voies mono, 2 voies stéréo, 8 aux Tabl",
+              "éréo, 8 aux Tables de mixage analogique 3839,00€ Soundcraft Console GB4 24 voies mono, 2 voies stéréo, 8 aux Tabl",
+              "éréo, 8 aux Tables de mixage analogique 3249,00€ Soundcraft Console GB4 16  voies mono, 2 voies stéréo, 8 aux Tab",
+              "éréo, 8 aux Tables de mixage analogique 2689,00€ Soundcraft Console EPM 6 voies mono + 2 voies stéréo Tables de m",
+              "oies stéréo Tables de mixage analogique 394,00€ Dans la même gamme YAMAHA MGP24X Tables de mixage analogique 162",
+              "MAHA MGP24X Tables de mixage analogique 1620,00€ Tascam MODEL 24 Console de mixage analogique 22 voies et enregis"
+            ]
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "ferrofish-pulse-16-dx",
+      "model": "Ferrofish Pulse 16 DX",
+      "assets": [
+        {
+          "file": "ferrofish-pulse-16-dx-0",
+          "url": "https://www.thomann.de/thumb/opengraph/pics/prod/464163.jpg",
+          "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+          "pageTitle": "Ferrofish Pulse16 DX",
+          "kind": "merchant",
+          "original_sha256": "c90c02161d297720ba8e38dfdbfe8faac53ac648034e069acf3552393aa94cdb",
+          "output_sha256": "491806c5de7caacffda7a85bd4fdafb7d0f6c4cc8cc99b6b5791dd4b1bbac36d"
+        },
+        {
+          "file": "ferrofish-pulse-16-dx-1",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111037_800.jpg",
+          "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+          "pageTitle": "Ferrofish Pulse16 DX",
+          "kind": "merchant",
+          "original_sha256": "4c59590a4860ee4fa31bf3809da01901fd4fc0d77eda929c3e296508e6dc87b2",
+          "output_sha256": "e46efbb33644237bb4b0767bf67695d751da6120d94e00d611792037e07e22d8"
+        },
+        {
+          "file": "ferrofish-pulse-16-dx-2",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111077_800.jpg",
+          "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+          "pageTitle": "Ferrofish Pulse16 DX",
+          "kind": "merchant",
+          "original_sha256": "d8e158e9990a55838e1bb8ca133e252871993eb66cadb2db22a7ca462dcef736",
+          "output_sha256": "b08e94a6d13bfa254ea6c6d1d36292f388147d6ea78a1d5e0c99cfbdb45a3f15"
+        },
+        {
+          "file": "ferrofish-pulse-16-dx-3",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111042_800.jpg",
+          "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+          "pageTitle": "Ferrofish Pulse16 DX",
+          "kind": "merchant",
+          "original_sha256": "bebbfe27136d81e4ec5856d3d17d6a8de806a7ff8227359a1498a19821f65705",
+          "output_sha256": "c43623d74c2b50bf2db6555f65ece68a6cc8bb9213a00b5525c30ea766665673"
+        },
+        {
+          "file": "ferrofish-pulse-16-dx-4",
+          "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111082_800.jpg",
+          "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+          "pageTitle": "Ferrofish Pulse16 DX",
+          "kind": "merchant",
+          "original_sha256": "cae719d2964a45700257fdf3e2e2a773e10cf63ab9a97112176b626083eb623c",
+          "output_sha256": "7ef6363dcdaf1fb6c528c48c41b1a33b5f4260b348e816e25176db88d9bdd330"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "www.thomann.fr",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "ferrofish-pulse-16-dx",
+            "previous": null,
+            "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+            "candidates": [],
+            "http": 200,
+            "finalUrl": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+            "heading": "Ferrofish Pulse16 DX",
+            "visibleEvidence": [
+              "ras Dante, écrans TFT, MIDI, extensible 1.889 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponibl",
+              " MIDI, extensible 1.889 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet art",
+              "nsible 1.889 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article e",
+              "e 1.889 € Tous les prix TVA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et ",
+              "VA incl. (TTC) Disponible immédiatement Disponible immédiatement Cet article est disponible en stock et peut être envoyé immédiat",
+              "mmédiatement Cet article est disponible en stock et peut être envoyé immédiatement. Informations sur l'expédition",
+              "à coup sûr the sssnake Optical Cable 1m 5,80 € 335 convient à coup sûr Mutec Optical Cable 0,5m 8,90 € 32 convi",
+              "ent à coup sûr Mutec Optical Cable 0,5m 8,90 € 32 convient à coup sûr Sommer Cable BNC Cable 75 Ohms 0,75m 17,9",
+              "ûr Sommer Cable BNC Cable 75 Ohms 0,75m 17,90 € 21 RME Digiface Dante 1.228 € 1533 Cordial CTM 3 FM-BK 16,90 € 9",
+              "hms 0,75m 17,90 € 21 RME Digiface Dante 1.228 € 1533 Cordial CTM 3 FM-BK 16,90 € 984 Neutrik NYS SPP-L1 58 € 782",
+              " Dante 1.228 € 1533 Cordial CTM 3 FM-BK 16,90 € 984 Neutrik NYS SPP-L1 58 € 782 Thomann Powercord UK 2,5A 1,8m 3",
+              "TM 3 FM-BK 16,90 € 984 Neutrik NYS SPP-L1 58 € 782 Thomann Powercord UK 2,5A 1,8m 3,90 € 6 Focusrite RedNet X2P"
+            ]
+          }
+        }
+      ],
+      "errors": [
+        "404 Client Error: Not Found for url: https://www.ferrofish.com/product/pulse16-dx/?v=aa01b945a3b8"
+      ]
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "model": "Lynx Aurora(n) 16",
+      "assets": [],
+      "offers": [],
+      "errors": [
+        "non-white background requires manual mask"
+      ]
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "model": "Apogee Symphony I/O MkII 2x6SE",
+      "assets": [],
+      "offers": [
+        {
+          "seller": "www.musicstore.com",
+          "discoveryTitle": "direct candidate",
+          "direct": {
+            "id": "apogee-symphony-i-o-mkii-2x6se",
+            "previous": null,
+            "url": "https://www.musicstore.com/fr_FR/EUR/Apogee-Symphony-I-O-2x6-SE-MkII-Pro-Tools-HD/art-PCM0014819-000",
+            "candidates": [],
+            "http": 403,
+            "finalUrl": "https://www.musicstore.com/fr_FR/EUR/Apogee-Symphony-I-O-2x6-SE-MkII-Pro-Tools-HD/art-PCM0014819-000",
+            "error": "403 Client Error: Forbidden for url: https://www.musicstore.com/fr_FR/EUR/Apogee-Symphony-I-O-2x6-SE-MkII-Pro-Tools-HD/art-PCM0014819-000"
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "model": "Prism Sound Dream ADA-128",
+      "assets": [
+        {
+          "file": "prism-sound-dream-ada-128-0",
+          "url": "https://www.prismsound.io/wp-content/uploads/2020/10/social-fb-ada128.jpg",
+          "page": "https://www.prismsound.io/products/ada-128/",
+          "pageTitle": "DREAM ADA-128",
+          "kind": "manufacturer",
+          "original_sha256": "ac0292b6c0b6133bcddfb57cfccb1a98da36a06312bc336df0b9e03375072719",
+          "output_sha256": "8635775fa5660115e27bc9fc1aa69d33cd8f973680e7ec35912cd62d115a4f0b"
+        },
+        {
+          "file": "prism-sound-dream-ada-128-1",
+          "url": "https://www.prismsound.io/wp-content/uploads/2020/10/social-twitter-ada128.jpg",
+          "page": "https://www.prismsound.io/products/ada-128/",
+          "pageTitle": "DREAM ADA-128",
+          "kind": "manufacturer",
+          "original_sha256": "9dcf448d440b2d6e73240b68ee683b6f99a3169a4666c67449d55136481b5be7",
+          "output_sha256": "c1ae05c57c516e95b9a9b777993f47d4f9101e09c813cb908583ed317f5f1ee9"
+        },
+        {
+          "file": "prism-sound-dream-ada-128-2",
+          "url": "https://www.prismsound.io/wp-content/uploads/2022/12/ada-128-line-in-card-web.png",
+          "page": "https://www.prismsound.io/products/ada-128/",
+          "pageTitle": "DREAM ADA-128",
+          "kind": "manufacturer",
+          "original_sha256": "fa04a458e46d0160ad816221a4b15f93d6630db809e318f506f844a8f5f3b247",
+          "output_sha256": "8b725c344731de5b7a096af7660216586f97b9879c73eff18e1b7da398272fce"
+        },
+        {
+          "file": "prism-sound-dream-ada-128-3",
+          "url": "https://www.prismsound.io/wp-content/uploads/2022/12/ada-128-line-in-card-web-768x512.png",
+          "page": "https://www.prismsound.io/products/ada-128/",
+          "pageTitle": "DREAM ADA-128",
+          "kind": "manufacturer",
+          "original_sha256": "5708612780d49e1af0be1994d1a6a4b6ec1f05dff8dbc91a799f7185335794de",
+          "output_sha256": "fa271974ce72d67138c9fd382b02742e8d88513057ac19dac9df6150cf2902fa"
+        }
+      ],
+      "offers": [],
+      "errors": [
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution",
+        "low resolution"
+      ]
+    }
+  ]
+}
