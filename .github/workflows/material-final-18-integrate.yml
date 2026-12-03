@@ -1,0 +1,40 @@
+name: Material final 18 integration
+on:
+  push:
+    branches: [feat/material-second-lot-final-18]
+    paths: ['.github/workflows/material-final-18-integrate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-18
+          run-id: 47210362883
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review-18
+      - run: python frontend/scripts/integrate-final-18-reviewed.py
+      - run: python frontend/scripts/material_images.py validate
+      - run: node frontend/scripts/validate-material.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: frontend
+      - name: Save approved catalogue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          if test -f frontend/material-price-sources.json; then git add frontend/material-price-sources.json; fi
+          git commit -m 'Material: integrate 12 reviewed final-lot products'
+          git push origin HEAD:feat/material-second-lot-final-18
