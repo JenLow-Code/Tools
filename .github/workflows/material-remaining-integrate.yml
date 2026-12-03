@@ -1,5 +1,5 @@
 name: Material integrate remaining merchant products
-run-name: Validate and integrate six remaining merchant references
+run-name: Validate six remaining merchant references — corrected JSON output
 on:
   push:
     branches: [feat/material-remaining-6]
