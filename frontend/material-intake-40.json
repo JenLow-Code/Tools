@@ -30,8 +30,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/universal_audio_apollo_twin_x_duo_gen2_ess.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 999,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/universal_audio_apollo_twin_x_duo_gen2_ess.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 999,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/universal-audio-apollo-twin-x-duo-gen2-analog-classics-399429",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "rme-fireface-ufx-iii",
@@ -58,8 +82,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/rme_fireface_ufx_iii.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 2326,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/rme_fireface_ufx_iii.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 2326,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/rme-fireface-ufx-iii-373903",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "arturia-audiofuse-16rig",
@@ -86,8 +134,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/arturia_audiofuse_16rig.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 1069,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/arturia_audiofuse_16rig.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 1089,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/arturia-audiofuse-16rig-382115",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "ssl-18",
@@ -114,8 +186,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/ssl_18.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 895,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/ssl_18.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 895,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-ssl-18-404934",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "beyerdynamic-dt770-pro-x",
@@ -142,8 +238,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/beyerdynamic_dt_770_pro_x.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 199,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/beyerdynamic_dt_770_pro_x.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 199,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/beyerdynamic-dt-770-pro-x-389255",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "beyerdynamic-dt900-pro-x",
@@ -170,8 +290,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/beyerdynamic_dt_900_pro_x.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 228,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/beyerdynamic_dt_900_pro_x.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 228,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/beyerdynamic-dt-900-pro-x-354700",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "sennheiser-hd650",
@@ -186,11 +330,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 1,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 366,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/sennheiser-hd-650-82426",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 366,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/sennheiser-hd-650-82426",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -211,7 +377,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Do not use Phonitor x + DAC768xs or Phonitor 3 as a substitute."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "yamaha-hs5",
@@ -226,11 +393,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Shared range page; use HS5 black single-monitor photo only."
+      },
+      "directObservations": [
+        {
+          "amount": 159,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/yamaha-hs5-158015",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 159,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/yamaha-hs5-158015",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -246,11 +435,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Shared range page; use HS8 black single-monitor photo only."
+      },
+      "directObservations": [
+        {
+          "amount": 285,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/yamaha-hs8-158017",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 285,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/yamaha-hs8-158017",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -266,11 +477,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 149,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 149,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -298,8 +531,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/focal_shape_65.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 666,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/focal_shape_65.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 666,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/focal-shape-65-248532",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "shure-sm7b",
@@ -314,11 +571,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 3,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 398,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/shure-sm7b-9415",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 398,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/shure-sm7b-9415",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -346,8 +625,22 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/neumann_tlm_103.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 1111,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/neumann_tlm_103.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        }
+      ]
     },
     {
       "id": "neumann-u87-ai",
@@ -367,7 +660,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 1,
         "notes": "Default official photo is Studio Set; identify standalone variant."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "akg-c414-xlii",
@@ -382,11 +676,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 403,
         "imageCandidates": 0,
         "notes": "Manufacturer direct request returned 403; manual official asset verification required."
+      },
+      "directObservations": [
+        {
+          "amount": 899,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/akg-c414-xlii-17290",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 899,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/akg-c414-xlii-17290",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -402,11 +718,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 8,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 539,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/focusrite-isa-one-138562",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 539,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/focusrite-isa-one-138562",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -422,11 +760,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 3,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 1789,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/ams-neve-1073spx-350482",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 1789,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/ams-neve-1073spx-350482",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -451,11 +811,35 @@
       "directObservation": {
         "amount": 719,
         "currency": "EUR",
-        "seller": "Thomann",
-        "url": "https://www.thomann.fr/warm_audio_wa76_d.htm",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/warm-audio-wa76-d-402393",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 719,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/warm-audio-wa76-d-402393",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        },
+        {
+          "amount": 719,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/warm_audio_wa76_d.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct displayed TTC"
+        }
+      ]
     },
     {
       "id": "empirical-labs-el8-x",
@@ -475,7 +859,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Initial official images depict paired units; find single EL8-X asset."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "ableton-live12-suite",
@@ -490,11 +875,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 9,
         "notes": "Manufacturer landing page now redirects to Live 13; obtain archived Live 12 interface and exact full-license offer."
+      },
+      "directObservations": [
+        {
+          "amount": 479,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/ableton-live-12-suite-390098",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 479,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/ableton-live-12-suite-390098",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -515,7 +922,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Standalone Mac license price not recovered; do not use subscription."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "avid-pro-tools-studio",
@@ -530,11 +938,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 599,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 599,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -555,7 +985,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 0,
         "notes": "Manufacturer version-15 history exists but extraction returned no usable media; do not substitute Cubase 16."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "akai-mpk-mini-iv",
@@ -570,11 +1001,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 1,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 89,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 89,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -590,11 +1043,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 399,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/arturia-keystep-pro-313874",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 399,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/arturia-keystep-pro-313874",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -615,7 +1090,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "French shop returned USD; no verified France EUR controller-only price."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "ssl-uf8",
@@ -630,11 +1106,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 1049,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-uf8-344510",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 1049,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/solid-state-logic-uf8-344510",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -662,8 +1160,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/zoom_h6essential.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/zoom_h6essential.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/zoom-h6essential-388568",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "zoom-f6",
@@ -690,8 +1212,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/zoom_f6.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 555,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/zoom_f6.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 555,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/zoom-f6-305977",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "tascam-portacapture-x8",
@@ -718,8 +1264,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/tascam_portacapture_x8.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "listed",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 395,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/tascam_portacapture_x8.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 395,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/tascam-portacapture-x8-355331",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "sound-devices-mixpre6-ii",
@@ -734,11 +1304,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 8,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 1399,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 1399,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "listed",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -754,11 +1346,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 1929,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-big-six-355439",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 1929,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/solid-state-logic-big-six-355439",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -774,11 +1388,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 599,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/tascam-model-12-314718",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 599,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/tascam-model-12-314718",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -799,7 +1435,8 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
-      }
+      },
+      "directObservations": []
     },
     {
       "id": "allen-heath-cq18t",
@@ -814,11 +1451,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 1049,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/allen-heath-cq-18t-382004",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "available",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 1049,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/allen-heath-cq-18t-382004",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "available",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -846,8 +1505,32 @@
         "seller": "Thomann",
         "url": "https://www.thomann.fr/ssl_alpha_8.htm",
         "checkedAt": "2026-12-03",
-        "status": "observation_only"
-      }
+        "status": "observation_only",
+        "availability": "listed",
+        "verification": "direct displayed TTC"
+      },
+      "directObservations": [
+        {
+          "amount": 593,
+          "currency": "EUR",
+          "seller": "Thomann",
+          "url": "https://www.thomann.fr/ssl_alpha_8.htm",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct displayed TTC"
+        },
+        {
+          "amount": 599,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-ssl-alpha-8-404935",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ]
     },
     {
       "id": "ferrofish-pulse8-ae",
@@ -862,11 +1545,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 1,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 599,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/ferrofish-pulse8-ae-436918",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 599,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/ferrofish-pulse8-ae-436918",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "listed",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -882,11 +1587,33 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_price_observed_packaging_final_review_pending",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 8,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
+      },
+      "directObservations": [
+        {
+          "amount": 699,
+          "currency": "EUR",
+          "seller": "Woodbrass",
+          "url": "https://woodbrass.com/products/focusrite-clarett-octopre-365563",
+          "checkedAt": "2026-12-03",
+          "status": "observation_only",
+          "availability": "listed",
+          "verification": "direct product heading, new condition, EUR offer and visible TTC"
+        }
+      ],
+      "directObservation": {
+        "amount": 699,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/focusrite-clarett-octopre-365563",
+        "checkedAt": "2026-12-03",
+        "status": "observation_only",
+        "availability": "listed",
+        "verification": "direct product heading, new condition, EUR offer and visible TTC"
       }
     },
     {
@@ -907,12 +1634,15 @@
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Proposed USB retailer URL returned 404; verify exact USB variant."
-      }
+      },
+      "directObservations": []
     }
   ],
   "audit": {
     "firstRun": 47149611599,
     "alternativeRun": 47149981536,
-    "productionApproved": 0
+    "productionApproved": 0,
+    "alternativeComplete": true,
+    "directPriceObservations": 32
   }
 }
