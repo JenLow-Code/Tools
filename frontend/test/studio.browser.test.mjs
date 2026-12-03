@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import fs from 'node:fs';
 const materialSeed=JSON.parse(fs.readFileSync(new URL('../src/seed.json',import.meta.url),'utf8'));
+const reviewedPrices=JSON.parse(fs.readFileSync(new URL('../src/material-prices.json',import.meta.url),'utf8'));
 import {frontFurnitureImage, frontGearImage} from '../src/studio-art.js';
 
 for (const catalogKey of ['studio-chair', 'speaker-stand-front', 'guitar-stand-front', 'machine-table', 'keyboard-stand-front']) {
@@ -158,8 +159,8 @@ try{
     assert.equal(await accountPage.locator('.product-card').count(),0);
   }
   assert.equal(observed,materialSeed.products.length);
-  assert.equal(unverified,4);
-  assert.equal(free,3);
+  assert.equal(unverified,Object.values(reviewedPrices).filter(p=>p.status==='unverified').length);
+  assert.equal(free,Object.values(reviewedPrices).filter(p=>p.status==='free').length);
   await accountPage.locator('.material-category-entry[data-category="interfaces"]').click();
   await accountPage.waitForURL('**/equipment/interfaces');
   await accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Microphones',exact:true}).check();
