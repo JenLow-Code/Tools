@@ -1,0 +1,23 @@
+name: Material recovery 35
+on:
+  push:
+    branches: [feat/material-second-lot-recovery]
+    paths: ['frontend/scripts/merchant-recovery-35.py', 'frontend/material-second-lot-recovery-sources.json', '.github/workflows/material-recovery-35.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow numpy scipy
+      - run: python frontend/scripts/merchant-recovery-35.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: merchant-review-35
+          path: frontend/merchant-review-35
