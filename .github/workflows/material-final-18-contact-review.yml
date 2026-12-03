@@ -1,0 +1,44 @@
+name: Material final 18 contact review
+on:
+  push:
+    branches: [feat/material-second-lot-final-18]
+    paths: ['.github/workflows/material-final-18-contact-review.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-18
+          run-id: 47210362883
+          github-token: ${{ github.token }}
+          path: review
+      - run: pip install Pillow
+      - name: Expose all candidates as contact sheets
+        run: |
+          python - <<'PY'
+          import base64,pathlib,json,io
+          from PIL import Image,ImageDraw
+          root=pathlib.Path('review')
+          rows=json.loads((root/'manifest.json').read_text())
+          for offset in range(0,len(rows),6):
+              group=rows[offset:offset+6]
+              sheet=Image.new('RGB',(1250,len(group)*165),'white')
+              d=ImageDraw.Draw(sheet)
+              for i,row in enumerate(group):
+                  y=i*165
+                  d.text((5,y+4),row['id'],fill='black')
+                  for j,a in enumerate(row['assets']):
+                      x=j*250
+                      im=Image.open(root/(a['file']+'.webp')).convert('RGBA')
+                      im.thumbnail((238,125))
+                      d.rectangle((x+4,y+22,x+246,y+153),fill='#eef1f2')
+                      sheet.paste(im,(x+125-im.width//2,y+24+(125-im.height)//2),im)
+                      d.text((x+5,y+142),str(j)+' '+a['kind'],fill='black')
+              b=io.BytesIO()
+              sheet.save(b,format='JPEG',quality=88)
+              print('CONTACT sheet-'+str(offset//6+1)+'.jpg '+base64.b64encode(b.getvalue()).decode())
+          PY
