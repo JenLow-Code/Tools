@@ -1,0 +1,23 @@
+name: Material FR price research
+on:
+  push:
+    branches: [feat/material-fr-prices]
+    paths: ['.github/workflows/material-price-research.yml','frontend/scripts/research-material-prices.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4
+      - run: python frontend/scripts/research-material-prices.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-price-candidates
+          path: price-candidates.json

@@ -612,3 +612,20 @@ h1,h2,h3{letter-spacing:-.047em}
 .compare-tray.is-collapsed{bottom:0;padding:8px 14px;width:min(440px,calc(100% - 24px))}
 .compare-tray.is-collapsed .compare-tray-head{margin-bottom:0}
 .has-compare-tray-collapsed{padding-bottom:76px!important}
+
+/* Material purchase price: keep the approved photographic grid and action row. */
+.material-price{margin:auto 0 12px;padding:11px 0 5px;border-top:1px solid #e1e5e7;min-width:0}
+.material-price-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.material-price-value{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 6px;min-width:0}
+.material-price-kicker{display:block;flex:0 0 100%;font:600 10px/1.3 Manrope,sans-serif;color:#71818d}
+.material-price-value strong{font:750 21px/1.25 Manrope,sans-serif;letter-spacing:-.035em;color:#1e292f;font-variant-numeric:tabular-nums}
+.material-price[data-price-status="unverified"] .material-price-value strong{font-size:13px;color:#647681;letter-spacing:0}
+.material-price-unit{font-size:10px;color:#71818d}
+.material-buy-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:8px 10px;border:1px solid #b8cbd9;background:#fff;color:#2f6c9a;text-decoration:none;font:650 11px/1.25 Manrope,sans-serif;white-space:nowrap}
+.material-buy-link:hover{background:#eaf2f7;border-color:#2f6c9a}
+.material-buy-link:focus-visible{outline:2px solid #2f6c9a;outline-offset:2px}
+.material-price-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px;font-size:10px;line-height:1.5;color:#74818b;margin-top:6px}
+.material-price-meta a{color:#2f6c9a;text-decoration:underline;text-underline-offset:2px}
+.product-card .material-price+.product-actions{margin-top:0}
+.pd-body .material-price{margin:12px 0}
+@media(max-width:600px){.material-price-top{align-items:flex-start}.material-price-value strong{font-size:17px}.material-buy-link{padding:6px 8px;font-size:10px}.material-price-meta{font-size:9px}}
