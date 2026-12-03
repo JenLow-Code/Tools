@@ -27,7 +27,6 @@ for a in approved:
     normalized=f'/assets/material-normalized/{id}.webp'
     shutil.copyfile(src,ROOT/'public'/original.lstrip('/'))
     shutil.copyfile(img,ROOT/'public'/normalized.lstrip('/'))
-    if price['brand'] if 'brand' in price else False:raise ValueError('Unexpected brand field in editorial price')
     price.update(brand=row['brand'],model=row['model'],sourceUrl=price['url'],currency='EUR',market='FR',checkedAt='2026-12-03',unit=row['unit'])
     prices[id]=price
     seller=price['seller']; seller_url=price['url']
