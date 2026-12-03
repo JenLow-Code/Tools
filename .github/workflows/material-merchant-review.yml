@@ -1,0 +1,22 @@
+name: Material merchant image review
+on:
+  push:
+    branches: [feat/material-40-reference-intake]
+    paths: ['frontend/scripts/merchant-intake-images.py','.github/workflows/material-merchant-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python frontend/scripts/merchant-intake-images.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merchant-review
+          path: frontend/merchant-review/
