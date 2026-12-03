@@ -15,8 +15,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests beautifulsoup4 Pillow
+      - run: pip install requests beautifulsoup4 Pillow numpy 'rembg[cpu]'
       - run: python frontend/scripts/prepare-material-intake-preview.py
+      - run: python frontend/scripts/normalize-intake-preview.py
       - uses: actions/upload-artifact@v4
         with:
           name: material-intake-review-pack
