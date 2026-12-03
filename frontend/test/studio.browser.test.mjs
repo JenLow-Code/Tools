@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import fs from 'node:fs';
 const materialSeed=JSON.parse(fs.readFileSync(new URL('../src/seed.json',import.meta.url),'utf8'));
+const reviewedPrices=JSON.parse(fs.readFileSync(new URL('../src/material-prices.json',import.meta.url),'utf8'));
 import {frontFurnitureImage, frontGearImage} from '../src/studio-art.js';
 
 for (const catalogKey of ['studio-chair', 'speaker-stand-front', 'guitar-stand-front', 'machine-table', 'keyboard-stand-front']) {
@@ -140,6 +141,20 @@ try{
     assert.equal(await section.locator('.material-category-count').textContent(),String(expected.length));
     const priceRows=section.locator('.product-card .material-price');
     assert.equal(await priceRows.count(),expected.length);
+    const renderedOffers=await section.locator('.product-card').evaluateAll(cards=>cards.map(card=>({
+      image:new URL(card.querySelector('.product-photo img').src).pathname,
+      status:card.querySelector('.material-price').dataset.priceStatus,
+      amount:card.querySelector('.material-price-value strong').textContent,
+      url:card.querySelector('.material-buy-link').href
+    })));
+    for(const p of expected){
+      const offer=reviewedPrices[p.id], rendered=renderedOffers.find(x=>x.image===p.materialImage);
+      assert.ok(rendered,p.id);
+      assert.equal(rendered.status,offer.status,p.id);
+      assert.equal(rendered.url,new URL(offer.url).href,p.id);
+      const amount=offer.status==='unverified'?'Prix non confirmé':offer.status==='free'?'Gratuit':new Intl.NumberFormat('fr',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2}).format(offer.amount);
+      assert.equal(rendered.amount.replace(/\s/g,' '),amount.replace(/\s/g,' '),p.id);
+    }
     observed+=await priceRows.count();
     unverified+=await section.locator('.material-price[data-price-status="unverified"]').count();
     free+=await section.locator('.material-price[data-price-status="free"]').count();
@@ -158,8 +173,8 @@ try{
     assert.equal(await accountPage.locator('.product-card').count(),0);
   }
   assert.equal(observed,materialSeed.products.length);
-  assert.equal(unverified,4);
-  assert.equal(free,3);
+  assert.equal(unverified,Object.values(reviewedPrices).filter(p=>p.status==='unverified').length);
+  assert.equal(free,Object.values(reviewedPrices).filter(p=>p.status==='free').length);
   await accountPage.locator('.material-category-entry[data-category="interfaces"]').click();
   await accountPage.waitForURL('**/equipment/interfaces');
   await accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Microphones',exact:true}).check();

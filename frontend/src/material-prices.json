@@ -10,11 +10,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Scarlett 2i2 4th Gen",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Focusrite Scarlett 2i2 4th Gen",
     "brand": "Focusrite",
     "model": "Scarlett 2i2 4th Gen",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "ssl-2-plus-mkii": {
     "amount": 298,
@@ -27,11 +28,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SSL 2+ MKII",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Solid State Logic SSL 2+ MKII",
     "brand": "Solid State Logic",
     "model": "SSL 2+ MkII",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "ssl-12": {
     "amount": 359,
@@ -44,11 +46,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SSL 12",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Solid State Logic SSL 12",
     "brand": "Solid State Logic",
     "model": "SSL 12",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "motu-m4": {
     "amount": 289,
@@ -61,11 +64,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "M4",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Motu M4",
     "brand": "MOTU",
     "model": "M4",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "motu-ultralite-mk5": {
     "amount": 740,
@@ -78,11 +82,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Ultralite MK5",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Motu Ultralite MK5",
     "brand": "MOTU",
     "model": "UltraLite-mk5",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "rme-babyface-pro-fs": {
     "amount": 739,
@@ -95,11 +100,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Babyface Pro FS",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "RME Babyface Pro FS",
     "brand": "RME",
     "model": "Babyface Pro FS",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "sennheiser-hd490-pro": {
     "amount": 339,
@@ -112,11 +118,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "HD 490 Pro",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Sennheiser HD 490 Pro",
     "brand": "Sennheiser",
     "model": "HD 490 PRO",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "sony-mdr7506": {
     "amount": 98,
@@ -125,15 +132,16 @@
     "url": "https://woodbrass.com/products/sony-mdr-7506-10233",
     "sourceUrl": "https://woodbrass.com/products/sony-mdr-7506-10233",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "MDR-7506",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Sony MDR-7506",
     "brand": "Sony",
     "model": "MDR-7506",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "audio-technica-ath-m50x": {
     "amount": 148,
@@ -146,11 +154,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "ATH-M50X",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Audio Technica ATH-M50X",
     "brand": "Audio-Technica",
     "model": "ATH-M50x",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "kali-lp6-v2": {
     "amount": 209,
@@ -163,11 +172,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "LP-6 2nd Wave",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Kali Audio LP-6 2nd Wave",
     "brand": "Kali Audio",
     "model": "LP-6 2nd Wave",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "kali-in8-v2": {
     "amount": 359,
@@ -180,11 +190,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "IN-8 V2",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Kali Audio IN-8 V2",
     "brand": "Kali Audio",
     "model": "IN-8 2nd Wave",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "neumann-kh120-ii": {
     "amount": 799,
@@ -197,11 +208,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "KH 120 II",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Neumann KH 120 II",
     "brand": "Neumann",
     "model": "KH 120 II",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "hedd-type07-mk2": {
     "amount": 922,
@@ -210,15 +222,16 @@
     "url": "https://woodbrass.com/products/hedd-type-07-mk2-248219",
     "sourceUrl": "https://woodbrass.com/products/hedd-type-07-mk2-248219",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Type 07 MK2",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Hedd Type 07 MK2",
     "brand": "HEDD",
     "model": "TYPE 07 MK2",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "kali-sm5": {
     "amount": 1399,
@@ -231,11 +244,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SM-5 Active",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Kali Audio SM-5 Active",
     "brand": "Kali Audio",
     "model": "SM-5",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "genelec-8361a": {
     "amount": 4920,
@@ -244,15 +258,16 @@
     "url": "https://woodbrass.com/products/genelec-8361-am-367722",
     "sourceUrl": "https://woodbrass.com/products/genelec-8361-am-367722",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "8361 AM",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Genelec 8361 AM",
     "brand": "Genelec",
     "model": "8361A",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-d3v": {
     "amount": 299,
@@ -265,11 +280,12 @@
     "unit": "pair",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "D3V Black",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Adam Audio D3V Black",
     "brand": "ADAM Audio",
     "model": "D3V",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-t7v": {
     "amount": 229,
@@ -278,15 +294,16 @@
     "url": "https://soundium.fr/products/adam-audio-t7v",
     "sourceUrl": "https://soundium.fr/products/adam-audio-t7v",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://soundium.fr/pages/shipping-delivery",
-    "evidence": "storefront search candidate",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
     "offerTitle": "Adam Audio T7V",
     "brand": "ADAM Audio",
     "model": "T7V",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "ik-iloud-micro-pro": {
     "amount": 299,
@@ -299,11 +316,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "iLoud Micro Monitor Pro",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Ik Multimedia iLoud Micro Monitor Pro",
     "brand": "IK Multimedia",
     "model": "iLoud Micro Monitor Pro",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "lewitt-lct-440-pure": {
     "amount": 268,
@@ -316,11 +334,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "LCT 440 Pure",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Lewitt LCT 440 Pure",
     "brand": "LEWITT",
     "model": "LCT 440 PURE",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "lewitt-connect-2": {
     "amount": 127,
@@ -333,11 +352,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Connect 2",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Lewitt Connect 2",
     "brand": "LEWITT",
     "model": "CONNECT 2",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "shure-sm57": {
     "amount": 111,
@@ -350,11 +370,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SM57",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Shure SM57",
     "brand": "Shure",
     "model": "SM57",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "shure-sm58": {
     "amount": 115,
@@ -367,11 +388,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SM58",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Shure SM58",
     "brand": "Shure",
     "model": "SM58",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "sonarworks-soundid-reference": {
     "amount": 249,
@@ -384,11 +406,12 @@
     "unit": "license",
     "delivery": "digital",
     "deliverySource": "https://soundium.fr/pages/shipping-delivery",
-    "evidence": "storefront search candidate",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
     "offerTitle": "Sonarworks SoundID Reference for Speakers & Headphones",
     "brand": "Sonarworks",
     "model": "SoundID Reference for Speakers & Headphones",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "warm-audio-tb12": {
     "amount": 566,
@@ -401,11 +424,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "TB12 Tone Beast Black",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Warm Audio TB12 Tone Beast Black",
     "brand": "Warm Audio",
     "model": "Tone Beast TB12",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "zoom-livetrak-l20r": {
     "amount": 709,
@@ -418,11 +442,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Livetrak L-20R",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Zoom Livetrak L-20R",
     "brand": "Zoom",
     "model": "LiveTrak L-20R",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "allen-heath-sq5": {
     "amount": 2599,
@@ -431,15 +456,16 @@
     "url": "https://woodbrass.com/products/allen-heath-sq5-256431",
     "sourceUrl": "https://woodbrass.com/products/allen-heath-sq5-256431",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SQ5",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Allen & Heath SQ5",
     "brand": "Allen & Heath",
     "model": "SQ-5",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "behringer-x32": {
     "amount": 1555,
@@ -448,15 +474,16 @@
     "url": "https://woodbrass.com/products/behringer-x32-141489",
     "sourceUrl": "https://woodbrass.com/products/behringer-x32-141489",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "X32",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Behringer X32",
     "brand": "Behringer",
     "model": "X32",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "neumann-tlm-102": {
     "amount": 679,
@@ -469,11 +496,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "TLM 102 Black",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Neumann TLM 102 Black",
     "brand": "Neumann",
     "model": "TLM 102",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "rode-nt1-signature": {
     "amount": 126,
@@ -486,11 +514,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "NT1 Signature Black",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Rode NT1 Signature Black",
     "brand": "RØDE",
     "model": "NT1 Signature Series",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "electro-voice-re20": {
     "amount": 619,
@@ -499,15 +528,16 @@
     "url": "https://woodbrass.com/products/electrovoice-re-20-170796",
     "sourceUrl": "https://woodbrass.com/products/electrovoice-re-20-170796",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "RE 20",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Electrovoice RE 20",
     "brand": "Electro-Voice",
     "model": "RE20",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-h715-reference": {
     "amount": 649,
@@ -516,15 +546,16 @@
     "url": "https://woodbrass.com/products/adam-audio-h715-reference-440042",
     "sourceUrl": "https://woodbrass.com/products/adam-audio-h715-reference-440042",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "H715 Reference",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Adam Audio H715 Reference",
     "brand": "ADAM Audio",
     "model": "H715 Reference",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-sub8-pro": {
     "amount": 999,
@@ -533,15 +564,16 @@
     "url": "https://woodbrass.com/products/adam-audio-sub-8-pro-439214",
     "sourceUrl": "https://woodbrass.com/products/adam-audio-sub-8-pro-439214",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Sub 8 PRO",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Adam Audio Sub 8 PRO",
     "brand": "ADAM Audio",
     "model": "Sub8 PRO",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-sub10-pro": {
     "amount": 1299,
@@ -550,15 +582,16 @@
     "url": "https://woodbrass.com/products/adam-audio-sub-10-pro-439213",
     "sourceUrl": "https://woodbrass.com/products/adam-audio-sub-10-pro-439213",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "Sub 10 PRO",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (BackOrder)",
+    "offerTitle": "Adam Audio Sub 10 PRO",
     "brand": "ADAM Audio",
     "model": "Sub10 PRO",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "ssl-umd192": {
     "amount": 2729,
@@ -571,11 +604,12 @@
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
-    "evidence": "storefront search candidate",
-    "offerTitle": "SSL UMD192",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Solid State Logic SSL UMD192",
     "brand": "Solid State Logic",
     "model": "UMD192",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-a-series-satellite-bundle": {
     "amount": 3399.99,
@@ -588,11 +622,12 @@
     "unit": "bundle",
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
-    "evidence": "product JSON-LD EUR",
+    "evidence": "Direct product page 2026-12-03: EUR price displayed; destination tax and availability not confirmed",
     "offerTitle": "A Series Satellite Bundle",
     "brand": "ADAM Audio",
     "model": "A Series Satellite Bundle",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-a-series-complete-bundle": {
     "amount": 5099.99,
@@ -605,11 +640,12 @@
     "unit": "bundle",
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
-    "evidence": "product JSON-LD EUR",
+    "evidence": "Direct product page 2026-12-03: EUR price displayed; destination tax and availability not confirmed",
     "offerTitle": "A Series Complete Bundle",
     "brand": "ADAM Audio",
     "model": "A Series Complete Bundle",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "adam-a-series-professional-bundle": {
     "amount": 7699.99,
@@ -622,11 +658,12 @@
     "unit": "bundle",
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
-    "evidence": "product JSON-LD EUR",
+    "evidence": "Direct product page 2026-12-03: EUR price displayed; destination tax and availability not confirmed",
     "offerTitle": "A Series Professional Bundle",
     "brand": "ADAM Audio",
     "model": "A Series Professional Bundle",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "placid-audio-carbonphone-ru-80": {
     "amount": 410,
@@ -635,31 +672,33 @@
     "url": "https://ardasuppliers.com/products/placid-audio-carbonphone-ru-80",
     "sourceUrl": "https://ardasuppliers.com/products/placid-audio-carbonphone-ru-80",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
     "deliverySource": "https://ardasuppliers.com/en-ie/policies/shipping-policy",
-    "evidence": "product JSON-LD EUR",
-    "offerTitle": "Placid Audio Carbonphone RU-80",
+    "evidence": "Direct product page 2026-12-03: visible sold-out state conflicts with structured stock",
+    "offerTitle": "Placid Audio Carbonphone RU-80 Shop all Placid Audio",
     "brand": "Placid Audio",
     "model": "Carbonphone RU-80",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "focusrite-scarlett-18i20-4th": {
-    "amount": 499,
+    "amount": 639,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm",
-    "sourceUrl": "https://www.thomann.fr/search_GK_st_BN_focusrite.html",
+    "sourceUrl": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm",
     "checkedAt": "2026-12-03",
     "status": "available",
     "unit": "single",
-    "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "delivery": "free",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "brand": "Focusrite",
     "model": "Scarlett 18i20 4th Gen",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Focusrite Scarlett 18i20 4th Gen",
+    "reviewMethod": "direct_page_audit"
   },
   "audient-id4-mkii": {
     "amount": 134.12,
@@ -671,43 +710,48 @@
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
-    "offerTitle": "Audient iD4 MKII",
+    "evidence": "Direct exact-product page 2026-12-03: EUR offer, new condition, displayed price and structured stock (InStock)",
+    "offerTitle": "Audient iD4 MKII 2, Interface Audio USB 2 Canaux",
     "brand": "Audient",
     "model": "iD4 MkII",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "audient-id14-mkii": {
     "amount": 189,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/audient_id14_mkii.htm",
-    "sourceUrl": "https://www.thomann.fr/usb_audio_interfaces.html",
+    "sourceUrl": "https://www.thomann.fr/audient_id14_mkii.htm",
     "checkedAt": "2026-12-03",
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "Audient",
     "model": "iD14 MkII",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Audient iD14 MKII",
+    "reviewMethod": "direct_page_audit"
   },
   "rme-fireface-ucx-ii": {
     "amount": 1222,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/rme_fireface_ucx_ii.htm",
-    "sourceUrl": "https://www.thomann.fr/usb_audio_interfaces.html",
+    "sourceUrl": "https://www.thomann.fr/rme_fireface_ucx_ii.htm",
     "checkedAt": "2026-12-03",
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "RME",
     "model": "Fireface UCX II",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "RME Fireface UCX II",
+    "reviewMethod": "direct_page_audit"
   },
   "mackie-cr3-x": {
     "amount": 99,
@@ -719,41 +763,46 @@
     "status": "listed",
     "unit": "pair",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "brand": "Mackie",
     "model": "CR3-X",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Mackie - CR3-X (la paire)",
+    "reviewMethod": "direct_page_audit"
   },
   "jbl-305p-mkii": {
-    "amount": 149,
+    "amount": null,
     "currency": "EUR",
     "seller": "MUSIC STORE",
     "url": "https://www.musicstore.com/fr_FR/EUR/JBL-305P-MKII/art-REC0013911-000",
     "sourceUrl": "https://www.musicstore.com/fr_FR/EUR/JBL-305P-MKII/art-REC0013911-000",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "unverified",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Original seller access blocked; alternative Woodbrass product URL redirects to a generic category, so exact current price is unconfirmed.",
     "brand": "JBL",
     "model": "305P MkII",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   },
   "neumann-kh80-dsp": {
     "amount": 525,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/neumann_kh_80_dsp.htm",
-    "sourceUrl": "https://www.thomann.fr/cat_allProducts_GF_ecrans_d_ecoute.html",
+    "sourceUrl": "https://www.thomann.fr/neumann_kh_80_dsp.htm",
     "checkedAt": "2026-12-03",
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "Neumann",
     "model": "KH 80 DSP",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Neumann KH 80 DSP",
+    "reviewMethod": "direct_page_audit"
   },
   "psi-a14-m": {
     "amount": 1348,
@@ -765,14 +814,16 @@
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "PSI Audio",
     "model": "A14-M Studio",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "PSI Audio A14-M Studio Black",
+    "reviewMethod": "direct_page_audit"
   },
   "psi-a17-m": {
-    "amount": 1989,
+    "amount": 1929,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/psi_audio_a17_m_studio_red.htm",
@@ -781,11 +832,13 @@
     "status": "available",
     "unit": "single",
     "delivery": "free",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "PSI Audio",
     "model": "A17-M",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "PSI Audio A17-M Studio Red",
+    "reviewMethod": "direct_page_audit"
   },
   "psi-a23-m": {
     "amount": 4700,
@@ -797,42 +850,47 @@
     "status": "listed",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "brand": "PSI Audio",
     "model": "A23-M",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "PSI AUDIO A23-M enceintes bi-amplifiées",
+    "reviewMethod": "direct_page_audit"
   },
   "arturia-keylab-88-mkii": {
-    "amount": 775,
+    "amount": 799,
     "currency": "EUR",
     "seller": "Star's Music",
-    "url": "https://fr.audiofanzine.com/clavier-maitre-midi-88-touches/arturia/keylab-88-mkii/",
-    "sourceUrl": "https://fr.audiofanzine.com/clavier-maitre-midi-88-touches/arturia/keylab-88-mkii/",
+    "url": "https://www.stars-music.fr/arturia-keylab-88-mkii_159655.html",
+    "sourceUrl": "https://www.stars-music.fr/arturia-keylab-88-mkii_159655.html",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
-    "delivery": "free",
-    "evidence": "Audiofanzine: offre neuve Star's Music",
-    "linkType": "comparison",
+    "delivery": "unknown",
+    "evidence": "Direct French merchant page: new product, 799 EUR, limited availability; verified 2026-12-03.",
     "brand": "Arturia",
     "model": "KeyLab 88 MkII",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "KeyLab 88 MkII",
+    "reviewMethod": "direct_page_audit"
   },
   "ssl-b-dyn-500": {
     "amount": 555,
     "currency": "EUR",
     "seller": "Thomann",
     "url": "https://www.thomann.fr/ssl_500_b_series_dynamic_modul.htm",
-    "sourceUrl": "https://www.thomann.fr/ssl_petit_mixer.html?ls=50&pg=1",
+    "sourceUrl": "https://www.thomann.fr/ssl_500_b_series_dynamic_modul.htm",
     "checkedAt": "2026-12-03",
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
     "brand": "Solid State Logic",
     "model": "B-DYN 500 Series",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "SSL 500 B-Series Dynamic Module",
+    "reviewMethod": "direct_page_audit"
   },
   "qsc-touchmix16": {
     "amount": 1259,
@@ -841,13 +899,15 @@
     "url": "https://planetsono.com/achat/2751-console-de-mixage-numerique-qsc-touchmix16.html",
     "sourceUrl": "https://planetsono.com/achat/2751-console-de-mixage-numerique-qsc-touchmix16.html",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "brand": "QSC",
     "model": "TouchMix-16",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Console de Mixage Numérique QSC TouchMix16",
+    "reviewMethod": "direct_page_audit"
   },
   "genelec-unio-prm": {
     "amount": 2289,
@@ -859,25 +919,29 @@
     "status": "available",
     "unit": "bundle",
     "delivery": "free",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
     "brand": "Genelec",
     "model": "UNIO PRM",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Genelec - UNIO PRM",
+    "reviewMethod": "direct_page_audit"
   },
   "focusrite-klevgrand-altitude-harmony": {
     "amount": 44.99,
     "currency": "EUR",
     "seller": "Focusrite",
-    "url": "https://eu.focusrite.com/products/klevgrand-altitude-harmony",
-    "sourceUrl": "https://eu.focusrite.com/products/klevgrand-altitude-harmony",
+    "url": "https://eu.focusrite.com/products/altitude-harmony",
+    "sourceUrl": "https://eu.focusrite.com/products/altitude-harmony",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct product page 2026-12-03: EUR price displayed; destination tax and availability not confirmed",
     "brand": "Focusrite / Klevgrand",
     "model": "Altitude Harmony",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Altitude Harmony",
+    "reviewMethod": "direct_page_audit"
   },
   "focusrite-control-2": {
     "amount": 0,
@@ -889,25 +953,27 @@
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Official manufacturer download page checked; free software",
     "brand": "Focusrite",
     "model": "Control 2",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "official_download"
   },
   "adam-control": {
     "amount": 0,
     "currency": "EUR",
     "seller": "ADAM Audio",
-    "url": "https://www.adam-audio.com/fr/technologie/a-control/",
-    "sourceUrl": "https://www.adam-audio.com/fr/technologie/a-control/",
+    "url": "https://www.adam-audio.com/fr/technologie/adam-control/",
+    "sourceUrl": "https://www.adam-audio.com/fr/technologie/adam-control/",
     "checkedAt": "2026-12-03",
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Official manufacturer download page checked; free software",
     "brand": "ADAM Audio",
     "model": "ADAM Control",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "official_download"
   },
   "pulsar-audio-digitape": {
     "amount": 0,
@@ -919,72 +985,77 @@
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Official manufacturer download page checked; free software",
     "brand": "Pulsar Audio",
     "model": "DigiTape",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "official_download"
   },
   "softube-console-1-compact": {
     "amount": 476,
     "currency": "EUR",
     "seller": "Thomann",
-    "url": "https://fr.audiofanzine.com/console-midi/softube/console-1-compact/",
-    "sourceUrl": "https://www.thomann.fr/softube_plugins_audio_et_effets.html",
+    "url": "https://www.thomann.fr/softube_console_1_compact.htm?type=manufacturer",
+    "sourceUrl": "https://www.thomann.fr/softube_console_1_compact.htm?type=manufacturer",
     "checkedAt": "2026-12-03",
-    "status": "available",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
-    "linkType": "comparison",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "evidence": "Exact Thomann product page indexed copy (476 EUR TTC), corroborated by current comparison source; live stock not confirmed",
     "brand": "Softube",
     "model": "Console 1 Compact",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Console 1 Compact",
+    "reviewMethod": "direct_page_indexed"
   },
   "hedd-type-40-main": {
-    "amount": 13998,
+    "amount": null,
     "currency": "EUR",
     "seller": "HEDD Audio",
     "url": "https://hedd.audio/products/type-40-main",
     "sourceUrl": "https://hedd.audio/products/type-40-main",
     "checkedAt": "2026-12-03",
-    "status": "listed",
+    "status": "unverified",
     "unit": "pair",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct manufacturer page returned USD, not a French EUR offer",
     "brand": "HEDD Audio",
     "model": "TYPE 40 Main",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   },
   "nugen-vislm-3": {
-    "amount": 531,
+    "amount": null,
     "currency": "EUR",
-    "seller": "Green Musicians",
-    "url": "https://www.greenmusicians.com/marque/918-nugen-audio",
-    "sourceUrl": "https://www.greenmusicians.com/marque/918-nugen-audio",
+    "seller": "NUGEN Audio",
+    "url": "https://nugenaudio.com/vislm/",
+    "sourceUrl": "https://nugenaudio.com/vislm/",
     "checkedAt": "2026-12-03",
-    "status": "listed",
+    "status": "unverified",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Official VisLM 3 page displays 424 EUR, but applicable French TTC price and full license purchase conditions are not confirmed.",
     "brand": "NUGEN Audio",
     "model": "VisLM 3",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   },
   "izotope-photon": {
     "amount": 249,
     "currency": "EUR",
-    "seller": "Thomann",
-    "url": "https://www.thomann.fr/izotope_photon.htm",
-    "sourceUrl": "https://www.thomann.fr/izotope.html",
+    "seller": "SonoVente",
+    "url": "https://www.sonovente.com/izotope-photon-p129645.html",
+    "sourceUrl": "https://www.sonovente.com/izotope-photon-p129645.html",
     "checkedAt": "2026-12-03",
-    "status": "listed",
+    "status": "available",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing",
+    "evidence": "Direct SonoVente full-license product page, flash sale 249 EUR (reference price 379 EUR), in stock, observed 2026-12-03.",
     "brand": "iZotope",
     "model": "Photon",
-    "market": "FR"
+    "market": "FR",
+    "offerTitle": "Photon",
+    "reviewMethod": "direct_page_audit"
   },
   "izotope-rx-11-standard": {
     "amount": null,
@@ -996,25 +1067,27 @@
     "status": "unverified",
     "unit": "license",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "evidence": "English merchant page contains other products and tax-exclusive amounts; full French price not confirmed",
     "brand": "iZotope",
     "model": "RX 11 Standard",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   },
   "rme-adi-2-4-pro-se": {
-    "amount": null,
+    "amount": 2369,
     "currency": "EUR",
-    "seller": "MUSIC STORE",
-    "url": "https://www.musicstore.com/fr_FR/EUR/RME-ADI-2-4-Pro-SE/art-REC0016205-000",
-    "sourceUrl": "https://www.musicstore.com/fr_FR/EUR/RME-ADI-2-4-Pro-SE/art-REC0016205-000",
+    "seller": "Music Delivery",
+    "url": "https://musicdelivery.net/fr/products/rme-adi-24-pro-se",
+    "sourceUrl": "https://musicdelivery.net/fr/products/rme-adi-24-pro-se",
     "checkedAt": "2026-12-03",
-    "status": "unverified",
+    "status": "listed",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "evidence": "Exact SE model, new condition, direct French-language merchant page 2369 EUR tax included, explicitly out of stock; destination tax and stock to confirm.",
     "brand": "RME",
     "model": "ADI-2/4 Pro SE",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "direct_page_audit"
   },
   "kazrog-vac-rac-tsl": {
     "amount": null,
@@ -1026,10 +1099,11 @@
     "status": "unverified",
     "unit": "license",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "evidence": "No matching product price on direct page",
     "brand": "Kazrog",
     "model": "Vac Rac TSL",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   },
   "hedd-type-40-xtd": {
     "amount": null,
@@ -1041,9 +1115,10 @@
     "status": "unverified",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "evidence": "Merchant displays 19% VAT and RIGHT single unit; French TTC price not confirmed",
     "brand": "HEDD Audio",
     "model": "TYPE 40 XTD",
-    "market": "FR"
+    "market": "FR",
+    "reviewMethod": "unconfirmed"
   }
 }
