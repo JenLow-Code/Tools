@@ -372,13 +372,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Do not use Phonitor x + DAC768xs or Phonitor 3 as a substitute."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 2549,
+        "seller": "Digitec Derouet",
+        "url": "https://www.digitec-derouet.com/catalogueproduit_cd2_6373.html",
+        "note": "Version sans DAC; page indexée le mois précédent; stock et TTC à reconfirmer.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "yamaha-hs5",
@@ -655,13 +664,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 1,
         "notes": "Default official photo is Studio Set; identify standalone variant."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 3049,
+        "seller": "Music Store",
+        "url": "https://www.musicstore.com/fr_FR/EUR/Neumann-U87-Ai/art-REC0000322-000",
+        "note": "Version Ni à l'unité, TVA incluse sur la page indexée; offre alternative SonoVente 3199 EUR.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "akg-c414-xlii",
@@ -854,13 +872,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Initial official images depict paired units; find single EL8-X asset."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 1889,
+        "seller": "Milk Audio Store",
+        "url": "https://www.milkaudiostore.com/fr/shop/empirical-labs-el8x-distressor/",
+        "note": "EL8X mono à l'unité; TVA affichée, disponibilité à reconfirmer.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "ableton-live12-suite",
@@ -917,13 +944,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Standalone Mac license price not recovered; do not use subscription."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 229.99,
+        "seller": "Apple App Store France",
+        "url": "https://apps.apple.com/fr/app/logic-pro/id634148309?at=1001lEz&mt=12",
+        "note": "Licence autonome Mac, sans abonnement; prix corroboré par Apple France.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "avid-pro-tools-studio",
@@ -980,13 +1016,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 0,
         "notes": "Manufacturer version-15 history exists but extraction returned no usable media; do not substitute Cubase 16."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 573.8,
+        "seller": "Music Store",
+        "url": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000",
+        "note": "Ancienne observation indexée (environ neuf mois), licence complète Pro 15; disponibilité actuelle non confirmée, ne pas substituer Pro 16.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "akai-mpk-mini-iv",
@@ -1085,13 +1130,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "French shop returned USD; no verified France EUR controller-only price."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 949,
+        "seller": "Ableton",
+        "url": "https://www.ableton.com/fr/push/tech-specs/",
+        "note": "Version contrôleur sans processeur; tarif EUR affiché sur la page fabricant; boutique directe retournant USD lors du contrôle, TTC France à reconfirmer.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "ssl-uf8",
@@ -1430,13 +1484,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Confirm exact model, condition, packaging, photo reproduction permission and normalized visual before production."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 1888,
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/yamaha-dm3-377123",
+        "note": "DM3 avec Dante, pas DM3S; TTC affiché sur page indexée le mois précédent.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     },
     {
       "id": "allen-heath-cq18t",
@@ -1629,13 +1692,22 @@
       "review": {
         "specs": "draft_verify_source",
         "photo": "pending_exact_asset_and_rights",
-        "price": "pending_direct_page",
+        "price": "direct_page_indexed_recheck_required",
         "publication": "blocked",
         "manufacturerHttp": 200,
         "imageCandidates": 10,
         "notes": "Proposed USB retailer URL returned 404; verify exact USB variant."
       },
-      "directObservations": []
+      "directObservations": [],
+      "indexedDirectObservation": {
+        "amount": 4559,
+        "seller": "WRD Tunes",
+        "url": "https://wrdtunes.com/fr/products/lynx-studio-hilo-2-usb",
+        "note": "Variante USB, taxes affichées incluses, commande spéciale 4–6 semaines selon page indexée; prix final France à reconfirmer.",
+        "currency": "EUR",
+        "reviewedAt": "2026-12-03",
+        "status": "indexed_not_live_verified"
+      }
     }
   ],
   "audit": {
@@ -1643,6 +1715,7 @@
     "alternativeRun": 47149981536,
     "productionApproved": 0,
     "alternativeComplete": true,
-    "directPriceObservations": 32
+    "directPriceObservations": 32,
+    "indexedPriceCandidates": 8
   }
 }
