@@ -4982,6 +4982,341 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/lynx-hilo2.webp",
       "materialImageCredit": "Lynx / WRD Tunes"
+    },
+    {
+      "id": "neumann-tlm103",
+      "brand": "Neumann",
+      "model": "TLM 103",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone à condensateur cardioïde à large membrane, conçu pour la voix et les instruments solistes.",
+      "usage": "Voix chantée ou parlée, guitare, piano et instruments acoustiques.",
+      "strengths": [
+        "Bruit propre très faible : 7 dB-A",
+        "Niveau de pression acoustique maximal de 138 dB",
+        "Capsule large membrane et réponse 20 Hz–20 kHz"
+      ],
+      "limitations": [
+        "Directivité cardioïde fixe",
+        "Alimentation fantôme 48 V nécessaire",
+        "Offre nickel à l'unité, sans suspension élastique"
+      ],
+      "specs": {
+        "Type": "Condensateur à large membrane",
+        "Directivité": "Cardioïde fixe",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Bruit propre": "7 dB-A",
+        "SPL maximal": "138 dB",
+        "Impédance": "50 Ω",
+        "Alimentation": "48 V phantom",
+        "Connectique": "XLR 3 broches"
+      },
+      "manufacturerUrl": "https://www.neumann.com/en-gb/products/microphones/tlm-103/",
+      "sources": [
+        {
+          "label": "Neumann — fiche fabricant",
+          "url": "https://www.neumann.com/en-gb/products/microphones/tlm-103/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/neumann_tlm_103.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/neumann_tlm_103.htm"
+        }
+      ],
+      "image": "/assets/products/neumann-tlm103.png",
+      "images": [
+        "/assets/products/neumann-tlm103.png"
+      ],
+      "imageCredit": "Neumann / Thomann",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/127970/11380969_800.jpg",
+        "page": "https://www.thomann.fr/neumann_tlm_103.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/neumann-tlm103.webp",
+      "materialImageCredit": "Neumann / Thomann"
+    },
+    {
+      "id": "neumann-u87-ai",
+      "brand": "Neumann",
+      "model": "U 87 Ai",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone de studio à condensateur large membrane avec trois directivités commutables.",
+      "usage": "Voix, chant, diffusion, instruments acoustiques et prises d'ambiance.",
+      "strengths": [
+        "Trois directivités : omni, cardioïde et figure en 8",
+        "Atténuateur commutable de 10 dB",
+        "Filtre coupe-bas et réponse 20 Hz–20 kHz"
+      ],
+      "limitations": [
+        "Alimentation fantôme 48 V nécessaire",
+        "Suspension élastique et pince vendues séparément sur l'offre consultée",
+        "Poids d'environ 500 g"
+      ],
+      "specs": {
+        "Type": "Condensateur à large membrane",
+        "Directivité": "Omni · cardioïde · figure en 8",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Pad": "−10 dB",
+        "Filtre": "Coupe-bas commutable",
+        "Impédance": "200 Ω",
+        "Alimentation": "48 V phantom",
+        "Connectique": "XLR"
+      },
+      "manufacturerUrl": "https://www.neumann.com/en/products/microphones/u-87-ai",
+      "sources": [
+        {
+          "label": "Neumann — fiche fabricant",
+          "url": "https://www.neumann.com/en/products/microphones/u-87-ai"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/neumann_u87_ai.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/neumann_u87_ai.htm"
+        }
+      ],
+      "image": "/assets/products/neumann-u87-ai.png",
+      "images": [
+        "/assets/products/neumann-u87-ai.png"
+      ],
+      "imageCredit": "Neumann / Thomann",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_10/105825/13804691_800.jpg",
+        "page": "https://www.thomann.fr/neumann_u87_ai.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/neumann-u87-ai.webp",
+      "materialImageCredit": "Neumann / Thomann"
+    },
+    {
+      "id": "avid-pro-tools-studio",
+      "brand": "Avid",
+      "model": "Pro Tools Studio",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station audio numérique professionnelle en licence perpétuelle, avec 12 mois d'assistance et de mises à jour inclus.",
+      "usage": "Enregistrement multipiste, montage, mixage, post-production et projets immersifs.",
+      "strengths": [
+        "Licence perpétuelle complète, pas un abonnement",
+        "12 mois d'assistance et de mises à jour inclus",
+        "Jusqu'à 64 E/S simultanées et outils de montage avancés"
+      ],
+      "limitations": [
+        "Activation via iLok 2, iLok 3 ou iLok Cloud",
+        "Le plan d'assistance et de mises à jour inclus couvre 12 mois",
+        "Licence numérique, pas de support physique"
+      ],
+      "specs": {
+        "Type": "DAW professionnel",
+        "Licence": "Perpétuelle complète · 12 mois de support et mises à jour",
+        "Pistes": "Jusqu'à 512 audio · 512 instrument · 1 024 MIDI",
+        "E/S": "Jusqu'à 64 E/S simultanées",
+        "Activation": "iLok 2 · iLok 3 · iLok Cloud",
+        "Livraison": "Téléchargement"
+      },
+      "manufacturerUrl": "https://www.avid.com/pro-tools",
+      "sources": [
+        {
+          "label": "Avid — fiche fabricant",
+          "url": "https://www.avid.com/pro-tools"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919"
+        }
+      ],
+      "image": "/assets/products/avid-pro-tools-studio.png",
+      "images": [
+        "/assets/products/avid-pro-tools-studio.png"
+      ],
+      "imageCredit": "Avid / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/11c420cfd69aef304f1b3bafc7c6542b32e51685_AVID_99383000100.jpg?height=1200&pad_color=ffffff&v=1795916577&width=1200",
+        "page": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/avid-pro-tools-studio.webp",
+      "materialImageCredit": "Avid / Woodbrass"
+    },
+    {
+      "id": "steinberg-cubase-pro15",
+      "brand": "Steinberg",
+      "model": "Cubase Pro 15",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station audio numérique Steinberg Cubase Pro 15, proposée ici en licence complète de téléchargement.",
+      "usage": "Composition, enregistrement multipiste, édition, sound design et mixage.",
+      "strengths": [
+        "Pistes audio, MIDI et instruments illimitées",
+        "Moteur audio 64 bits à virgule flottante",
+        "VariAudio, MixConsole et outils d'édition avancés"
+      ],
+      "limitations": [
+        "Il s'agit bien de Cubase Pro 15, pas de la version 16",
+        "Licence de téléchargement sans support physique",
+        "Les licences enregistrées ne sont pas échangeables"
+      ],
+      "specs": {
+        "Type": "DAW",
+        "Version": "Cubase Pro 15",
+        "Licence": "Licence complète · téléchargement",
+        "Pistes": "Audio · MIDI · instruments illimités",
+        "Moteur audio": "64 bits à virgule flottante",
+        "Fréquence maximale": "Jusqu'à 192 kHz",
+        "Contenu": "Environ 50 Go de sons · 67 plug-ins"
+      },
+      "manufacturerUrl": "https://www.steinberg.net/cubase/new-features/new-in-15/",
+      "sources": [
+        {
+          "label": "Steinberg — fiche fabricant",
+          "url": "https://www.steinberg.net/cubase/new-features/new-in-15/"
+        },
+        {
+          "label": "Fiche marchande — Music Store",
+          "url": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000"
+        }
+      ],
+      "image": "/assets/products/steinberg-cubase-pro15.png",
+      "images": [
+        "/assets/products/steinberg-cubase-pro15.png"
+      ],
+      "imageCredit": "Steinberg / Music Store",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://images.musicstore.de/images/0960/steinberg-cubase-pro-15-license-code_1_PCM0018659-000.jpg",
+        "page": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/steinberg-cubase-pro15.webp",
+      "materialImageCredit": "Steinberg / Music Store"
+    },
+    {
+      "id": "ableton-push3-controller",
+      "brand": "Ableton",
+      "model": "Push 3 (contrôleur)",
+      "category": "midi",
+      "sub": "Contrôleurs de performance",
+      "description": "Surface de contrôle Ableton Live à 64 pads MPE, avec interface audio intégrée ; version contrôleur sans processeur embarqué.",
+      "usage": "Lancement de clips, jeu expressif, séquençage, composition et contrôle de Live en studio ou sur scène.",
+      "strengths": [
+        "Matrice de 64 pads compatibles MPE",
+        "Interface audio intégrée : 2 entrées ligne/instrument et 2 sorties ligne",
+        "Connexion USB-C, USB-A, MIDI et ADAT"
+      ],
+      "limitations": [
+        "Cette version nécessite un ordinateur et Ableton Live",
+        "Pas de processeur, batterie ni SSD intégrés : ne pas confondre avec Push 3 Standalone",
+        "La licence Live incluse est Live Intro selon l'offre Thomann"
+      ],
+      "specs": {
+        "Type": "Contrôleur DAW",
+        "Pads": "64 pads MPE",
+        "Audio": "2 entrées ligne/instrument · 2 sorties ligne",
+        "Enregistrement / lecture": "10 × 12 canaux",
+        "Connexions": "USB-C · USB-A · MIDI · ADAT",
+        "Standalone": "Non · nécessite un ordinateur"
+      },
+      "manufacturerUrl": "https://www.ableton.com/fr/push/manual/",
+      "sources": [
+        {
+          "label": "Ableton — fiche fabricant",
+          "url": "https://www.ableton.com/fr/push/manual/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/ableton_push_3.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/ableton_push_3.htm"
+        }
+      ],
+      "image": "/assets/products/ableton-push3-controller.png",
+      "images": [
+        "/assets/products/ableton-push3-controller.png"
+      ],
+      "imageCredit": "Ableton / Thomann",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://assets-sb.thomann.de/f/49568/2282x2282/ae8f3e3546/20250822134834_3_ableton-push_n.jpg/m/1600x0/filters%3Aquality%2890%29",
+        "page": "https://www.thomann.fr/ableton_push_3.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ableton-push3-controller.webp",
+      "materialImageCredit": "Ableton / Thomann"
+    },
+    {
+      "id": "ferrofish-pulse8-ae",
+      "brand": "Ferrofish",
+      "model": "Pulse 8 AE",
+      "category": "conversion",
+      "sub": "A/N",
+      "description": "Convertisseur A/N et N/A compact à huit entrées et huit sorties analogiques, avec double ADAT et contrôle USB-C.",
+      "usage": "Extension d'entrées/sorties analogiques pour interface ADAT, studio hybride et sommation hardware.",
+      "strengths": [
+        "8 entrées et 8 sorties ligne symétriques",
+        "Double ADAT avec modes SMUX selon fréquence",
+        "Word Clock, MIDI et contrôle distant USB-C"
+      ],
+      "limitations": [
+        "Entrées ligne, sans préamplis micro",
+        "Nombre de canaux ADAT dépendant de la fréquence d'échantillonnage",
+        "Alimentation externe nécessaire"
+      ],
+      "specs": {
+        "Conversion": "A/N et N/A · 8 × 8 analogique",
+        "Résolution": "32 bits",
+        "Fréquence maximale": "Jusqu'à 192 kHz selon mode",
+        "Numérique": "2 × ADAT · Word Clock · MIDI",
+        "Connectique analogique": "8 entrées / 8 sorties ligne symétriques TRS",
+        "Contrôle": "USB-C · RemoteFish"
+      },
+      "manufacturerUrl": "https://www.ferrofish.com/de/product/pulse8-ae/?v=aa01b945a3b8",
+      "sources": [
+        {
+          "label": "Ferrofish — fiche fabricant",
+          "url": "https://www.ferrofish.com/de/product/pulse8-ae/?v=aa01b945a3b8"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/ferrofish_pulse8_ae.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/ferrofish-pulse8-ae-436918"
+        }
+      ],
+      "image": "/assets/products/ferrofish-pulse8-ae.png",
+      "images": [
+        "/assets/products/ferrofish-pulse8-ae.png"
+      ],
+      "imageCredit": "Ferrofish / Thomann",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/1e136e00a65cb34141c936ea9f3f2f1d28c74b49_FERROFISH_PULSE8.jpg?height=1200&pad_color=ffffff&v=1795932912&width=1200",
+        "page": "https://woodbrass.com/products/ferrofish-pulse8-ae-436918"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ferrofish-pulse8-ae.webp",
+      "materialImageCredit": "Ferrofish / Thomann"
     }
   ],
   "guides": [
