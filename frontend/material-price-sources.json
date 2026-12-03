@@ -1,0 +1,641 @@
+{
+  "focusrite-scarlett-2i2-4th": [
+    {
+      "url": "https://woodbrass.com/products/focusrite-scarlett-2i2-4th-gen-380550",
+      "seller": "Woodbrass",
+      "title": "Focusrite Scarlett 2i2 4th Gen",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/focusrite_scarlett_2i2_4th_Generation.htm",
+      "title": "Focusrite Scarlett 2i2 4th Generation",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "ssl-2-plus-mkii": [
+    {
+      "url": "https://woodbrass.com/products/solid-state-logic-ssl-2-mkii-400110",
+      "seller": "Woodbrass",
+      "title": "Solid State Logic SSL 2+ MKII",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/ssl_2_mkii_601306.htm",
+      "title": "SSL 2+ MKII",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "ssl-12": [
+    {
+      "url": "https://woodbrass.com/products/solid-state-logic-ssl-12-371278",
+      "seller": "Woodbrass",
+      "title": "Solid State Logic SSL 12",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "motu-m4": [
+    {
+      "url": "https://woodbrass.com/products/motu-m4-311714",
+      "seller": "Woodbrass",
+      "title": "Motu M4",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/motu_m4.htm",
+      "title": "MOTU M4",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "motu-ultralite-mk5": [
+    {
+      "url": "https://woodbrass.com/products/motu-ultralite-mk5-350097",
+      "seller": "Woodbrass",
+      "title": "Motu Ultralite MK5",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "rme-babyface-pro-fs": [
+    {
+      "url": "https://woodbrass.com/products/rme-babyface-pro-fs-312918",
+      "seller": "Woodbrass",
+      "title": "RME Babyface Pro FS",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "sennheiser-hd490-pro": [
+    {
+      "url": "https://woodbrass.com/products/sennheiser-hd-490-pro-387448",
+      "seller": "Woodbrass",
+      "title": "Sennheiser HD 490 Pro",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "sony-mdr7506": [
+    {
+      "url": "https://woodbrass.com/products/sony-mdr-7506-10233",
+      "seller": "Woodbrass",
+      "title": "Sony MDR-7506",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "audio-technica-ath-m50x": [
+    {
+      "url": "https://woodbrass.com/products/audio-technica-ath-m50x-167952",
+      "seller": "Woodbrass",
+      "title": "Audio Technica ATH-M50X",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "kali-lp6-v2": [
+    {
+      "url": "https://woodbrass.com/products/kali-audio-lp-6-2nd-wave-354867",
+      "seller": "Woodbrass",
+      "title": "Kali Audio LP-6 2nd Wave",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/kali_audio_lp_6_2nd_wave.htm",
+      "title": "Kali Audio LP-6 2nd Wave",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "kali-in8-v2": [
+    {
+      "url": "https://woodbrass.com/products/kali-audio-in-8-v2-354869",
+      "seller": "Woodbrass",
+      "title": "Kali Audio IN-8 V2",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "neumann-kh120-ii": [
+    {
+      "url": "https://woodbrass.com/products/neumann-kh-120-ii-373361",
+      "seller": "Woodbrass",
+      "title": "Neumann KH 120 II",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/neumann_kh_120_ii.htm",
+      "title": "Neumann KH 120 II",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "hedd-type07-mk2": [
+    {
+      "url": "https://woodbrass.com/products/hedd-type-07-mk2-248219",
+      "seller": "Woodbrass",
+      "title": "Hedd Type 07 MK2",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "kali-sm5": [
+    {
+      "url": "https://woodbrass.com/products/kali-audio-sm-5-active-402010",
+      "seller": "Woodbrass",
+      "title": "Kali Audio SM-5 Active",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "genelec-8361a": [
+    {
+      "url": "https://woodbrass.com/products/genelec-8361-am-367722",
+      "seller": "Woodbrass",
+      "title": "Genelec 8361 AM",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "adam-d3v": [
+    {
+      "url": "https://woodbrass.com/products/adam-audio-d3v-black-400295",
+      "seller": "Woodbrass",
+      "title": "Adam Audio D3V Black",
+      "unit": "pair",
+      "method": "structured"
+    }
+  ],
+  "adam-t7v": [
+    {
+      "url": "https://soundium.fr/products/adam-audio-t7v",
+      "seller": "Soundium",
+      "title": "Adam Audio T7V",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "ik-iloud-micro-pro": [
+    {
+      "url": "https://woodbrass.com/products/ik-multimedia-iloud-micro-monitor-pro-399425",
+      "seller": "Woodbrass",
+      "title": "Ik Multimedia iLoud Micro Monitor Pro",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "lewitt-lct-440-pure": [
+    {
+      "url": "https://woodbrass.com/products/lewitt-lct-440-pure-259027",
+      "seller": "Woodbrass",
+      "title": "Lewitt LCT 440 Pure",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "lewitt-connect-2": [
+    {
+      "url": "https://woodbrass.com/products/lewitt-connect-2-393017",
+      "seller": "Woodbrass",
+      "title": "Lewitt Connect 2",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "shure-sm57": [
+    {
+      "url": "https://woodbrass.com/products/shure-sm57-9764",
+      "seller": "Woodbrass",
+      "title": "Shure SM57",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "shure-sm58": [
+    {
+      "url": "https://woodbrass.com/products/shure-sm58-20154",
+      "seller": "Woodbrass",
+      "title": "Shure SM58",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "sonarworks-soundid-reference": [
+    {
+      "url": "https://soundium.fr/products/sonarworks-soundid-reference-for-speakers-headphones",
+      "seller": "Soundium",
+      "title": "Sonarworks SoundID Reference for Speakers & Headphones",
+      "unit": "license",
+      "method": "structured"
+    }
+  ],
+  "warm-audio-tb12": [
+    {
+      "url": "https://woodbrass.com/products/warm-audio-tb12-tone-beast-black-183221",
+      "seller": "Woodbrass",
+      "title": "Warm Audio TB12 Tone Beast Black",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "zoom-livetrak-l20r": [
+    {
+      "url": "https://woodbrass.com/products/zoom-livetrak-l-20r-306453",
+      "seller": "Woodbrass",
+      "title": "Zoom Livetrak L-20R",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "allen-heath-sq5": [
+    {
+      "url": "https://woodbrass.com/products/allen-heath-sq5-256431",
+      "seller": "Woodbrass",
+      "title": "Allen & Heath SQ5",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "behringer-x32": [
+    {
+      "url": "https://woodbrass.com/products/behringer-x32-141489",
+      "seller": "Woodbrass",
+      "title": "Behringer X32",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "neumann-tlm-102": [
+    {
+      "url": "https://woodbrass.com/products/neumann-tlm-102-black-78179",
+      "seller": "Woodbrass",
+      "title": "Neumann TLM 102 Black",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "rode-nt1-signature": [
+    {
+      "url": "https://woodbrass.com/products/rode-nt1-signature-black-384369",
+      "seller": "Woodbrass",
+      "title": "Rode NT1 Signature Black",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "electro-voice-re20": [
+    {
+      "url": "https://woodbrass.com/products/electrovoice-re-20-170796",
+      "seller": "Woodbrass",
+      "title": "Electrovoice RE 20",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "adam-h715-reference": [
+    {
+      "url": "https://woodbrass.com/products/adam-audio-h715-reference-440042",
+      "seller": "Woodbrass",
+      "title": "Adam Audio H715 Reference",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "adam-sub8-pro": [
+    {
+      "url": "https://woodbrass.com/products/adam-audio-sub-8-pro-439214",
+      "seller": "Woodbrass",
+      "title": "Adam Audio Sub 8 PRO",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "adam-sub10-pro": [
+    {
+      "url": "https://woodbrass.com/products/adam-audio-sub-10-pro-439213",
+      "seller": "Woodbrass",
+      "title": "Adam Audio Sub 10 PRO",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "ssl-umd192": [
+    {
+      "url": "https://woodbrass.com/products/solid-state-logic-ssl-umd192-428329",
+      "seller": "Woodbrass",
+      "title": "Solid State Logic SSL UMD192",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "adam-a-series-satellite-bundle": [
+    {
+      "url": "https://eu.adam-audio.com/products/a-series-satellite-bundle",
+      "seller": "ADAM Audio",
+      "title": "A Series Satellite Bundle",
+      "unit": "bundle",
+      "method": "review"
+    }
+  ],
+  "adam-a-series-complete-bundle": [
+    {
+      "url": "https://eu.adam-audio.com/products/a-series-complete-bundle",
+      "seller": "ADAM Audio",
+      "title": "A Series Complete Bundle",
+      "unit": "bundle",
+      "method": "review"
+    }
+  ],
+  "adam-a-series-professional-bundle": [
+    {
+      "url": "https://eu.adam-audio.com/products/a-series-professional-bundle",
+      "seller": "ADAM Audio",
+      "title": "A Series Professional Bundle",
+      "unit": "bundle",
+      "method": "review"
+    }
+  ],
+  "placid-audio-carbonphone-ru-80": [
+    {
+      "url": "https://ardasuppliers.com/products/placid-audio-carbonphone-ru-80",
+      "seller": "Arda Suppliers",
+      "title": "Placid Audio Carbonphone RU-80 Shop all Placid Audio",
+      "unit": "single",
+      "method": "review"
+    }
+  ],
+  "focusrite-scarlett-18i20-4th": [
+    {
+      "url": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm",
+      "seller": "Thomann",
+      "title": "Focusrite Scarlett 18i20 4th Gen",
+      "unit": "single",
+      "method": "thomann"
+    },
+    {
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/focusrite-scarlett-18i20-4th-gen-400118",
+      "title": "Focusrite Scarlett 18i20 4th Gen",
+      "method": "structured",
+      "unit": "single"
+    },
+    {
+      "seller": "Gear4music",
+      "url": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Focusrite-Scarlett-18i20-4th-Gen/6I86",
+      "title": "Focusrite Scarlett 18i20 4th Gen",
+      "method": "structured",
+      "unit": "single"
+    },
+    {
+      "seller": "Soundium",
+      "url": "https://soundium.com/fr/products/focusrite-scarlett-18i20-4th-gen",
+      "title": "Focusrite Scarlett 18i20 4th Gen",
+      "method": "structured",
+      "unit": "single"
+    }
+  ],
+  "audient-id4-mkii": [
+    {
+      "url": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Audient-iD4-MKII-2-Interface-Audio-USB-2-Canaux/3PJU",
+      "seller": "Gear4music",
+      "title": "Audient iD4 MKII 2, Interface Audio USB 2 Canaux",
+      "unit": "single",
+      "method": "structured"
+    },
+    {
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/audient_id4_mkii.htm",
+      "title": "Audient iD4 MKII",
+      "method": "thomann",
+      "unit": "single"
+    }
+  ],
+  "audient-id14-mkii": [
+    {
+      "url": "https://www.thomann.fr/audient_id14_mkii.htm",
+      "seller": "Thomann",
+      "title": "Audient iD14 MKII",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "rme-fireface-ucx-ii": [
+    {
+      "url": "https://www.thomann.fr/rme_fireface_ucx_ii.htm",
+      "seller": "Thomann",
+      "title": "RME Fireface UCX II",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "mackie-cr3-x": [
+    {
+      "url": "https://audiosystem.fr/enceintes-monitors/33922-mackie-cr3-x-la-paire-0663961059632.html",
+      "seller": "Audiosystem",
+      "title": "Mackie - CR3-X (la paire)",
+      "unit": "pair",
+      "method": "review"
+    }
+  ],
+  "jbl-305p-mkii": [
+    {
+      "url": "https://www.musicstore.com/fr_FR/EUR/JBL-305P-MKII/art-REC0013911-000",
+      "seller": "MUSIC STORE",
+      "title": "JBL 305P MkII",
+      "unit": "single",
+      "method": "review"
+    }
+  ],
+  "neumann-kh80-dsp": [
+    {
+      "url": "https://www.thomann.fr/neumann_kh_80_dsp.htm",
+      "seller": "Thomann",
+      "title": "Neumann KH 80 DSP",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "psi-a14-m": [
+    {
+      "url": "https://www.thomann.fr/psi_audio_a14_m_studio_black.htm",
+      "seller": "Thomann",
+      "title": "PSI Audio A14-M Studio Black",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "psi-a17-m": [
+    {
+      "url": "https://www.thomann.fr/psi_audio_a17_m_studio_red.htm",
+      "seller": "Thomann",
+      "title": "PSI Audio A17-M Studio Red",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "psi-a23-m": [
+    {
+      "url": "https://www.magic-mastering.com/shop/fr/psi/1825-psi-a23-m-enceintes-bi-amplifiees.html",
+      "seller": "Magic Mastering",
+      "title": "PSI AUDIO A23-M enceintes bi-amplifiées",
+      "unit": "single",
+      "method": "review"
+    }
+  ],
+  "arturia-keylab-88-mkii": [
+    {
+      "url": "https://www.stars-music.fr/arturia-keylab-88-mkii_159655.html",
+      "seller": "Star's Music",
+      "title": "KeyLab 88 MkII",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "ssl-b-dyn-500": [
+    {
+      "url": "https://www.thomann.fr/ssl_500_b_series_dynamic_modul.htm",
+      "seller": "Thomann",
+      "title": "SSL 500 B-Series Dynamic Module",
+      "unit": "single",
+      "method": "thomann"
+    }
+  ],
+  "qsc-touchmix16": [
+    {
+      "url": "https://planetsono.com/achat/2751-console-de-mixage-numerique-qsc-touchmix16.html",
+      "seller": "PlanetSono",
+      "title": "Console de Mixage Numérique QSC TouchMix16",
+      "unit": "single",
+      "method": "review"
+    }
+  ],
+  "genelec-unio-prm": [
+    {
+      "url": "https://www.sonovente.com/genelec-unio-prm-p108161.html",
+      "seller": "SonoVente",
+      "title": "Genelec - UNIO PRM",
+      "unit": "bundle",
+      "method": "review"
+    }
+  ],
+  "focusrite-klevgrand-altitude-harmony": [
+    {
+      "url": "https://eu.focusrite.com/products/altitude-harmony",
+      "seller": "Focusrite",
+      "title": "Altitude Harmony",
+      "unit": "license",
+      "method": "review"
+    }
+  ],
+  "focusrite-control-2": [
+    {
+      "url": "https://focusrite.com/software/focusrite-control-2",
+      "seller": "Focusrite",
+      "title": "Focusrite Control 2",
+      "unit": "license",
+      "method": "download"
+    }
+  ],
+  "adam-control": [
+    {
+      "url": "https://www.adam-audio.com/fr/technologie/adam-control/",
+      "seller": "ADAM Audio",
+      "title": "ADAM Audio ADAM Control",
+      "unit": "license",
+      "method": "download"
+    }
+  ],
+  "pulsar-audio-digitape": [
+    {
+      "url": "https://pulsar.audio/digitape/",
+      "seller": "Pulsar Audio",
+      "title": "DigiTape",
+      "unit": "license",
+      "method": "download"
+    }
+  ],
+  "softube-console-1-compact": [
+    {
+      "url": "https://www.thomann.fr/softube_console_1_compact.htm?type=manufacturer",
+      "seller": "Thomann",
+      "title": "Console 1 Compact",
+      "unit": "single",
+      "method": "review"
+    }
+  ],
+  "hedd-type-40-main": [
+    {
+      "url": "https://hedd.audio/products/type-40-main",
+      "seller": "HEDD Audio",
+      "title": "TYPE 40 Main",
+      "unit": "pair",
+      "method": "review"
+    }
+  ],
+  "nugen-vislm-3": [
+    {
+      "url": "https://nugenaudio.com/vislm/",
+      "seller": "NUGEN Audio",
+      "title": "NUGEN Audio VisLM 3",
+      "unit": "license",
+      "method": "review"
+    }
+  ],
+  "izotope-photon": [
+    {
+      "url": "https://www.sonovente.com/izotope-photon-p129645.html",
+      "seller": "SonoVente",
+      "title": "Photon",
+      "unit": "license",
+      "method": "review"
+    }
+  ],
+  "izotope-rx-11-standard": [
+    {
+      "url": "https://www.sonovente.com/en-gb/izotope-rx-11-standard-licence-p96570.html",
+      "seller": "SonoVente",
+      "title": "Izotope - RX 11 Standard (licence)",
+      "unit": "license",
+      "method": "review"
+    }
+  ],
+  "rme-adi-2-4-pro-se": [
+    {
+      "url": "https://musicdelivery.net/fr/products/rme-adi-24-pro-se",
+      "seller": "Music Delivery",
+      "title": "RME ADI-2/4 Pro SE",
+      "unit": "single",
+      "method": "structured"
+    }
+  ],
+  "kazrog-vac-rac-tsl": [
+    {
+      "url": "https://kazrog.com/products/vac-rac-tsl",
+      "seller": "Kazrog",
+      "title": "What makes Kazrog one of the biggest no-brainer choices in all of audio?",
+      "unit": "license",
+      "method": "review"
+    }
+  ],
+  "hedd-type-40-xtd": [
+    {
+      "url": "https://www.yes-audio.fr/boutique/HEDD-AUDIO-Type-40-XTD-RIGHT-p879920637",
+      "seller": "Yes Audio",
+      "title": "HEDD AUDIO Type 40 XTD  RIGHT",
+      "unit": "single",
+      "method": "review"
+    }
+  ]
+}
