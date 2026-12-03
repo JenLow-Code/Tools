@@ -5,7 +5,7 @@ ASSETS=ROOT/'merchant-review-remaining'
 spec=importlib.util.spec_from_file_location('mi',ROOT/'scripts/material_images.py')
 mi=importlib.util.module_from_spec(spec);spec.loader.exec_module(mi)
 def read(p):return json.loads((ROOT/p).read_text())
-def write(p,v):(ROOT/p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\\n')
+def write(p,v):(ROOT/p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
 seed=read('src/seed.json')
 prices=read('src/material-prices.json')
 reviews=read('material-image-review.json')
