@@ -27,7 +27,7 @@ import "./styles.css";
 
 // Original symbol from the shared JenLow Marketing / Branding folder.
 function JlWave({className="jl-wave"}){
-  return <img className={className+" official-tools-mark"} src="/assets/brand/logo-hardware.png" alt=""/>;
+  return <img className={className+" official-tools-mark"} src="/assets/brand/logo-hardware-transparent.png" alt=""/>;
 }
 
 const KEY = "jenlow-tools-front-v1";

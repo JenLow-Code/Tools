@@ -1,0 +1,44 @@
+name: Transparent header logo validation
+on:
+  push:
+    branches: [fix/transparent-header-logo]
+    paths: ['.github/workflows/transparent-header-logo.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - run: python frontend/scripts/prepare-transparent-brand-mark.py
+      - name: Expose logo visual preview
+        run: |
+          python - <<'PY'
+          import base64,io
+          from PIL import Image
+          im=Image.open('frontend/public/assets/brand/logo-hardware-transparent.png')
+          bg=Image.new('RGBA',(256,256),'white')
+          bg.alpha_composite(im)
+          b=io.BytesIO()
+          bg.convert('RGB').save(b,format='PNG')
+          print('LOGO_PREVIEW '+base64.b64encode(b.getvalue()).decode())
+          PY
+      - run: npm ci --no-audit --no-fund && node --test test/*.test.js && npm run build
+        working-directory: frontend
+      - run: npm install --no-save --package-lock=false playwright@1.64.1 && npx playwright install --with-deps chromium && node test/studio.browser.test.mjs
+        working-directory: frontend
+      - name: Commit validated transparent asset
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add frontend/public/assets/brand/logo-hardware-transparent.png
+          git commit -m 'Brand: add original transparent header emblem'
+          git push origin HEAD:fix/transparent-header-logo
