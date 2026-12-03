@@ -26,7 +26,7 @@ export default function MaterialPrice({product}) {
     <div className="material-price-meta">
       <span>{offer.seller}{offer.linkType==="comparison"?" · "+t("Comparison source"):""}</span>
       {offer.amount!==null&&<span>{t(shipping)}</span>}
-      <span>{t("Checked {date}",{date:new Intl.DateTimeFormat(locale,{dateStyle:"short",...(offer.observedAt?{timeStyle:"short"}:{}),timeZone:"Europe/Paris"}).format(new Date(offer.observedAt||offer.checkedAt))})}</span>{offer.verifiedOfferCount>0&&<span>{t("{n} verified offers",{n:offer.verifiedOfferCount})}</span>
+      <span>{t("Checked {date}",{date:new Intl.DateTimeFormat(locale,{dateStyle:"short",...(offer.observedAt?{timeStyle:"short"}:{}),timeZone:"Europe/Paris"}).format(new Date(offer.observedAt||offer.checkedAt))})}</span>{offer.verifiedOfferCount>0&&<span>{t("{n} verified offers",{n:offer.verifiedOfferCount})}</span>}
       {offer.sourceUrl!==offer.url&&<a href={offer.sourceUrl} target="_blank" rel="noopener noreferrer">{t("Price source")} ↗</a>}
       {offer.deliverySource&&offer.delivery==="unknown"&&<a href={offer.deliverySource} target="_blank" rel="noopener noreferrer">{t("Delivery terms")} ↗</a>}
     </div>
