@@ -1,0 +1,27 @@
+name: Material remaining 35 review
+on:
+  push:
+    branches: [feat/material-second-lot-remaining-35]
+    paths:
+      - '.github/workflows/material-remaining-35-review.yml'
+      - 'frontend/material-remaining-35-sources.json'
+      - 'frontend/scripts/merchant-intake-remaining-35.py'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python -m py_compile frontend/scripts/merchant-intake-remaining-35.py
+      - run: python frontend/scripts/merchant-intake-remaining-35.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: merchant-review-35
+          path: frontend/merchant-review-35/
