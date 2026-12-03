@@ -1,0 +1,796 @@
+{
+  "status": "editorial intake only",
+  "approvedScope": "User explicitly approved remaining six per category, no R’HiFi products",
+  "baseline": 104,
+  "target": 164,
+  "entries": [
+    {
+      "id": "universal-audio-volt-1",
+      "brand": "Universal Audio",
+      "model": "Volt 1",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "arturia-minifuse-1",
+      "brand": "Arturia",
+      "model": "MiniFuse 1",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ik-multimedia-axe-i-o",
+      "brand": "IK Multimedia",
+      "model": "AXE I/O",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "behringer-umc22",
+      "brand": "Behringer",
+      "model": "UMC22",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "cranborne-audio-500r8",
+      "brand": "Cranborne Audio",
+      "model": "500R8",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "rode-rodecaster-duo",
+      "brand": "RØDE",
+      "model": "RØDECaster Duo",
+      "category": "interfaces",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "akg-k712-pro",
+      "brand": "AKG",
+      "model": "K712 PRO",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focal-lensys-professional",
+      "brand": "Focal",
+      "model": "Lensys Professional",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focal-listen-professional",
+      "brand": "Focal",
+      "model": "Listen Professional",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "hedd-heddphone-d1",
+      "brand": "HEDD",
+      "model": "HEDDphone D1",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "lake-people-g103-d-4",
+      "brand": "Lake People",
+      "model": "G103-D-4",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "austrian-audio-full-score-one",
+      "brand": "Austrian Audio",
+      "model": "Full Score one",
+      "category": "casques",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "adam-audio-a7v",
+      "brand": "ADAM Audio",
+      "model": "A7V",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "focal-twin6-st6",
+      "brand": "Focal",
+      "model": "Twin6 ST6",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "neumann-kh-310-ii",
+      "brand": "Neumann",
+      "model": "KH 310 II",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Exact second generation; distinguish left/right unit."
+    },
+    {
+      "id": "genelec-8341a",
+      "brand": "Genelec",
+      "model": "8341A",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "dynaudio-core-7",
+      "brand": "Dynaudio",
+      "model": "Core 7",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "pmc-result6",
+      "brand": "PMC",
+      "model": "result6",
+      "category": "monitoring",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "brand": "Austrian Audio",
+      "model": "OC818",
+      "category": "microphones",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "lewitt-pure-tube",
+      "brand": "LEWITT",
+      "model": "PURE TUBE",
+      "category": "microphones",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "royer-r-121",
+      "brand": "Royer",
+      "model": "R-121",
+      "category": "microphones",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "audio-technica-at4040",
+      "brand": "Audio-Technica",
+      "model": "AT4040",
+      "category": "microphones",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "brand": "RØDE",
+      "model": "M5 Matched Pair",
+      "category": "microphones",
+      "unit": "pair",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Matched pair only."
+    },
+    {
+      "id": "warm-audio-wa-47",
+      "brand": "Warm Audio",
+      "model": "WA-47",
+      "category": "microphones",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "solid-state-logic-the-bus-plus",
+      "brand": "Solid State Logic",
+      "model": "THE BUS+",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "api-512c",
+      "brand": "API",
+      "model": "512c",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "grace-design-m101",
+      "brand": "Grace Design",
+      "model": "m101",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "rupert-neve-designs-shelford-channel",
+      "brand": "Rupert Neve Designs",
+      "model": "Shelford Channel",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "warm-audio-eqp-wa",
+      "brand": "Warm Audio",
+      "model": "EQP-WA",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "elysia-channex-studio",
+      "brand": "elysia",
+      "model": "channex|studio",
+      "category": "traitement",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "brand": "Image-Line",
+      "model": "FL Studio 2026 Producer Edition",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Full Producer licence, no upgrade or subscription. 2026 release confirmed by manufacturer."
+    },
+    {
+      "id": "cockos-reaper",
+      "brand": "Cockos",
+      "model": "REAPER",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Distinguish discounted and commercial licence."
+    },
+    {
+      "id": "bitwig-studio-6",
+      "brand": "Bitwig",
+      "model": "Studio 6",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "reason-studios-reason-14",
+      "brand": "Reason Studios",
+      "model": "Reason 14",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "fabfilter-pro-q-4",
+      "brand": "FabFilter",
+      "model": "Pro-Q 4",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "oeksound-soothe3",
+      "brand": "oeksound",
+      "model": "soothe3",
+      "category": "logiciels",
+      "unit": "license",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Exact version, not soothe2."
+    },
+    {
+      "id": "novation-launchkey-mini-37-mk4",
+      "brand": "Novation",
+      "model": "Launchkey Mini 37 MK4",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "novation-49-sl-mkiii",
+      "brand": "Novation",
+      "model": "49 SL MkIII",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "native-instruments-kontrol-s88-mk3",
+      "brand": "Native Instruments",
+      "model": "Kontrol S88 MK3",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "brand": "Nektar",
+      "model": "Impact LX88+",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "akai-professional-mpd226",
+      "brand": "Akai Professional",
+      "model": "MPD226",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "novation-launchpad-mini-mk3",
+      "brand": "Novation",
+      "model": "Launchpad Mini MK3",
+      "category": "midi",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-h1essential",
+      "brand": "Zoom",
+      "model": "H1essential",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-h5studio",
+      "brand": "Zoom",
+      "model": "H5studio",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-f8n-pro",
+      "brand": "Zoom",
+      "model": "F8n Pro",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "tascam-dr-40xp",
+      "brand": "Tascam",
+      "model": "DR-40XP",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "tascam-dp-24sd",
+      "brand": "Tascam",
+      "model": "DP-24SD",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "sound-devices-mixpre-10-ii",
+      "brand": "Sound Devices",
+      "model": "MixPre-10 II",
+      "category": "enregistreurs",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "solid-state-logic-six",
+      "brand": "Solid State Logic",
+      "model": "SiX",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "yamaha-mg10xu",
+      "brand": "Yamaha",
+      "model": "MG10XU",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "tascam-model-2400",
+      "brand": "Tascam",
+      "model": "Model 2400",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "soundcraft-signature-22-mtk",
+      "brand": "Soundcraft",
+      "model": "Signature 22 MTK",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "zoom-livetrak-l6",
+      "brand": "Zoom",
+      "model": "LiveTrak L6",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "soundcraft-notepad-12fx",
+      "brand": "Soundcraft",
+      "model": "Notepad-12FX",
+      "category": "consoles",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "ferrofish-pulse-16-dx",
+      "brand": "Ferrofish",
+      "model": "Pulse 16 DX",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "audient-asp880",
+      "brand": "Audient",
+      "model": "ASP880",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "cranborne-audio-500adat",
+      "brand": "Cranborne Audio",
+      "model": "500ADAT",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      }
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "brand": "Lynx",
+      "model": "Aurora(n) 16",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Confirm installed host interface and 16-channel configuration; no variant substitution."
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "brand": "Apogee",
+      "model": "Symphony I/O MkII 2x6SE",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Complete chassis with 2x6SE module; not module alone. Confirm host interface."
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "brand": "Prism Sound",
+      "model": "Dream ADA-128",
+      "category": "conversion",
+      "unit": "single",
+      "review": {
+        "specs": "pending",
+        "photo": "pending",
+        "price": "pending",
+        "publication": "blocked"
+      },
+      "variantNote": "Modular chassis; specify included modules; do not compare empty chassis with configured systems."
+    }
+  ]
+}
