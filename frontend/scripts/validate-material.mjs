@@ -21,6 +21,9 @@ for(const p of products){
  const r=prices[p.id];
  if(!r||r.brand!==p.brand||r.model!==p.model||r.market!=='FR'||r.currency!=='EUR'||!r.seller||!r.evidence||!/^\d{4}-\d{2}-\d{2}$/.test(r.checkedAt)||!Number.isFinite(Date.parse(r.checkedAt)))throw Error('Missing price provenance: '+p.id);
  for(const url of [r.url,r.sourceUrl,...(r.deliverySource?[r.deliverySource]:[])])if(new URL(url).protocol!=='https:')throw Error('Invalid price source: '+p.id);
+ if(r.url!==r.sourceUrl||!['direct_page_audit','direct_page_indexed','official_download','unconfirmed'].includes(r.reviewMethod))throw Error('Price must use the same direct source as the purchase link: '+p.id);
+ if((r.status==='unverified')!==(r.reviewMethod==='unconfirmed')||(r.status==='free')!==(r.reviewMethod==='official_download')||(r.status==='available'&&r.reviewMethod!=='direct_page_audit'))throw Error('Price review status inconsistent: '+p.id);
+ if(r.status==='available'&&/comparison|search candidate|indexed/i.test(r.evidence))throw Error('Unreviewed search results cannot certify stock: '+p.id);
  if(!['available','listed','free','unverified'].includes(r.status)||!['single','pair','bundle','license'].includes(r.unit)||!['digital','free','unknown'].includes(r.delivery))throw Error('Invalid price metadata: '+p.id);
  if(r.status==='unverified'?r.amount!==null:r.status==='free'?r.amount!==0:typeof r.amount!=='number'||!Number.isFinite(r.amount)||r.amount<=0)throw Error('Invalid price amount: '+p.id);
 }
