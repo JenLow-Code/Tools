@@ -141,6 +141,20 @@ try{
     assert.equal(await section.locator('.material-category-count').textContent(),String(expected.length));
     const priceRows=section.locator('.product-card .material-price');
     assert.equal(await priceRows.count(),expected.length);
+    const renderedOffers=await section.locator('.product-card').evaluateAll(cards=>cards.map(card=>({
+      image:new URL(card.querySelector('.product-photo img').src).pathname,
+      status:card.querySelector('.material-price').dataset.priceStatus,
+      amount:card.querySelector('.material-price-value strong').textContent,
+      url:card.querySelector('.material-buy-link').href
+    })));
+    for(const p of expected){
+      const offer=reviewedPrices[p.id], rendered=renderedOffers.find(x=>x.image===p.materialImage);
+      assert.ok(rendered,p.id);
+      assert.equal(rendered.status,offer.status,p.id);
+      assert.equal(rendered.url,new URL(offer.url).href,p.id);
+      const amount=offer.status==='unverified'?'Prix non confirmé':offer.status==='free'?'Gratuit':new Intl.NumberFormat('fr',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2}).format(offer.amount);
+      assert.equal(rendered.amount.replace(/\s/g,' '),amount.replace(/\s/g,' '),p.id);
+    }
     observed+=await priceRows.count();
     unverified+=await section.locator('.material-price[data-price-status="unverified"]').count();
     free+=await section.locator('.material-price[data-price-status="free"]').count();
