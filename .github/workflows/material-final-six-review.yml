@@ -1,0 +1,31 @@
+name: Material final six review
+on:
+  push:
+    branches: [feat/material-final-six]
+    paths: ['.github/workflows/material-final-six-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python -m py_compile frontend/scripts/merchant-intake-final-six.py
+      - run: python frontend/scripts/merchant-intake-final-six.py
+      - name: Expose contact sheet
+        run: |
+          python - <<'PY'
+          import base64,pathlib
+          for p in sorted(pathlib.Path('frontend/merchant-review-six').glob('sheet-*.jpg')):
+              print('CONTACT '+p.name+' '+base64.b64encode(p.read_bytes()).decode())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: merchant-review-six
+          path: frontend/merchant-review-six/
