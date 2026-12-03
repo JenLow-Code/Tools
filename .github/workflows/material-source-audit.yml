@@ -17,7 +17,11 @@ jobs:
           python-version: '3.11'
       - run: pip install requests beautifulsoup4
       - run: python frontend/scripts/audit-material-sources.py
+      - run: mv material-source-audit.json material-full-audit.json
+      - run: python frontend/scripts/audit-material-sources.py --alternatives
       - uses: actions/upload-artifact@v4
         with:
           name: material-source-audit
-          path: material-source-audit.json
+          path: |
+            material-full-audit.json
+            material-source-audit.json
