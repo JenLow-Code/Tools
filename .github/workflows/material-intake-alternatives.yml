@@ -1,0 +1,23 @@
+name: Material intake alternate sources
+on:
+  push:
+    branches: [feat/material-40-reference-intake]
+    paths: ['.github/workflows/material-intake-alternatives.yml','frontend/scripts/audit-material-intake-alternatives.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4
+      - run: python frontend/scripts/audit-material-intake-alternatives.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-intake-alternatives
+          path: material-intake-alternatives.json
