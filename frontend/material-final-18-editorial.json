@@ -1,0 +1,354 @@
+{
+  "akg-k712-pro": {
+    "sub": "Ouverts",
+    "description": "Casque de studio ouvert circum-aural à câble amovible.",
+    "usage": "Mixage et écoute critique.",
+    "strengths": [
+      "Construction ouverte",
+      "Câble mini-XLR amovible"
+    ],
+    "limitations": [
+      "Isolation faible",
+      "Amplification adaptée recommandée"
+    ],
+    "specs": {
+      "Type": "Ouvert",
+      "Impédance": "62 Ω",
+      "Réponse": "10 Hz – 39,8 kHz"
+    },
+    "manufacturerUrl": "https://fr.akg.com/professional-headphones/K712PRO.html",
+    "price": {
+      "amount": 289,
+      "seller": "Sonowest",
+      "url": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+      "sourceUrl": "https://www.sonowest.fr/produit/k-712-pro-akg/",
+      "offerTitle": "K 712 PRO AKG",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "focal-listen-professional": {
+    "sub": "Fermés",
+    "description": "Casque fermé de monitoring à connexion filaire.",
+    "usage": "Prise de son et montage.",
+    "strengths": [
+      "Isolation passive",
+      "Deux câbles fournis"
+    ],
+    "limitations": [
+      "Pas de réduction active de bruit",
+      "Connexion filaire"
+    ],
+    "specs": {
+      "Impédance": "32 Ω",
+      "Réponse": "5 Hz – 23 kHz",
+      "Poids": "280 g"
+    },
+    "manufacturerUrl": "https://www.focal.com/fr/produits/listen-professional",
+    "price": {
+      "amount": 195,
+      "seller": "Musik Produktiv",
+      "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+      "sourceUrl": "https://www.musik-produktiv.fr/products/focal-listen-professional/",
+      "offerTitle": "Focal Listen Professional",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "lake-people-g103-d-4": {
+    "sub": "Amplificateurs",
+    "description": "Amplificateur casque de monitoring à entrée réseau Dante.",
+    "usage": "Distribution casque en studio ou installation audio sur IP.",
+    "strengths": [
+      "Entrée Dante",
+      "Deux réglages de volume"
+    ],
+    "limitations": [
+      "Infrastructure Dante nécessaire",
+      "Pas un casque"
+    ],
+    "specs": {
+      "Entrée": "Dante",
+      "Sorties casque": "4",
+      "Réglages de niveau": "2"
+    },
+    "manufacturerUrl": "https://www.lake-people.de/en/categories/headphone-preamps/lake-people-g103d4-dante",
+    "price": {
+      "amount": 549,
+      "seller": "WRT Tunes",
+      "url": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+      "sourceUrl": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante",
+      "offerTitle": "Lake People Phone-Amp G103-D4 Dante",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "pmc-result6": {
+    "sub": "Actives",
+    "description": "Enceintes de proximité actives deux voies à ligne de transmission.",
+    "usage": "Mixage et production en studio.",
+    "strengths": [
+      "Charge ATL",
+      "Amplification active"
+    ],
+    "limitations": [
+      "Entrée analogique uniquement",
+      "Prix pour la paire"
+    ],
+    "specs": {
+      "Grave": "6,5 pouces",
+      "Aigu": "27 mm",
+      "Puissance par enceinte": "165 W",
+      "Réponse": "45 Hz – 22 kHz",
+      "Entrée": "XLR"
+    },
+    "manufacturerUrl": "https://pmc-speakers.com/studio/active/result6/",
+    "price": {
+      "amount": 2555,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/pmc_result_6.htm",
+      "sourceUrl": "https://www.thomann.fr/pmc_result_6.htm",
+      "offerTitle": "PMC Result 6",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 pour deux enceintes (une paire) ; disponibilité immédiate non garantie."
+    }
+  },
+  "warm-audio-wa-47": {
+    "sub": "Condensateur",
+    "description": "Microphone de studio à lampe et large membrane, inspiré du U47.",
+    "usage": "Voix et instruments acoustiques.",
+    "strengths": [
+      "Directivités sélectionnables",
+      "Alimentation externe dédiée"
+    ],
+    "limitations": [
+      "Montage et alimentation dédiés",
+      "Différent du WA-47jr"
+    ],
+    "specs": {
+      "Type": "Condensateur à lampe",
+      "Directivités": "9",
+      "Alimentation": "Bloc externe"
+    },
+    "manufacturerUrl": "https://warmaudio.com/wa-47/",
+    "price": {
+      "amount": 895,
+      "seller": "Energyson",
+      "url": "https://www.energyson.fr/wa-47.html",
+      "sourceUrl": "https://www.energyson.fr/wa-47.html",
+      "offerTitle": "Warm Audio WA-47",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "solid-state-logic-the-bus-plus": {
+    "sub": "Compresseurs",
+    "description": "Compresseur de bus analogique stéréo avec traitement dynamique supplémentaire.",
+    "usage": "Mixage de bus et mastering.",
+    "strengths": [
+      "Compression VCA",
+      "Modes de compression multiples"
+    ],
+    "limitations": [
+      "Traitement analogique externe",
+      "Pas de conversion intégrée"
+    ],
+    "specs": {
+      "Type": "Compresseur de bus stéréo",
+      "Circuit": "Analogique",
+      "Traitement": "Compression et EQ dynamique"
+    },
+    "manufacturerUrl": "https://www.solidstatelogic.com/products/the-bus-plus",
+    "price": {
+      "amount": 1849,
+      "seller": "Sonowest",
+      "url": "https://www.sonowest.fr/produit/bus-ssl/",
+      "sourceUrl": "https://www.sonowest.fr/produit/bus-ssl/",
+      "offerTitle": "BUS+ SSL",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "image-line-fl-studio-2026-producer-edition": {
+    "sub": "DAW",
+    "description": "Station audionumérique Producer Edition avec enregistrement audio et séquenceur.",
+    "usage": "Composition, arrangement, beatmaking et production.",
+    "strengths": [
+      "Mises à jour gratuites à vie",
+      "Enregistrement audio"
+    ],
+    "limitations": [
+      "Licence Producer Edition distincte des autres éditions",
+      "Prix TTC français non confirmé"
+    ],
+    "specs": {
+      "Version": "2026",
+      "Édition": "Producer",
+      "Plateformes": "Windows / macOS",
+      "Type": "STAN"
+    },
+    "manufacturerUrl": "https://www.image-line.com/fl-studio/editions/producer-edition",
+    "price": {
+      "amount": null,
+      "seller": "Image-Line",
+      "url": "https://www.image-line.com/fl-studio/pricing",
+      "sourceUrl": "https://www.image-line.com/fl-studio/pricing",
+      "offerTitle": "Image-Line FL Studio 2026 Producer Edition",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche exacte identifiée ; prix EUR TTC non confirmé, aucune estimation publiée."
+    }
+  },
+  "bitwig-studio-6": {
+    "sub": "DAW",
+    "description": "Station audionumérique modulaire pour composition et performance.",
+    "usage": "Production électronique et manipulation de clips.",
+    "strengths": [
+      "Clips d’automation",
+      "Environnement de modulation"
+    ],
+    "limitations": [
+      "Licence complète à distinguer des éditions limitées",
+      "Prix TTC français non confirmé"
+    ],
+    "specs": {
+      "Version": "6",
+      "Type": "STAN",
+      "Plateformes": "Windows / macOS / Linux"
+    },
+    "manufacturerUrl": "https://www.bitwig.com/overview/devices-and-plugins/",
+    "price": {
+      "amount": null,
+      "seller": "Bitwig",
+      "url": "https://www.bitwig.com/buy/",
+      "sourceUrl": "https://www.bitwig.com/buy/",
+      "offerTitle": "Bitwig Studio 6",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche exacte identifiée ; prix EUR TTC non confirmé, aucune estimation publiée."
+    }
+  },
+  "oeksound-soothe3": {
+    "sub": "Plugins",
+    "description": "Réducteur dynamique de résonances spectrales.",
+    "usage": "Correction de résonances au mixage.",
+    "strengths": [
+      "Détection adaptative des résonances",
+      "Traitement dynamique"
+    ],
+    "limitations": [
+      "Nécessite un hôte compatible",
+      "Prix TTC français non confirmé"
+    ],
+    "specs": {
+      "Version": "3",
+      "Type": "Réducteur dynamique de résonances"
+    },
+    "manufacturerUrl": "https://oeksound.com/manuals/soothe3/",
+    "price": {
+      "amount": null,
+      "seller": "oeksound",
+      "url": "https://oeksound.com/plugins/soothe3/",
+      "sourceUrl": "https://oeksound.com/plugins/soothe3/",
+      "offerTitle": "oeksound soothe3",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche exacte identifiée ; prix EUR TTC non confirmé, aucune estimation publiée."
+    }
+  },
+  "nektar-impact-lx88-plus": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier maître USB MIDI de 88 touches avec commandes de STAN.",
+    "usage": "Composition et pilotage d'instruments virtuels.",
+    "strengths": [
+      "88 touches",
+      "Commandes assignables"
+    ],
+    "limitations": [
+      "Pas de moteur sonore autonome",
+      "Prix neuf non confirmé"
+    ],
+    "specs": {
+      "Touches": "88 semi-lestées",
+      "Pads": "8",
+      "Faders": "9",
+      "Connexion": "USB MIDI"
+    },
+    "manufacturerUrl": "https://nektartech.com/impact-lx88-plus/",
+    "price": {
+      "amount": null,
+      "seller": "Egitana",
+      "url": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+      "sourceUrl": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070",
+      "offerTitle": "Nektar Impact LX88+",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche exacte identifiée ; prix EUR TTC non confirmé, aucune estimation publiée."
+    }
+  },
+  "soundcraft-signature-22-mtk": {
+    "sub": "Analogiques",
+    "description": "Console analogique à interface USB multipiste et effets intégrés.",
+    "usage": "Enregistrement de groupes et sonorisation.",
+    "strengths": [
+      "Préamplis Ghost",
+      "Effets Lexicon"
+    ],
+    "limitations": [
+      "Modèle arrêté par le fabricant",
+      "Disponibilité et garantie à confirmer"
+    ],
+    "specs": {
+      "Canaux": "22",
+      "USB": "Multipiste 24 entrées / 22 sorties",
+      "Type": "Console analogique",
+      "Statut fabricant": "Arrêté"
+    },
+    "manufacturerUrl": "https://www.soundcraft.com/en-US/products/signature-22-mtk",
+    "price": {
+      "amount": 1099,
+      "seller": "Sonowest",
+      "url": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+      "sourceUrl": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/",
+      "offerTitle": "SIGNATURE 22 MTK Soundcraft",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "ferrofish-pulse-16-dx": {
+    "sub": "Convertisseurs",
+    "description": "Convertisseur multicanal A/N et N/A avec Dante et ADAT.",
+    "usage": "Extension de studio et intégration audio sur IP.",
+    "strengths": [
+      "16 canaux analogiques",
+      "Dante"
+    ],
+    "limitations": [
+      "Nécessite une infrastructure numérique compatible",
+      "À distinguer des variantes Pulse16"
+    ],
+    "specs": {
+      "Canaux analogiques": "16 entrées / 16 sorties",
+      "Numérique": "Dante / ADAT / MADI selon configuration",
+      "Format": "Rack 1U"
+    },
+    "manufacturerUrl": "https://www.ferrofish.com/",
+    "price": {
+      "amount": 1889,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+      "sourceUrl": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+      "offerTitle": "Ferrofish Pulse16 DX",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche exacte le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  }
+}
