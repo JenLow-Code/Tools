@@ -1,0 +1,23 @@
+name: Material 40 reference intake
+on:
+  push:
+    branches: [feat/material-40-reference-intake]
+    paths: ['frontend/material-intake-40.json','frontend/scripts/audit-material-intake.py','.github/workflows/material-intake-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4
+      - run: python frontend/scripts/audit-material-intake.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-intake-evidence
+          path: material-intake-evidence.json

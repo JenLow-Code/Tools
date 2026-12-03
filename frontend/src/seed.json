@@ -3292,6 +3292,1696 @@
       ],
       "materialImage": "/assets/material-normalized/placid-audio-carbonphone-ru-80.webp",
       "materialImageCredit": "Placid Audio"
+    },
+    {
+      "id": "ua-apollo-twin-x-gen2-duo",
+      "brand": "Universal Audio",
+      "model": "Apollo Twin X Gen 2 DUO",
+      "category": "interfaces",
+      "sub": "Thunderbolt",
+      "description": "Interface de bureau Thunderbolt pour la prise de son et le traitement UAD en temps réel.",
+      "usage": "Voix, guitare et production avec plugins UAD.",
+      "strengths": [
+        "DSP DUO et deux préamplis Unison",
+        "Contrôle de monitoring intégré"
+      ],
+      "limitations": [
+        "Ordinateur compatible Thunderbolt nécessaire",
+        "Comparer le même pack Analog Classics"
+      ],
+      "specs": {
+        "Connexion": "Thunderbolt 3",
+        "Entrées / sorties": "10 × 6 (total)",
+        "Préamplis": "2 Unison",
+        "Numérique": "ADAT / S/PDIF optique"
+      },
+      "manufacturerUrl": "https://www.uaudio.com/products/apollo-twin-x",
+      "sources": [
+        {
+          "label": "Universal Audio — fiche fabricant",
+          "url": "https://www.uaudio.com/products/apollo-twin-x"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/universal_audio_apollo_twin_x_duo_gen2_ess.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/universal-audio-apollo-twin-x-duo-gen2-analog-classics-399429"
+        }
+      ],
+      "image": "/assets/products/ua-apollo-twin-x-gen2-duo.png",
+      "images": [
+        "/assets/products/ua-apollo-twin-x-gen2-duo.png"
+      ],
+      "imageCredit": "Universal Audio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/86f6f7ecb042fca821e55e8fd58248e3d4980949_UA_APTXDG2ESS.jpg?v=1795961204",
+        "page": "https://woodbrass.com/products/universal-audio-apollo-twin-x-duo-gen2-analog-classics-399429"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ua-apollo-twin-x-gen2-duo.webp",
+      "materialImageCredit": "Universal Audio / Woodbrass"
+    },
+    {
+      "id": "rme-fireface-ufx-iii",
+      "brand": "RME",
+      "model": "Fireface UFX III",
+      "category": "interfaces",
+      "sub": "Rack",
+      "description": "Interface professionnelle multicanal avec routage TotalMix FX et MADI.",
+      "usage": "Enregistrement de groupes et studios multicanaux.",
+      "strengths": [
+        "94 entrées et 94 sorties au total",
+        "Extension MADI et routage TotalMix FX"
+      ],
+      "limitations": [
+        "Configuration numérique à adapter à la fréquence",
+        "Format rack"
+      ],
+      "specs": {
+        "Connexion": "USB 3",
+        "Entrées / sorties": "94 × 94 (total, selon fréquence)",
+        "Préamplis": "4 micro/instrument",
+        "Numérique": "MADI · ADAT · AES/EBU · Word Clock"
+      },
+      "manufacturerUrl": "https://rme-audio.de/fireface-ufx-3.html",
+      "sources": [
+        {
+          "label": "RME — fiche fabricant",
+          "url": "https://rme-audio.de/fireface-ufx-3.html"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/rme_fireface_ufx_iii.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/rme-fireface-ufx-iii-373903"
+        }
+      ],
+      "image": "/assets/products/rme-fireface-ufx-iii.png",
+      "images": [
+        "/assets/products/rme-fireface-ufx-iii.png"
+      ],
+      "imageCredit": "RME / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/4b1d48973a8fc07d241e51a8e49e740a46cc3a29_1RME_FIREFACE_UFXIII.jpg?v=1795995138",
+        "page": "https://woodbrass.com/products/rme-fireface-ufx-iii-373903"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/rme-fireface-ufx-iii.webp",
+      "materialImageCredit": "RME / Woodbrass"
+    },
+    {
+      "id": "arturia-audiofuse-16rig",
+      "brand": "Arturia",
+      "model": "AudioFuse 16Rig",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Interface à nombreuses entrées ligne avec deux mixeurs internes autonomes.",
+      "usage": "Studio de synthétiseurs et configuration hybride.",
+      "strengths": [
+        "16 entrées analogiques",
+        "Mixage autonome et sorties couplées DC"
+      ],
+      "limitations": [
+        "Deux préamplis micro seulement",
+        "Nombre de canaux ADAT variable selon fréquence"
+      ],
+      "specs": {
+        "Connexion": "USB-C",
+        "Entrées / sorties": "16 entrées / 12 sorties analogiques",
+        "Préamplis": "2",
+        "Numérique": "ADAT · Word Clock"
+      },
+      "manufacturerUrl": "https://www.arturia.com/fr/products/audio/audiofuse-16rig/details",
+      "sources": [
+        {
+          "label": "Arturia — fiche fabricant",
+          "url": "https://www.arturia.com/fr/products/audio/audiofuse-16rig/details"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/arturia_audiofuse_16rig.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/arturia-audiofuse-16rig-382115"
+        }
+      ],
+      "image": "/assets/products/arturia-audiofuse-16rig.png",
+      "images": [
+        "/assets/products/arturia-audiofuse-16rig.png"
+      ],
+      "imageCredit": "Arturia / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/13b62823e1f0c1b1db27c8107b9334731dc1f25e_OAR_AUDIOFUSE16RIG_1.png?v=1796304708",
+        "page": "https://woodbrass.com/products/arturia-audiofuse-16rig-382115"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/arturia-audiofuse-16rig.webp",
+      "materialImageCredit": "Arturia / Woodbrass"
+    },
+    {
+      "id": "ssl-18",
+      "brand": "Solid State Logic",
+      "model": "SSL 18",
+      "category": "interfaces",
+      "sub": "Rack",
+      "description": "Interface audio USB-C en rack à huit préamplis pour les prises multipistes.",
+      "usage": "Enregistrement multicanal et intégration de matériel analogique.",
+      "strengths": [
+        "26 entrées / 28 sorties au total",
+        "Niveaux ligne professionnels et extension numérique"
+      ],
+      "limitations": [
+        "Format rack",
+        "Canaux numériques variables selon fréquence"
+      ],
+      "specs": {
+        "Connexion": "USB-C",
+        "Entrées / sorties": "26 × 28 (total)",
+        "Préamplis": "8",
+        "Numérique": "ADAT · S/PDIF · Word Clock"
+      },
+      "manufacturerUrl": "https://solidstatelogic.com/products/ssl-18",
+      "sources": [
+        {
+          "label": "Solid State Logic — fiche fabricant",
+          "url": "https://solidstatelogic.com/products/ssl-18"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/ssl_18.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/solid-state-logic-ssl-18-404934"
+        }
+      ],
+      "image": "/assets/products/ssl-18.png",
+      "images": [
+        "/assets/products/ssl-18.png"
+      ],
+      "imageCredit": "Solid State Logic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/46cb200696c67680af8e4e7134f4090874a7c6d0_RSL_SSL18_2.jpg?v=1795966297",
+        "page": "https://woodbrass.com/products/solid-state-logic-ssl-18-404934"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ssl-18.webp",
+      "materialImageCredit": "Solid State Logic / Woodbrass"
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "brand": "Beyerdynamic",
+      "model": "DT 770 PRO X",
+      "category": "casques",
+      "sub": "Fermés",
+      "description": "Casque studio fermé avec transducteurs STELLAR.45 et câble détachable.",
+      "usage": "Prise de son et écoute de contrôle.",
+      "strengths": [
+        "Isolation liée à la conception fermée",
+        "Câble détachable"
+      ],
+      "limitations": [
+        "La restitution dépend du placement et du couplage",
+        "Ne pas confondre avec DT 770 PRO classique"
+      ],
+      "specs": {
+        "Conception": "Fermé, circum-aural",
+        "Impédance": "48 Ω",
+        "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+      },
+      "manufacturerUrl": "https://global.beyerdynamic.com/p/dt-770-pro-x",
+      "sources": [
+        {
+          "label": "Beyerdynamic — fiche fabricant",
+          "url": "https://global.beyerdynamic.com/p/dt-770-pro-x"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/beyerdynamic_dt_770_pro_x.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/beyerdynamic-dt-770-pro-x-389255"
+        }
+      ],
+      "image": "/assets/products/beyerdynamic-dt770-pro-x.png",
+      "images": [
+        "/assets/products/beyerdynamic-dt770-pro-x.png"
+      ],
+      "imageCredit": "Beyerdynamic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9ac9e9f52f0962957a61ec8c52886932f26ae717_BEYERDYNAMIC_DT770PROX.jpg?v=1795985664",
+        "page": "https://woodbrass.com/products/beyerdynamic-dt-770-pro-x-389255"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/beyerdynamic-dt770-pro-x.webp",
+      "materialImageCredit": "Beyerdynamic / Woodbrass"
+    },
+    {
+      "id": "beyerdynamic-dt900-pro-x",
+      "brand": "Beyerdynamic",
+      "model": "DT 900 PRO X",
+      "category": "casques",
+      "sub": "Ouverts",
+      "description": "Casque ouvert conçu pour l'écoute critique et le mixage.",
+      "usage": "Mixage et mastering au casque.",
+      "strengths": [
+        "Transducteurs STELLAR.45",
+        "Câble détachable"
+      ],
+      "limitations": [
+        "Fuite sonore en raison de la conception ouverte",
+        "Écoute en environnement calme"
+      ],
+      "specs": {
+        "Conception": "Ouvert, circum-aural",
+        "Impédance": "48 Ω",
+        "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+      },
+      "manufacturerUrl": "https://europe.beyerdynamic.com/p/dt-900-pro-x",
+      "sources": [
+        {
+          "label": "Beyerdynamic — fiche fabricant",
+          "url": "https://europe.beyerdynamic.com/p/dt-900-pro-x"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/beyerdynamic_dt_900_pro_x.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/beyerdynamic-dt-900-pro-x-354700"
+        }
+      ],
+      "image": "/assets/products/beyerdynamic-dt900-pro-x.png",
+      "images": [
+        "/assets/products/beyerdynamic-dt900-pro-x.png"
+      ],
+      "imageCredit": "Beyerdynamic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/f9cc9ec059e316782617efcc44e04bd4b34b2390_2BEYERDYNAMIC_DT900_PROX.jpg?v=1795961367",
+        "page": "https://woodbrass.com/products/beyerdynamic-dt-900-pro-x-354700"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/beyerdynamic-dt900-pro-x.webp",
+      "materialImageCredit": "Beyerdynamic / Woodbrass"
+    },
+    {
+      "id": "sennheiser-hd650",
+      "brand": "Sennheiser",
+      "model": "HD 650",
+      "category": "casques",
+      "sub": "Ouverts",
+      "description": "Casque dynamique ouvert destiné à l'écoute attentive.",
+      "usage": "Mixage et contrôle tonal.",
+      "strengths": [
+        "Conception circum-aurale ouverte",
+        "Câble remplaçable"
+      ],
+      "limitations": [
+        "Faible isolation",
+        "Amplification adaptée à 300 Ω"
+      ],
+      "specs": {
+        "Conception": "Ouvert, dynamique",
+        "Impédance": "300 Ω",
+        "Connectique": "Jack 6,3 mm / adaptateur 3,5 mm"
+      },
+      "manufacturerUrl": "https://eu.sennheiser-hearing.com/fr-fr/collections/wired-headphones/products/hd-650",
+      "sources": [
+        {
+          "label": "Sennheiser — fiche fabricant",
+          "url": "https://eu.sennheiser-hearing.com/fr-fr/collections/wired-headphones/products/hd-650"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/sennheiser-hd-650-82426"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/sennheiser-hd-650-82426"
+        }
+      ],
+      "image": "/assets/products/sennheiser-hd650.png",
+      "images": [
+        "/assets/products/sennheiser-hd650.png"
+      ],
+      "imageCredit": "Sennheiser / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/a152942c2c6d38a46eeb91e2ce84589b323311be_SENNHEISER_508825.jpg?v=1795939868",
+        "page": "https://woodbrass.com/products/sennheiser-hd-650-82426"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/sennheiser-hd650.webp",
+      "materialImageCredit": "Sennheiser / Woodbrass"
+    },
+    {
+      "id": "spl-phonitor-x",
+      "brand": "SPL",
+      "model": "Phonitor x",
+      "category": "casques",
+      "sub": "Amplificateurs",
+      "description": "Amplificateur casque analogique avec matrice Phonitor.",
+      "usage": "Écoute critique et contrôle du panorama au casque.",
+      "strengths": [
+        "Matrice de crossfeed",
+        "Entrées analogiques"
+      ],
+      "limitations": [
+        "Offre sans DAC optionnel",
+        "Prix TTC à confirmer"
+      ],
+      "specs": {
+        "Conception": "Amplificateur analogique",
+        "Impédance": "Selon casque et configuration",
+        "Connectique": "XLR · RCA · sorties casque"
+      },
+      "manufacturerUrl": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en",
+      "sources": [
+        {
+          "label": "SPL — fiche fabricant",
+          "url": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en"
+        },
+        {
+          "label": "Fiche marchande — Digitec Derouet",
+          "url": "https://www.digitec-derouet.com/catalogueproduit_cd2_6373.html"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en"
+        }
+      ],
+      "image": "/assets/products/spl-phonitor-x.png",
+      "images": [
+        "/assets/products/spl-phonitor-x.png"
+      ],
+      "imageCredit": "SPL",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://spl.audio/wp-content/uploads/Phonitor_x_front_black_2560-1536x589.png",
+        "page": "https://spl.audio/en/spl-produkt/phonitor-x/?lang=en"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/spl-phonitor-x.webp",
+      "materialImageCredit": "SPL"
+    },
+    {
+      "id": "yamaha-hs5",
+      "brand": "Yamaha",
+      "model": "HS5",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Enceinte active deux voies compacte avec woofer de cinq pouces.",
+      "usage": "Monitoring de proximité dans une petite pièce.",
+      "strengths": [
+        "Amplification intégrée",
+        "Réglages de compensation de pièce"
+      ],
+      "limitations": [
+        "Grave limité par le format",
+        "Prix à l'unité"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies · 70 W",
+        "Haut-parleur": "5 pouces + tweeter 1 pouce",
+        "Connexions": "XLR · TRS",
+        "Conditionnement": "Unité, noire"
+      },
+      "manufacturerUrl": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/",
+      "sources": [
+        {
+          "label": "Yamaha — fiche fabricant",
+          "url": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/yamaha-hs5-158015"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/yamaha-hs5-158015"
+        }
+      ],
+      "image": "/assets/products/yamaha-hs5.png",
+      "images": [
+        "/assets/products/yamaha-hs5.png"
+      ],
+      "imageCredit": "Yamaha / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/e070b38c3c57d5acb72ceec56446b09b9d37dcc4_1YAMAHA_HS5_BK_1.jpg?v=1795985597",
+        "page": "https://woodbrass.com/products/yamaha-hs5-158015"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/yamaha-hs5.webp",
+      "materialImageCredit": "Yamaha / Woodbrass"
+    },
+    {
+      "id": "yamaha-hs8",
+      "brand": "Yamaha",
+      "model": "HS8",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Enceinte active deux voies avec woofer de huit pouces.",
+      "usage": "Monitoring de proximité dans une pièce adaptée.",
+      "strengths": [
+        "Amplification intégrée",
+        "Extension du grave supérieure à la HS5"
+      ],
+      "limitations": [
+        "Placement et acoustique à soigner",
+        "Prix à l'unité"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies · 120 W",
+        "Haut-parleur": "8 pouces + tweeter 1 pouce",
+        "Connexions": "XLR · TRS",
+        "Conditionnement": "Unité, noire"
+      },
+      "manufacturerUrl": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/",
+      "sources": [
+        {
+          "label": "Yamaha — fiche fabricant",
+          "url": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/yamaha-hs8-158017"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/yamaha-hs8-158017"
+        }
+      ],
+      "image": "/assets/products/yamaha-hs8.png",
+      "images": [
+        "/assets/products/yamaha-hs8.png"
+      ],
+      "imageCredit": "Yamaha / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/43d7be65a769f901af71c456194134a37bf62c3b_4YAMAHA_HS8_BK_1.jpg?v=1795995199",
+        "page": "https://woodbrass.com/products/yamaha-hs8-158017"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/yamaha-hs8.webp",
+      "materialImageCredit": "Yamaha / Woodbrass"
+    },
+    {
+      "id": "krk-rokit-rp5-g5",
+      "brand": "KRK",
+      "model": "ROKIT 5 G5",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif de cinquième génération avec égalisation intégrée.",
+      "usage": "Production et mixage de proximité.",
+      "strengths": [
+        "Réglages d'égalisation intégrés",
+        "Woofer cinq pouces"
+      ],
+      "limitations": [
+        "Prix à l'unité",
+        "Ne pas confondre avec génération G4"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies",
+        "Haut-parleur": "5 pouces",
+        "Connexions": "XLR / TRS",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.krkmusic.com/products/rokit-5-generation-five-powered-studio-monitor",
+      "sources": [
+        {
+          "label": "KRK — fiche fabricant",
+          "url": "https://www.krkmusic.com/products/rokit-5-generation-five-powered-studio-monitor"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346"
+        }
+      ],
+      "image": "/assets/products/krk-rokit-rp5-g5.png",
+      "images": [
+        "/assets/products/krk-rokit-rp5-g5.png"
+      ],
+      "imageCredit": "KRK / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/668c193cdbee52b15802ff6e795148b18eb34486_RKR_RP5G5.png?v=1795966189",
+        "page": "https://woodbrass.com/products/krk-systems-rokit-rp5-g5-391346"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/krk-rokit-rp5-g5.webp",
+      "materialImageCredit": "KRK / Woodbrass"
+    },
+    {
+      "id": "focal-shape-65",
+      "brand": "Focal",
+      "model": "Shape 65",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Enceinte active deux voies à radiateurs passifs latéraux.",
+      "usage": "Mixage de proximité et contrôle du grave.",
+      "strengths": [
+        "Woofer 6,5 pouces",
+        "Réglages acoustiques intégrés"
+      ],
+      "limitations": [
+        "Prévoir du dégagement latéral",
+        "Prix à l'unité"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies",
+        "Haut-parleur": "6,5 pouces + tweeter",
+        "Connexions": "XLR · RCA",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/products/shape-65",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/products/shape-65"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/focal_shape_65.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-shape-65-248532"
+        }
+      ],
+      "image": "/assets/products/focal-shape-65.png",
+      "images": [
+        "/assets/products/focal-shape-65.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/193dec74398f541375879696414f6a6a7e145970_RFC_SHAPE65_2.png?v=1796230089",
+        "page": "https://woodbrass.com/products/focal-shape-65-248532"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-shape-65.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "shure-sm7b",
+      "brand": "Shure",
+      "model": "SM7B",
+      "category": "microphones",
+      "sub": "Dynamiques",
+      "description": "Microphone dynamique cardioïde pour la voix, avec réglages de réponse.",
+      "usage": "Chant, voix parlée et broadcast.",
+      "strengths": [
+        "Blindage et suspension intégrée",
+        "Réglages de réponse"
+      ],
+      "limitations": [
+        "Préampli à gain suffisant recommandé",
+        "Pas de préampli actif intégré comme le SM7dB"
+      ],
+      "specs": {
+        "Type": "Dynamique",
+        "Directivité": "Cardioïde",
+        "Connectique": "XLR"
+      },
+      "manufacturerUrl": "https://www.shure.com/fr-FR/produits/microphones/sm7b",
+      "sources": [
+        {
+          "label": "Shure — fiche fabricant",
+          "url": "https://www.shure.com/fr-FR/produits/microphones/sm7b"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/shure-sm7b-9415"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/shure-sm7b-9415"
+        }
+      ],
+      "image": "/assets/products/shure-sm7b.png",
+      "images": [
+        "/assets/products/shure-sm7b.png"
+      ],
+      "imageCredit": "Shure / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/8a7412c09a56a18d7fbe0dbe86a1c1a4cebbf104_SSF_SM7B.png?v=1796314761",
+        "page": "https://woodbrass.com/products/shure-sm7b-9415"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/shure-sm7b.webp",
+      "materialImageCredit": "Shure / Woodbrass"
+    },
+    {
+      "id": "akg-c414-xlii",
+      "brand": "AKG",
+      "model": "C414 XLII",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone à condensateur large membrane à neuf directivités.",
+      "usage": "Voix, instruments et prises de son polyvalentes.",
+      "strengths": [
+        "Neuf directivités",
+        "Atténuation commutable"
+      ],
+      "limitations": [
+        "Alimentation fantôme nécessaire",
+        "Version XLII, pas XLS"
+      ],
+      "specs": {
+        "Type": "Condensateur large membrane",
+        "Directivité": "9 positions",
+        "Connectique": "XLR · 48 V"
+      },
+      "manufacturerUrl": "https://global.akg.com/3059X00060.html",
+      "sources": [
+        {
+          "label": "AKG — fiche fabricant",
+          "url": "https://global.akg.com/3059X00060.html"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/akg-c414-xlii-17290"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/akg-c414-xlii-17290"
+        }
+      ],
+      "image": "/assets/products/akg-c414-xlii.png",
+      "images": [
+        "/assets/products/akg-c414-xlii.png"
+      ],
+      "imageCredit": "AKG / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/99a1062a1034bc9c21db969a85c9969092c4ee5c_1AKG_C414_XLII.jpg?v=1795942205",
+        "page": "https://woodbrass.com/products/akg-c414-xlii-17290"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/akg-c414-xlii.webp",
+      "materialImageCredit": "AKG / Woodbrass"
+    },
+    {
+      "id": "focusrite-isa-one",
+      "brand": "Focusrite",
+      "model": "ISA One",
+      "category": "traitement",
+      "sub": "Préamplis",
+      "description": "Préampli micro analogique de bureau avec entrée instrument indépendante.",
+      "usage": "Prise de voix et instruments.",
+      "strengths": [
+        "Préampli à transformateur",
+        "DI indépendante"
+      ],
+      "limitations": [
+        "Conversion numérique optionnelle",
+        "Version analogique"
+      ],
+      "specs": {
+        "Type": "Préampli micro / DI",
+        "Format": "Bureau · mono"
+      },
+      "manufacturerUrl": "https://focusrite.com/products/isa-one",
+      "sources": [
+        {
+          "label": "Focusrite — fiche fabricant",
+          "url": "https://focusrite.com/products/isa-one"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focusrite-isa-one-138562"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focusrite-isa-one-138562"
+        }
+      ],
+      "image": "/assets/products/focusrite-isa-one.png",
+      "images": [
+        "/assets/products/focusrite-isa-one.png"
+      ],
+      "imageCredit": "Focusrite / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/5821e5dfcc9fff5da3d12a3cb57a226a36a16abb_RFO_ISA_ONE_2.png?v=1796024016",
+        "page": "https://woodbrass.com/products/focusrite-isa-one-138562"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focusrite-isa-one.webp",
+      "materialImageCredit": "Focusrite / Woodbrass"
+    },
+    {
+      "id": "ams-neve-1073spx",
+      "brand": "AMS Neve",
+      "model": "1073SPX",
+      "category": "traitement",
+      "sub": "Channel strips",
+      "description": "Préamplificateur et égaliseur analogique inspirés du circuit 1073.",
+      "usage": "Chaîne vocale et enregistrement instrumental.",
+      "strengths": [
+        "Gain micro jusqu'à 80 dB",
+        "Égaliseur trois bandes"
+      ],
+      "limitations": [
+        "Un canal",
+        "Version SPX sans extension numérique"
+      ],
+      "specs": {
+        "Type": "Préampli / EQ",
+        "Format": "Rack 1U · mono"
+      },
+      "manufacturerUrl": "https://www.ams-neve.com/outboard/1073spx/",
+      "sources": [
+        {
+          "label": "AMS Neve — fiche fabricant",
+          "url": "https://www.ams-neve.com/outboard/1073spx/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/ams-neve-1073spx-350482"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/ams-neve-1073spx-350482"
+        }
+      ],
+      "image": "/assets/products/ams-neve-1073spx.png",
+      "images": [
+        "/assets/products/ams-neve-1073spx.png"
+      ],
+      "imageCredit": "AMS Neve / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/7c7f34aa364bb8df5ee00310d31e3345c4f9841d_AMSNEVE_1073SPX.jpg?v=1795963690",
+        "page": "https://woodbrass.com/products/ams-neve-1073spx-350482"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ams-neve-1073spx.webp",
+      "materialImageCredit": "AMS Neve / Woodbrass"
+    },
+    {
+      "id": "warm-audio-wa76-d",
+      "brand": "Warm Audio",
+      "model": "WA76-D",
+      "category": "traitement",
+      "sub": "Compresseurs",
+      "description": "Compresseur FET mono avec fonctions modernes de traitement parallèle.",
+      "usage": "Compression de voix, basse et batterie.",
+      "strengths": [
+        "Contrôle de mix parallèle",
+        "Filtrage de sidechain"
+      ],
+      "limitations": [
+        "Mono",
+        "Ne pas confondre avec WA76-D2"
+      ],
+      "specs": {
+        "Type": "Compresseur FET",
+        "Format": "Rack · mono"
+      },
+      "manufacturerUrl": "https://warmaudio.com/wa76-d",
+      "sources": [
+        {
+          "label": "Warm Audio — fiche fabricant",
+          "url": "https://warmaudio.com/wa76-d"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/warm-audio-wa76-d-402393"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/warm-audio-wa76-d-402393"
+        }
+      ],
+      "image": "/assets/products/warm-audio-wa76-d.png",
+      "images": [
+        "/assets/products/warm-audio-wa76-d.png"
+      ],
+      "imageCredit": "Warm Audio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/96e63ac823b5e007493b8ea0ccd50fcc9cb4f78f_1WARM_7248301W16007.jpg?v=1795995221",
+        "page": "https://woodbrass.com/products/warm-audio-wa76-d-402393"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/warm-audio-wa76-d.webp",
+      "materialImageCredit": "Warm Audio / Woodbrass"
+    },
+    {
+      "id": "empirical-labs-el8-x",
+      "brand": "Empirical Labs",
+      "model": "EL8-X Distressor",
+      "category": "traitement",
+      "sub": "Compresseurs",
+      "description": "Compresseur analogique Distressor dans sa version EL8-X.",
+      "usage": "Compression de voix, batterie et instruments.",
+      "strengths": [
+        "Plusieurs ratios de compression",
+        "Fonctions spécifiques de la version X"
+      ],
+      "limitations": [
+        "Un canal",
+        "Délai de commande à vérifier"
+      ],
+      "specs": {
+        "Type": "Compresseur analogique",
+        "Format": "Rack · mono"
+      },
+      "manufacturerUrl": "https://www.empiricallabs.com/distressor/",
+      "sources": [
+        {
+          "label": "Empirical Labs — fiche fabricant",
+          "url": "https://www.empiricallabs.com/distressor/"
+        },
+        {
+          "label": "Fiche marchande — Milk Audio Store",
+          "url": "https://www.milkaudiostore.com/fr/shop/empirical-labs-el8x-distressor/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.milkaudiostore.com/fr/shop/empirical-labs-el8x-distressor/"
+        }
+      ],
+      "image": "/assets/products/empirical-labs-el8-x.png",
+      "images": [
+        "/assets/products/empirical-labs-el8-x.png"
+      ],
+      "imageCredit": "Empirical Labs / Milk Audio Store",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.milkaudiostore.com/uploads/2024/05/15/thumb/s/empirical-labs-el8-x-distressor-front-view-75552-v1.jpg",
+        "page": "https://www.milkaudiostore.com/fr/shop/empirical-labs-el8x-distressor/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/empirical-labs-el8-x.webp",
+      "materialImageCredit": "Empirical Labs / Milk Audio Store"
+    },
+    {
+      "id": "ableton-live12-suite",
+      "brand": "Ableton",
+      "model": "Live 12 Suite",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station de production musicale avec vues Session et Arrangement, édition Suite 12.",
+      "usage": "Composition, performance et production électronique.",
+      "strengths": [
+        "Max for Live inclus",
+        "Flux de travail Session et Arrangement"
+      ],
+      "limitations": [
+        "Version 12, pas 13",
+        "Vérifier compatibilité système et droits de mise à jour"
+      ],
+      "specs": {
+        "Système": "macOS / Windows",
+        "Formats": "DAW · VST3 · AU sur macOS",
+        "Licence": "Suite 12 complète · non EDU"
+      },
+      "manufacturerUrl": "https://www.ableton.com/fr/live/",
+      "sources": [
+        {
+          "label": "Ableton — fiche fabricant",
+          "url": "https://www.ableton.com/fr/live/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/ableton-live-12-suite-390098"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/ableton-live-12-suite-390098"
+        }
+      ],
+      "image": "/assets/products/ableton-live12-suite.png",
+      "images": [
+        "/assets/products/ableton-live12-suite.png"
+      ],
+      "imageCredit": "Ableton / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9ffbe8b444bbe3a6d899ace14584d19b776ed2cf_ABLETON_LIVE_12_SUITE_1.jpg?v=1795985525",
+        "page": "https://woodbrass.com/products/ableton-live-12-suite-390098"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ableton-live12-suite.webp",
+      "materialImageCredit": "Ableton / Woodbrass"
+    },
+    {
+      "id": "apple-logic-pro",
+      "brand": "Apple",
+      "model": "Logic Pro",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station de production musicale Apple pour Mac avec instruments et effets intégrés.",
+      "usage": "Composition, enregistrement et mixage.",
+      "strengths": [
+        "Environnement audio et MIDI intégré",
+        "Instruments et effets inclus"
+      ],
+      "limitations": [
+        "Mac uniquement pour cette offre",
+        "Achat autonome, distinct de l'abonnement"
+      ],
+      "specs": {
+        "Système": "macOS",
+        "Formats": "DAW · Audio Units",
+        "Licence": "Achat unique Mac"
+      },
+      "manufacturerUrl": "https://www.apple.com/fr/logic-pro/",
+      "sources": [
+        {
+          "label": "Apple — fiche fabricant",
+          "url": "https://www.apple.com/fr/logic-pro/"
+        },
+        {
+          "label": "Fiche marchande — Apple App Store France",
+          "url": "https://apps.apple.com/fr/app/logic-pro/id634148309"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12"
+        }
+      ],
+      "image": "/assets/products/apple-logic-pro.png",
+      "images": [
+        "/assets/products/apple-logic-pro.png"
+      ],
+      "imageCredit": "Apple / Apple App Store",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/3f/4c/c03f4c14-c6a2-9598-41a7-1045f48c2305/FR_03_20261005__U007c_Logic_Pro_Mac__U007c_MBP16__U007c_Unified_Browser__U0028Loop_U0029__U00282880x1800_No_Alpha_U0029.png/626x392bb.webp",
+        "page": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/apple-logic-pro.webp",
+      "materialImageCredit": "Apple / Apple App Store"
+    },
+    {
+      "id": "akai-mpk-mini-iv",
+      "brand": "Akai Professional",
+      "model": "MPK Mini IV",
+      "category": "midi",
+      "sub": "Claviers maîtres",
+      "description": "Clavier MIDI compact de quatrième génération avec pads et commandes.",
+      "usage": "Beatmaking et pilotage d'instruments virtuels.",
+      "strengths": [
+        "Format compact",
+        "Pads et commandes assignables"
+      ],
+      "limitations": [
+        "Pas de générateur sonore autonome",
+        "Version IV"
+      ],
+      "specs": {
+        "Connexion": "USB MIDI",
+        "Commandes": "Clavier compact · pads · encodeurs"
+      },
+      "manufacturerUrl": "https://www.akaipro.com/mpk-mini-4/",
+      "sources": [
+        {
+          "label": "Akai Professional — fiche fabricant",
+          "url": "https://www.akaipro.com/mpk-mini-4/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297"
+        }
+      ],
+      "image": "/assets/products/akai-mpk-mini-iv.png",
+      "images": [
+        "/assets/products/akai-mpk-mini-iv.png"
+      ],
+      "imageCredit": "Akai Professional / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/f0d67e4d1f6372be411e507846b14db76c66e368_KAP_MPKMINI4_B.jpg?v=1796282282",
+        "page": "https://woodbrass.com/products/akai-professional-mpk-mini-iv-424297"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/akai-mpk-mini-iv.webp",
+      "materialImageCredit": "Akai Professional / Woodbrass"
+    },
+    {
+      "id": "arturia-keystep-pro",
+      "brand": "Arturia",
+      "model": "KeyStep Pro",
+      "category": "midi",
+      "sub": "Claviers maîtres",
+      "description": "Clavier séquenceur pour contrôler des synthétiseurs et des systèmes modulaires.",
+      "usage": "Composition et séquençage hardware.",
+      "strengths": [
+        "Séquenceur multicanal",
+        "Connexions MIDI et CV/Gate"
+      ],
+      "limitations": [
+        "Pas de générateur sonore",
+        "Version standard blanche"
+      ],
+      "specs": {
+        "Connexion": "USB · MIDI · CV/Gate",
+        "Commandes": "37 touches · séquenceur 4 pistes"
+      },
+      "manufacturerUrl": "https://www.arturia.com/products/hybrid-synths/keystep-pro/details",
+      "sources": [
+        {
+          "label": "Arturia — fiche fabricant",
+          "url": "https://www.arturia.com/products/hybrid-synths/keystep-pro/details"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/arturia-keystep-pro-313874"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/arturia-keystep-pro-313874"
+        }
+      ],
+      "image": "/assets/products/arturia-keystep-pro.png",
+      "images": [
+        "/assets/products/arturia-keystep-pro.png"
+      ],
+      "imageCredit": "Arturia / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c3e4b22c214d98e60b49fca8004047c9ee2c5799_OAR_KEYSTEP_PRO.png?v=1796227354",
+        "page": "https://woodbrass.com/products/arturia-keystep-pro-313874"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/arturia-keystep-pro.webp",
+      "materialImageCredit": "Arturia / Woodbrass"
+    },
+    {
+      "id": "ssl-uf8",
+      "brand": "Solid State Logic",
+      "model": "UF8",
+      "category": "midi",
+      "sub": "Surfaces de contrôle",
+      "description": "Surface de contrôle DAW à huit faders motorisés.",
+      "usage": "Pilotage du mixage dans une station audio.",
+      "strengths": [
+        "8 faders motorisés",
+        "Commandes et affichages par canal"
+      ],
+      "limitations": [
+        "Pas une console audio autonome",
+        "Compatibilité DAW à vérifier"
+      ],
+      "specs": {
+        "Connexion": "USB",
+        "Commandes": "8 faders 100 mm motorisés · encodeurs"
+      },
+      "manufacturerUrl": "https://solidstatelogic.com/products/uf8",
+      "sources": [
+        {
+          "label": "Solid State Logic — fiche fabricant",
+          "url": "https://solidstatelogic.com/products/uf8"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-uf8-344510"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/solid-state-logic-uf8-344510"
+        }
+      ],
+      "image": "/assets/products/ssl-uf8.png",
+      "images": [
+        "/assets/products/ssl-uf8.png"
+      ],
+      "imageCredit": "Solid State Logic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/9bf12e19c2d8fd3cc3fd1a6e1bdc4b1f14047312_RSL_UF8.png?v=1796282254",
+        "page": "https://woodbrass.com/products/solid-state-logic-uf8-344510"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ssl-uf8.webp",
+      "materialImageCredit": "Solid State Logic / Woodbrass"
+    },
+    {
+      "id": "zoom-h6essential",
+      "brand": "Zoom",
+      "model": "H6essential",
+      "category": "enregistreurs",
+      "sub": "Portables",
+      "description": "Enregistreur portable multipiste à capture 32 bits flottants.",
+      "usage": "Prises mobiles, répétitions et podcast.",
+      "strengths": [
+        "Six pistes",
+        "Capsule micro interchangeable"
+      ],
+      "limitations": [
+        "Supports et alimentation à prévoir",
+        "Version essential, pas H6studio"
+      ],
+      "specs": {
+        "Type": "Portable · 32 bits flottants",
+        "Pistes": "6"
+      },
+      "manufacturerUrl": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h6essential/",
+      "sources": [
+        {
+          "label": "Zoom — fiche fabricant",
+          "url": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h6essential/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zoom_h6essential.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/zoom-h6essential-388568"
+        }
+      ],
+      "image": "/assets/products/zoom-h6essential.png",
+      "images": [
+        "/assets/products/zoom-h6essential.png"
+      ],
+      "imageCredit": "Zoom / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/08f06de1748e2f4f10f76d016fd8ab17d3b1eb4a_ZOOM_H6E_1.jpg?v=1795988092",
+        "page": "https://woodbrass.com/products/zoom-h6essential-388568"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zoom-h6essential.webp",
+      "materialImageCredit": "Zoom / Woodbrass"
+    },
+    {
+      "id": "zoom-f6",
+      "brand": "Zoom",
+      "model": "F6",
+      "category": "enregistreurs",
+      "sub": "Multipistes",
+      "description": "Enregistreur de terrain six entrées à double conversion et timecode.",
+      "usage": "Captation multicanal et tournage.",
+      "strengths": [
+        "Six entrées micro",
+        "32 bits flottants et timecode"
+      ],
+      "limitations": [
+        "Microphones et alimentation à prévoir",
+        "Format terrain"
+      ],
+      "specs": {
+        "Type": "Enregistreur de terrain",
+        "Pistes": "6 entrées + mix stéréo selon mode"
+      },
+      "manufacturerUrl": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f6/",
+      "sources": [
+        {
+          "label": "Zoom — fiche fabricant",
+          "url": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f6/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zoom_f6.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/zoom-f6-305977"
+        }
+      ],
+      "image": "/assets/products/zoom-f6.png",
+      "images": [
+        "/assets/products/zoom-f6.png"
+      ],
+      "imageCredit": "Zoom / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/dd7bdf261af3c6e304f17ea0e3680a568edbdbc1_ZOOM_F6.jpg?v=1795930532",
+        "page": "https://woodbrass.com/products/zoom-f6-305977"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zoom-f6.webp",
+      "materialImageCredit": "Zoom / Woodbrass"
+    },
+    {
+      "id": "tascam-portacapture-x8",
+      "brand": "Tascam",
+      "model": "Portacapture X8",
+      "category": "enregistreurs",
+      "sub": "Portables",
+      "description": "Enregistreur portable à écran tactile et capture 32 bits flottants.",
+      "usage": "Prise de son mobile et instruments.",
+      "strengths": [
+        "Quatre entrées XLR/TRS",
+        "Enregistrement jusqu'à huit pistes"
+      ],
+      "limitations": [
+        "Alimentation et carte mémoire à prévoir",
+        "Modes variables selon fréquence"
+      ],
+      "specs": {
+        "Type": "Portable · 32 bits flottants",
+        "Pistes": "8 (6 + mix stéréo)"
+      },
+      "manufacturerUrl": "https://www.tascam.eu/en/portacapture_x8",
+      "sources": [
+        {
+          "label": "Tascam — fiche fabricant",
+          "url": "https://www.tascam.eu/en/portacapture_x8"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/tascam_portacapture_x8.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/tascam-portacapture-x8-355331"
+        }
+      ],
+      "image": "/assets/products/tascam-portacapture-x8.png",
+      "images": [
+        "/assets/products/tascam-portacapture-x8.png"
+      ],
+      "imageCredit": "Tascam / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c8495ce947ea6ea42b12dcb7fe2c4eaaae80ece4_TASCAM_PORTACAPTURE_X8_7ec848f7-39fd-4f86-a5a5-bd368a0bc34f.jpg?v=1795935132",
+        "page": "https://woodbrass.com/products/tascam-portacapture-x8-355331"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/tascam-portacapture-x8.webp",
+      "materialImageCredit": "Tascam / Woodbrass"
+    },
+    {
+      "id": "sound-devices-mixpre6-ii",
+      "brand": "Sound Devices",
+      "model": "MixPre-6 II",
+      "category": "enregistreurs",
+      "sub": "Multipistes",
+      "description": "Enregistreur de terrain avec quatre préamplis micro et timecode.",
+      "usage": "Captation exigeante et production audiovisuelle.",
+      "strengths": [
+        "Quatre préamplis",
+        "32 bits flottants"
+      ],
+      "limitations": [
+        "Alimentation adaptée à prévoir",
+        "Deuxième génération"
+      ],
+      "specs": {
+        "Type": "Enregistreur de terrain",
+        "Pistes": "8"
+      },
+      "manufacturerUrl": "https://store.sounddevices.com/product/mixpre-6-ii/",
+      "sources": [
+        {
+          "label": "Sound Devices — fiche fabricant",
+          "url": "https://store.sounddevices.com/product/mixpre-6-ii/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561"
+        }
+      ],
+      "image": "/assets/products/sound-devices-mixpre6-ii.png",
+      "images": [
+        "/assets/products/sound-devices-mixpre6-ii.png"
+      ],
+      "imageCredit": "Sound Devices / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/c19a00352be2b1d84b407d782861416991cd2806_SS_MIXPRE6II.jpg?v=1795919075",
+        "page": "https://woodbrass.com/products/sound-devices-mixpre-6-ii-251561"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/sound-devices-mixpre6-ii.webp",
+      "materialImageCredit": "Sound Devices / Woodbrass"
+    },
+    {
+      "id": "ssl-big-six",
+      "brand": "Solid State Logic",
+      "model": "BiG SiX",
+      "category": "consoles",
+      "sub": "Analogiques",
+      "description": "Console analogique hybride avec interface audio USB.",
+      "usage": "Sommation, mixage et enregistrement hybride.",
+      "strengths": [
+        "Traitement analogique intégré",
+        "Connexion USB multicanal"
+      ],
+      "limitations": [
+        "Pas de rappel intégral des réglages",
+        "Format bureau"
+      ],
+      "specs": {
+        "Architecture": "Analogique hybride · USB",
+        "Canaux": "16 × 16 USB ; 4 canaux mono et 4 stéréo"
+      },
+      "manufacturerUrl": "https://solidstatelogic.com/products/big-six",
+      "sources": [
+        {
+          "label": "Solid State Logic — fiche fabricant",
+          "url": "https://solidstatelogic.com/products/big-six"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/solid-state-logic-big-six-355439"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/solid-state-logic-big-six-355439"
+        }
+      ],
+      "image": "/assets/products/ssl-big-six.png",
+      "images": [
+        "/assets/products/ssl-big-six.png"
+      ],
+      "imageCredit": "Solid State Logic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/a139029478ee2dce542af55708bccd584242310e_RSL_BIG_SIX.png?v=1796110371",
+        "page": "https://woodbrass.com/products/solid-state-logic-big-six-355439"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ssl-big-six.webp",
+      "materialImageCredit": "Solid State Logic / Woodbrass"
+    },
+    {
+      "id": "tascam-model12",
+      "brand": "Tascam",
+      "model": "Model 12",
+      "category": "consoles",
+      "sub": "Analogiques",
+      "description": "Console hybride intégrant un enregistreur sur carte SD et une interface USB.",
+      "usage": "Studio autonome et enregistrement de groupes.",
+      "strengths": [
+        "Enregistrement multipiste autonome",
+        "Interface USB intégrée"
+      ],
+      "limitations": [
+        "Fréquence et formats selon mode",
+        "Pas de rappel complet des réglages analogiques"
+      ],
+      "specs": {
+        "Architecture": "Analogique hybride · USB / SD",
+        "Canaux": "10 entrées · 12 pistes SD"
+      },
+      "manufacturerUrl": "https://www.tascam.eu/en/model12",
+      "sources": [
+        {
+          "label": "Tascam — fiche fabricant",
+          "url": "https://www.tascam.eu/en/model12"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/tascam-model-12-314718"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/tascam-model-12-314718"
+        }
+      ],
+      "image": "/assets/products/tascam-model12.png",
+      "images": [
+        "/assets/products/tascam-model12.png"
+      ],
+      "imageCredit": "Tascam / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/dd021c1e236c250cab6cdf99553004d7467517d4_1TASCAM_MODEL_12_1.jpg?v=1795939802",
+        "page": "https://woodbrass.com/products/tascam-model-12-314718"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/tascam-model12.webp",
+      "materialImageCredit": "Tascam / Woodbrass"
+    },
+    {
+      "id": "yamaha-dm3",
+      "brand": "Yamaha",
+      "model": "DM3",
+      "category": "consoles",
+      "sub": "Numériques",
+      "description": "Console numérique compacte avec connectivité réseau Dante.",
+      "usage": "Mixage, enregistrement et régie live.",
+      "strengths": [
+        "Traitement 96 kHz",
+        "Dante intégré"
+      ],
+      "limitations": [
+        "Version DM3, non DM3 Standard",
+        "Stock fournisseur à confirmer"
+      ],
+      "specs": {
+        "Architecture": "Numérique · 96 kHz · Dante",
+        "Canaux": "16 entrées / 8 sorties analogiques"
+      },
+      "manufacturerUrl": "https://fr.yamaha.com/fr/audio/portable-pa/products/mixers/dm3/",
+      "sources": [
+        {
+          "label": "Yamaha — fiche fabricant",
+          "url": "https://fr.yamaha.com/fr/audio/portable-pa/products/mixers/dm3/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/yamaha-dm3-377123"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/yamaha-dm3-377123"
+        }
+      ],
+      "image": "/assets/products/yamaha-dm3.png",
+      "images": [
+        "/assets/products/yamaha-dm3.png"
+      ],
+      "imageCredit": "Yamaha / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/6d1c6b4c16e6dc92c41e9791040918f90d4d95b8_YAMAHA_DM3.jpg?v=1795914249",
+        "page": "https://woodbrass.com/products/yamaha-dm3-377123"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/yamaha-dm3.webp",
+      "materialImageCredit": "Yamaha / Woodbrass"
+    },
+    {
+      "id": "allen-heath-cq18t",
+      "brand": "Allen & Heath",
+      "model": "CQ-18T",
+      "category": "consoles",
+      "sub": "Numériques",
+      "description": "Console numérique compacte avec écran tactile et Wi-Fi.",
+      "usage": "Mixage de groupes, répétitions et captation multipiste.",
+      "strengths": [
+        "16 entrées micro/ligne + entrée stéréo",
+        "USB 24 × 22 et enregistrement SD"
+      ],
+      "limitations": [
+        "Pas de faders physiques motorisés",
+        "Contrôle tactile et distant"
+      ],
+      "specs": {
+        "Architecture": "Numérique · 96 kHz",
+        "Canaux": "18 entrées analogiques · 8 sorties principales/aux"
+      },
+      "manufacturerUrl": "https://www.allen-heath.com/hardware/cq/cq-18t/",
+      "sources": [
+        {
+          "label": "Allen & Heath — fiche fabricant",
+          "url": "https://www.allen-heath.com/hardware/cq/cq-18t/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/allen-heath-cq-18t-382004"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/allen-heath-cq-18t-382004"
+        }
+      ],
+      "image": "/assets/products/allen-heath-cq18t.png",
+      "images": [
+        "/assets/products/allen-heath-cq18t.png"
+      ],
+      "imageCredit": "Allen & Heath / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/8935c598381108def9d51d1f2ac8c6f1363de9d4_SAH_CQ_18T.png?height=1200&pad_color=ffffff&v=1796204832&width=1200",
+        "page": "https://woodbrass.com/products/allen-heath-cq-18t-382004"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/allen-heath-cq18t.webp",
+      "materialImageCredit": "Allen & Heath / Woodbrass"
+    },
+    {
+      "id": "ssl-alpha8",
+      "brand": "Solid State Logic",
+      "model": "Alpha 8",
+      "category": "conversion",
+      "sub": "A/N",
+      "description": "Convertisseur AD/DA à huit canaux analogiques avec extension numérique.",
+      "usage": "Intégrer du matériel analogique et étendre les interfaces.",
+      "strengths": [
+        "Conversion analogique 8 × 8",
+        "ADAT, S/PDIF et USB"
+      ],
+      "limitations": [
+        "Entrées ligne, pas de préamplis micro",
+        "Canaux ADAT selon fréquence"
+      ],
+      "specs": {
+        "Conversion": "A/N et N/A · 8 × 8 analogique",
+        "Numérique": "ADAT · S/PDIF · Word Clock · USB"
+      },
+      "manufacturerUrl": "https://solidstatelogic.com/products/alpha8",
+      "sources": [
+        {
+          "label": "Solid State Logic — fiche fabricant",
+          "url": "https://solidstatelogic.com/products/alpha8"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/ssl_alpha_8.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/solid-state-logic-ssl-alpha-8-404935"
+        }
+      ],
+      "image": "/assets/products/ssl-alpha8.png",
+      "images": [
+        "/assets/products/ssl-alpha8.png"
+      ],
+      "imageCredit": "Solid State Logic / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn.shopify.com/s/files/1/0984/0872/6803/files/aa509232cb75767a7d27a405c4d2c60f7e1920f1_RSL_SSLALPHA8_2.jpg?v=1795949454",
+        "page": "https://woodbrass.com/products/solid-state-logic-ssl-alpha-8-404935"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ssl-alpha8.webp",
+      "materialImageCredit": "Solid State Logic / Woodbrass"
+    },
+    {
+      "id": "focusrite-clarett-plus-octopre",
+      "brand": "Focusrite",
+      "model": "Clarett+ OctoPre",
+      "category": "conversion",
+      "sub": "Extensions numériques",
+      "description": "Extension de huit préamplis micro avec conversion et ADAT.",
+      "usage": "Enregistrement multipiste et extension d'interface.",
+      "strengths": [
+        "Huit préamplis",
+        "Air analogique et ADAT"
+      ],
+      "limitations": [
+        "Interface hôte avec ADAT nécessaire pour extension numérique",
+        "Nombre de canaux selon fréquence"
+      ],
+      "specs": {
+        "Conversion": "8 préamplis · A/N et N/A",
+        "Numérique": "ADAT · Word Clock"
+      },
+      "manufacturerUrl": "https://us.focusrite.com/products/clarett-plus-octopre",
+      "sources": [
+        {
+          "label": "Focusrite — fiche fabricant",
+          "url": "https://us.focusrite.com/products/clarett-plus-octopre"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focusrite-clarett-octopre-365563"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://us.focusrite.com/products/clarett-plus-octopre"
+        }
+      ],
+      "image": "/assets/products/focusrite-clarett-plus-octopre.png",
+      "images": [
+        "/assets/products/focusrite-clarett-plus-octopre.png"
+      ],
+      "imageCredit": "Focusrite",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn11.bigcommerce.com/s-7exlzlf13h/images/stencil/1280x1280/products/145/526/Clarett_OctoPre-frontelevated-2400-2400__59799.1676374979.png?c=3",
+        "page": "https://us.focusrite.com/products/clarett-plus-octopre"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focusrite-clarett-plus-octopre.webp",
+      "materialImageCredit": "Focusrite"
+    },
+    {
+      "id": "lynx-hilo2",
+      "brand": "Lynx",
+      "model": "Hilo 2",
+      "category": "conversion",
+      "sub": "A/N",
+      "description": "Convertisseur AD/DA Hilo 2 avec écran tactile, configuration USB.",
+      "usage": "Mastering et écoute de référence.",
+      "strengths": [
+        "Écran de contrôle tactile",
+        "Architecture modulaire LSlot"
+      ],
+      "limitations": [
+        "Version USB seulement pour cette offre",
+        "Prix et disponibilité à reconfirmer"
+      ],
+      "specs": {
+        "Conversion": "A/N et N/A · jusqu'à 192 kHz",
+        "Numérique": "USB via LSlot · Word Clock"
+      },
+      "manufacturerUrl": "https://www.lynxstudio.com/products/hilo2/",
+      "sources": [
+        {
+          "label": "Lynx — fiche fabricant",
+          "url": "https://www.lynxstudio.com/products/hilo2/"
+        },
+        {
+          "label": "Fiche marchande — WRD Tunes",
+          "url": "https://wrdtunes.com/fr/products/lynx-studio-hilo-2-usb"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://wrdtunes.com/fr/products/lynx-studio-hilo-2-usb"
+        }
+      ],
+      "image": "/assets/products/lynx-hilo2.png",
+      "images": [
+        "/assets/products/lynx-hilo2.png"
+      ],
+      "imageCredit": "Lynx / WRD Tunes",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://wrdtunes.com/cdn/shop/files/LynxStudioHilo2USB1.jpg?v=1755091688&width=1920",
+        "page": "https://wrdtunes.com/fr/products/lynx-studio-hilo-2-usb"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/lynx-hilo2.webp",
+      "materialImageCredit": "Lynx / WRD Tunes"
     }
   ],
   "guides": [

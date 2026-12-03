@@ -1,0 +1,24 @@
+name: Material intake preview pack
+on:
+  push:
+    branches: [feat/material-40-reference-intake]
+    paths: ['frontend/scripts/prepare-material-intake-preview.py','.github/workflows/material-intake-preview.yml','frontend/material-intake-image-candidates.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy 'rembg[cpu]'
+      - run: python frontend/scripts/prepare-material-intake-preview.py
+      - run: python frontend/scripts/normalize-intake-preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-intake-review-pack
+          path: frontend/intake-review-pack/
