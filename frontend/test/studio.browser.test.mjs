@@ -113,6 +113,20 @@ try{
   coreProduct='tools';
   await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Réessayer la vérification'}).click();
   await accountPage.locator('.app-shell').waitFor();
+  const headerMark = accountPage.locator('.topbar .official-tools-mark');
+  assert.equal(await headerMark.getAttribute('src'),'/assets/brand/logo-hardware-transparent.png');
+  const logo = await headerMark.evaluate(async img=>{
+    await img.decode();
+    const c=document.createElement('canvas');
+    c.width=img.naturalWidth;c.height=img.naturalHeight;
+    const ctx=c.getContext('2d');ctx.drawImage(img,0,0);
+    const pixels=ctx.getImageData(0,0,c.width,c.height).data;
+    let transparent=0,opaque=0;
+    for(let i=3;i<pixels.length;i+=4){if(pixels[i]===0)transparent++;if(pixels[i]===255)opaque++;}
+    return {width:c.width,height:c.height,corner:pixels[3],transparent,opaque};
+  });
+  assert.equal(logo.width,256);assert.equal(logo.height,256);
+  assert.equal(logo.corner,0);assert.ok(logo.transparent>20000&&logo.opaque>1000);
   const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"];
   const entries=accountPage.locator('.material-category-entry');
   await entries.first().waitFor();
