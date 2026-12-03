@@ -1,3 +1,4 @@
+import {MATERIAL_CATEGORY_ORDER} from "./material-images.js";
 // Keep the existing approved Tools root return URL. Never follow another branch's OAuth URL.
 export function isToolsAuthEntry(href){
  const u=new URL(href), hash=new URLSearchParams(u.hash.slice(1));
@@ -9,5 +10,6 @@ export function validToolsOAuthDestination(href,providerOrigin,callback){
 
 // Allow only internal Tools routes when restoring the page after authentication.
 export function protectedDestination(path){
+ if(MATERIAL_CATEGORY_ORDER.some(id=>path==="/equipment/"+id))return path;
  return /^\/(studio(?:\/[^/]+)?|equipment(?:\/compare)?|news|market|tools)$/.test(path)?path:"/studio";
 }
