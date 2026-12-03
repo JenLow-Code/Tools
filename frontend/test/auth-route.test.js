@@ -17,3 +17,9 @@ test("only internal Tools destinations may be restored",()=>{
  for(const path of ["/studio","/studio/workspace","/equipment","/equipment/compare","/news","/market","/tools"])assert.equal(protectedDestination(path),path);
  for(const path of ["/login","/auth/callback","//evil.example","https://evil.example","/unrecognized"])assert.equal(protectedDestination(path),"/studio");
 });
+
+test("only exact Material category routes restore after login",()=>{
+ assert.equal(protectedDestination("/equipment/interfaces"),"/equipment/interfaces");
+ assert.equal(protectedDestination("/equipment/invalid"),"/studio");
+ assert.equal(protectedDestination("/equipment/interfaces/extra"),"/studio");
+});

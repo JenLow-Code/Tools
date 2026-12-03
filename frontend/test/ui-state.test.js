@@ -34,3 +34,11 @@ test("explicit deep links take priority over persisted navigation",()=>{
   assert.equal(pathForNavigation(routeFromPath("/studio/my%20studio",r)),"/studio/my%20studio");
   assert.equal(pathForNavigation(routeFromPath("/",r)),"/equipment/compare");
 });
+
+test("material category links round-trip and root clears category",()=>{
+ const r=routeFromPath("/equipment/interfaces",{});
+ assert.equal(r.materialCategory,"interfaces");
+ assert.equal(pathForNavigation(r),"/equipment/interfaces");
+ assert.equal(routeFromPath("/equipment",r).materialCategory,undefined);
+ assert.equal(pathForNavigation(routeFromPath("/equipment/invalid",r)),"/equipment");
+});

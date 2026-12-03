@@ -22,3 +22,19 @@
 @container (min-width:1140px){.page-equipment .material-filter-results .product-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:1000px){.page-equipment .material-filter-layout{grid-template-columns:minmax(0,1fr);gap:16px}.material-filter-sidebar{position:static;max-height:none;padding:12px;overflow:visible}.material-filter-mobile{display:flex;align-items:center;gap:8px;width:100%;border:0;background:transparent;color:#253849;font:inherit;cursor:pointer}.material-filter-mobile svg:last-child{margin-left:auto}.material-filter-body{display:none}.material-filter-body.is-open{display:block;margin-top:16px}.material-filter-options{max-height:180px}}
 @media(max-width:600px){.page-equipment .material-filter-results .product-grid{gap:15px}}
+
+.material-category-home{padding:36px 0 80px}
+.material-category-home h2{text-align:center;font:700 clamp(24px,3vw,36px)/1.2 Manrope,sans-serif;letter-spacing:-.035em;color:#1e292f;margin:0 0 28px}
+.material-category-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;max-width:1200px;margin:auto}
+.material-category-entry{display:flex;align-items:center;gap:16px;min-width:0;text-align:left;padding:16px 8px;border:0;border-bottom:1px solid #dce2e6;background:#fff;color:#253849;cursor:pointer;font:inherit}
+.material-category-entry img{width:96px;height:78px;object-fit:contain;flex:none}
+.material-category-entry span{display:grid;gap:5px;flex:1;min-width:0}
+.material-category-entry strong{font-size:14px;font-weight:650;overflow-wrap:anywhere}
+.material-category-entry small{font-size:11px;color:#71818d}
+.material-category-entry svg{flex:none;color:#2f6c9a}
+.material-category-entry:hover{background:#f4f7f9}
+.material-category-entry:focus-visible,.material-category-breadcrumb button:focus-visible{outline:2px solid #2f6c9a;outline-offset:2px}
+.material-category-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;margin-bottom:18px;color:#405266;font-size:13px}
+.material-category-breadcrumb button{display:inline-flex;align-items:center;gap:7px;border:0;padding:0;background:none;font:inherit;color:#2f6c9a;cursor:pointer}
+@media(max-width:1050px){.material-category-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.material-category-directory{grid-template-columns:minmax(0,1fr)}.material-category-entry img{width:80px;height:65px}.material-category-home{padding-top:24px}}
