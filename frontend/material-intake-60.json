@@ -1,0 +1,3000 @@
+{
+  "batch": "material-selection-60",
+  "checkedAt": "2026-12-03",
+  "selectionTotal": 100,
+  "priorityAlreadyIntegrated": 40,
+  "entries": [
+    {
+      "id": "universal-audio-volt1",
+      "brand": "Universal Audio",
+      "model": "Volt 1",
+      "category": "interfaces",
+      "sub": "USB · 1 entrée",
+      "manufacturerUrl": "https://www.uaudio.com/products/volt-1",
+      "merchantUrl": "https://www.thomann.fr/universal_audio_volt_1.htm",
+      "imagePage": "https://www.thomann.fr/universal_audio_volt_1.htm",
+      "imageKind": "merchant",
+      "description": "Interface USB-C compacte avec préampli micro et mode Vintage 610.",
+      "usage": "Voix, instrument et podcast en prise individuelle.",
+      "strengths": [
+        "Mode Vintage 610",
+        "Entrée instrument dédiée",
+        "USB-C alimenté par le bus"
+      ],
+      "limitations": [
+        "Une seule entrée analogique simultanée",
+        "Alimentation secteur optionnelle non fournie"
+      ],
+      "specs": {
+        "Entrées / sorties": "1 entrée combo XLR/Jack · 2 sorties ligne · casque",
+        "Résolution": "24 bits / 192 kHz",
+        "Connexion": "USB-C",
+        "MIDI": "Entrée/sortie MIDI",
+        "Conditionnement": "1 interface; alimentation secteur optionnelle non incluse"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 129,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/universal_audio_volt_1.htm",
+        "sourceUrl": "https://www.thomann.fr/universal_audio_volt_1.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 129. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Universal Audio Volt 1",
+        "brand": "Universal Audio",
+        "model": "Volt 1",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "arturia-minifuse1",
+      "brand": "Arturia",
+      "model": "MiniFuse 1 Black",
+      "category": "interfaces",
+      "sub": "USB · 1 entrée",
+      "manufacturerUrl": "https://www.arturia.com/products/audio/minifuse/minifuse-1/overview",
+      "merchantUrl": "https://www.thomann.fr/arturia_minifuse_1_black.htm",
+      "imagePage": "https://www.thomann.fr/arturia_minifuse_1_black.htm",
+      "imageKind": "merchant",
+      "description": "Interface USB compacte à une entrée avec boucle Loopback et préampli micro.",
+      "usage": "Voix, instrument et streaming sur poste individuel.",
+      "strengths": [
+        "Loopback intégré",
+        "Alimentation USB",
+        "Pack logiciel inclus selon offre"
+      ],
+      "limitations": [
+        "Une seule entrée micro/instrument",
+        "Pas d'extension ADAT"
+      ],
+      "specs": {
+        "Entrées / sorties": "1 entrée combo · 2 sorties ligne · casque",
+        "Résolution": "24 bits / 192 kHz",
+        "Connexion": "USB",
+        "Alimentation": "USB bus-powered",
+        "Conditionnement": "1 interface; câble USB fourni selon fabricant"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 89,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/arturia_minifuse_1_black.htm",
+        "sourceUrl": "https://www.thomann.fr/arturia_minifuse_1_black.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 89. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Arturia MiniFuse 1 Black",
+        "brand": "Arturia",
+        "model": "MiniFuse 1 Black",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "ik-multimedia-axe-io",
+      "brand": "IK Multimedia",
+      "model": "AXE I/O",
+      "category": "interfaces",
+      "sub": "USB · guitare / studio",
+      "manufacturerUrl": "https://www.ikmultimedia.com/products/axeio/",
+      "merchantUrl": "https://www.thomann.fr/ik_multimedia_axe_i_o.htm",
+      "imagePage": "https://www.thomann.fr/ik_multimedia_axe_i_o.htm",
+      "imageKind": "merchant",
+      "description": "Interface d'enregistrement orientée guitare avec étage d'entrée Z-Tone et sorties dédiées.",
+      "usage": "Guitares, basses, reamping et enregistrement de studio.",
+      "strengths": [
+        "Entrées instrument Z-Tone",
+        "Sortie Amp Out pour reamping",
+        "Deux préamplis micro"
+      ],
+      "limitations": [
+        "Fonctions avancées principalement orientées guitare",
+        "Format de bureau"
+      ],
+      "specs": {
+        "Entrées / sorties": "2 entrées · 5 sorties",
+        "Résolution": "24 bits / 192 kHz",
+        "Préamplis": "2 préamplis micro",
+        "Guitare": "Z-Tone, Active/Passive, Amp Out",
+        "Conditionnement": "1 interface"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 311,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/ik_multimedia_axe_i_o.htm",
+        "sourceUrl": "https://www.thomann.fr/ik_multimedia_axe_i_o.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 311. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "IK Multimedia AXE I/O",
+        "brand": "IK Multimedia",
+        "model": "AXE I/O",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "behringer-umc22",
+      "brand": "Behringer",
+      "model": "U-Phoria UMC22",
+      "category": "interfaces",
+      "sub": "USB · entrée économique",
+      "manufacturerUrl": "https://www.behringer.com/product.html?modelCode=0603-AAL",
+      "merchantUrl": "https://www.thomann.fr/behringer_u_phoria_umc22.htm",
+      "imagePage": "https://www.thomann.fr/behringer_u_phoria_umc22.htm",
+      "imageKind": "merchant",
+      "description": "Interface USB 2 entrées / 2 sorties avec préampli MIDAS et entrée instrument.",
+      "usage": "Premières prises voix ou instrument et home-studio d'entrée de gamme.",
+      "strengths": [
+        "Prix d'accès très bas",
+        "Préampli MIDAS",
+        "Entrée instrument dédiée"
+      ],
+      "limitations": [
+        "Conversion limitée à 16 bits / 48 kHz",
+        "Une seule entrée micro"
+      ],
+      "specs": {
+        "Entrées / sorties": "2 entrées · 2 sorties",
+        "Préampli": "1 préampli MIDAS",
+        "Résolution": "16 bits / 48 kHz",
+        "Connexion": "USB 2.0",
+        "Conditionnement": "1 interface"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 36,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/behringer_u_phoria_umc22.htm",
+        "sourceUrl": "https://www.thomann.fr/behringer_u_phoria_umc22.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 36. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Behringer U-Phoria UMC22",
+        "brand": "Behringer",
+        "model": "U-Phoria UMC22",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "cranborne-500r8",
+      "brand": "Cranborne Audio",
+      "model": "500R8",
+      "category": "interfaces",
+      "sub": "USB · rack 500 Series",
+      "manufacturerUrl": "https://www.cranborne-audio.com/500r8",
+      "merchantUrl": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+      "imagePage": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+      "imageKind": "merchant",
+      "description": "Châssis 8 emplacements au format 500 intégrant une interface USB multicanale et le système C.A.S.T.",
+      "usage": "Studio modulaire, intégration de modules 500 et routage hybride analogique/numérique.",
+      "strengths": [
+        "8 slots 500 Series",
+        "Interface USB multicanale",
+        "Routage C.A.S.T."
+      ],
+      "limitations": [
+        "Modules 500 Series non inclus",
+        "Pas de préamplis fournis dans le conditionnement de base"
+      ],
+      "specs": {
+        "Format": "Rack 8 slots 500 Series",
+        "Interface": "USB multicanale",
+        "Conversion": "Jusqu'à 24 bits / 192 kHz",
+        "Routage": "C.A.S.T.",
+        "Conditionnement": "1 châssis 500R8; modules 500 non inclus"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1899,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+        "sourceUrl": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1899. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Cranborne Audio 500R8",
+        "brand": "Cranborne Audio",
+        "model": "500R8",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "rode-rodecaster-duo",
+      "brand": "RØDE",
+      "model": "RØDECaster Duo",
+      "category": "interfaces",
+      "sub": "Production audio · podcast",
+      "manufacturerUrl": "https://rode.com/fr-fr/products/rodecaster-duo",
+      "merchantUrl": "https://www.thomann.fr/rode_rodecaster_duo.htm",
+      "imagePage": "https://www.thomann.fr/rode_rodecaster_duo.htm",
+      "imageKind": "merchant",
+      "description": "Studio de production audio autonome réunissant préamplis, mixage, traitement et enregistrement.",
+      "usage": "Podcast, streaming, voix et production de contenus à deux intervenants.",
+      "strengths": [
+        "Deux entrées combo avec préamplis Revolution",
+        "Traitements APHEX et pads intelligents",
+        "Enregistrement sur microSD et USB"
+      ],
+      "limitations": [
+        "Moins d'entrées qu'une console de scène",
+        "Écosystème orienté production de contenu"
+      ],
+      "specs": {
+        "Entrées": "2 entrées combo XLR/Jack",
+        "Pistes": "7 pistes internes; 2 sources enregistrables simultanément selon fiche vendeur",
+        "Connectivité": "USB, Bluetooth, microSD",
+        "Traitement": "APHEX et effets intégrés",
+        "Conditionnement": "1 console autonome"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 425,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/rode_rodecaster_duo.htm",
+        "sourceUrl": "https://www.thomann.fr/rode_rodecaster_duo.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 425. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "RØDE RØDECaster Duo",
+        "brand": "RØDE",
+        "model": "RØDECaster Duo",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "akg-k712-pro",
+      "brand": "AKG",
+      "model": "K712 PRO",
+      "category": "casques",
+      "sub": "Casque ouvert",
+      "manufacturerUrl": "https://www.akg.com/Headphones/Professional%20Headphones/K712PRO.html",
+      "merchantUrl": "https://www.thomann.fr/akg_k_712_pro.htm",
+      "imagePage": "https://www.thomann.fr/akg_k_712_pro.htm",
+      "imageKind": "merchant",
+      "description": "Casque de studio ouvert conçu pour l'écoute analytique et le mixage.",
+      "usage": "Mixage, édition et écoute de référence en environnement calme.",
+      "strengths": [
+        "Scène stéréo large",
+        "Confort circum-aural",
+        "Câble remplaçable"
+      ],
+      "limitations": [
+        "Conception ouverte sans isolation",
+        "Fuite sonore importante"
+      ],
+      "specs": {
+        "Type": "Circum-aural ouvert",
+        "Impédance": "62 Ω",
+        "Réponse en fréquence": "10 Hz – 39,8 kHz",
+        "Poids": "300 g",
+        "Conditionnement": "1 casque; adaptateur fourni"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 277,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/akg_k_712_pro.htm",
+        "sourceUrl": "https://www.thomann.fr/akg_k_712_pro.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 277. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "AKG K712 PRO",
+        "brand": "AKG",
+        "model": "K712 PRO",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "focal-lensys-professional",
+      "brand": "Focal",
+      "model": "Lensys Professional",
+      "category": "casques",
+      "sub": "Casque fermé",
+      "manufacturerUrl": "https://www.focal.com/fr/produits/lensys-professional",
+      "merchantUrl": "https://www.thomann.fr/focal_lensys_professional.htm",
+      "imagePage": "https://www.thomann.fr/focal_lensys_professional.htm",
+      "imageKind": "merchant",
+      "description": "Casque fermé de monitoring conçu pour le travail en studio et les déplacements.",
+      "usage": "Mixage, édition et contrôle de prises en environnement partagé.",
+      "strengths": [
+        "Bonne isolation passive",
+        "Câble remplaçable",
+        "Conception pliable et transportable"
+      ],
+      "limitations": [
+        "Prix supérieur aux casques fermés d'entrée de gamme",
+        "Conception fermée pouvant modifier la perception du grave"
+      ],
+      "specs": {
+        "Type": "Circum-aural fermé",
+        "Impédance": "26 Ω",
+        "Réponse en fréquence": "5 Hz – 22 kHz",
+        "Poids": "306 g",
+        "Conditionnement": "1 casque; accessoires de transport selon pack vendeur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 594,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/focal_lensys_professional.htm",
+        "sourceUrl": "https://www.thomann.fr/focal_lensys_professional.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 594. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Focal Lensys Professional",
+        "brand": "Focal",
+        "model": "Lensys Professional",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "focal-listen-professional",
+      "brand": "Focal",
+      "model": "Listen Professional",
+      "category": "casques",
+      "sub": "Casque fermé",
+      "manufacturerUrl": "https://www.focal.com/fr/produits/listen-professional",
+      "merchantUrl": "https://www.thomann.fr/focal_listen_professional.htm",
+      "imagePage": "https://www.thomann.fr/focal_listen_professional.htm",
+      "imageKind": "merchant",
+      "description": "Casque fermé de monitoring léger avec câble remplaçable.",
+      "usage": "Prise de son, édition et contrôle nomade.",
+      "strengths": [
+        "Isolation fermée",
+        "Poids contenu",
+        "Câble remplaçable"
+      ],
+      "limitations": [
+        "Moins adapté à l'écoute dans une pièce très bruyante qu'un casque isolant spécialisé",
+        "Modèle de génération antérieure"
+      ],
+      "specs": {
+        "Type": "Circum-aural fermé",
+        "Impédance": "32 Ω",
+        "Réponse en fréquence": "5 Hz – 22 kHz",
+        "Poids": "280 g",
+        "Conditionnement": "1 casque; adaptateur fourni"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 198,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/focal_listen_professional.htm",
+        "sourceUrl": "https://www.thomann.fr/focal_listen_professional.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 198. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Focal Listen Professional",
+        "brand": "Focal",
+        "model": "Listen Professional",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "hedd-heddphone-d1",
+      "brand": "HEDD",
+      "model": "HEDDphone D1",
+      "category": "casques",
+      "sub": "Casque ouvert dynamique",
+      "manufacturerUrl": "https://hedd.audio/products/heddphone-d1",
+      "merchantUrl": "https://www.thomann.fr/hedd_heddphone_d1.htm",
+      "imagePage": "https://www.thomann.fr/hedd_heddphone_d1.htm",
+      "imageKind": "merchant",
+      "description": "Casque ouvert dynamique à membrane carbone destiné à l'écoute de référence.",
+      "usage": "Mixage, contrôle tonal et écoute critique.",
+      "strengths": [
+        "Transducteurs dynamiques à membrane carbone",
+        "Réponse étendue",
+        "Câble remplaçable"
+      ],
+      "limitations": [
+        "Casque ouvert sans isolation",
+        "Poids supérieur à certains modèles nomades"
+      ],
+      "specs": {
+        "Type": "Circum-aural ouvert",
+        "Impédance": "32 Ω",
+        "Réponse en fréquence": "5 Hz – 40 kHz",
+        "Poids": "350 g",
+        "Conditionnement": "1 casque"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 666,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/hedd_heddphone_d1.htm",
+        "sourceUrl": "https://www.thomann.fr/hedd_heddphone_d1.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 666. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "HEDD HEDDphone D1",
+        "brand": "HEDD",
+        "model": "HEDDphone D1",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "lake-people-g103-d4",
+      "brand": "Lake People",
+      "model": "G103-D4 Dante",
+      "category": "casques",
+      "sub": "Amplificateur casque",
+      "manufacturerUrl": "https://www.lake-people.de/en/",
+      "merchantUrl": "https://www.thomann.fr/lake_people_g103_d4_dante.htm",
+      "imagePage": "https://www.thomann.fr/lake_people_g103_d4_dante.htm",
+      "imageKind": "merchant",
+      "description": "Amplificateur de casques multicanal avec quatre canaux stéréo et intégration Dante.",
+      "usage": "Distribution de retours casque dans un studio, une régie ou une installation réseau audio.",
+      "strengths": [
+        "Quatre canaux stéréo indépendants",
+        "Volume réglable par canal",
+        "Intégration Dante"
+      ],
+      "limitations": [
+        "Produit de distribution plutôt qu'un casque",
+        "Délai de réassort annoncé"
+      ],
+      "specs": {
+        "Canaux": "4 canaux stéréo",
+        "Entrées": "4 entrées",
+        "Réseau": "Dante",
+        "Format": "Desktop",
+        "Conditionnement": "1 amplificateur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 615,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/lake_people_g103_d4_dante.htm",
+        "sourceUrl": "https://www.thomann.fr/lake_people_g103_d4_dante.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 615. Conditionnement: single. Réassort annoncé sous 5 à 7 semaines",
+        "offerTitle": "Lake People G103-D4 Dante",
+        "brand": "Lake People",
+        "model": "G103-D4 Dante",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Réassort annoncé sous 5 à 7 semaines"
+      }
+    },
+    {
+      "id": "austrian-audio-full-score-one",
+      "brand": "Austrian Audio",
+      "model": "Full Score One",
+      "category": "casques",
+      "sub": "Amplificateur casque",
+      "manufacturerUrl": "https://austrian.audio/full-score-one/",
+      "merchantUrl": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+      "imagePage": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+      "imageKind": "merchant",
+      "description": "Amplificateur casque haut de gamme à étage de sortie symétrique conçu pour piloter des casques de sensibilités et d'impédances variées.",
+      "usage": "Écoute de contrôle, mixage et mastering au casque.",
+      "strengths": [
+        "Sorties jack 6,3 mm et XLR 4 broches",
+        "Entrées XLR et RCA",
+        "Très faible distorsion"
+      ],
+      "limitations": [
+        "Appareil dédié à l'écoute casque",
+        "Prix haut de gamme"
+      ],
+      "specs": {
+        "Entrées": "2 × XLR et 2 × RCA",
+        "Sorties": "2 × jack 6,3 mm et 1 × XLR 4 broches",
+        "Bande passante": "5 Hz – 1 MHz",
+        "THD": "0,0005 % à 1 kHz",
+        "Conditionnement": "1 amplificateur casque; prise secteur UE"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1499,
+        "currency": "EUR",
+        "seller": "Austrian Audio",
+        "url": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+        "sourceUrl": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1499. Conditionnement: single. Revendeur fabricant: expédition calculée au paiement.",
+        "offerTitle": "Austrian Audio Full Score One",
+        "brand": "Austrian Audio",
+        "model": "Full Score One",
+        "market": "EU",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Prix TTC du fabricant; expédition calculée à la commande.",
+        "availability": "Revendeur fabricant: expédition calculée au paiement."
+      }
+    },
+    {
+      "id": "adam-audio-a7v",
+      "brand": "ADAM Audio",
+      "model": "A7V",
+      "category": "monitoring",
+      "sub": "Moniteur actif 2 voies · 7 pouces",
+      "manufacturerUrl": "https://www.adam-audio.com/en/a-series/a7v/",
+      "merchantUrl": "https://www.sonowest.fr/produit/a7v/",
+      "imagePage": "https://www.sonowest.fr/produit/a7v/",
+      "imageKind": "merchant",
+      "description": "Enceinte de proximité active 2 voies avec woofer 7 pouces et tweeter X-ART.",
+      "usage": "Monitoring de proximité pour production, mixage et post-production.",
+      "strengths": [
+        "Woofer 7 pouces MLM et tweeter X-ART",
+        "DSP et réglages acoustiques",
+        "Entrées XLR et RCA"
+      ],
+      "limitations": [
+        "Vente à l'unité",
+        "Correction Sonarworks optionnelle"
+      ],
+      "specs": {
+        "Haut-parleurs": "Woofer 7 pouces MLM + tweeter X-ART",
+        "Puissance": "130 W RMS selon fiche Thomann",
+        "Réponse en fréquence": "41 Hz – 42 kHz",
+        "Entrées": "XLR symétrique et RCA",
+        "Conditionnement": "1 enceinte; prix à l'unité"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 629,
+        "currency": "EUR",
+        "seller": "Sonowest",
+        "url": "https://www.sonowest.fr/produit/a7v/",
+        "sourceUrl": "https://www.sonowest.fr/produit/a7v/",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 629. Conditionnement: single. Stock web annoncé; expédition 24/48 h",
+        "offerTitle": "ADAM Audio A7V",
+        "brand": "ADAM Audio",
+        "model": "A7V",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Stock web annoncé; expédition 24/48 h"
+      }
+    },
+    {
+      "id": "focal-twin6-st6",
+      "brand": "Focal",
+      "model": "Twin6 ST6",
+      "category": "monitoring",
+      "sub": "Moniteur actif 2,5 voies",
+      "manufacturerUrl": "https://www.focal.com/fr/produits/twin6",
+      "merchantUrl": "https://www.thomann.fr/focal_twin6.htm",
+      "imagePage": "https://www.thomann.fr/focal_twin6.htm",
+      "imageKind": "merchant",
+      "description": "Moniteur de studio 2,5 voies de la gamme ST6 avec deux haut-parleurs de 6,5 pouces et tweeter Béryllium.",
+      "usage": "Mixage, mastering et contrôle de proximité/moyenne distance.",
+      "strengths": [
+        "Mode Focus",
+        "Tweeter à dôme inversé en Béryllium",
+        "Deux woofers 6,5 pouces"
+      ],
+      "limitations": [
+        "Vente à l'unité",
+        "Prix de paire à calculer séparément"
+      ],
+      "specs": {
+        "Architecture": "2,5 voies Bass-Reflex",
+        "Haut-parleurs": "2 × 6,5 pouces + tweeter 1,5 pouce",
+        "Puissance": "190 W RMS par enceinte",
+        "Réponse en fréquence": "45 Hz – 40 kHz",
+        "Conditionnement": "1 enceinte; prix à l'unité"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1998,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/focal_twin6.htm",
+        "sourceUrl": "https://www.thomann.fr/focal_twin6.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1998. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Focal Twin6 ST6",
+        "brand": "Focal",
+        "model": "Twin6 ST6",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "neumann-kh310-ii",
+      "brand": "Neumann",
+      "model": "KH 310 II",
+      "category": "monitoring",
+      "sub": "Moniteur actif 3 voies",
+      "manufacturerUrl": "https://www.neumann.com/en/products/monitors/kh-310-ii",
+      "merchantUrl": "https://www.thomann.fr/neumann_kh_310_ii_left.htm",
+      "imagePage": "https://www.thomann.fr/neumann_kh_310_ii_left.htm",
+      "imageKind": "merchant",
+      "description": "Moniteur actif trois voies avec traitement DSP et versions gauche/droite dédiées.",
+      "usage": "Monitoring de précision pour régie, mixage et mastering.",
+      "strengths": [
+        "Architecture 3 voies",
+        "Traitement DSP et alignement précis",
+        "Versions Left/Right dédiées"
+      ],
+      "limitations": [
+        "Prix à l'unité; constituer une paire nécessite deux références",
+        "Enceinte de proximité haut de gamme"
+      ],
+      "specs": {
+        "Architecture": "3 voies actives",
+        "Version": "Left ou Right; page tarifaire contrôlée sur Left",
+        "Traitement": "DSP",
+        "Conditionnement": "1 enceinte; Left/Right vendues séparément"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 2979,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/neumann_kh_310_ii_left.htm",
+        "sourceUrl": "https://www.thomann.fr/neumann_kh_310_ii_left.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 2979. Conditionnement: single. Disponible immédiatement pour la version Left; version Right également référencée.",
+        "offerTitle": "Neumann KH 310 II",
+        "brand": "Neumann",
+        "model": "KH 310 II",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Versions Left et Right vendues séparément; prix par enceinte.",
+        "availability": "Disponible immédiatement pour la version Left; version Right également référencée."
+      }
+    },
+    {
+      "id": "genelec-8341a",
+      "brand": "Genelec",
+      "model": "8341A AP",
+      "category": "monitoring",
+      "sub": "Moniteur coaxial actif 3 voies",
+      "manufacturerUrl": "https://www.genelec.com/8341a",
+      "merchantUrl": "https://www.thomann.fr/genelec_8341_ap.htm",
+      "imagePage": "https://www.thomann.fr/genelec_8341_ap.htm",
+      "imageKind": "merchant",
+      "description": "Moniteur actif coaxial trois voies de la série The Ones avec calibration SAM.",
+      "usage": "Monitoring de précision et intégration dans un système Genelec SAM/GLM.",
+      "strengths": [
+        "Architecture coaxiale 3 voies",
+        "Calibration SAM/GLM",
+        "Puissance d'amplification intégrée élevée"
+      ],
+      "limitations": [
+        "Vente à l'unité",
+        "Logiciel et microphone GLM selon pack"
+      ],
+      "specs": {
+        "Architecture": "3 voies coaxiales",
+        "Puissance": "250 W RMS total selon fiche vendeur",
+        "SPL max": "110 dB",
+        "Calibration": "Genelec SAM / GLM",
+        "Conditionnement": "1 enceinte"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 2499,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/genelec_8341_ap.htm",
+        "sourceUrl": "https://www.thomann.fr/genelec_8341_ap.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 2499. Conditionnement: single. Réassort annoncé sous environ une semaine",
+        "offerTitle": "Genelec 8341A AP",
+        "brand": "Genelec",
+        "model": "8341A AP",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Réassort annoncé sous environ une semaine"
+      }
+    },
+    {
+      "id": "dynaudio-core-7",
+      "brand": "Dynaudio",
+      "model": "Core 7",
+      "category": "monitoring",
+      "sub": "Moniteur actif 2 voies",
+      "manufacturerUrl": "https://dynaudio.com/professional-audio/core/core-7",
+      "merchantUrl": "https://www.thomann.fr/dynaudio_core_7.htm",
+      "imagePage": "https://www.thomann.fr/dynaudio_core_7.htm",
+      "imageKind": "merchant",
+      "description": "Moniteur de proximité professionnel avec amplification intégrée et entrées numériques AES.",
+      "usage": "Mixage et monitoring de proximité en studio professionnel.",
+      "strengths": [
+        "Amplification intégrée de forte puissance",
+        "Entrée/sortie AES",
+        "Construction de monitoring professionnel"
+      ],
+      "limitations": [
+        "Vente à l'unité",
+        "Gabarit et poids supérieurs à un petit moniteur"
+      ],
+      "specs": {
+        "Haut-parleurs": "Woofer 7 pouces + tweeter 1 pouce",
+        "Puissance": "650 W RMS par enceinte",
+        "Réponse en fréquence": "44 Hz – 21 kHz",
+        "Entrées": "XLR analogique, AES numérique, Word Clock BNC",
+        "Conditionnement": "1 enceinte"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1749,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/dynaudio_core_7.htm",
+        "sourceUrl": "https://www.thomann.fr/dynaudio_core_7.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1749. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Dynaudio Core 7",
+        "brand": "Dynaudio",
+        "model": "Core 7",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "pmc-result6",
+      "brand": "PMC",
+      "model": "result6",
+      "category": "monitoring",
+      "sub": "Moniteurs actifs · paire",
+      "manufacturerUrl": "https://pmc-speakers.com/products/professional/result6/",
+      "merchantUrl": "https://www.thomann.fr/pmc_result_6.htm",
+      "imagePage": "https://www.thomann.fr/pmc_result_6.htm",
+      "imageKind": "merchant",
+      "description": "Paire de moniteurs actifs compacts avec technologie de charge de ligne ATL.",
+      "usage": "Monitoring de proximité et contrôle stéréo en studio.",
+      "strengths": [
+        "Technologie ATL",
+        "Tweeter précis",
+        "Paire stéréo vendue ensemble"
+      ],
+      "limitations": [
+        "Prix pour la paire, non pour une enceinte",
+        "Nécessite un placement symétrique"
+      ],
+      "specs": {
+        "Architecture": "2 voies actives ATL",
+        "Haut-parleurs": "Woofer 6,5 pouces + tweeter 1 pouce",
+        "Puissance": "165 W RMS par enceinte selon fiche vendeur",
+        "Réponse en fréquence": "45 Hz – 22 kHz",
+        "Conditionnement": "1 paire de deux enceintes"
+      },
+      "unit": "pair",
+      "price": {
+        "amount": 2555,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/pmc_result_6.htm",
+        "sourceUrl": "https://www.thomann.fr/pmc_result_6.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "pair",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 2555. Conditionnement: pair. Disponible immédiatement",
+        "offerTitle": "PMC result6",
+        "brand": "PMC",
+        "model": "result6",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "brand": "Austrian Audio",
+      "model": "OC818 Studio Set",
+      "category": "microphones",
+      "sub": "Microphone statique large membrane",
+      "manufacturerUrl": "https://austrian.audio/oc818/",
+      "merchantUrl": "https://www.thomann.fr/austrian_audio_oc818_studio_set.htm",
+      "imagePage": "https://www.thomann.fr/austrian_audio_oc818_studio_set.htm",
+      "imageKind": "merchant",
+      "description": "Microphone statique large membrane à directivités multiples, livré en Studio Set.",
+      "usage": "Voix, instruments acoustiques, overheads et prises studio polyvalentes.",
+      "strengths": [
+        "Directivités multiples",
+        "Capsule CKR12",
+        "Contrôle étendu via l'application compagnon"
+      ],
+      "limitations": [
+        "Studio Set à distinguer du microphone nu",
+        "Accessoires inclus selon version du pack"
+      ],
+      "specs": {
+        "Type": "Microphone statique large membrane",
+        "Directivités": "Multiples, sélectionnables",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Capsule": "CKR12 céramique",
+        "Conditionnement": "1 microphone en Studio Set avec accessoires dédiés"
+      },
+      "unit": "bundle",
+      "price": {
+        "amount": 943,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/austrian_audio_oc818_studio_set.htm",
+        "sourceUrl": "https://www.thomann.fr/austrian_audio_oc818_studio_set.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "bundle",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 943. Conditionnement: bundle. Disponible selon fiche produit",
+        "offerTitle": "Austrian Audio OC818 Studio Set",
+        "brand": "Austrian Audio",
+        "model": "OC818 Studio Set",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Disponible selon fiche produit"
+      }
+    },
+    {
+      "id": "lewitt-pure-tube",
+      "brand": "LEWITT",
+      "model": "PURE TUBE Essential Set",
+      "category": "microphones",
+      "sub": "Microphone statique à lampe",
+      "manufacturerUrl": "https://www.lewitt-audio.com/microphones/lct-recording/pure-tube",
+      "merchantUrl": "https://www.thomann.fr/lewitt_pure_tube_essential_set.htm",
+      "imagePage": "https://www.thomann.fr/lewitt_pure_tube_essential_set.htm",
+      "imageKind": "merchant",
+      "description": "Microphone de studio à lampe à large membrane, livré avec alimentation et accessoires Essential Set.",
+      "usage": "Voix et instruments en prise studio avec caractère de lampe.",
+      "strengths": [
+        "Circuit à lampe",
+        "Faible bruit propre",
+        "Capsule large membrane"
+      ],
+      "limitations": [
+        "Alimentation externe dédiée requise",
+        "Set Essential à ne pas confondre avec Studio Set"
+      ],
+      "specs": {
+        "Type": "Microphone statique à lampe",
+        "Capsule": "Large membrane",
+        "Directivité": "Cardioïde",
+        "Électronique": "Lampe 12AU7",
+        "Conditionnement": "1 microphone + alimentation et accessoires Essential Set"
+      },
+      "unit": "bundle",
+      "price": {
+        "amount": 945,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/lewitt_pure_tube_essential_set.htm",
+        "sourceUrl": "https://www.thomann.fr/lewitt_pure_tube_essential_set.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "bundle",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 945. Conditionnement: bundle. Disponible selon fiche produit",
+        "offerTitle": "LEWITT PURE TUBE Essential Set",
+        "brand": "LEWITT",
+        "model": "PURE TUBE Essential Set",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche produit"
+      }
+    },
+    {
+      "id": "royer-r121",
+      "brand": "Royer Labs",
+      "model": "R-121",
+      "category": "microphones",
+      "sub": "Microphone à ruban",
+      "manufacturerUrl": "https://royerlabs.com/r-121/",
+      "merchantUrl": "https://www.thomann.fr/royer_labs_r121.htm",
+      "imagePage": "https://www.thomann.fr/royer_labs_r121.htm",
+      "imageKind": "merchant",
+      "description": "Microphone à ruban passif figure en huit conçu pour les sources exigeantes et les amplificateurs.",
+      "usage": "Guitares électriques, cuivres, percussions et prises de room.",
+      "strengths": [
+        "Réponse naturelle des transitoires",
+        "Figure en huit",
+        "Forte tenue en pression acoustique"
+      ],
+      "limitations": [
+        "Nécessite un préampli adapté",
+        "Sensibilité au vent et aux chocs acoustiques"
+      ],
+      "specs": {
+        "Type": "Microphone à ruban passif",
+        "Directivité": "Figure en huit",
+        "Réponse en fréquence": "30 Hz – 15 kHz",
+        "SPL": "Très forte capacité SPL selon fabricant",
+        "Conditionnement": "1 microphone; accessoires selon pack vendeur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1555,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/royer_labs_r121.htm",
+        "sourceUrl": "https://www.thomann.fr/royer_labs_r121.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1555. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Royer Labs R-121",
+        "brand": "Royer Labs",
+        "model": "R-121",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "audio-technica-at4040",
+      "brand": "Audio-Technica",
+      "model": "AT4040",
+      "category": "microphones",
+      "sub": "Microphone statique large membrane",
+      "manufacturerUrl": "https://www.audio-technica.com/en-us/at4040",
+      "merchantUrl": "https://www.thomann.fr/audiotechnica_at4040.htm",
+      "imagePage": "https://www.thomann.fr/audiotechnica_at4040.htm",
+      "imageKind": "merchant",
+      "description": "Microphone statique cardioïde à large membrane avec pad et filtre coupe-bas.",
+      "usage": "Voix, guitares acoustiques, overheads et instruments studio.",
+      "strengths": [
+        "Capsule large membrane",
+        "Pad et filtre coupe-bas",
+        "Suspension antichoc incluse"
+      ],
+      "limitations": [
+        "Directivité cardioïde fixe",
+        "Alimentation fantôme 48 V requise"
+      ],
+      "specs": {
+        "Type": "Microphone statique large membrane",
+        "Directivité": "Cardioïde",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "SPL max": "145 dB avec pad",
+        "Conditionnement": "1 microphone avec suspension antichoc"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 411,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/audiotechnica_at4040.htm",
+        "sourceUrl": "https://www.thomann.fr/audiotechnica_at4040.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 411. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Audio-Technica AT4040",
+        "brand": "Audio-Technica",
+        "model": "AT4040",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "brand": "RØDE",
+      "model": "M5 Matched Pair",
+      "category": "microphones",
+      "sub": "Paire de microphones statiques petite membrane",
+      "manufacturerUrl": "https://rode.com/fr-fr/products/m5",
+      "merchantUrl": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Rode-M5-Microphone-a-Condensateur-Cardioide-Paire-Assortie/W6S",
+      "imagePage": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Rode-M5-Microphone-a-Condensateur-Cardioide-Paire-Assortie/W6S",
+      "imageKind": "merchant",
+      "description": "Paire appariée de microphones cardioïdes à petite membrane avec accessoires de montage et pare-vent.",
+      "usage": "Prises stéréo d'instruments acoustiques, overheads et chœurs.",
+      "strengths": [
+        "Paire appariée avec écart de sensibilité ≤1 dB",
+        "Capsules 1/2 pouce plaquées or",
+        "Accessoires de montage et pare-vents inclus"
+      ],
+      "limitations": [
+        "Deux microphones dans le conditionnement; ne pas afficher le prix à l'unité"
+      ],
+      "specs": {
+        "Type": "Paire de microphones statiques petite membrane",
+        "Directivité": "Cardioïde",
+        "Capsule": "1/2 pouce plaquée or",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Conditionnement": "2 microphones appariés + 2 WS5 + 2 pinces RM5"
+      },
+      "unit": "pair",
+      "price": {
+        "amount": 179.75,
+        "currency": "EUR",
+        "seller": "Gear4music",
+        "url": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Rode-M5-Microphone-a-Condensateur-Cardioide-Paire-Assortie/W6S",
+        "sourceUrl": "https://www.gear4music.fr/fr/Enregistrement-and-ordinateurs/Rode-M5-Microphone-a-Condensateur-Cardioide-Paire-Assortie/W6S",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "pair",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 179.75. Conditionnement: pair. Plus de 20 en stock selon vendeur",
+        "offerTitle": "RØDE M5 Matched Pair",
+        "brand": "RØDE",
+        "model": "M5 Matched Pair",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Plus de 20 en stock selon vendeur"
+      }
+    },
+    {
+      "id": "warm-audio-wa47",
+      "brand": "Warm Audio",
+      "model": "WA-47",
+      "category": "microphones",
+      "sub": "Microphone statique à lampe",
+      "manufacturerUrl": "https://warmaudio.com/wa-47",
+      "merchantUrl": "https://www.thomann.fr/warm_audio_wa_47.htm",
+      "imagePage": "https://www.thomann.fr/warm_audio_wa_47.htm",
+      "imageKind": "merchant",
+      "description": "Microphone à lampe large membrane inspiré d'une architecture classique de studio.",
+      "usage": "Voix, instruments et prises de caractère en studio.",
+      "strengths": [
+        "Directivités multiples",
+        "Alimentation externe dédiée",
+        "Pack d'accessoires studio"
+      ],
+      "limitations": [
+        "Nécessite alimentation externe et câblage dédié",
+        "Gabarit et mise en œuvre plus importants qu'un micro moderne compact"
+      ],
+      "specs": {
+        "Type": "Microphone statique à lampe",
+        "Capsule": "Large membrane",
+        "Directivités": "9 motifs polaires selon fabricant",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Conditionnement": "1 microphone + alimentation + suspension + câble et coffret selon pack"
+      },
+      "unit": "bundle",
+      "price": {
+        "amount": 911,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/warm_audio_wa_47.htm",
+        "sourceUrl": "https://www.thomann.fr/warm_audio_wa_47.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "bundle",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 911. Conditionnement: bundle. Disponible selon fiche vendeur",
+        "offerTitle": "Warm Audio WA-47",
+        "brand": "Warm Audio",
+        "model": "WA-47",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "ssl-the-bus-plus",
+      "brand": "Solid State Logic",
+      "model": "THE BUS+",
+      "category": "preamps",
+      "sub": "Compresseur stéréo de bus",
+      "manufacturerUrl": "https://www.solidstatelogic.com/products/bus-plus",
+      "merchantUrl": "https://www.thomann.fr/ssl_bus.htm",
+      "imagePage": "https://www.thomann.fr/ssl_bus.htm",
+      "imageKind": "merchant",
+      "description": "Compresseur de bus stéréo analogique avec modes de compression, dynamique et sidechain avancés.",
+      "usage": "Bus master, sous-groupes et traitement stéréo de mixage.",
+      "strengths": [
+        "Compresseur VCA stéréo",
+        "Modes de compression et de coloration",
+        "Traitement dynamique et sidechain intégrés"
+      ],
+      "limitations": [
+        "Traitement stéréo dédié plutôt qu'un préampli micro",
+        "Format rack 2U"
+      ],
+      "specs": {
+        "Type": "Compresseur de bus stéréo",
+        "Traitement": "VCA, modes de compression, dynamique et sidechain",
+        "Format": "Rack 2U",
+        "Canaux": "Stéréo",
+        "Conditionnement": "1 appareil"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1849,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/ssl_bus.htm",
+        "sourceUrl": "https://www.thomann.fr/ssl_bus.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1849. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Solid State Logic THE BUS+",
+        "brand": "Solid State Logic",
+        "model": "THE BUS+",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "api-512c",
+      "brand": "API",
+      "model": "512c",
+      "category": "preamps",
+      "sub": "Préampli micro · série 500",
+      "manufacturerUrl": "https://apiaudio.com/product/512c/",
+      "merchantUrl": "https://www.thomann.fr/api_audio_512c_mic_pre.htm",
+      "imagePage": "https://www.thomann.fr/api_audio_512c_mic_pre.htm",
+      "imageKind": "merchant",
+      "description": "Préampli micro API au format 500 Series avec circuit discret et transformateur.",
+      "usage": "Prises micro et instrument dans un rack 500 Series.",
+      "strengths": [
+        "Son API discret et transformateur",
+        "Gain élevé",
+        "Format 500 Series compact"
+      ],
+      "limitations": [
+        "Nécessite un châssis 500 Series non inclus",
+        "Un seul canal par module"
+      ],
+      "specs": {
+        "Type": "Préampli micro mono",
+        "Format": "500 Series",
+        "Gain": "Jusqu'à 65 dB selon fabricant",
+        "Alimentation": "48 V phantom",
+        "Conditionnement": "1 module 512c; châssis 500 non inclus"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1119,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/api_audio_512c_mic_pre.htm",
+        "sourceUrl": "https://www.thomann.fr/api_audio_512c_mic_pre.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1119. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "API 512c",
+        "brand": "API",
+        "model": "512c",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "grace-design-m101",
+      "brand": "Grace Design",
+      "model": "m101",
+      "category": "preamps",
+      "sub": "Préampli micro",
+      "manufacturerUrl": "https://gracedesign.com/products/microphone-preamplifiers/m101/",
+      "merchantUrl": "https://woodbrass.com/products/grace-design-m101-185003",
+      "imagePage": "https://woodbrass.com/products/grace-design-m101-185003",
+      "imageKind": "merchant",
+      "description": "Préampli micro mono transparent à architecture sans transformateur avec mode ruban.",
+      "usage": "Voix, instruments acoustiques et microphones à ruban.",
+      "strengths": [
+        "Architecture transimpédance sans transformateur",
+        "Mode Ribbon",
+        "Entrée instrument Hi-Z et sorties ligne"
+      ],
+      "limitations": [
+        "Un seul canal",
+        "Rupture temporaire indiquée par le vendeur"
+      ],
+      "specs": {
+        "Type": "Préampli micro mono",
+        "Gain": "10–75 dB",
+        "Entrées": "XLR micro et instrument Hi-Z",
+        "Fonctions": "48 V, mode Ribbon, trim de sortie",
+        "Conditionnement": "1 préampli; alimentation selon pack"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 990,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/grace-design-m101-185003",
+        "sourceUrl": "https://woodbrass.com/products/grace-design-m101-185003",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 990. Conditionnement: single. Rupture temporaire; magasin sur commande.",
+        "offerTitle": "Grace Design m101",
+        "brand": "Grace Design",
+        "model": "m101",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "Rupture temporaire; commande magasin possible.",
+        "availability": "Rupture temporaire; magasin sur commande."
+      }
+    },
+    {
+      "id": "rupert-neve-shelford-channel",
+      "brand": "Rupert Neve Designs",
+      "model": "Shelford Channel",
+      "category": "preamps",
+      "sub": "Channel strip",
+      "manufacturerUrl": "https://rupertneve.com/products/shelford-channel/",
+      "merchantUrl": "https://studio-dealers.com/produit/rupert-neve-designs-shelford-channel/",
+      "imagePage": "https://studio-dealers.com/produit/rupert-neve-designs-shelford-channel/",
+      "imageKind": "merchant",
+      "description": "Channel strip 1U réunissant préampli Classe A, égaliseur à inductance et compresseur à pont de diodes.",
+      "usage": "Voix et instruments en chaîne de prise et traitement analogique.",
+      "strengths": [
+        "Préampli Classe A à transformateur",
+        "EQ à inductance 3 bandes",
+        "Compresseur diode-bridge et Silk"
+      ],
+      "limitations": [
+        "Un canal mono",
+        "Investissement haut de gamme"
+      ],
+      "specs": {
+        "Format": "Rack 1U",
+        "Préampli": "Classe A à transformateur",
+        "Égaliseur": "3 bandes à inductance",
+        "Dynamique": "Compresseur diode-bridge; circuit Silk",
+        "Conditionnement": "1 channel strip"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 3849,
+        "currency": "EUR",
+        "seller": "Studio Dealers",
+        "url": "https://studio-dealers.com/produit/rupert-neve-designs-shelford-channel/",
+        "sourceUrl": "https://studio-dealers.com/produit/rupert-neve-designs-shelford-channel/",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 3849. Conditionnement: single. Prix TTC affiché; livraison à confirmer.",
+        "offerTitle": "Rupert Neve Designs Shelford Channel",
+        "brand": "Rupert Neve Designs",
+        "model": "Shelford Channel",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Prix TTC affiché; livraison à confirmer."
+      }
+    },
+    {
+      "id": "warm-audio-eqp-wa",
+      "brand": "Warm Audio",
+      "model": "EQP-WA",
+      "category": "preamps",
+      "sub": "Égaliseur passif à lampe",
+      "manufacturerUrl": "https://warmaudio.com/eqp-wa",
+      "merchantUrl": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+      "imagePage": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+      "imageKind": "merchant",
+      "description": "Égaliseur mono à lampes inspiré des circuits passifs Pultec.",
+      "usage": "Égalisation de bus, voix, basse et instruments en mixage ou mastering.",
+      "strengths": [
+        "Courbes de boost et d'atténuation caractéristiques",
+        "Circuit passif à lampes",
+        "Commandes de fréquences dédiées"
+      ],
+      "limitations": [
+        "Égaliseur mono",
+        "Nécessite une chaîne de gain adaptée"
+      ],
+      "specs": {
+        "Type": "Égaliseur passif mono à lampes",
+        "Commandes": "Boost et atténuation graves/aigus",
+        "Format": "Rack",
+        "Conditionnement": "1 égaliseur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 666,
+        "currency": "EUR",
+        "seller": "Woodbrass",
+        "url": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+        "sourceUrl": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 666. Conditionnement: single. Stock internet annoncé par le vendeur",
+        "offerTitle": "Warm Audio EQP-WA",
+        "brand": "Warm Audio",
+        "model": "EQP-WA",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Stock internet annoncé par le vendeur"
+      }
+    },
+    {
+      "id": "elysia-channex-studio",
+      "brand": "elysia",
+      "model": "channex|studio",
+      "category": "preamps",
+      "sub": "Channel strip / traitement",
+      "manufacturerUrl": "https://www.elysia.com/products/channex-studio/",
+      "merchantUrl": "https://www.thomann.fr/elysia_channexstudio.htm",
+      "imagePage": "https://www.thomann.fr/elysia_channexstudio.htm",
+      "imageKind": "merchant",
+      "description": "Channel strip haut de gamme elysia réunissant préamplification et traitement dynamique/égalisation.",
+      "usage": "Prises et traitement de voix ou d'instruments en studio professionnel.",
+      "strengths": [
+        "Chaîne analogique intégrée",
+        "Traitement de dynamique et égalisation",
+        "Construction haut de gamme"
+      ],
+      "limitations": [
+        "Produit spécialisé et onéreux",
+        "Vérifier la configuration et le conditionnement exacts du modèle"
+      ],
+      "specs": {
+        "Type": "Channel strip studio",
+        "Traitement": "Préamplification, égalisation et dynamique selon configuration",
+        "Format": "Rack selon fiche fabricant",
+        "Conditionnement": "1 appareil; vérifier accessoires exacts sur fiche vendeur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 7444,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/elysia_channexstudio.htm",
+        "sourceUrl": "https://www.thomann.fr/elysia_channexstudio.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 7444. Conditionnement: single. Prix affiché sur fiche vendeur; disponibilité à confirmer.",
+        "offerTitle": "elysia channex|studio",
+        "brand": "elysia",
+        "model": "channex|studio",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Prix affiché sur fiche vendeur; disponibilité à confirmer."
+      }
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer",
+      "brand": "Image-Line",
+      "model": "FL Studio 2026 Producer Edition",
+      "category": "logiciels",
+      "sub": "DAW · licence complète",
+      "manufacturerUrl": "https://www.image-line.com/fl-studio/pricing",
+      "merchantUrl": "https://www.image-line.com/fl-studio/pricing",
+      "imagePage": "https://www.image-line.com/fl-studio/pricing",
+      "imageKind": "merchant",
+      "description": "Station audionumérique avec enregistrement audio, stem separation et 93 instruments/effets annoncés pour Producer Edition 2026.",
+      "usage": "Production, arrangement, enregistrement et mixage dans un environnement DAW complet.",
+      "strengths": [
+        "Mises à jour de l'édition achetée à vie",
+        "Enregistrement audio et stem separation",
+        "Écosystème instruments et effets intégré"
+      ],
+      "limitations": [
+        "Le prix peut dépendre de l'historique de licence et des promotions",
+        "Licence numérique liée au compte Image-Line"
+      ],
+      "specs": {
+        "Édition": "Producer Edition 2026",
+        "Contenu": "93 instruments et effets annoncés; 10 packs FLEX selon offre",
+        "Fonctions": "Enregistrement audio, stem separation, MIDI et arrangement",
+        "Licence": "Numérique; Lifetime Free Updates pour l'édition achetée",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 578,
+        "currency": "EUR",
+        "seller": "Image-Line",
+        "url": "https://www.image-line.com/fl-studio/pricing",
+        "sourceUrl": "https://www.image-line.com/fl-studio/pricing",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 578. Conditionnement: license. Licence numérique; prix final à confirmer dans le panier.",
+        "offerTitle": "Image-Line FL Studio 2026 Producer Edition",
+        "brand": "Image-Line",
+        "model": "FL Studio 2026 Producer Edition",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Tarif affiché sur la boutique France au relevé; peut varier selon licence déjà détenue, promotion et compte.",
+        "availability": "Licence numérique; prix final à confirmer dans le panier."
+      }
+    },
+    {
+      "id": "cockos-reaper-commercial",
+      "brand": "Cockos",
+      "model": "REAPER Commercial License",
+      "category": "logiciels",
+      "sub": "DAW · licence commerciale",
+      "manufacturerUrl": "https://www.reaper.fm/purchase.php?l=1",
+      "merchantUrl": "https://www.reaper.fm/purchase.php?l=1",
+      "imagePage": "https://www.reaper.fm/purchase.php?l=1",
+      "imageKind": "merchant",
+      "description": "DAW modulaire et léger avec routage, édition et automatisation avancés.",
+      "usage": "Enregistrement multipiste, édition, mixage et post-production.",
+      "strengths": [
+        "Licence commerciale à vie jusqu'aux mises à jour couvertes",
+        "Routage et personnalisation avancés",
+        "Faible empreinte système"
+      ],
+      "limitations": [
+        "Prix en USD hors TVA/taxes locales",
+        "Interface et workflow à configurer selon ses habitudes"
+      ],
+      "specs": {
+        "Licence": "Commerciale (usage professionnel)",
+        "Prix direct": "225 USD; taxes locales non incluses",
+        "Mises à jour": "Jusqu'à REAPER 8.99 selon la licence actuelle",
+        "Distribution": "Téléchargement et clé par e-mail",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 225,
+        "currency": "USD",
+        "seller": "Cockos",
+        "url": "https://www.reaper.fm/purchase.php?l=1",
+        "sourceUrl": "https://www.reaper.fm/purchase.php?l=1",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: USD 225. Conditionnement: license. Licence envoyée par e-mail après achat; taxes locales éventuelles à la caisse.",
+        "offerTitle": "Cockos REAPER Commercial License",
+        "brand": "Cockos",
+        "model": "REAPER Commercial License",
+        "market": "GLOBAL",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "Prix direct éditeur en USD; TVA et taxes locales non incluses.",
+        "availability": "Licence envoyée par e-mail après achat; taxes locales éventuelles à la caisse."
+      }
+    },
+    {
+      "id": "bitwig-studio-6",
+      "brand": "Bitwig",
+      "model": "Studio 6",
+      "category": "logiciels",
+      "sub": "DAW · licence complète",
+      "manufacturerUrl": "https://www.bitwig.com/",
+      "merchantUrl": "https://www.bitwig.com/buy/",
+      "imagePage": "https://www.bitwig.com/buy/",
+      "imageKind": "merchant",
+      "description": "DAW orienté modulation, sound design et production avec environnement The Grid.",
+      "usage": "Composition, sound design, production électronique et performance.",
+      "strengths": [
+        "Système de modulateurs intégré",
+        "The Grid pour synthèse et traitement modulaire",
+        "Workflow de clips et d'arrangement"
+      ],
+      "limitations": [
+        "La politique de mises à jour dépend du plan de licence",
+        "Courbe d'apprentissage du système modulaire"
+      ],
+      "specs": {
+        "Version": "Bitwig Studio 6",
+        "Outils": "Instruments, effets, modulateurs et The Grid",
+        "Licence": "Licence complète numérique",
+        "Mises à jour": "Période de mises à jour incluse selon plan éditeur",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 399,
+        "currency": "EUR",
+        "seller": "Bitwig",
+        "url": "https://www.bitwig.com/buy/",
+        "sourceUrl": "https://www.bitwig.com/buy/",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 399. Conditionnement: license. Achat numérique direct; conditions de mise à jour affichées par l'éditeur.",
+        "offerTitle": "Bitwig Studio 6",
+        "brand": "Bitwig",
+        "model": "Studio 6",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Achat numérique direct; conditions de mise à jour affichées par l'éditeur."
+      }
+    },
+    {
+      "id": "reason-studios-reason-14",
+      "brand": "Reason Studios",
+      "model": "Reason 14",
+      "category": "logiciels",
+      "sub": "DAW / rack virtuel",
+      "manufacturerUrl": "https://www.reasonstudios.com/",
+      "merchantUrl": "https://www.reasonstudios.com/shop/product/reason-14/",
+      "imagePage": "https://www.reasonstudios.com/shop/product/reason-14/",
+      "imageKind": "merchant",
+      "description": "DAW et rack virtuel d'instruments/effets avec séquenceur et utilisation en plug-in.",
+      "usage": "Production musicale, sound design et intégration d'instruments virtuels.",
+      "strengths": [
+        "Rack virtuel d'instruments et d'effets",
+        "Utilisation autonome et en plug-in",
+        "Bibliothèque de sons et presets"
+      ],
+      "limitations": [
+        "Licence numérique et dépendance au compte éditeur",
+        "Prix/promotion à confirmer dans la boutique"
+      ],
+      "specs": {
+        "Version": "Reason 14",
+        "Formats": "Standalone et plug-in selon édition/host",
+        "Contenu": "Instruments, effets et rack virtuel",
+        "Licence": "Numérique",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 239,
+        "currency": "EUR",
+        "seller": "Reason Studios",
+        "url": "https://www.reasonstudios.com/shop/product/reason-14/",
+        "sourceUrl": "https://www.reasonstudios.com/shop/product/reason-14/",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 239. Conditionnement: license. Licence numérique; prix catalogue éditeur relevé.",
+        "offerTitle": "Reason Studios Reason 14",
+        "brand": "Reason Studios",
+        "model": "Reason 14",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Licence numérique; prix catalogue éditeur relevé."
+      }
+    },
+    {
+      "id": "fabfilter-pro-q-4",
+      "brand": "FabFilter",
+      "model": "Pro-Q 4",
+      "category": "logiciels",
+      "sub": "Plug-in EQ",
+      "manufacturerUrl": "https://www.fabfilter.com/products/pro-q-4-equalizer-plug-in",
+      "merchantUrl": "https://www.fabfilter.com/shop/pro-q-4-equalizer-plug-in",
+      "imagePage": "https://www.fabfilter.com/shop/pro-q-4-equalizer-plug-in",
+      "imageKind": "merchant",
+      "description": "Égaliseur logiciel de précision avec EQ dynamique et spectral, EQ Sketch et traitement immersif.",
+      "usage": "Égalisation corrective, créative, dynamique et mastering.",
+      "strengths": [
+        "Jusqu'à 24 bandes",
+        "EQ dynamique et spectral",
+        "EQ Sketch et support jusqu'au Dolby Atmos 9.1.6"
+      ],
+      "limitations": [
+        "Plug-in logiciel; nécessite un hôte compatible",
+        "Licence numérique"
+      ],
+      "specs": {
+        "Formats": "VST, VST3, AU, CLAP, AAX Native et AudioSuite",
+        "Bandes": "Jusqu'à 24 bandes",
+        "Fonctions": "EQ dynamique, spectral, EQ Sketch, Natural Phase et Linear Phase",
+        "Prix éditeur": "149 €",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 149,
+        "currency": "EUR",
+        "seller": "FabFilter",
+        "url": "https://www.fabfilter.com/shop/pro-q-4-equalizer-plug-in",
+        "sourceUrl": "https://www.fabfilter.com/shop/pro-q-4-equalizer-plug-in",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 149. Conditionnement: license. Licence numérique envoyée par e-mail après achat.",
+        "offerTitle": "FabFilter Pro-Q 4",
+        "brand": "FabFilter",
+        "model": "Pro-Q 4",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Licence numérique envoyée par e-mail après achat."
+      }
+    },
+    {
+      "id": "oeksound-soothe3",
+      "brand": "oeksound",
+      "model": "soothe3",
+      "category": "logiciels",
+      "sub": "Plug-in de suppression de résonances",
+      "manufacturerUrl": "https://oeksound.com/plugins/soothe3/",
+      "merchantUrl": "https://oeksound.com/plugins/soothe3/",
+      "imagePage": "https://oeksound.com/plugins/soothe3/",
+      "imageKind": "merchant",
+      "description": "Suppresseur dynamique de résonances qui détecte et atténue les zones problématiques en temps réel.",
+      "usage": "Nettoyage de voix, bus, instruments et mixage multicanal.",
+      "strengths": [
+        "Ciblage automatique des résonances",
+        "Support multicanal jusqu'à 9.1.6",
+        "Mode linéaire et mode faible latence"
+      ],
+      "limitations": [
+        "Licence iLok requise",
+        "Aucun revendeur français en stock référencé au relevé"
+      ],
+      "specs": {
+        "Formats": "VST3, AU et AAX",
+        "Systèmes": "Windows 10–11 et macOS compatibles",
+        "Canaux": "Jusqu'à 9.1.6",
+        "Licence": "1 licence activable sur 3 machines; iLok account requis",
+        "Conditionnement": "1 licence numérique"
+      },
+      "unit": "license",
+      "price": {
+        "amount": 229,
+        "currency": "EUR",
+        "seller": "oeksound",
+        "url": "https://oeksound.com/plugins/soothe3/",
+        "sourceUrl": "https://oeksound.com/plugins/soothe3/",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "license",
+        "delivery": "digital",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 229. Conditionnement: license. Licence numérique; essai complet 20 jours proposé par l'éditeur.",
+        "offerTitle": "oeksound soothe3",
+        "brand": "oeksound",
+        "model": "soothe3",
+        "market": "EU",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Prix public EUR communiqué au lancement; le montant final est à confirmer dans la boutique éditeur.",
+        "availability": "Licence numérique; essai complet 20 jours proposé par l'éditeur."
+      }
+    },
+    {
+      "id": "novation-launchkey-mini-37-mk4",
+      "brand": "Novation",
+      "model": "Launchkey Mini 37 MK4",
+      "category": "midi",
+      "sub": "Clavier maître compact",
+      "manufacturerUrl": "https://novationmusic.com/products/launchkey-mini-37",
+      "merchantUrl": "https://www.thomann.fr/novation_launchkey_mini_37_mk4.htm",
+      "imagePage": "https://www.thomann.fr/novation_launchkey_mini_37_mk4.htm",
+      "imageKind": "merchant",
+      "description": "Clavier maître compact 37 mini-touches avec pads, commandes et intégration DAW.",
+      "usage": "Composition nomade, contrôle de DAW et pilotage d'instruments virtuels.",
+      "strengths": [
+        "37 mini-touches",
+        "Pads RGB et commandes assignables",
+        "Modes accords et arpégiateur"
+      ],
+      "limitations": [
+        "Touches miniatures",
+        "Format compact limitant l'étendue du clavier"
+      ],
+      "specs": {
+        "Clavier": "37 mini-touches",
+        "Contrôles": "Pads RGB, encodeurs et bandes tactiles selon version",
+        "Connectivité": "USB et MIDI selon configuration",
+        "Intégration": "DAW et instruments virtuels",
+        "Conditionnement": "1 clavier maître"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 128,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/novation_launchkey_mini_37_mk4.htm",
+        "sourceUrl": "https://www.thomann.fr/novation_launchkey_mini_37_mk4.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 128. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Novation Launchkey Mini 37 MK4",
+        "brand": "Novation",
+        "model": "Launchkey Mini 37 MK4",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "novation-49-sl-mkiii",
+      "brand": "Novation",
+      "model": "49 SL MkIII",
+      "category": "midi",
+      "sub": "Clavier maître 49 touches",
+      "manufacturerUrl": "https://novationmusic.com/products/49sl-mkiii",
+      "merchantUrl": "https://www.thomann.fr/novation_49sl_mkiii.htm",
+      "imagePage": "https://www.thomann.fr/novation_49sl_mkiii.htm",
+      "imageKind": "merchant",
+      "description": "Clavier maître 49 touches avec séquenceur polyphonique, pads et commandes assignables.",
+      "usage": "Contrôle de DAW, synthétiseurs matériels et séquençage MIDI/CV.",
+      "strengths": [
+        "49 touches sensibles avec aftertouch",
+        "Séquenceur polyphonique 8 pistes",
+        "Sorties CV/Gate et MIDI"
+      ],
+      "limitations": [
+        "Gabarit plus important qu'un clavier compact",
+        "Configuration avancée nécessaire pour exploiter le routage"
+      ],
+      "specs": {
+        "Clavier": "49 touches",
+        "Contrôles": "Pads, encodeurs et faders",
+        "Séquenceur": "8 pistes polyphoniques",
+        "Connectivité": "MIDI, USB et CV/Gate",
+        "Conditionnement": "1 clavier maître"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 539,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/novation_49sl_mkiii.htm",
+        "sourceUrl": "https://www.thomann.fr/novation_49sl_mkiii.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 539. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Novation 49 SL MkIII",
+        "brand": "Novation",
+        "model": "49 SL MkIII",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "native-instruments-kontrol-s88-mk3",
+      "brand": "Native Instruments",
+      "model": "Kontrol S88 MK3",
+      "category": "midi",
+      "sub": "Clavier maître 88 touches",
+      "manufacturerUrl": "https://www.native-instruments.com/en/products/komplete/keyboards/kontrol-s88/",
+      "merchantUrl": "https://www.thomann.fr/native_instruments_komplete_kontrol_s88_mk3.htm",
+      "imagePage": "https://www.thomann.fr/native_instruments_komplete_kontrol_s88_mk3.htm",
+      "imageKind": "merchant",
+      "description": "Clavier maître 88 touches à mécanique marteau avec écran couleur et intégration NKS.",
+      "usage": "Piano virtuel, instruments Kontakt et contrôle de production.",
+      "strengths": [
+        "88 touches à mécanique marteau",
+        "Écran couleur et intégration NKS",
+        "Contrôles dédiés aux instruments"
+      ],
+      "limitations": [
+        "Poids et encombrement importants",
+        "Fonctions avancées liées à l'écosystème logiciel"
+      ],
+      "specs": {
+        "Clavier": "88 touches à mécanique marteau",
+        "Écran": "Écran couleur haute résolution",
+        "Intégration": "NKS et Komplete Kontrol",
+        "Connexion": "USB-C",
+        "Conditionnement": "1 clavier maître"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 989,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/native_instruments_komplete_kontrol_s88_mk3.htm",
+        "sourceUrl": "https://www.thomann.fr/native_instruments_komplete_kontrol_s88_mk3.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 989. Conditionnement: single. Réassort annoncé selon fiche vendeur",
+        "offerTitle": "Native Instruments Kontrol S88 MK3",
+        "brand": "Native Instruments",
+        "model": "Kontrol S88 MK3",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Réassort annoncé selon fiche vendeur"
+      }
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "brand": "Nektar",
+      "model": "Impact LX88+",
+      "category": "midi",
+      "sub": "Clavier maître 88 touches",
+      "manufacturerUrl": "https://nektartech.com/impact-lx88/",
+      "merchantUrl": "https://wrdtunes.com/es/products/nektar-impact-lx88",
+      "imagePage": "https://wrdtunes.com/es/products/nektar-impact-lx88",
+      "imageKind": "merchant",
+      "description": "Clavier maître USB 88 touches semi-lestées avec intégration DAW et contrôleurs assignables.",
+      "usage": "Piano virtuel, arrangement et contrôle de DAW sur poste fixe.",
+      "strengths": [
+        "88 touches pleine taille semi-lestées",
+        "Intégration DAW Nektar",
+        "Faders, encodeurs et pads"
+      ],
+      "limitations": [
+        "Commande spéciale uniquement",
+        "Pas de moteur sonore interne"
+      ],
+      "specs": {
+        "Clavier": "88 touches semi-lestées",
+        "Contrôles": "Faders, encodeurs, pads et boutons assignables",
+        "Connexion": "USB MIDI",
+        "Intégration": "DAW Nektar",
+        "Conditionnement": "1 clavier maître"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 263,
+        "currency": "EUR",
+        "seller": "WRD Tunes",
+        "url": "https://wrdtunes.com/es/products/nektar-impact-lx88",
+        "sourceUrl": "https://wrdtunes.com/es/products/nektar-impact-lx88",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 263. Conditionnement: single. Commande spéciale uniquement; contact vendeur nécessaire.",
+        "offerTitle": "Nektar Impact LX88+",
+        "brand": "Nektar",
+        "model": "Impact LX88+",
+        "market": "EU",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Commande spéciale; délai à confirmer auprès du vendeur.",
+        "availability": "Commande spéciale uniquement; contact vendeur nécessaire."
+      }
+    },
+    {
+      "id": "akai-mpd226",
+      "brand": "Akai Professional",
+      "model": "MPD226",
+      "category": "midi",
+      "sub": "Contrôleur pads MIDI",
+      "manufacturerUrl": "https://www.akaipro.com/mpd226.html",
+      "merchantUrl": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+      "imagePage": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+      "imageKind": "merchant",
+      "description": "Contrôleur MIDI USB avec pads MPC, faders, encodeurs et banques de contrôle.",
+      "usage": "Finger drumming, déclenchement de samples et contrôle logiciel.",
+      "strengths": [
+        "16 pads MPC sensibles à la vélocité",
+        "Faders et encodeurs assignables",
+        "Banques de contrôles"
+      ],
+      "limitations": [
+        "Modèle de génération antérieure",
+        "Indisponible en ligne au relevé"
+      ],
+      "specs": {
+        "Pads": "16 pads MPC",
+        "Contrôles": "4 faders, 4 encodeurs, 4 switches",
+        "Connexion": "USB MIDI",
+        "Conditionnement": "1 contrôleur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 199.99,
+        "currency": "EUR",
+        "seller": "Cultura",
+        "url": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+        "sourceUrl": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 199.99. Conditionnement: single. Indisponible en ligne; vérification magasin requise.",
+        "offerTitle": "Akai Professional MPD226",
+        "brand": "Akai Professional",
+        "model": "MPD226",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "Indisponible en ligne chez Cultura; stock magasin à vérifier.",
+        "availability": "Indisponible en ligne; vérification magasin requise."
+      }
+    },
+    {
+      "id": "novation-launchpad-mini-mk3",
+      "brand": "Novation",
+      "model": "Launchpad Mini MK3",
+      "category": "midi",
+      "sub": "Contrôleur de clips / pads",
+      "manufacturerUrl": "https://novationmusic.com/products/launchpad-mini",
+      "merchantUrl": "https://www.thomann.fr/novation_launchpad_mini_mk3.htm",
+      "imagePage": "https://www.thomann.fr/novation_launchpad_mini_mk3.htm",
+      "imageKind": "merchant",
+      "description": "Contrôleur compact à 64 pads RGB pour déclenchement de clips et contrôle Ableton Live.",
+      "usage": "Performance live, lancement de clips et contrôle de sessions Ableton.",
+      "strengths": [
+        "64 pads RGB",
+        "Intégration Ableton Live",
+        "Alimentation USB"
+      ],
+      "limitations": [
+        "Dépend d'un logiciel ou d'un hôte MIDI",
+        "Pas de clavier intégré"
+      ],
+      "specs": {
+        "Pads": "64 pads RGB",
+        "Commandes": "Boutons de navigation et contrôle",
+        "Connexion": "USB",
+        "Logiciel": "Intégration Ableton Live",
+        "Conditionnement": "1 contrôleur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 89,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/novation_launchpad_mini_mk3.htm",
+        "sourceUrl": "https://www.thomann.fr/novation_launchpad_mini_mk3.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 89. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Novation Launchpad Mini MK3",
+        "brand": "Novation",
+        "model": "Launchpad Mini MK3",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "zoom-h1essential",
+      "brand": "Zoom",
+      "model": "H1essential",
+      "category": "recorders",
+      "sub": "Enregistreur portable stéréo",
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h1essential/",
+      "merchantUrl": "https://www.thomann.fr/zoom_h1essential.htm",
+      "imagePage": "https://www.thomann.fr/zoom_h1essential.htm",
+      "imageKind": "merchant",
+      "description": "Enregistreur portable stéréo avec microphones intégrés et enregistrement 32-bit float.",
+      "usage": "Captation de terrain, répétitions, interviews et prise d'ambiance.",
+      "strengths": [
+        "Enregistrement 32-bit float",
+        "Microphones X/Y intégrés",
+        "Interface audio USB"
+      ],
+      "limitations": [
+        "Deux pistes stéréo seulement",
+        "Pas d'entrées XLR"
+      ],
+      "specs": {
+        "Enregistrement": "32-bit float",
+        "Canaux": "Stéréo",
+        "Microphones": "X/Y intégrés",
+        "Stockage": "microSD",
+        "Conditionnement": "1 enregistreur; piles et carte mémoire selon pack"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 99,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/zoom_h1essential.htm",
+        "sourceUrl": "https://www.thomann.fr/zoom_h1essential.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 99. Conditionnement: single. Réassort annoncé selon fiche vendeur",
+        "offerTitle": "Zoom H1essential",
+        "brand": "Zoom",
+        "model": "H1essential",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Réassort annoncé selon fiche vendeur"
+      }
+    },
+    {
+      "id": "zoom-h5studio",
+      "brand": "Zoom",
+      "model": "H5studio",
+      "category": "recorders",
+      "sub": "Enregistreur portable multipiste",
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h5studio/",
+      "merchantUrl": "https://www.thomann.fr/zoom_h5studio.htm",
+      "imagePage": "https://www.thomann.fr/zoom_h5studio.htm",
+      "imageKind": "merchant",
+      "description": "Enregistreur portable 32-bit float avec capsule micro interchangeable et entrées combo.",
+      "usage": "Captation mobile, interviews, musique et prises de terrain multipistes.",
+      "strengths": [
+        "Enregistrement 32-bit float",
+        "Entrées combo XLR/Jack",
+        "Capsules micro interchangeables"
+      ],
+      "limitations": [
+        "Nombre d'entrées inférieur à un enregistreur de terrain dédié",
+        "Autonomie et accessoires dépendent du pack"
+      ],
+      "specs": {
+        "Résolution": "32-bit float",
+        "Entrées": "2 entrées combo XLR/Jack + capsule selon configuration",
+        "Stockage": "microSD",
+        "Fonction": "Enregistreur portable et interface USB",
+        "Conditionnement": "1 enregistreur; capsule/acc. selon pack"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 358,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/zoom_h5studio.htm",
+        "sourceUrl": "https://www.thomann.fr/zoom_h5studio.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 358. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Zoom H5studio",
+        "brand": "Zoom",
+        "model": "H5studio",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "zoom-f8n-pro",
+      "brand": "Zoom",
+      "model": "F8n Pro",
+      "category": "recorders",
+      "sub": "Enregistreur de terrain 8 entrées",
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f8npro/",
+      "merchantUrl": "https://www.thomann.fr/zoom_f8n_pro.htm",
+      "imagePage": "https://www.thomann.fr/zoom_f8n_pro.htm",
+      "imageKind": "merchant",
+      "description": "Enregistreur de terrain 8 entrées avec préamplis, timecode et enregistrement 32-bit float.",
+      "usage": "Tournage, documentaire, prise de son extérieure et production multicanale.",
+      "strengths": [
+        "8 entrées micro/ligne",
+        "Enregistrement 32-bit float",
+        "Timecode intégré"
+      ],
+      "limitations": [
+        "Configuration de terrain plus complexe qu'un enregistreur portable simple",
+        "Accessoires d'alimentation et stockage à prévoir"
+      ],
+      "specs": {
+        "Entrées": "8 entrées micro/ligne",
+        "Pistes": "Enregistrement multipiste",
+        "Résolution": "32-bit float",
+        "Échantillonnage": "Jusqu'à 192 kHz selon mode",
+        "Conditionnement": "1 enregistreur de terrain"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 749,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/zoom_f8n_pro.htm",
+        "sourceUrl": "https://www.thomann.fr/zoom_f8n_pro.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 749. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Zoom F8n Pro",
+        "brand": "Zoom",
+        "model": "F8n Pro",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "tascam-dr-40xp",
+      "brand": "Tascam",
+      "model": "DR-40XP",
+      "category": "recorders",
+      "sub": "Enregistreur portable 4 pistes",
+      "manufacturerUrl": "https://www.tascam.eu/fr/dr-40xp",
+      "merchantUrl": "https://www.thomann.fr/tascam_dr_40xp.htm",
+      "imagePage": "https://www.thomann.fr/tascam_dr_40xp.htm",
+      "imageKind": "merchant",
+      "description": "Enregistreur portable 4 pistes et interface USB avec micros stéréo intégrés et entrées XLR/Jack.",
+      "usage": "Captation stéréo, répétitions, interviews et enregistrement d'instruments.",
+      "strengths": [
+        "Enregistrement 32-bit float",
+        "Micros AB/XY intégrés",
+        "Deux entrées XLR/Jack avec 48 V"
+      ],
+      "limitations": [
+        "Carte microSD non nécessairement incluse",
+        "Format portable à quatre pistes"
+      ],
+      "specs": {
+        "Canaux": "4 pistes",
+        "Résolution": "32-bit float, 24 ou 16 bits",
+        "Échantillonnage": "44,1 / 48 / 96 kHz",
+        "Entrées": "2 XLR/Jack avec phantom 48 V",
+        "Conditionnement": "1 enregistreur; accessoires selon pack"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 255,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/tascam_dr_40xp.htm",
+        "sourceUrl": "https://www.thomann.fr/tascam_dr_40xp.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 255. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Tascam DR-40XP",
+        "brand": "Tascam",
+        "model": "DR-40XP",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "tascam-dp-24sd",
+      "brand": "Tascam",
+      "model": "DP-24SD",
+      "category": "recorders",
+      "sub": "Studio multipiste autonome",
+      "manufacturerUrl": "https://www.tascam.eu/fr/dp-24sd",
+      "merchantUrl": "https://www.thomann.fr/tascam_dp_24_sd.htm",
+      "imagePage": "https://www.thomann.fr/tascam_dp_24_sd.htm",
+      "imageKind": "merchant",
+      "description": "Portastudio numérique 24 pistes avec faders, effets et enregistrement sur carte SD.",
+      "usage": "Enregistrement et mixage multipiste autonome sans ordinateur.",
+      "strengths": [
+        "24 pistes de lecture",
+        "Enregistrement simultané de plusieurs sources",
+        "Surface de contrôle physique"
+      ],
+      "limitations": [
+        "Workflow moins flexible qu'un DAW moderne",
+        "Carte SD à prévoir selon pack"
+      ],
+      "specs": {
+        "Pistes": "24 pistes de lecture",
+        "Enregistrement": "Jusqu'à 8 pistes simultanées selon configuration",
+        "Entrées": "8 entrées XLR avec préamplis",
+        "Support": "Carte SD",
+        "Conditionnement": "1 portastudio"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 555,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/tascam_dp_24_sd.htm",
+        "sourceUrl": "https://www.thomann.fr/tascam_dp_24_sd.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 555. Conditionnement: single. Disponible immédiatement",
+        "offerTitle": "Tascam DP-24SD",
+        "brand": "Tascam",
+        "model": "DP-24SD",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible immédiatement"
+      }
+    },
+    {
+      "id": "sound-devices-mixpre-10-ii",
+      "brand": "Sound Devices",
+      "model": "MixPre-10 II",
+      "category": "recorders",
+      "sub": "Enregistreur de terrain / interface",
+      "manufacturerUrl": "https://www.sounddevices.com/product/mixpre-10-ii/",
+      "merchantUrl": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm",
+      "imagePage": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm",
+      "imageKind": "merchant",
+      "description": "Enregistreur de terrain et interface USB avec préamplis Kashmir et enregistrement 32-bit float.",
+      "usage": "Prise de son professionnelle, documentaire, fiction et production multicanale.",
+      "strengths": [
+        "Préamplis Kashmir",
+        "Enregistrement 32-bit float",
+        "Timecode et interface USB"
+      ],
+      "limitations": [
+        "Prix élevé",
+        "Accessoires d'alimentation et stockage à prévoir"
+      ],
+      "specs": {
+        "Entrées": "10 entrées selon configuration",
+        "Pistes": "Enregistreur multipiste",
+        "Résolution": "32-bit float",
+        "Échantillonnage": "Jusqu'à 192 kHz",
+        "Conditionnement": "1 enregistreur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 2161,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm",
+        "sourceUrl": "https://www.thomann.fr/sound_devices_mixpre_10_ii.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 2161. Conditionnement: single. Délai de réassort selon fiche vendeur",
+        "offerTitle": "Sound Devices MixPre-10 II",
+        "brand": "Sound Devices",
+        "model": "MixPre-10 II",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Délai de réassort selon fiche vendeur"
+      }
+    },
+    {
+      "id": "ssl-six",
+      "brand": "Solid State Logic",
+      "model": "SiX",
+      "category": "mixers",
+      "sub": "Console analogique compacte",
+      "manufacturerUrl": "https://www.solidstatelogic.com/products/six",
+      "merchantUrl": "https://www.thomann.fr/ssl_six.htm",
+      "imagePage": "https://www.thomann.fr/ssl_six.htm",
+      "imageKind": "merchant",
+      "description": "Console analogique compacte SuperAnalogue avec préamplis, canaux stéréo et bus compressor.",
+      "usage": "Mixage de bureau, sous-groupes et sommation analogique compacte.",
+      "strengths": [
+        "Deux préamplis SuperAnalogue",
+        "Bus compressor SSL",
+        "Format de bureau compact"
+      ],
+      "limitations": [
+        "Nombre d'entrées limité",
+        "Pas d'enregistrement multipiste autonome"
+      ],
+      "specs": {
+        "Entrées": "2 préamplis micro + canaux stéréo",
+        "Traitement": "Bus compressor et filtres",
+        "Architecture": "Console analogique SuperAnalogue",
+        "Conditionnement": "1 console"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1139,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/ssl_six.htm",
+        "sourceUrl": "https://www.thomann.fr/ssl_six.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1139. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Solid State Logic SiX",
+        "brand": "Solid State Logic",
+        "model": "SiX",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "yamaha-mg10xu",
+      "brand": "Yamaha",
+      "model": "MG10XU",
+      "category": "mixers",
+      "sub": "Console analogique avec USB",
+      "manufacturerUrl": "https://fr.yamaha.com/fr/products/proaudio/mixers/mg_series_xu_model/index.html",
+      "merchantUrl": "https://www.thomann.fr/yamaha_mg10_xu.htm",
+      "imagePage": "https://www.thomann.fr/yamaha_mg10_xu.htm",
+      "imageKind": "merchant",
+      "description": "Console analogique 10 canaux avec préamplis D-PRE, effets SPX et interface USB.",
+      "usage": "Mixage de petites formations, répétitions, podcast et sonorisation compacte.",
+      "strengths": [
+        "Préamplis D-PRE",
+        "Effets SPX intégrés",
+        "Interface USB"
+      ],
+      "limitations": [
+        "USB stéréo plutôt que multipiste",
+        "Nombre de préamplis limité"
+      ],
+      "specs": {
+        "Canaux": "10 canaux",
+        "Préamplis": "4 entrées micro D-PRE",
+        "Effets": "SPX intégrés",
+        "USB": "Interface 2 entrées / 2 sorties selon modèle",
+        "Conditionnement": "1 console"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 259,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/yamaha_mg10_xu.htm",
+        "sourceUrl": "https://www.thomann.fr/yamaha_mg10_xu.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 259. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Yamaha MG10XU",
+        "brand": "Yamaha",
+        "model": "MG10XU",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "tascam-model-2400",
+      "brand": "Tascam",
+      "model": "Model 2400",
+      "category": "mixers",
+      "sub": "Console analogique / enregistreur",
+      "manufacturerUrl": "https://www.tascam.eu/fr/model-2400",
+      "merchantUrl": "https://www.thomann.fr/tascam_model_2400.htm",
+      "imagePage": "https://www.thomann.fr/tascam_model_2400.htm",
+      "imageKind": "merchant",
+      "description": "Console analogique avec enregistreur multipiste intégré et interface USB.",
+      "usage": "Enregistrement de groupes, répétitions, concerts et mixage autonome.",
+      "strengths": [
+        "Console et enregistreur multipiste intégrés",
+        "Enregistrement sur carte SD",
+        "Interface USB"
+      ],
+      "limitations": [
+        "Format et poids importants",
+        "Fonctions avancées demandent une configuration dédiée"
+      ],
+      "specs": {
+        "Console": "24 voies de mixage selon nomenclature",
+        "Enregistrement": "Multipiste sur carte SD",
+        "Résolution": "24 bits / 48 kHz",
+        "Connectivité": "USB audio",
+        "Conditionnement": "1 console/enregistreur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1999,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/tascam_model_2400.htm",
+        "sourceUrl": "https://www.thomann.fr/tascam_model_2400.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1999. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Tascam Model 2400",
+        "brand": "Tascam",
+        "model": "Model 2400",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "soundcraft-signature-22-mtk",
+      "brand": "Soundcraft",
+      "model": "Signature 22 MTK",
+      "category": "mixers",
+      "sub": "Console analogique USB multipiste",
+      "manufacturerUrl": "https://www.soundcraft.com/en/products/signature-22-mtk",
+      "merchantUrl": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+      "imagePage": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+      "imageKind": "merchant",
+      "description": "Console analogique 22 voies avec préamplis Ghost, effets Lexicon et interface USB multitrack.",
+      "usage": "Sonorisation live, répétition et enregistrement multipiste.",
+      "strengths": [
+        "22 voies analogiques",
+        "16 préamplis Ghost",
+        "USB 24 entrées / 22 sorties sur version MTK"
+      ],
+      "limitations": [
+        "Sur commande et prix final à confirmer",
+        "Console volumineuse"
+      ],
+      "specs": {
+        "Voies": "22 voies",
+        "Préamplis": "16 Ghost",
+        "USB": "24 entrées / 22 sorties multitrack",
+        "Effets": "Lexicon et limiteurs dbx",
+        "Conditionnement": "1 console"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 622.8,
+        "currency": "EUR",
+        "seller": "VideoPlus France",
+        "url": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+        "sourceUrl": "https://www.videoplusfrance.com/fr/4689023-soundcraft-signature-22-mtk-console-analogique-22-voies-avec-effets.html",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 622.8. Conditionnement: single. Sur commande; disponibilité et prix final à confirmer par devis.",
+        "offerTitle": "Soundcraft Signature 22 MTK",
+        "brand": "Soundcraft",
+        "model": "Signature 22 MTK",
+        "market": "FR",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Prix affiché TTC mais achat indiqué sur devis / commande.",
+        "availability": "Sur commande; disponibilité et prix final à confirmer par devis."
+      }
+    },
+    {
+      "id": "zoom-livetrak-l6",
+      "brand": "Zoom",
+      "model": "LiveTrak L-6",
+      "category": "mixers",
+      "sub": "Console numérique / enregistreur",
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-multipistes/mixers-recorders/livetrak-l6/",
+      "merchantUrl": "https://www.thomann.fr/zoom_livetrak_l_6.htm",
+      "imagePage": "https://www.thomann.fr/zoom_livetrak_l_6.htm",
+      "imageKind": "merchant",
+      "description": "Console numérique compacte avec enregistrement multipiste 32-bit float et interface USB.",
+      "usage": "Petites sessions live, répétitions, podcast et production nomade.",
+      "strengths": [
+        "Enregistrement 32-bit float",
+        "Mixage et interface USB intégrés",
+        "Format compact et portable"
+      ],
+      "limitations": [
+        "Nombre d'entrées limité par rapport à une console live",
+        "Fonctions avancées à configurer"
+      ],
+      "specs": {
+        "Entrées": "6 entrées selon configuration",
+        "Enregistrement": "Multipiste 32-bit float",
+        "Connexion": "USB audio",
+        "Format": "Console compacte portable",
+        "Conditionnement": "1 console/enregistreur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 259,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/zoom_livetrak_l_6.htm",
+        "sourceUrl": "https://www.thomann.fr/zoom_livetrak_l_6.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 259. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Zoom LiveTrak L-6",
+        "brand": "Zoom",
+        "model": "LiveTrak L-6",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "soundcraft-notepad-12fx",
+      "brand": "Soundcraft",
+      "model": "Notepad-12FX",
+      "category": "mixers",
+      "sub": "Console analogique compacte",
+      "manufacturerUrl": "https://www.soundcraft.com/en/products/notepad-12fx",
+      "merchantUrl": "https://www.thomann.fr/soundcraft_notepad_12fx.htm",
+      "imagePage": "https://www.thomann.fr/soundcraft_notepad_12fx.htm",
+      "imageKind": "merchant",
+      "description": "Console analogique compacte avec effets Lexicon et interface USB.",
+      "usage": "Petite sonorisation, podcast, streaming et répétitions.",
+      "strengths": [
+        "Effets Lexicon",
+        "Interface USB",
+        "Format compact"
+      ],
+      "limitations": [
+        "Nombre de canaux et de préamplis limité",
+        "USB stéréo plutôt que multipiste"
+      ],
+      "specs": {
+        "Canaux": "12 entrées selon nomenclature",
+        "Préamplis": "Entrées micro intégrées",
+        "Effets": "Lexicon",
+        "USB": "Interface audio USB",
+        "Conditionnement": "1 console"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 159,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/soundcraft_notepad_12fx.htm",
+        "sourceUrl": "https://www.thomann.fr/soundcraft_notepad_12fx.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 159. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Soundcraft Notepad-12FX",
+        "brand": "Soundcraft",
+        "model": "Notepad-12FX",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "ferrofish-pulse16-dx",
+      "brand": "Ferrofish",
+      "model": "Pulse16 DX",
+      "category": "conversion",
+      "sub": "Convertisseur AD/DA multicanal",
+      "manufacturerUrl": "https://www.ferrofish.com/product/pulse16-dx/",
+      "merchantUrl": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+      "imagePage": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+      "imageKind": "merchant",
+      "description": "Convertisseur rack 16 entrées / 16 sorties analogiques avec interfaces numériques professionnelles.",
+      "usage": "Extension d'E/S de studio, routing MADI/ADAT et intégration de systèmes numériques.",
+      "strengths": [
+        "16 entrées et 16 sorties analogiques",
+        "Connectivité numérique MADI/ADAT/AES selon configuration",
+        "Format rack compact"
+      ],
+      "limitations": [
+        "Convertisseur dédié nécessitant un système maître/interface",
+        "Pas de préamplis micro"
+      ],
+      "specs": {
+        "Canaux analogiques": "16 entrées / 16 sorties",
+        "Résolution": "Jusqu'à 24 bits / 96 kHz selon interface",
+        "Numérique": "MADI, ADAT, AES et Word Clock selon fiche fabricant",
+        "Format": "Rack",
+        "Conditionnement": "1 convertisseur"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1889,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+        "sourceUrl": "https://www.thomann.fr/ferrofish_pulse16_dx.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1889. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Ferrofish Pulse16 DX",
+        "brand": "Ferrofish",
+        "model": "Pulse16 DX",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "audient-asp880",
+      "brand": "Audient",
+      "model": "ASP880",
+      "category": "conversion",
+      "sub": "Préamplis et conversion ADAT",
+      "manufacturerUrl": "https://audient.com/products/mic-pres/asp880/overview/",
+      "merchantUrl": "https://www.thomann.fr/audient_asp_880.htm",
+      "imagePage": "https://www.thomann.fr/audient_asp_880.htm",
+      "imageKind": "merchant",
+      "description": "Préamplis micro 8 canaux avec conversion A/N et sortie ADAT pour extension d'interface.",
+      "usage": "Extension de préamplis et d'entrées pour studio multipiste.",
+      "strengths": [
+        "8 préamplis micro",
+        "Sortie ADAT",
+        "Inserts analogiques par canal"
+      ],
+      "limitations": [
+        "Pas une interface USB autonome",
+        "Délai de réapprovisionnement annoncé"
+      ],
+      "specs": {
+        "Préamplis": "8 canaux",
+        "Conversion": "A/N intégrée",
+        "Sorties numériques": "ADAT",
+        "Inserts": "8 inserts analogiques",
+        "Conditionnement": "1 appareil rack 1U"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 949,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/audient_asp_880.htm",
+        "sourceUrl": "https://www.thomann.fr/audient_asp_880.htm",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 949. Conditionnement: single. Disponibilité différée / délai de réassort à confirmer.",
+        "offerTitle": "Audient ASP880",
+        "brand": "Audient",
+        "model": "ASP880",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "Délai de réapprovisionnement important annoncé par le vendeur.",
+        "availability": "Disponibilité différée / délai de réassort à confirmer."
+      }
+    },
+    {
+      "id": "cranborne-500adat",
+      "brand": "Cranborne Audio",
+      "model": "500ADAT",
+      "category": "conversion",
+      "sub": "Rack 500 Series / ADAT",
+      "manufacturerUrl": "https://www.cranborne-audio.com/500adat",
+      "merchantUrl": "https://www.thomann.fr/cranborne_audio_500adat.htm",
+      "imagePage": "https://www.thomann.fr/cranborne_audio_500adat.htm",
+      "imageKind": "merchant",
+      "description": "Châssis 500 Series 8 slots avec conversion et connectivité ADAT et système C.A.S.T.",
+      "usage": "Extension de préamplis et modules 500 Series vers une interface numérique.",
+      "strengths": [
+        "8 slots 500 Series",
+        "Conversion ADAT intégrée",
+        "Routage C.A.S.T."
+      ],
+      "limitations": [
+        "Modules 500 Series non inclus",
+        "Nécessite une interface ADAT compatible"
+      ],
+      "specs": {
+        "Format": "Rack 8 slots 500 Series",
+        "Conversion": "ADAT multicanal",
+        "Routage": "C.A.S.T.",
+        "Conditionnement": "1 châssis; modules 500 non inclus"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 1699,
+        "currency": "EUR",
+        "seller": "Thomann",
+        "url": "https://www.thomann.fr/cranborne_audio_500adat.htm",
+        "sourceUrl": "https://www.thomann.fr/cranborne_audio_500adat.htm",
+        "checkedAt": "2026-12-03",
+        "status": "available",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 1699. Conditionnement: single. Disponible selon fiche vendeur",
+        "offerTitle": "Cranborne Audio 500ADAT",
+        "brand": "Cranborne Audio",
+        "model": "500ADAT",
+        "market": "FR",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "",
+        "availability": "Disponible selon fiche vendeur"
+      }
+    },
+    {
+      "id": "lynx-aurora-n-16-usb",
+      "brand": "Lynx Studio Technology",
+      "model": "Aurora(n) 16 Line I/O USB",
+      "category": "conversion",
+      "sub": "Convertisseur AD/DA 16 canaux",
+      "manufacturerUrl": "https://www.lynxstudio.com/products/aurora-n/",
+      "merchantUrl": "https://retrosonicproaudio.com/product/lynx-aurora-n-16-line-i-o--usb",
+      "imagePage": "https://retrosonicproaudio.com/product/lynx-aurora-n-16-line-i-o--usb",
+      "imageKind": "merchant",
+      "description": "Convertisseur modulaire 16 canaux ligne avec connectivité USB et architecture extensible.",
+      "usage": "Conversion AD/DA haut de gamme et intégration d'un studio hybride.",
+      "strengths": [
+        "16 canaux analogiques ligne",
+        "Architecture modulaire",
+        "Connectivité USB"
+      ],
+      "limitations": [
+        "Configuration et modules à vérifier avant achat",
+        "Produit sur commande / backorder"
+      ],
+      "specs": {
+        "Canaux": "16 entrées / 16 sorties ligne",
+        "Connexion": "USB",
+        "Architecture": "Aurora(n) modulaire",
+        "Format": "Rack",
+        "Conditionnement": "1 système Aurora(n) 16 Line I/O USB"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 5020.76,
+        "currency": "EUR",
+        "seller": "Retrosonic Pro Audio",
+        "url": "https://retrosonicproaudio.com/product/lynx-aurora-n-16-line-i-o--usb",
+        "sourceUrl": "https://retrosonicproaudio.com/product/lynx-aurora-n-16-line-i-o--usb",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 5020.76. Conditionnement: single. Sur commande usine; délai annoncé environ une semaine avant expédition.",
+        "offerTitle": "Lynx Studio Technology Aurora(n) 16 Line I/O USB",
+        "brand": "Lynx Studio Technology",
+        "model": "Aurora(n) 16 Line I/O USB",
+        "market": "EU",
+        "reviewMethod": "direct_page_audit",
+        "priceNote": "Prix TTC affiché par revendeur UE; transport vers la France à confirmer.",
+        "availability": "Sur commande usine; délai annoncé environ une semaine avant expédition."
+      }
+    },
+    {
+      "id": "apogee-symphony-io-mkii-2x6se-thunderbolt",
+      "brand": "Apogee",
+      "model": "Symphony I/O MkII 2x6SE Thunderbolt",
+      "category": "conversion",
+      "sub": "Convertisseur / interface haut de gamme",
+      "manufacturerUrl": "https://apogeedigital.com/products/symphony-io-mk-ii",
+      "merchantUrl": "https://www.peakhouse-audio.de/apogee-symphony-i/o-mkii-2x6se-thunderbolt",
+      "imagePage": "https://www.peakhouse-audio.de/apogee-symphony-i/o-mkii-2x6se-thunderbolt",
+      "imageKind": "merchant",
+      "description": "Interface modulaire Thunderbolt avec module 2x6SE inclus, conversion AD/DA et écran tactile.",
+      "usage": "Enregistrement, mixage et mastering haut de gamme.",
+      "strengths": [
+        "Module 2x6SE inclus dans cette configuration",
+        "Conversion Apogee et écran tactile",
+        "Connectivité Thunderbolt"
+      ],
+      "limitations": [
+        "Système modulaire; options et cartes supplémentaires vendues séparément",
+        "Commande spéciale"
+      ],
+      "specs": {
+        "Configuration": "Châssis Thunderbolt + module 2x6SE inclus",
+        "E/S analogiques": "2 entrées ligne et 6 sorties ligne",
+        "Résolution": "Jusqu'à 24 bits / 192 kHz",
+        "Connectivité": "Thunderbolt 2, AES/ADAT/S/PDIF selon module",
+        "Conditionnement": "1 châssis + module 2x6SE"
+      },
+      "unit": "single",
+      "price": {
+        "amount": 5769,
+        "currency": "EUR",
+        "seller": "Peakhouse Audio",
+        "url": "https://www.peakhouse-audio.de/apogee-symphony-i/o-mkii-2x6se-thunderbolt",
+        "sourceUrl": "https://www.peakhouse-audio.de/apogee-symphony-i/o-mkii-2x6se-thunderbolt",
+        "checkedAt": "2026-12-03",
+        "status": "listed",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Prix direct affiché: EUR 5769. Conditionnement: single. Commande spéciale; délai sur demande.",
+        "offerTitle": "Apogee Symphony I/O MkII 2x6SE Thunderbolt",
+        "brand": "Apogee",
+        "model": "Symphony I/O MkII 2x6SE Thunderbolt",
+        "market": "EU",
+        "reviewMethod": "direct_page_indexed",
+        "priceNote": "Prix TTC affiché par revendeur allemand; livraison et TVA finale France à confirmer.",
+        "availability": "Commande spéciale; délai sur demande."
+      }
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "brand": "Prism Sound",
+      "model": "Dream ADA-128",
+      "category": "conversion",
+      "sub": "Convertisseur modulaire 128 canaux",
+      "manufacturerUrl": "https://www.prismsound.com/products/dream-ada-128/",
+      "merchantUrl": "https://www.prismsound.com/products/dream-ada-128/",
+      "imagePage": "https://www.prismsound.com/products/dream-ada-128/",
+      "imageKind": "merchant",
+      "description": "Convertisseur AD/DA modulaire 128 canaux en châssis 2U avec cartes d'E/S et options réseau configurables.",
+      "usage": "Conversion multicanale haut de gamme, post-production et studios immersifs.",
+      "strengths": [
+        "Architecture modulaire jusqu'à 128 canaux",
+        "Cartes analogiques et interfaces numériques configurables",
+        "Écran tactile intégré"
+      ],
+      "limitations": [
+        "Prix dépend de la configuration exacte",
+        "Devis obligatoire; ne pas afficher une ancienne promotion expirée"
+      ],
+      "specs": {
+        "Canaux": "Jusqu'à 128 canaux selon modules",
+        "Châssis": "2U",
+        "Modules": "Cartes AD/DA, Dante, Pro Tools HD et autres options",
+        "Conditionnement": "1 châssis; cartes/configuration à définir"
+      },
+      "unit": "single",
+      "price": {
+        "amount": null,
+        "currency": "EUR",
+        "seller": "Prism Sound — devis fabricant",
+        "url": "https://www.prismsound.com/products/dream-ada-128/",
+        "sourceUrl": "https://www.prismsound.com/products/dream-ada-128/",
+        "checkedAt": "2026-12-03",
+        "status": "quote",
+        "unit": "single",
+        "delivery": "unknown",
+        "deliverySource": null,
+        "evidence": "Contrôle individuel du 03/12/2026. Aucun prix public actuel vérifié; demande de devis nécessaire. Conditionnement: single. Sur devis selon modules et nombre de canaux; une ancienne promotion 2023 est expirée et n'est pas reprise.",
+        "offerTitle": "Prism Sound Dream ADA-128",
+        "brand": "Prism Sound",
+        "model": "Dream ADA-128",
+        "market": "FR",
+        "reviewMethod": "quote_required",
+        "priceNote": "Configuration modulaire; aucun tarif public actuel vérifié. Demander un devis pour cartes analogiques, Dante/MADI et Pro Tools HD.",
+        "availability": "Sur devis selon modules et nombre de canaux; une ancienne promotion 2023 est expirée et n'est pas reprise."
+      }
+    }
+  ]
+}
