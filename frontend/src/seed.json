@@ -7441,6 +7441,610 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/cranborne-audio-500adat.webp",
       "materialImageCredit": "Cranborne Audio / Woodbrass"
+    },
+    {
+      "id": "akg-k712-pro",
+      "brand": "AKG",
+      "model": "K712 PRO",
+      "category": "casques",
+      "sub": "Ouverts",
+      "description": "Casque de studio ouvert circum-aural à câble amovible.",
+      "usage": "Mixage et écoute critique.",
+      "strengths": [
+        "Construction ouverte",
+        "Câble mini-XLR amovible"
+      ],
+      "limitations": [
+        "Isolation faible",
+        "Amplification adaptée recommandée"
+      ],
+      "specs": {
+        "Type": "Ouvert",
+        "Impédance": "62 Ω",
+        "Réponse": "10 Hz – 39,8 kHz"
+      },
+      "manufacturerUrl": "https://fr.akg.com/professional-headphones/K712PRO.html",
+      "sources": [
+        {
+          "label": "AKG — fiche fabricant",
+          "url": "https://fr.akg.com/professional-headphones/K712PRO.html"
+        },
+        {
+          "label": "Fiche marchande — Sonowest",
+          "url": "https://www.sonowest.fr/produit/k-712-pro-akg/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.sonowest.fr/produit/k-712-pro-akg/"
+        }
+      ],
+      "image": "/assets/products/akg-k712-pro.png",
+      "images": [
+        "/assets/products/akg-k712-pro.png"
+      ],
+      "imageCredit": "AKG / www.sonowest.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.sonowest.fr/wp-content/uploads/2023/02/K-712-PRO-AKG-1.jpg",
+        "page": "https://www.sonowest.fr/produit/k-712-pro-akg/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/akg-k712-pro.webp",
+      "materialImageCredit": "AKG / www.sonowest.fr"
+    },
+    {
+      "id": "focal-listen-professional",
+      "brand": "Focal",
+      "model": "Listen Professional",
+      "category": "casques",
+      "sub": "Fermés",
+      "description": "Casque fermé de monitoring à connexion filaire.",
+      "usage": "Prise de son et montage.",
+      "strengths": [
+        "Isolation passive",
+        "Deux câbles fournis"
+      ],
+      "limitations": [
+        "Pas de réduction active de bruit",
+        "Connexion filaire"
+      ],
+      "specs": {
+        "Impédance": "32 Ω",
+        "Réponse": "5 Hz – 23 kHz",
+        "Poids": "280 g"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/listen-professional",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/listen-professional"
+        },
+        {
+          "label": "Fiche marchande — Musik Produktiv",
+          "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.musik-produktiv.fr/products/focal-listen-professional/"
+        }
+      ],
+      "image": "/assets/products/focal-listen-professional.png",
+      "images": [
+        "/assets/products/focal-listen-professional.png"
+      ],
+      "imageCredit": "Focal / www.musik-produktiv.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.musik-produktiv.fr/media/99/e9/79/1662753561/Focal_Listen_Professional_10005877-0.jpg?ts=1662753561",
+        "page": "https://www.musik-produktiv.fr/products/focal-listen-professional/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-listen-professional.webp",
+      "materialImageCredit": "Focal / www.musik-produktiv.fr"
+    },
+    {
+      "id": "lake-people-g103-d-4",
+      "brand": "Lake People",
+      "model": "G103-D-4",
+      "category": "casques",
+      "sub": "Amplificateurs",
+      "description": "Amplificateur casque de monitoring à entrée réseau Dante.",
+      "usage": "Distribution casque en studio ou installation audio sur IP.",
+      "strengths": [
+        "Entrée Dante",
+        "Deux réglages de volume"
+      ],
+      "limitations": [
+        "Infrastructure Dante nécessaire",
+        "Pas un casque"
+      ],
+      "specs": {
+        "Entrée": "Dante",
+        "Sorties casque": "4",
+        "Réglages de niveau": "2"
+      },
+      "manufacturerUrl": "https://www.lake-people.de/en/categories/headphone-preamps/lake-people-g103d4-dante",
+      "sources": [
+        {
+          "label": "Lake People — fiche fabricant",
+          "url": "https://www.lake-people.de/en/categories/headphone-preamps/lake-people-g103d4-dante"
+        },
+        {
+          "label": "Fiche marchande — WRT Tunes",
+          "url": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante"
+        }
+      ],
+      "image": "/assets/products/lake-people-g103-d-4.png",
+      "images": [
+        "/assets/products/lake-people-g103-d-4.png"
+      ],
+      "imageCredit": "Lake People / wrdtunes.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://wrdtunes.com/cdn/shop/files/LakePeoplePhone-AmpG103-D4Dante1.jpg?v=1758393695&width=1920",
+        "page": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/lake-people-g103-d-4.webp",
+      "materialImageCredit": "Lake People / wrdtunes.com"
+    },
+    {
+      "id": "pmc-result6",
+      "brand": "PMC",
+      "model": "result6",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Enceintes de proximité actives deux voies à ligne de transmission.",
+      "usage": "Mixage et production en studio.",
+      "strengths": [
+        "Charge ATL",
+        "Amplification active"
+      ],
+      "limitations": [
+        "Entrée analogique uniquement",
+        "Prix pour la paire"
+      ],
+      "specs": {
+        "Grave": "6,5 pouces",
+        "Aigu": "27 mm",
+        "Puissance par enceinte": "165 W",
+        "Réponse": "45 Hz – 22 kHz",
+        "Entrée": "XLR"
+      },
+      "manufacturerUrl": "https://pmc-speakers.com/studio/active/result6/",
+      "sources": [
+        {
+          "label": "PMC — fiche fabricant",
+          "url": "https://pmc-speakers.com/studio/active/result6/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/pmc_result_6.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/pmc_result_6.htm"
+        }
+      ],
+      "image": "/assets/products/pmc-result6.png",
+      "images": [
+        "/assets/products/pmc-result6.png"
+      ],
+      "imageCredit": "PMC / www.thomann.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421942_800.jpg",
+        "page": "https://www.thomann.fr/pmc_result_6.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/pmc-result6.webp",
+      "materialImageCredit": "PMC / www.thomann.fr"
+    },
+    {
+      "id": "warm-audio-wa-47",
+      "brand": "Warm Audio",
+      "model": "WA-47",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone de studio à lampe et large membrane, inspiré du U47.",
+      "usage": "Voix et instruments acoustiques.",
+      "strengths": [
+        "Directivités sélectionnables",
+        "Alimentation externe dédiée"
+      ],
+      "limitations": [
+        "Montage et alimentation dédiés",
+        "Différent du WA-47jr"
+      ],
+      "specs": {
+        "Type": "Condensateur à lampe",
+        "Directivités": "9",
+        "Alimentation": "Bloc externe"
+      },
+      "manufacturerUrl": "https://warmaudio.com/wa-47/",
+      "sources": [
+        {
+          "label": "Warm Audio — fiche fabricant",
+          "url": "https://warmaudio.com/wa-47/"
+        },
+        {
+          "label": "Fiche marchande — Energyson",
+          "url": "https://www.energyson.fr/wa-47.html"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.energyson.fr/wa-47.html"
+        }
+      ],
+      "image": "/assets/products/warm-audio-wa-47.png",
+      "images": [
+        "/assets/products/warm-audio-wa-47.png"
+      ],
+      "imageCredit": "Warm Audio / www.energyson.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.energyson.fr/154367-zoom_default/wa-47.jpg",
+        "page": "https://www.energyson.fr/wa-47.html"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/warm-audio-wa-47.webp",
+      "materialImageCredit": "Warm Audio / www.energyson.fr"
+    },
+    {
+      "id": "solid-state-logic-the-bus-plus",
+      "brand": "Solid State Logic",
+      "model": "THE BUS+",
+      "category": "traitement",
+      "sub": "Compresseurs",
+      "description": "Compresseur de bus analogique stéréo avec traitement dynamique supplémentaire.",
+      "usage": "Mixage de bus et mastering.",
+      "strengths": [
+        "Compression VCA",
+        "Modes de compression multiples"
+      ],
+      "limitations": [
+        "Traitement analogique externe",
+        "Pas de conversion intégrée"
+      ],
+      "specs": {
+        "Type": "Compresseur de bus stéréo",
+        "Circuit": "Analogique",
+        "Traitement": "Compression et EQ dynamique"
+      },
+      "manufacturerUrl": "https://www.solidstatelogic.com/products/the-bus-plus",
+      "sources": [
+        {
+          "label": "Solid State Logic — fiche fabricant",
+          "url": "https://www.solidstatelogic.com/products/the-bus-plus"
+        },
+        {
+          "label": "Fiche marchande — Sonowest",
+          "url": "https://www.sonowest.fr/produit/bus-ssl/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://espaceartsmusique.fr/produit/ssl-bus/"
+        }
+      ],
+      "image": "/assets/products/solid-state-logic-the-bus-plus.png",
+      "images": [
+        "/assets/products/solid-state-logic-the-bus-plus.png"
+      ],
+      "imageCredit": "Solid State Logic / espaceartsmusique.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://espaceartsmusique.fr/wp-content/uploads/ssl_bus_sslbus.webp",
+        "page": "https://espaceartsmusique.fr/produit/ssl-bus/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/solid-state-logic-the-bus-plus.webp",
+      "materialImageCredit": "Solid State Logic / espaceartsmusique.fr"
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "brand": "Image-Line",
+      "model": "FL Studio 2026 Producer Edition",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station audionumérique Producer Edition avec enregistrement audio et séquenceur.",
+      "usage": "Composition, arrangement, beatmaking et production.",
+      "strengths": [
+        "Mises à jour gratuites à vie",
+        "Enregistrement audio"
+      ],
+      "limitations": [
+        "Licence Producer Edition distincte des autres éditions",
+        "Prix TTC français non confirmé"
+      ],
+      "specs": {
+        "Version": "2026",
+        "Édition": "Producer",
+        "Plateformes": "Windows / macOS",
+        "Type": "STAN"
+      },
+      "manufacturerUrl": "https://www.image-line.com/fl-studio/editions/producer-edition",
+      "sources": [
+        {
+          "label": "Image-Line — fiche fabricant",
+          "url": "https://www.image-line.com/fl-studio/editions/producer-edition"
+        },
+        {
+          "label": "Fiche marchande — Image-Line",
+          "url": "https://www.image-line.com/fl-studio/pricing"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.image-line.com/?p=2792"
+        }
+      ],
+      "image": "/assets/products/image-line-fl-studio-2026-producer-edition.png",
+      "images": [
+        "/assets/products/image-line-fl-studio-2026-producer-edition.png"
+      ],
+      "imageCredit": "Image-Line / www.image-line.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.image-line.com/static/assets/fl-studio-screen-demo-poster.626d38c.jpg",
+        "page": "https://www.image-line.com/?p=2792"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/image-line-fl-studio-2026-producer-edition.webp",
+      "materialImageCredit": "Image-Line / www.image-line.com"
+    },
+    {
+      "id": "bitwig-studio-6",
+      "brand": "Bitwig",
+      "model": "Studio 6",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station audionumérique modulaire pour composition et performance.",
+      "usage": "Production électronique et manipulation de clips.",
+      "strengths": [
+        "Clips d’automation",
+        "Environnement de modulation"
+      ],
+      "limitations": [
+        "Licence complète à distinguer des éditions limitées",
+        "Prix TTC français non confirmé"
+      ],
+      "specs": {
+        "Version": "6",
+        "Type": "STAN",
+        "Plateformes": "Windows / macOS / Linux"
+      },
+      "manufacturerUrl": "https://www.bitwig.com/overview/devices-and-plugins/",
+      "sources": [
+        {
+          "label": "Bitwig — fiche fabricant",
+          "url": "https://www.bitwig.com/overview/devices-and-plugins/"
+        },
+        {
+          "label": "Fiche marchande — Bitwig",
+          "url": "https://www.bitwig.com/buy/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.bitwig.com/overview/"
+        }
+      ],
+      "image": "/assets/products/bitwig-studio-6.png",
+      "images": [
+        "/assets/products/bitwig-studio-6.png"
+      ],
+      "imageCredit": "Bitwig / www.bitwig.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://assets.bitwig.net/media/image/bitwig-studio_bws6_full-gui-hero/Bitwig-Studio_BWS6_Full-GUI-Hero-LG-SD.png?v=AUnG3FE6bi",
+        "page": "https://www.bitwig.com/overview/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/bitwig-studio-6.webp",
+      "materialImageCredit": "Bitwig / www.bitwig.com"
+    },
+    {
+      "id": "oeksound-soothe3",
+      "brand": "oeksound",
+      "model": "soothe3",
+      "category": "logiciels",
+      "sub": "Plugins",
+      "description": "Réducteur dynamique de résonances spectrales.",
+      "usage": "Correction de résonances au mixage.",
+      "strengths": [
+        "Détection adaptative des résonances",
+        "Traitement dynamique"
+      ],
+      "limitations": [
+        "Nécessite un hôte compatible",
+        "Prix TTC français non confirmé"
+      ],
+      "specs": {
+        "Version": "3",
+        "Type": "Réducteur dynamique de résonances"
+      },
+      "manufacturerUrl": "https://oeksound.com/manuals/soothe3/",
+      "sources": [
+        {
+          "label": "oeksound — fiche fabricant",
+          "url": "https://oeksound.com/manuals/soothe3/"
+        },
+        {
+          "label": "Fiche marchande — oeksound",
+          "url": "https://oeksound.com/plugins/soothe3/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://oeksound.com/plugins/soothe3/"
+        }
+      ],
+      "image": "/assets/products/oeksound-soothe3.png",
+      "images": [
+        "/assets/products/oeksound-soothe3.png"
+      ],
+      "imageCredit": "oeksound / oeksound.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://oeksound.com/_astro/soothe3-screencap.DbBHXx3T_1sNlum.png",
+        "page": "https://oeksound.com/plugins/soothe3/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/oeksound-soothe3.webp",
+      "materialImageCredit": "oeksound / oeksound.com"
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "brand": "Nektar",
+      "model": "Impact LX88+",
+      "category": "midi",
+      "sub": "Claviers maîtres",
+      "description": "Clavier maître USB MIDI de 88 touches avec commandes de STAN.",
+      "usage": "Composition et pilotage d'instruments virtuels.",
+      "strengths": [
+        "88 touches",
+        "Commandes assignables"
+      ],
+      "limitations": [
+        "Pas de moteur sonore autonome",
+        "Prix neuf non confirmé"
+      ],
+      "specs": {
+        "Touches": "88 semi-lestées",
+        "Pads": "8",
+        "Faders": "9",
+        "Connexion": "USB MIDI"
+      },
+      "manufacturerUrl": "https://nektartech.com/impact-lx88-plus/",
+      "sources": [
+        {
+          "label": "Nektar — fiche fabricant",
+          "url": "https://nektartech.com/impact-lx88-plus/"
+        },
+        {
+          "label": "Fiche marchande — Egitana",
+          "url": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070"
+        }
+      ],
+      "image": "/assets/products/nektar-impact-lx88-plus.png",
+      "images": [
+        "/assets/products/nektar-impact-lx88-plus.png"
+      ],
+      "imageCredit": "Nektar / www.egitana.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://detalhes.egitana.pt/nektar-impact-lx88-_591c2c82a9d58.jpg",
+        "page": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/nektar-impact-lx88-plus.webp",
+      "materialImageCredit": "Nektar / www.egitana.fr"
+    },
+    {
+      "id": "soundcraft-signature-22-mtk",
+      "brand": "Soundcraft",
+      "model": "Signature 22 MTK",
+      "category": "consoles",
+      "sub": "Analogiques",
+      "description": "Console analogique à interface USB multipiste et effets intégrés.",
+      "usage": "Enregistrement de groupes et sonorisation.",
+      "strengths": [
+        "Préamplis Ghost",
+        "Effets Lexicon"
+      ],
+      "limitations": [
+        "Modèle arrêté par le fabricant",
+        "Disponibilité et garantie à confirmer"
+      ],
+      "specs": {
+        "Canaux": "22",
+        "USB": "Multipiste 24 entrées / 22 sorties",
+        "Type": "Console analogique",
+        "Statut fabricant": "Arrêté"
+      },
+      "manufacturerUrl": "https://www.soundcraft.com/en-US/products/signature-22-mtk",
+      "sources": [
+        {
+          "label": "Soundcraft — fiche fabricant",
+          "url": "https://www.soundcraft.com/en-US/products/signature-22-mtk"
+        },
+        {
+          "label": "Fiche marchande — Sonowest",
+          "url": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/"
+        }
+      ],
+      "image": "/assets/products/soundcraft-signature-22-mtk.png",
+      "images": [
+        "/assets/products/soundcraft-signature-22-mtk.png"
+      ],
+      "imageCredit": "Soundcraft / www.sonowest.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.sonowest.fr/wp-content/uploads/2021/12/SIGNATURE-22-MTK-3394033.jpg",
+        "page": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/soundcraft-signature-22-mtk.webp",
+      "materialImageCredit": "Soundcraft / www.sonowest.fr"
+    },
+    {
+      "id": "ferrofish-pulse-16-dx",
+      "brand": "Ferrofish",
+      "model": "Pulse 16 DX",
+      "category": "conversion",
+      "sub": "Convertisseurs",
+      "description": "Convertisseur multicanal A/N et N/A avec Dante et ADAT.",
+      "usage": "Extension de studio et intégration audio sur IP.",
+      "strengths": [
+        "16 canaux analogiques",
+        "Dante"
+      ],
+      "limitations": [
+        "Nécessite une infrastructure numérique compatible",
+        "À distinguer des variantes Pulse16"
+      ],
+      "specs": {
+        "Canaux analogiques": "16 entrées / 16 sorties",
+        "Numérique": "Dante / ADAT / MADI selon configuration",
+        "Format": "Rack 1U"
+      },
+      "manufacturerUrl": "https://www.ferrofish.com/",
+      "sources": [
+        {
+          "label": "Ferrofish — fiche fabricant",
+          "url": "https://www.ferrofish.com/"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/ferrofish_pulse16_dx.htm"
+        }
+      ],
+      "image": "/assets/products/ferrofish-pulse-16-dx.png",
+      "images": [
+        "/assets/products/ferrofish-pulse-16-dx.png"
+      ],
+      "imageCredit": "Ferrofish / www.thomann.fr",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111077_800.jpg",
+        "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ferrofish-pulse-16-dx.webp",
+      "materialImageCredit": "Ferrofish / www.thomann.fr"
     }
   ],
   "guides": [
