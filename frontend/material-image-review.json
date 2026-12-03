@@ -3256,5 +3256,245 @@
     "technical_check": "passed",
     "width": 1200,
     "height": 984
+  },
+  {
+    "id": "akg-k712-pro",
+    "source": "akg-k712-pro-0.png",
+    "brand": "AKG",
+    "model": "K712 PRO",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://www.sonowest.fr/wp-content/uploads/2023/02/K-712-PRO-AKG-1.jpg",
+      "page": "https://www.sonowest.fr/produit/k-712-pro-akg/"
+    },
+    "original_sha256": "434a6ad836c85de67030f13f6ec46ee74e8d69d71d526d6e3620d0257eca6cbb",
+    "source_sha256": "434a6ad836c85de67030f13f6ec46ee74e8d69d71d526d6e3620d0257eca6cbb",
+    "output_sha256": "e66ff6a1d10190332b6ef940abfe52d14f1f2a6e04f9276e7813d34d1fb1a3e8",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-listen-professional",
+    "source": "focal-listen-professional-1.png",
+    "brand": "Focal",
+    "model": "Listen Professional",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://www.musik-produktiv.fr/media/99/e9/79/1662753561/Focal_Listen_Professional_10005877-0.jpg?ts=1662753561",
+      "page": "https://www.musik-produktiv.fr/products/focal-listen-professional/"
+    },
+    "original_sha256": "086e2e7dac4dfc01e7c742c4cb74b0b2d2d69b464bedcee0b4ea5759672dca72",
+    "source_sha256": "086e2e7dac4dfc01e7c742c4cb74b0b2d2d69b464bedcee0b4ea5759672dca72",
+    "output_sha256": "fbc2603d9d8a9359c10cd96547811da378cd30ef92d6ec634d0ebd92786317f5",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "lake-people-g103-d-4",
+    "source": "lake-people-g103-d-4-0.png",
+    "brand": "Lake People",
+    "model": "G103-D-4",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://wrdtunes.com/cdn/shop/files/LakePeoplePhone-AmpG103-D4Dante1.jpg?v=1758393695&width=1920",
+      "page": "https://wrdtunes.com/fr/products/lake-people-phone-amp-g103-d4-dante"
+    },
+    "original_sha256": "7bc6943ee4234098ce91c1753c45fe8e8248f0dd6d82d8c04d73334c39e49957",
+    "source_sha256": "7bc6943ee4234098ce91c1753c45fe8e8248f0dd6d82d8c04d73334c39e49957",
+    "output_sha256": "25cbb0d99c0a528ab80c8083161e4e8927010f437a679a8607e6b51b73278226",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "pmc-result6",
+    "source": "pmc-result6-2.png",
+    "brand": "PMC",
+    "model": "result6",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_56/569184/18421942_800.jpg",
+      "page": "https://www.thomann.fr/pmc_result_6.htm"
+    },
+    "original_sha256": "db0e253bd19666927e26c162e28e71e3c1220f19f758253b7bdd91042f06eba3",
+    "source_sha256": "db0e253bd19666927e26c162e28e71e3c1220f19f758253b7bdd91042f06eba3",
+    "output_sha256": "af91bb0350b0a140e6c0262b43785aa78543aa7d67608c0aaadf863e0e78c50c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "warm-audio-wa-47",
+    "source": "warm-audio-wa-47-2.png",
+    "brand": "Warm Audio",
+    "model": "WA-47",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://www.energyson.fr/154367-zoom_default/wa-47.jpg",
+      "page": "https://www.energyson.fr/wa-47.html"
+    },
+    "original_sha256": "763cf656a4ba3fe7d5b7212cab7eb52e71d4609526c3713ec3f0af8e94dff036",
+    "source_sha256": "763cf656a4ba3fe7d5b7212cab7eb52e71d4609526c3713ec3f0af8e94dff036",
+    "output_sha256": "62e911d2adeee74cef33049783adfeb48e615ecb1cd127c6f4b7d63a9ae6789d",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "solid-state-logic-the-bus-plus",
+    "source": "solid-state-logic-the-bus-plus-0.png",
+    "brand": "Solid State Logic",
+    "model": "THE BUS+",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://espaceartsmusique.fr/wp-content/uploads/ssl_bus_sslbus.webp",
+      "page": "https://espaceartsmusique.fr/produit/ssl-bus/"
+    },
+    "original_sha256": "1f4903942833074a9375d381ea8be25616e03cbe58d14008971170dd989c18b4",
+    "source_sha256": "1f4903942833074a9375d381ea8be25616e03cbe58d14008971170dd989c18b4",
+    "output_sha256": "92b7c42cc70dd26cb7b076e106b6ecea856a8d8b4df9d9946ebfbb84b3250eab",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "image-line-fl-studio-2026-producer-edition",
+    "source": "image-line-fl-studio-2026-producer-edition-1.png",
+    "brand": "Image-Line",
+    "model": "FL Studio 2026 Producer Edition",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://www.image-line.com/static/assets/fl-studio-screen-demo-poster.626d38c.jpg",
+      "page": "https://www.image-line.com/?p=2792"
+    },
+    "original_sha256": "180b5d85732f7e067bc7438274441ab8cd0e2fbfb50e46c63bf8fb9da39bcfb1",
+    "source_sha256": "180b5d85732f7e067bc7438274441ab8cd0e2fbfb50e46c63bf8fb9da39bcfb1",
+    "output_sha256": "75bc88207c3678de32a02cf369f1a5c19e2c797a3ca97613de852ab841538755",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "bitwig-studio-6",
+    "source": "bitwig-studio-6-0.png",
+    "brand": "Bitwig",
+    "model": "Studio 6",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://assets.bitwig.net/media/image/bitwig-studio_bws6_full-gui-hero/Bitwig-Studio_BWS6_Full-GUI-Hero-LG-SD.png?v=AUnG3FE6bi",
+      "page": "https://www.bitwig.com/overview/"
+    },
+    "original_sha256": "9854ff94205262dafe81669ab8492117ca7081b6fd894abb5e8db74aa8810f52",
+    "source_sha256": "9854ff94205262dafe81669ab8492117ca7081b6fd894abb5e8db74aa8810f52",
+    "output_sha256": "c7663c9dbebcbff3fd51bafb11f53ed414692d95fcc31c4ee18246521ffd8d3c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "oeksound-soothe3",
+    "source": "oeksound-soothe3-0.png",
+    "brand": "oeksound",
+    "model": "soothe3",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://oeksound.com/_astro/soothe3-screencap.DbBHXx3T_1sNlum.png",
+      "page": "https://oeksound.com/plugins/soothe3/"
+    },
+    "original_sha256": "0b5aad1a3ed8cf21ab82490f044d2cc6da0a62af427cdeb16871ef984d6fd64c",
+    "source_sha256": "0b5aad1a3ed8cf21ab82490f044d2cc6da0a62af427cdeb16871ef984d6fd64c",
+    "output_sha256": "6b88d5260d12f4db32b9843d470506d4d020990a1e3d44c45c1185b2738c7280",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "nektar-impact-lx88-plus",
+    "source": "nektar-impact-lx88-plus-0.png",
+    "brand": "Nektar",
+    "model": "Impact LX88+",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://detalhes.egitana.pt/nektar-impact-lx88-_591c2c82a9d58.jpg",
+      "page": "https://www.egitana.fr/nektar-impact-lx88-teclado-controlador-midi-usb-profissional/p/3070"
+    },
+    "original_sha256": "e7923b9f3650efd24a46cb5ac488a3d948e2624c4ec9f010c8606b16e11ad715",
+    "source_sha256": "e7923b9f3650efd24a46cb5ac488a3d948e2624c4ec9f010c8606b16e11ad715",
+    "output_sha256": "9110ee0ad43971e2f699ffa9bb97ceda73d8bf3e8840c5a98523fb5393fbe2b5",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "soundcraft-signature-22-mtk",
+    "source": "soundcraft-signature-22-mtk-0.png",
+    "brand": "Soundcraft",
+    "model": "Signature 22 MTK",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://www.sonowest.fr/wp-content/uploads/2021/12/SIGNATURE-22-MTK-3394033.jpg",
+      "page": "https://www.sonowest.fr/produit/signature-22-mtk-soundcraft/"
+    },
+    "original_sha256": "096b330fc27d4b16151a33e8e9645a50f808b1d829e3b5dd2b8cbbdf55cdf80e",
+    "source_sha256": "096b330fc27d4b16151a33e8e9645a50f808b1d829e3b5dd2b8cbbdf55cdf80e",
+    "output_sha256": "23b95cde533f29a9bfad383fd2f307a87e5be3bb2331911b880078939738f4aa",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ferrofish-pulse-16-dx",
+    "source": "ferrofish-pulse-16-dx-2.png",
+    "brand": "Ferrofish",
+    "model": "Pulse 16 DX",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection des planches normalisées 2026-12-03",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Source créditée ; licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_46/464163/14111077_800.jpg",
+      "page": "https://www.thomann.fr/ferrofish_pulse16_dx.htm"
+    },
+    "original_sha256": "d8e158e9990a55838e1bb8ca133e252871993eb66cadb2db22a7ca462dcef736",
+    "source_sha256": "d8e158e9990a55838e1bb8ca133e252871993eb66cadb2db22a7ca462dcef736",
+    "output_sha256": "b08e94a6d13bfa254ea6c6d1d36292f388147d6ea78a1d5e0c99cfbdb45a3f15",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]
