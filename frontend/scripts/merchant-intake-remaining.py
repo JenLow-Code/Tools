@@ -19,9 +19,15 @@ override={
 'neumann-tlm103':['https://www.thomann.fr/neumann_tlm_103.htm'],
 'neumann-u87-ai':['https://www.thomann.fr/neumann_u87_ai.htm'],
 'avid-pro-tools-studio':['https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919'],
-'steinberg-cubase-pro15':['https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000'],
+'steinberg-cubase-pro15':['https://woodbrass.com/products/steinberg-cubase-pro-15-382525?ae=178'],
 'ableton-push3-controller':['https://www.thomann.fr/ableton_push_3.htm'],
-'ferrofish-pulse8-ae':['https://www.thomann.fr/ferrofish_pulse8_ae.htm'],
+'ferrofish-pulse8-ae':['https://woodbrass.com/products/ferrofish-pulse8-ae-436918'],
+}
+extra_images={
+'neumann-tlm103':['https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/127970/11380969_800.jpg'],
+'neumann-u87-ai':['https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_10/105825/13804691_800.jpg'],
+'ableton-push3-controller':['https://assets-sb.thomann.de/f/49568/2282x2282/ae8f3e3546/20250822134834_3_ableton-push_n.jpg/m/1600x0/filters%3Aquality%2890%29','https://assets-sb.thomann.de/f/49568/4213x4213/742cab0840/hauptbild_20250822134823_1_ableton-push_n.jpg/m/1600x0/filters%3Aquality%2890%29'],
+'ferrofish-pulse8-ae':['https://woodbrass.com/cdn/shop/files/1e136e00a65cb34141c936ea9f3f2f1d28c74b49_FERROFISH_PULSE8.jpg?height=1200&pad_color=ffffff&v=1795932912&width=1200'],
 }
 def products(obj):
     if isinstance(obj,list):
