@@ -1,0 +1,56 @@
+{
+  "approved": [
+    {
+      "id": "universal-audio-volt-1",
+      "file": "universal-audio-volt-1-0",
+      "url": "https://www.uaudio.com/cdn/shop/files/volt_1_gallery_1_30b92327-a92a-4229-9edd-0334553091b9.png?v=1776197133&width=2048",
+      "page": "https://www.uaudio.com/products/volt-1-usb-audio-interface",
+      "pageTitle": "Volt 1 USB Audio Interface",
+      "kind": "manufacturer",
+      "original_sha256": "cdcb218d424c2a154e723315e496d8ff8c667691421b54c3f3d44c5ea6f69e7d",
+      "output_sha256": "def5381ce4bae1f6282fa170200107da7049c4b11da8f5b1721e830da5ecd5df",
+      "reviewer": "JenLow Tools — contrôle visuel des planches normalisées",
+      "rightsNote": "Source exacte créditée ; droits de reproduction indépendants non vérifiés.",
+      "artifactGroup": "six"
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "file": "lynx-aurora-n-16-0",
+      "url": "https://img.audiofanzine.com/images/u/product/normal/lynx-studio-technology-aurora-n-16-usb-258843.png",
+      "page": "https://fr.audiofanzine.com/can-cna/lynx-studio-technology/aurora-n-16-usb/",
+      "pageTitle": "Lynx Studio Technology Aurora(n) 16 USB",
+      "kind": "merchant",
+      "original_sha256": "6e50d54eb438c3e2cf5339173e9b2bb7a7560e0a7fccd9af9381bdfef99b916e",
+      "output_sha256": "4e11f2fb6272342c66550cf867b0feacfbca1eb04500a305a72f7dd9d8a674dd",
+      "reviewer": "JenLow Tools — contrôle visuel des planches normalisées",
+      "rightsNote": "Source exacte créditée ; droits de reproduction indépendants non vérifiés.",
+      "artifactGroup": "six"
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "file": "apogee-symphony-i-o-mkii-2x6se-1",
+      "url": "https://cdn11.bigcommerce.com/s-4hc0jwsnnq/images/stencil/original/products/2167/7821/261818-SIO-Mk-II-2x6-SE-Front-View%2520copy__08773.1714741711.jpg?c=1",
+      "page": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/",
+      "pageTitle": "Apogee Symphony I/O MkII Thunderbolt Chassis with 2x6 SE AD/DA Converter Module",
+      "kind": "merchant",
+      "original_sha256": "ebfd9dc373dd0297548d50ca162789deab79226635159a02758d691dc95d0066",
+      "output_sha256": "6d135caa9a9db1266c1ea9d11035cc2a96efdf878fd532d4f2ae8d365fcd153c",
+      "reviewer": "JenLow Tools — contrôle visuel des planches normalisées",
+      "rightsNote": "Source exacte créditée ; droits de reproduction indépendants non vérifiés.",
+      "artifactGroup": "six"
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "file": "prism-sound-dream-ada-128-0",
+      "url": "https://www.prismsound.io/wp-content/uploads/2022/05/product-hdr-ada128-front-v3.png",
+      "page": "https://www.prismsound.io/products/ada-128/",
+      "pageTitle": "DREAM ADA-128",
+      "kind": "manufacturer",
+      "original_sha256": "b6da1d63b18fef648ce821c36dad3eac09b9f4b2d7991449fb87ebc7b6198b36",
+      "output_sha256": "b206b0755f8652a34e2bfdec4dd7d0ebb983bc10ac6056d0d5ba6471cd60f8e5",
+      "reviewer": "JenLow Tools — contrôle visuel des planches normalisées",
+      "rightsNote": "Source exacte créditée ; droits de reproduction indépendants non vérifiés.",
+      "artifactGroup": "six"
+    }
+  ]
+}

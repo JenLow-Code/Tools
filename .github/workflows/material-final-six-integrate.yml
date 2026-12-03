@@ -1,0 +1,65 @@
+name: Material final six integration
+on:
+  push:
+    branches: [feat/material-final-six]
+    paths: ['.github/workflows/material-final-six-integrate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-six
+          run-id: 47212182408
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review-six
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-two
+          run-id: 47212997328
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review-two
+      - name: Reconcile verified squash base
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "6d7386a2ab4c26db2bed4ee3eeaa86cb8a9eb53b"
+          git diff --exit-code f2432a4cd29ea305e87fbd5de220cc1aab701f84 origin/main -- . ':!.github/workflows/material-final-18-reconcile.yml'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout origin/main -- .github/workflows/material-final-18-reconcile.yml
+          git commit -m 'Preserve the previous release reconciliation workflow'
+          tree=$(git write-tree)
+          git merge -s ours --no-ff origin/main -m 'Reconcile verified previous squash merge'
+          test "$(git write-tree)" = "$tree"
+      - run: python frontend/scripts/integrate-final-six-reviewed.py
+      - run: python frontend/scripts/material_images.py validate
+      - run: node frontend/scripts/validate-material.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: frontend
+      - name: Unit and browser tests
+        working-directory: frontend
+        run: |
+          node --test test/*.test.js
+          npm install --no-save --package-lock=false playwright@1.64.1
+          npx playwright install --with-deps chromium
+          node test/studio.browser.test.mjs
+      - name: Save approved catalogue
+        run: |
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          if test -f frontend/material-price-sources.json; then git add frontend/material-price-sources.json; fi
+          git commit -m 'Material: integrate last six reviewed references (164 total)'
+          git push origin HEAD:feat/material-final-six

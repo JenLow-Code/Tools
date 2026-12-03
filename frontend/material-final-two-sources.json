@@ -1,0 +1,46 @@
+{
+  "direct": {
+    "akai-professional-mpd226": [
+      {
+        "vendor": "Bax Music",
+        "url": "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi",
+        "title": "Akai Professional MPD226"
+      },
+      {
+        "vendor": "Music Store",
+        "url": "https://www.musicstore.com/fr_FR/EUR/AKAI-Professional-MPD226/art-PCM0013806-000",
+        "title": "AKAI Professional MPD226"
+      },
+      {
+        "vendor": "SE Concept",
+        "url": "https://seconcept.com/fr/products/mpd226",
+        "title": "Akai MPD226"
+      }
+    ]
+  },
+  "official": {},
+  "explicit": {
+    "cockos-reaper": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/8/8c/REAPER_Digital_Audio_Workstation.jpg",
+        "https://commons.wikimedia.org/wiki/File:REAPER_Digital_Audio_Workstation.jpg",
+        "REAPER Digital Audio Workstation — 2021",
+        "published-screenshot"
+      ]
+    ],
+    "akai-professional-mpd226": [
+      [
+        "https://static.bax-shop.es/image/product/195151/409005/ebbc4fb3/450x450/MPD226_1.jpg",
+        "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi",
+        "Akai Professional MPD226",
+        "merchant"
+      ],
+      [
+        "https://static.bax-shop.fr/image/product/195151/409005/ebbc4fb3/450x450/MPD226_1.jpg",
+        "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi",
+        "Akai Professional MPD226",
+        "merchant"
+      ]
+    ]
+  }
+}

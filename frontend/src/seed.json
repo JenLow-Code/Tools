@@ -8045,6 +8045,318 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/ferrofish-pulse-16-dx.webp",
       "materialImageCredit": "Ferrofish / www.thomann.fr"
+    },
+    {
+      "id": "universal-audio-volt-1",
+      "brand": "Universal Audio",
+      "model": "Volt 1",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Interface audio USB 1 entrée / 2 sorties, première génération.",
+      "usage": "Enregistrement individuel de voix ou d'instrument.",
+      "strengths": [
+        "Mode préampli Vintage",
+        "Alimentation fantôme"
+      ],
+      "limitations": [
+        "Une seule entrée analogique",
+        "Pas de compresseur intégré"
+      ],
+      "specs": {
+        "Entrées": 1,
+        "Sorties": 2,
+        "Résolution": "24 bits / 192 kHz",
+        "MIDI": "Entrée / sortie",
+        "Connexion": "USB"
+      },
+      "manufacturerUrl": "https://www.uaudio.com/products/volt-1-usb-audio-interface",
+      "sources": [
+        {
+          "label": "Universal Audio — fiche fabricant",
+          "url": "https://www.uaudio.com/products/volt-1-usb-audio-interface"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/universal_audio_volt_1.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.uaudio.com/products/volt-1-usb-audio-interface"
+        }
+      ],
+      "image": "/assets/products/universal-audio-volt-1.png",
+      "images": [
+        "/assets/products/universal-audio-volt-1.png"
+      ],
+      "imageCredit": "Universal Audio / www.uaudio.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.uaudio.com/cdn/shop/files/volt_1_gallery_1_30b92327-a92a-4229-9edd-0334553091b9.png?v=1776197133&width=2048",
+        "page": "https://www.uaudio.com/products/volt-1-usb-audio-interface"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/universal-audio-volt-1.webp",
+      "materialImageCredit": "Universal Audio / www.uaudio.com"
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "brand": "Lynx",
+      "model": "Aurora(n) 16",
+      "category": "conversion",
+      "sub": "Convertisseurs",
+      "description": "Convertisseur modulaire Aurora(n) à 16 canaux analogiques ; visuel de la configuration USB.",
+      "usage": "Conversion multicanal professionnelle en studio.",
+      "strengths": [
+        "Configuration modulaire",
+        "Synchronisation word clock"
+      ],
+      "limitations": [
+        "Interface hôte à préciser",
+        "Tarif variable selon configuration"
+      ],
+      "specs": {
+        "Canaux analogiques": 16,
+        "Résolution": "24 bits / 192 kHz",
+        "Format": "1U",
+        "Interface illustrée": "USB"
+      },
+      "manufacturerUrl": "https://www.lynxstudio.com/products/aurora-n/",
+      "sources": [
+        {
+          "label": "Lynx — fiche fabricant",
+          "url": "https://www.lynxstudio.com/products/aurora-n/"
+        },
+        {
+          "label": "Fiche marchande — Lynx",
+          "url": "https://www.lynxstudio.com/products/aurora-n/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://fr.audiofanzine.com/can-cna/lynx-studio-technology/aurora-n-16-usb/"
+        }
+      ],
+      "image": "/assets/products/lynx-aurora-n-16.png",
+      "images": [
+        "/assets/products/lynx-aurora-n-16.png"
+      ],
+      "imageCredit": "Lynx / fr.audiofanzine.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://img.audiofanzine.com/images/u/product/normal/lynx-studio-technology-aurora-n-16-usb-258843.png",
+        "page": "https://fr.audiofanzine.com/can-cna/lynx-studio-technology/aurora-n-16-usb/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/lynx-aurora-n-16.webp",
+      "materialImageCredit": "Lynx / fr.audiofanzine.com"
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "brand": "Apogee",
+      "model": "Symphony I/O MkII 2x6SE",
+      "category": "conversion",
+      "sub": "Convertisseurs",
+      "description": "Châssis Symphony I/O MkII complet équipé du module analogique 2x6 SE ; configuration Thunderbolt illustrée.",
+      "usage": "Conversion haut de gamme pour mixage et mastering.",
+      "strengths": [
+        "Conversion 2x6 SE",
+        "Châssis modulaire"
+      ],
+      "limitations": [
+        "Pas de préamplis micro intégrés au module 2x6 SE",
+        "Interface hôte à confirmer"
+      ],
+      "specs": {
+        "Entrées analogiques": 2,
+        "Sorties analogiques": 6,
+        "Configuration illustrée": "Thunderbolt",
+        "Format": "Rack 2U"
+      },
+      "manufacturerUrl": "https://knowledge.apogeedigital.com/symphony-i/o-trade-in-faq",
+      "sources": [
+        {
+          "label": "Apogee — fiche fabricant",
+          "url": "https://knowledge.apogeedigital.com/symphony-i/o-trade-in-faq"
+        },
+        {
+          "label": "Fiche marchande — Andertons",
+          "url": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/"
+        }
+      ],
+      "image": "/assets/products/apogee-symphony-i-o-mkii-2x6se.png",
+      "images": [
+        "/assets/products/apogee-symphony-i-o-mkii-2x6se.png"
+      ],
+      "imageCredit": "Apogee / www.andertons.co.uk",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://cdn11.bigcommerce.com/s-4hc0jwsnnq/images/stencil/original/products/2167/7821/261818-SIO-Mk-II-2x6-SE-Front-View%2520copy__08773.1714741711.jpg?c=1",
+        "page": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/apogee-symphony-i-o-mkii-2x6se.webp",
+      "materialImageCredit": "Apogee / www.andertons.co.uk"
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "brand": "Prism Sound",
+      "model": "Dream ADA-128",
+      "category": "conversion",
+      "sub": "Convertisseurs",
+      "description": "Châssis de conversion multicanal modulaire Dream ADA-128.",
+      "usage": "Infrastructure audio professionnelle et studios multicanaux.",
+      "strengths": [
+        "Jusqu'à 128 canaux selon modules",
+        "Quatre domaines d'horloge indépendants"
+      ],
+      "limitations": [
+        "Modules et interface hôte à préciser",
+        "Devis selon configuration"
+      ],
+      "specs": {
+        "Format": "Rack 2U",
+        "Canaux": "Jusqu'à 128 selon configuration",
+        "Écran": "Tactile 5 pouces",
+        "Architecture": "Modulaire"
+      },
+      "manufacturerUrl": "https://www.prismsound.io/products/ada-128/",
+      "sources": [
+        {
+          "label": "Prism Sound — fiche fabricant",
+          "url": "https://www.prismsound.io/products/ada-128/"
+        },
+        {
+          "label": "Fiche marchande — Prism Sound",
+          "url": "https://www.prismsound.io/products/ada-128/"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.prismsound.io/products/ada-128/"
+        }
+      ],
+      "image": "/assets/products/prism-sound-dream-ada-128.png",
+      "images": [
+        "/assets/products/prism-sound-dream-ada-128.png"
+      ],
+      "imageCredit": "Prism Sound / www.prismsound.io",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://www.prismsound.io/wp-content/uploads/2022/05/product-hdr-ada128-front-v3.png",
+        "page": "https://www.prismsound.io/products/ada-128/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/prism-sound-dream-ada-128.webp",
+      "materialImageCredit": "Prism Sound / www.prismsound.io"
+    },
+    {
+      "id": "cockos-reaper",
+      "brand": "Cockos",
+      "model": "REAPER",
+      "category": "logiciels",
+      "sub": "DAW",
+      "description": "Station audio numérique multipiste pour l'enregistrement, l'édition et le mixage.",
+      "usage": "Production musicale, montage audio et postproduction.",
+      "strengths": [
+        "Routage flexible",
+        "Personnalisation et scripts"
+      ],
+      "limitations": [
+        "Tarif différent selon licence",
+        "Capture illustrative de 2021 : interface actuelle susceptible de différer"
+      ],
+      "specs": {
+        "Plateformes": "Windows, macOS, Linux",
+        "Fonction": "Audio et MIDI multipiste",
+        "Licence": "Commerciale ou à tarif réduit selon conditions"
+      },
+      "manufacturerUrl": "https://www.reaper.fm/",
+      "sources": [
+        {
+          "label": "Cockos — fiche fabricant",
+          "url": "https://www.reaper.fm/"
+        },
+        {
+          "label": "Fiche marchande — Cockos",
+          "url": "https://www.reaper.fm/purchase.php?l=1"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://commons.wikimedia.org/wiki/File:REAPER_Digital_Audio_Workstation.jpg"
+        },
+        {
+          "label": "Licence déclarée du visuel (CC BY-SA 4.0, image normalisée)",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "image": "/assets/products/cockos-reaper.png",
+      "images": [
+        "/assets/products/cockos-reaper.png"
+      ],
+      "imageCredit": "REAPER Digital Audio Workstation / Wikimedia Commons (2021), CC BY-SA 4.0 — image normalisée",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/REAPER_Digital_Audio_Workstation.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:REAPER_Digital_Audio_Workstation.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/cockos-reaper.webp",
+      "materialImageCredit": "REAPER Digital Audio Workstation / Wikimedia Commons (2021), CC BY-SA 4.0 — image normalisée"
+    },
+    {
+      "id": "akai-professional-mpd226",
+      "brand": "Akai Professional",
+      "model": "MPD226",
+      "category": "midi",
+      "sub": "Pads",
+      "description": "Contrôleur USB/MIDI MPD226 avec pads MPC sensibles à la vélocité et à la pression.",
+      "usage": "Création rythmique et pilotage de logiciels musicaux.",
+      "strengths": [
+        "16 pads répartis sur quatre banques",
+        "Quatre faders et quatre potentiomètres"
+      ],
+      "limitations": [
+        "Modèle hors catalogue chez Bax Music",
+        "Pas de moteur sonore autonome"
+      ],
+      "specs": {
+        "Pads": 16,
+        "Banques de pads": 4,
+        "Faders": 4,
+        "Potentiomètres": 4,
+        "Connexion": "USB et MIDI"
+      },
+      "manufacturerUrl": "https://www.akaipro.com/downloads-and-support/downloads/?legacy=true",
+      "sources": [
+        {
+          "label": "Akai Professional — fiche fabricant",
+          "url": "https://www.akaipro.com/downloads-and-support/downloads/?legacy=true"
+        },
+        {
+          "label": "Fiche marchande — Bax Music",
+          "url": "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://seconcept.com/en-us/products/mpd226"
+        }
+      ],
+      "image": "/assets/products/akai-professional-mpd226.png",
+      "images": [
+        "/assets/products/akai-professional-mpd226.png"
+      ],
+      "imageCredit": "Akai Professional / seconcept.com",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://seconcept.com/cdn/shop/products/MPD226F1.png?v=1596014517&width=1920",
+        "page": "https://seconcept.com/en-us/products/mpd226"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/akai-professional-mpd226.webp",
+      "materialImageCredit": "Akai Professional / seconcept.com"
     }
   ],
   "guides": [
