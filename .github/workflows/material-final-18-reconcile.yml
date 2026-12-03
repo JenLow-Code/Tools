@@ -1,0 +1,33 @@
+name: Material final 18 reconcile
+on:
+  push:
+    branches: [feat/material-second-lot-final-18]
+    paths: ['.github/workflows/material-final-18-reconcile.yml']
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reconcile squash history without losing production changes
+        run: |
+          set -eu
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "c50a67ff3730bca057d3afe232f06e01ce3c31d7"
+          git diff --exit-code 1d97a676f0a0577e0f07a140a76cd7ce30c9907d origin/main
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          previous_tree=$(git rev-parse HEAD^{tree})
+          git merge --no-ff -s ours origin/main -m 'Reconcile identical production squash base before final catalogue release'
+          test "$(git rev-parse HEAD^{tree})" = "$previous_tree"
+          git push origin HEAD:feat/material-second-lot-final-18
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund && node --test test/*.test.js && npm run build
+        working-directory: frontend
+      - run: npm install --no-save --package-lock=false playwright@1.64.1 && npx playwright install --with-deps chromium && node test/studio.browser.test.mjs
+        working-directory: frontend
