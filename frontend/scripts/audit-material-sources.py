@@ -1,5 +1,5 @@
 """Read-only direct source audit. Candidates are not published automatically."""
-import concurrent.futures, json, re, pathlib, unicodedata
+import concurrent.futures, json, re, pathlib, unicodedata, sys
 from urllib.parse import urlsplit
 from decimal import Decimal, InvalidOperation
 import requests
@@ -44,7 +44,18 @@ def audit(item):
     except Exception as e:result['error']=str(e)[:200]
     return result
 if __name__=='__main__':
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        results=list(pool.map(audit,rows.items()))
+    targets=rows
+    if '--alternatives' in sys.argv:
+        alternatives={
+            'arturia-keylab-88-mkii':'https://www.stars-music.fr/arturia-keylab-88-mkii_159655.html',
+            'softube-console-1-compact':'https://www.thomann.fr/softube_console_1_compact.htm?type=manufacturer',
+            'izotope-photon':'https://www.sonovente.com/izotope-photon-p129645.html',
+            'jbl-305p-mkii':'https://woodbrass.com/products/jbl-305p-mkii-264652',
+            'rme-adi-2-4-pro-se':'https://musicdelivery.net/fr/products/rme-adi-24-pro-se',
+            'nugen-vislm-3':'https://nugenaudio.com/vislm/'
+        }
+        targets={id:{**rows[id],'url':url} for id,url in alternatives.items()}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        results=list(pool.map(audit,targets.items()))
     pathlib.Path('material-source-audit.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
     for row in results:print('SOURCE_AUDIT '+json.dumps(row,ensure_ascii=False),flush=True)
