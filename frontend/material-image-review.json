@@ -2416,5 +2416,505 @@
     "technical_check": "passed",
     "width": 1200,
     "height": 984
+  },
+  {
+    "id": "arturia-minifuse-1",
+    "source": "arturia-minifuse-1-0.png",
+    "brand": "Arturia",
+    "model": "MiniFuse 1",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/7e4771bfab68f9ddc67ea5d3d2004bb32f863fe1_OAR_MINIFUSE1_BK_4dad19c5-fa5d-4466-943c-f25f10f8ade8.png?height=1200&pad_color=ffffff&v=1796320062&width=1200",
+      "page": "https://woodbrass.com/products/arturia-minifuse-1-black-354162"
+    },
+    "original_sha256": "70f209052e8cb24b79d42ffffff1a34c894eb16c39848b1004d7dd935fbbfa9b",
+    "source_sha256": "70f209052e8cb24b79d42ffffff1a34c894eb16c39848b1004d7dd935fbbfa9b",
+    "output_sha256": "6bcfd9e84cc82f387505089561fc0e6599f9dee5d29a87959fd31f1281c497e6",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "ik-multimedia-axe-i-o",
+    "source": "ik-multimedia-axe-i-o-0.png",
+    "brand": "IK Multimedia",
+    "model": "AXE I/O",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/9c826f8b2e2e6edaa60497ef19fa4c66b7ae4f4f_2245294K16003.jpg?height=1200&pad_color=ffffff&v=1795954137&width=1200",
+      "page": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628"
+    },
+    "original_sha256": "4c6cf62e385fe5b43ce1847feb9d78cf742c26fcced3e3416497584c22df253c",
+    "source_sha256": "4c6cf62e385fe5b43ce1847feb9d78cf742c26fcced3e3416497584c22df253c",
+    "output_sha256": "adea8174d8466515acbdb579ffac38cf002e176d79e48e7351c1d4231555219a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "behringer-umc22",
+    "source": "behringer-umc22-0.png",
+    "brand": "Behringer",
+    "model": "UMC22",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/e0628f6b3a674900df94e05a920582affb69115a_BEHRINGER_UMC22.jpg?height=1200&pad_color=ffffff&v=1795949424&width=1200",
+      "page": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237"
+    },
+    "original_sha256": "8dafd82ec58c435f6fae79089ee8302fb03acd770469f44915d05a88a6d3cf89",
+    "source_sha256": "8dafd82ec58c435f6fae79089ee8302fb03acd770469f44915d05a88a6d3cf89",
+    "output_sha256": "2f084b4adbf46c888c77c13546cff5efb472e7aaf69d162b2908eee1aba1c148",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "cranborne-audio-500r8",
+    "source": "cranborne-audio-500r8-0.png",
+    "brand": "Cranborne Audio",
+    "model": "500R8",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/22fee30f1f04efd97b4ad4d1f34db3952c647bea_CRANBORNE_500R8.jpg?height=1200&pad_color=ffffff&v=1795966095&width=1200",
+      "page": "https://woodbrass.com/products/cranborne-audio-500r8-353074"
+    },
+    "original_sha256": "4743623409cb2815d7678a3c9b8b5c0ba583edb1772ddc206b98a106889ca0e4",
+    "source_sha256": "4743623409cb2815d7678a3c9b8b5c0ba583edb1772ddc206b98a106889ca0e4",
+    "output_sha256": "434d1ce1d9d013c8293d4f5f1b79765eaca9e26f69f9f338b119fd45d2c8b4ae",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "rode-rodecaster-duo",
+    "source": "rode-rodecaster-duo-0.png",
+    "brand": "RØDE",
+    "model": "RØDECaster Duo",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/b9c3cf4fc3bd9536b218b8e375b14ffa9ba947d5_1RODE_R100401.jpg?height=1200&pad_color=ffffff&v=1795990389&width=1200",
+      "page": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601"
+    },
+    "original_sha256": "0e6e474f139c44394b3e00d1c907f04ee5ed772976ec9d710a3e326e099eec67",
+    "source_sha256": "0e6e474f139c44394b3e00d1c907f04ee5ed772976ec9d710a3e326e099eec67",
+    "output_sha256": "1462598f7cec7067c37100b8ef9fdff0927f9e5f2511fe3190e52b939a302bc1",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "hedd-heddphone-d1",
+    "source": "hedd-heddphone-d1-0.png",
+    "brand": "HEDD",
+    "model": "HEDDphone D1",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/7ff7715825c20348f68557cda12dc26016f12259_HEDD_PHONED1.jpg?height=1200&pad_color=ffffff&v=1795980807&width=1200",
+      "page": "https://woodbrass.com/products/hedd-heddphone-d1-429527"
+    },
+    "original_sha256": "0b3f4ef0b824d697f3754f19c81b554a8f1bb46b870b339b61b743b2df15284a",
+    "source_sha256": "0b3f4ef0b824d697f3754f19c81b554a8f1bb46b870b339b61b743b2df15284a",
+    "output_sha256": "f87f6f5b89584988795287668283863a6927c8735fb50e1fc01d42aa4906c5dd",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "austrian-audio-full-score-one",
+    "source": "austrian-audio-full-score-one-0.png",
+    "brand": "Austrian Audio",
+    "model": "Full Score one",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/austrian-audio-full-score-one-hero.jpg?v=1778058881&width=1200",
+      "page": "https://soundium.fr/products/austrian-audio-full-score-one"
+    },
+    "original_sha256": "c5ea3e433ce818e45920474785f2072ee02710bd84ed3060389632aebe9d91fa",
+    "source_sha256": "c5ea3e433ce818e45920474785f2072ee02710bd84ed3060389632aebe9d91fa",
+    "output_sha256": "b112b7ff0f3c8e7ab365d227edd86a327060e8262ba2d691cb519db6f5acef7c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "adam-audio-a7v",
+    "source": "adam-audio-a7v-0.png",
+    "brand": "ADAM Audio",
+    "model": "A7V",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/d3d382ad8098d6fdd4ab54e97aba1f373138c4e5_RAD_A7V_1.jpg?height=1200&pad_color=ffffff&v=1796227404&width=1200",
+      "page": "https://woodbrass.com/products/adam-audio-a7v-361493"
+    },
+    "original_sha256": "7da4f41962276643854ffe66a9948d76e50150cf6b9e6c552f0f09fbde7b57db",
+    "source_sha256": "7da4f41962276643854ffe66a9948d76e50150cf6b9e6c552f0f09fbde7b57db",
+    "output_sha256": "93395335ac74d37e9f6226476acc779c958567b080c16a73bef4ccb742c8e020",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-twin6-st6",
+    "source": "focal-twin6-st6-0.png",
+    "brand": "Focal",
+    "model": "Twin6 ST6",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/52e7611b2305a72f8dd5f3ba506fb3bd68f10498_RFC_TWIN6BE2021_1.jpg?height=1200&pad_color=ffffff&v=1795980835&width=1200",
+      "page": "https://woodbrass.com/products/focal-twin-6-st6-365916"
+    },
+    "original_sha256": "6ab7926a78716234a48e85ba7192fbd84614e12fd41a08332c781e5068a81e81",
+    "source_sha256": "6ab7926a78716234a48e85ba7192fbd84614e12fd41a08332c781e5068a81e81",
+    "output_sha256": "4b35195e99784f2cf858b2d02f7e6fb4f94d2aed0465fc2bcf497ab86080182e",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "neumann-kh-310-ii",
+    "source": "neumann-kh-310-ii-0.png",
+    "brand": "Neumann",
+    "model": "KH 310 II",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/afbd1d13257799d44e4983c771234407fccf9253_KH_310_II_L_ViewRight_Neumann_Studio_Monitor_MR.jpg?height=1200&pad_color=ffffff&v=1795925800&width=1200",
+      "page": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923"
+    },
+    "original_sha256": "1df79711ca73d91052f12db01c847baf9640ed65faee6dafa77efd5f94ed083c",
+    "source_sha256": "1df79711ca73d91052f12db01c847baf9640ed65faee6dafa77efd5f94ed083c",
+    "output_sha256": "f5ea6edcf63f4d3a0e1f62b6b1debdd5c3fb535821683dc5a536f2e2e50529b2",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "genelec-8341a",
+    "source": "genelec-8341a-0.png",
+    "brand": "Genelec",
+    "model": "8341A",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/5317872cd479d71f16f61526e1624fe9f7caca16_GENELEC_8341_AP.jpg?height=1200&pad_color=ffffff&v=1795973566&width=1200",
+      "page": "https://woodbrass.com/products/genelec-8341-ap-351667"
+    },
+    "original_sha256": "f540cf39409419342a10ae8b5d79e580df3bd7cd591c2f52b4369dca2a38c293",
+    "source_sha256": "f540cf39409419342a10ae8b5d79e580df3bd7cd591c2f52b4369dca2a38c293",
+    "output_sha256": "298edbe57d4bcd056258294cb04bb276f8c230e6ede9892a1515fb7786355a89",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "dynaudio-core-7",
+    "source": "dynaudio-core-7-0.png",
+    "brand": "Dynaudio",
+    "model": "Core 7",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/d9e1c41d6b9776b0a09c007651ad74d4c5a3bf07_DYNAUDIO_CORE7.jpg?height=1200&pad_color=ffffff&v=1795980847&width=1200",
+      "page": "https://woodbrass.com/products/dynaudio-core-7-294584"
+    },
+    "original_sha256": "9f9ef796388724933d72116f577223e0cd44001324ab16b765a95272f07a7557",
+    "source_sha256": "9f9ef796388724933d72116f577223e0cd44001324ab16b765a95272f07a7557",
+    "output_sha256": "4aee55e68871279b453d1e2037bac55e584ace4757d30b5a97d46629143652ba",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "austrian-audio-oc818",
+    "source": "austrian-audio-oc818-0.png",
+    "brand": "Austrian Audio",
+    "model": "OC818",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/d44d091745077424bf9aabf20fc5ca517e2fc820_AUSTRIAN_OC818_BLACK.jpg?height=1200&pad_color=ffffff&v=1795912010&width=1200",
+      "page": "https://woodbrass.com/products/austrian-audio-oc818-black-396257"
+    },
+    "original_sha256": "63dc056576dbd81ae43e6158be21d3e7709aadfd3191a55e21ec56baa3a41ce8",
+    "source_sha256": "63dc056576dbd81ae43e6158be21d3e7709aadfd3191a55e21ec56baa3a41ce8",
+    "output_sha256": "d5c41eac8919563184f81516e20e7cc57bbedb9b50a86abf270e616e32b1160d",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "lewitt-pure-tube",
+    "source": "lewitt-pure-tube-0.png",
+    "brand": "LEWITT",
+    "model": "PURE TUBE",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/df6d51b6a4f99b91752f4b5c827bc19fcb5d90a5_1LEWITT_PURETUBE.jpg?height=1200&pad_color=ffffff&v=1795961402&width=1200",
+      "page": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745"
+    },
+    "original_sha256": "941ed60cd339a70998d02503d024812336b95c0dc0a1e8829569a26bc8453b71",
+    "source_sha256": "941ed60cd339a70998d02503d024812336b95c0dc0a1e8829569a26bc8453b71",
+    "output_sha256": "e33a800d75dbc0b7d63e3c395025f02af9c0874e68de8ccc2997245531b9b030",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "royer-r-121",
+    "source": "royer-r-121-0.png",
+    "brand": "Royer",
+    "model": "R-121",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/c8bada76a3e7b59f5c7630082f32f9f655e707e1_ROYER_ROY_R121.jpg?height=1200&pad_color=ffffff&v=1795928207&width=1200",
+      "page": "https://woodbrass.com/products/royer-labs-r-121-153869"
+    },
+    "original_sha256": "e2fcb0d2174b83e3e182bb66aa0d3aa810ad65723d8db34a541bdddf734f5521",
+    "source_sha256": "e2fcb0d2174b83e3e182bb66aa0d3aa810ad65723d8db34a541bdddf734f5521",
+    "output_sha256": "253f0f2b21a96d78cf0a9e8a25ef346e5ef88244b361ad19a4b9fb673c9a6ac4",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "rode-m5-matched-pair",
+    "source": "rode-m5-matched-pair-0.png",
+    "brand": "RØDE",
+    "model": "M5 Matched Pair",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/rode-m5-mp-hero.jpg?v=1782146529&width=1200",
+      "page": "https://soundium.fr/products/rode-m5-mp"
+    },
+    "original_sha256": "679c4eb949e22b7b278cb06939bd1407a287c880eaf6f61f6a84522a0f82bbf4",
+    "source_sha256": "679c4eb949e22b7b278cb06939bd1407a287c880eaf6f61f6a84522a0f82bbf4",
+    "output_sha256": "c85445a134622a5d6466281154f687c6a8610c72fc4eb72f211eeaaed36ab205",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "novation-49-sl-mkiii",
+    "source": "novation-49-sl-mkiii-1.png",
+    "brand": "Novation",
+    "model": "49 SL MkIII",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/1438408_1.jpg?v=1756724389&width=1200",
+      "page": "https://soundium.fr/products/novation-49sl-mk3"
+    },
+    "original_sha256": "23380a992a8f1de5515e96a519b7fccaa65ebc2963e9bdbcd39c5f43e656a515",
+    "source_sha256": "23380a992a8f1de5515e96a519b7fccaa65ebc2963e9bdbcd39c5f43e656a515",
+    "output_sha256": "d6dcca0ece2b78a5ee705b9a39ee7625f98f4f318d45644772afb09af1332a6f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "native-instruments-kontrol-s88-mk3",
+    "source": "native-instruments-kontrol-s88-mk3-0.png",
+    "brand": "Native Instruments",
+    "model": "Kontrol S88 MK3",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/c3f53db79037b136c9832ec44a81f70518dd134f_NATIVE_S88_MK3.jpg?height=1200&pad_color=ffffff&v=1795970999&width=1200",
+      "page": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229"
+    },
+    "original_sha256": "37d7d0bd1b71ea31e06ba6b6e59542f0ae9b5f9f037b31485743da8486dfcd03",
+    "source_sha256": "37d7d0bd1b71ea31e06ba6b6e59542f0ae9b5f9f037b31485743da8486dfcd03",
+    "output_sha256": "60896531c04f8c0f84b6cab6136f362a4a5e94485c95fa21ac684a1cb97109e6",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "novation-launchpad-mini-mk3",
+    "source": "novation-launchpad-mini-mk3-0.png",
+    "brand": "Novation",
+    "model": "Launchpad Mini MK3",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/novation-launchpad-mini-mk3-2.jpg?v=1756722488&width=1200",
+      "page": "https://soundium.fr/products/novation-launchpad-mini-mk3"
+    },
+    "original_sha256": "e8181da1ec6fe99edf8332723eda2b960fedd15ecef82c0510fff255709989de",
+    "source_sha256": "e8181da1ec6fe99edf8332723eda2b960fedd15ecef82c0510fff255709989de",
+    "output_sha256": "1a3dab5ffd4690471b55ee1a0717d783367a3182ada0873eb2c083840b732981",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zoom-h1essential",
+    "source": "zoom-h1essential-0.png",
+    "brand": "Zoom",
+    "model": "H1essential",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/9b43f2f172f594ff4091a7a310c6d3285120d1ab_ZOOM_H1E.jpg?height=1200&pad_color=ffffff&v=1795925896&width=1200",
+      "page": "https://woodbrass.com/products/zoom-h1essential-388566"
+    },
+    "original_sha256": "c063b54d6187524dfcb6123a83cb197f3802a9d785cc9a59183ee08c29b9aeb6",
+    "source_sha256": "c063b54d6187524dfcb6123a83cb197f3802a9d785cc9a59183ee08c29b9aeb6",
+    "output_sha256": "db69094f56477235b4eae663671586e920cdae883c1638fe76f479ea3d4f014e",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zoom-h5studio",
+    "source": "zoom-h5studio-0.png",
+    "brand": "Zoom",
+    "model": "H5studio",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/1877793-reg_2.jpg?v=1756131950&width=1200",
+      "page": "https://soundium.fr/products/zoom-h5studio"
+    },
+    "original_sha256": "2a8f3bc584dd40c1c10e03aaa07548d5b85e19dd22ecd0672486ac5ed46bbb8c",
+    "source_sha256": "2a8f3bc584dd40c1c10e03aaa07548d5b85e19dd22ecd0672486ac5ed46bbb8c",
+    "output_sha256": "b18205bf0f88bb7599e83282193fc6b610aa46a9b88acf10e9884cee745e76e7",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zoom-f8n-pro",
+    "source": "zoom-f8n-pro-0.png",
+    "brand": "Zoom",
+    "model": "F8n Pro",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/1646384722_1692954.jpg?v=1745020978&width=1200",
+      "page": "https://soundium.fr/products/zoom-f8n-pro"
+    },
+    "original_sha256": "df178cfc9f2d5157e4e309879ef11f56d0ff024c71b4513ff7df9bab893d6028",
+    "source_sha256": "df178cfc9f2d5157e4e309879ef11f56d0ff024c71b4513ff7df9bab893d6028",
+    "output_sha256": "0ed967d8912fd0829ad947ee7780b8ff745534924db206cc179e1fe1454eb00a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "tascam-dr-40xp",
+    "source": "tascam-dr-40xp-0.png",
+    "brand": "Tascam",
+    "model": "DR-40XP",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/9af32f82813d764ed69fc7224ff27f6c4ee64c85_TASCAM_DR040XP.jpg?height=1200&pad_color=ffffff&v=1795956694&width=1200",
+      "page": "https://woodbrass.com/products/tascam-dr-40xp-433257"
+    },
+    "original_sha256": "0964cf536f2bd36afd25ba2917fc8a3eb3fb27b3d2d38a440bd0f4ecae8be654",
+    "source_sha256": "0964cf536f2bd36afd25ba2917fc8a3eb3fb27b3d2d38a440bd0f4ecae8be654",
+    "output_sha256": "2e7ccecfe78d6ca6c5a35042e8ca37610f27cbaf47fff67ff8447a216fd4af0a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "yamaha-mg10xu",
+    "source": "yamaha-mg10xu-0.png",
+    "brand": "Yamaha",
+    "model": "MG10XU",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/yamaha-mg10xu-1.jpg?v=1764693887&width=1200",
+      "page": "https://soundium.fr/products/yamaha-mg10xu"
+    },
+    "original_sha256": "337dba84fb0f586122b841a80d9a3fd8e00a30946b630ee33910475cfe7a2c27",
+    "source_sha256": "337dba84fb0f586122b841a80d9a3fd8e00a30946b630ee33910475cfe7a2c27",
+    "output_sha256": "02fc9bd92c2c7340d6728b0002837b6d6ba15c9358b86522e49af6205e3998f9",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "audient-asp880",
+    "source": "audient-asp880-0.png",
+    "brand": "Audient",
+    "model": "ASP880",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — visual review 2026-12-03",
+    "approvalNote": "Exact model and clean view selected from merchant contact sheets. Public product photograph credited to source; independent reproduction licence not verified.",
+    "source_catalogue": {
+      "url": "https://soundium.fr/cdn/shop/files/audient-asp880-1.jpg?v=1754922967&width=1200",
+      "page": "https://soundium.fr/products/audient-asp880"
+    },
+    "original_sha256": "9a9cc6293933374687485f5613780de3b0a8d691b11f287c020220b4c3495e88",
+    "source_sha256": "9a9cc6293933374687485f5613780de3b0a8d691b11f287c020220b4c3495e88",
+    "output_sha256": "6d2aede54b08b2363208b3f14338c0435ae07b747fa3985e07e2ff76fdefb4d4",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]

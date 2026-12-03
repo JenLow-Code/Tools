@@ -1,0 +1,735 @@
+{
+  "arturia-minifuse-1": {
+    "sub": "USB",
+    "description": "Interface USB-C compacte pour une source micro, ligne ou instrument.",
+    "usage": "Prise de voix et instruments en home studio.",
+    "strengths": [
+      "Monitoring direct",
+      "Loopback stéréo et hub USB"
+    ],
+    "limitations": [
+      "Un seul préampli",
+      "Finition noire pour cette offre"
+    ],
+    "specs": {
+      "Connexion": "USB-C (USB 2.0)",
+      "Entrées / sorties": "1 analogique / 2 ligne",
+      "Préamplis": "1 · gain 56 dB",
+      "Numérique": "Jusqu’à 192 kHz"
+    },
+    "manufacturerUrl": "https://www.arturia.com/fr/products/audio/minifuse/minifuse-1",
+    "price": {
+      "amount": 88,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/arturia-minifuse-1-black-354162",
+      "sourceUrl": "https://woodbrass.com/products/arturia-minifuse-1-black-354162",
+      "offerTitle": "Arturia MiniFuse 1 Black",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "ik-multimedia-axe-i-o": {
+    "sub": "USB",
+    "description": "Interface dédiée à l’enregistrement de guitare avec adaptation d’impédance et sortie de réamplification.",
+    "usage": "Guitare, basse et prises de son.",
+    "strengths": [
+      "Circuit Z-TONE",
+      "Sortie ampli dédiée"
+    ],
+    "limitations": [
+      "Alimentation externe",
+      "Modèle AXE I/O, pas AXE I/O One"
+    ],
+    "specs": {
+      "Connexion": "USB 2.0 Type B",
+      "Entrées / sorties": "2 × 5",
+      "Préamplis": "2 entrées combo",
+      "Numérique": "24 bits / 192 kHz · MIDI"
+    },
+    "manufacturerUrl": "https://ikmultimedia.com/fr/products/e-s-axe?pkey=axe-io",
+    "price": {
+      "amount": 272,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628",
+      "sourceUrl": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628",
+      "offerTitle": "Ik Multimedia Axe I/O",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "behringer-umc22": {
+    "sub": "USB",
+    "description": "Interface compacte avec entrée micro et entrée instrument séparée.",
+    "usage": "Premiers enregistrements et maquettes.",
+    "strengths": [
+      "Préampli de conception Midas",
+      "Monitoring direct"
+    ],
+    "limitations": [
+      "Échantillonnage limité à 48 kHz",
+      "Un préampli micro"
+    ],
+    "specs": {
+      "Connexion": "USB type B",
+      "Entrées / sorties": "2 × 2",
+      "Préamplis": "1 · 48 V commutable",
+      "Numérique": "32 / 44,1 / 48 kHz"
+    },
+    "manufacturerUrl": "https://www.behringer.com/fr/products/0805-AAJ",
+    "price": {
+      "amount": 36,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237",
+      "sourceUrl": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237",
+      "offerTitle": "Behringer U-Phoria UMC22",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "cranborne-audio-500r8": {
+    "sub": "Rack",
+    "description": "Rack série 500 intégrant une interface multicanal et une sommation analogique.",
+    "usage": "Studio hybride et intégration de modules 500.",
+    "strengths": [
+      "8 emplacements série 500",
+      "Interface USB 28 × 30"
+    ],
+    "limitations": [
+      "Modules vendus séparément",
+      "Format rack"
+    ],
+    "specs": {
+      "Connexion": "USB",
+      "Entrées / sorties": "28 × 30 (USB)",
+      "Préamplis": "Selon modules installés",
+      "Numérique": "ADAT · S/PDIF"
+    },
+    "manufacturerUrl": "https://www.cranborne-audio.com/500r8",
+    "price": {
+      "amount": 1855,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+      "sourceUrl": "https://www.thomann.fr/cranborne_audio_500r8.htm",
+      "offerTitle": "Cranborne Audio 500R8",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche exacte Thomann : 1 855 € TTC, disponible immédiatement, rack sans modules."
+    }
+  },
+  "rode-rodecaster-duo": {
+    "sub": "USB",
+    "description": "Station de production audio compacte avec mixage, traitement et enregistrement intégrés.",
+    "usage": "Podcast, streaming et voix.",
+    "strengths": [
+      "Deux préamplis Revolution",
+      "Récepteur sans fil RØDE Series IV"
+    ],
+    "limitations": [
+      "Deux entrées analogiques combo",
+      "Configuration de routage à adapter"
+    ],
+    "specs": {
+      "Connexion": "Deux USB-C · réseau · Bluetooth",
+      "Entrées / sorties": "2 combo micro/ligne/instrument",
+      "Préamplis": "2 · gain jusqu’à 76 dB",
+      "Numérique": "Enregistrement microSD / USB"
+    },
+    "manufacturerUrl": "https://rode.com/fr-fr/products/rodecaster-duo",
+    "price": {
+      "amount": 392,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601",
+      "sourceUrl": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601",
+      "offerTitle": "Rode X X Rodecaster Duo",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "hedd-heddphone-d1": {
+    "sub": "Ouverts",
+    "description": "Casque dynamique ouvert à membrane en carbone mince.",
+    "usage": "Mixage et écoute critique.",
+    "strengths": [
+      "Membrane Thin-Ply Carbon",
+      "Câble détachable"
+    ],
+    "limitations": [
+      "Conception ouverte non isolante",
+      "Pas d’amplification intégrée"
+    ],
+    "specs": {
+      "Conception": "Ouvert, circum-aural, dynamique",
+      "Impédance": "32 Ω",
+      "Connectique": "Jack 3,5 mm · adaptateur 6,35 mm",
+      "Réponse en fréquence": "5 Hz – 40 kHz"
+    },
+    "manufacturerUrl": "https://hedd.audio/products/heddphone-d1",
+    "price": {
+      "amount": 666,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/hedd-heddphone-d1-429527",
+      "sourceUrl": "https://woodbrass.com/products/hedd-heddphone-d1-429527",
+      "offerTitle": "Hedd HEDDphone D1",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "austrian-audio-full-score-one": {
+    "sub": "Amplificateurs",
+    "description": "Amplificateur casque analogique discret doté d’un traitement des transitoires commutable.",
+    "usage": "Écoute de contrôle, mixage et mastering.",
+    "strengths": [
+      "Circuit analogique discret",
+      "Sorties casque jack et XLR 4 broches"
+    ],
+    "limitations": [
+      "Pas de conversion numérique",
+      "Source ligne externe nécessaire"
+    ],
+    "specs": {
+      "Conception": "Amplificateur casque analogique",
+      "Impédance": "Charge recommandée 10–600 Ω",
+      "Connectique": "Entrées XLR/RCA · sorties 2 × jack 6,35 mm et XLR 4"
+    },
+    "manufacturerUrl": "https://austrian.audio/product/fullscoreone/",
+    "price": {
+      "amount": 1499,
+      "seller": "Austrian Audio",
+      "url": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+      "sourceUrl": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier",
+      "offerTitle": "Full Score one EU Plug",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Boutique fabricant : 1 499 € taxes incluses, version EU, destination France et disponibilité à confirmer."
+    }
+  },
+  "adam-audio-a7v": {
+    "sub": "Actives",
+    "description": "Moniteur de proximité actif deux voies avec traitement numérique intégré.",
+    "usage": "Production et mixage.",
+    "strengths": [
+      "Woofer 7 pouces",
+      "Tweeter X-ART et réglages DSP"
+    ],
+    "limitations": [
+      "Acoustique de pièce à traiter",
+      "Prix pour une enceinte noire"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies · DSP",
+      "Haut-parleur": "7 pouces + X-ART",
+      "Connexions": "XLR · RCA",
+      "Conditionnement": "Unité, noire"
+    },
+    "manufacturerUrl": "https://www.adam-audio.com/fr/serie-a/a7v/",
+    "price": {
+      "amount": 724,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/adam-audio-a7v-361493",
+      "sourceUrl": "https://woodbrass.com/products/adam-audio-a7v-361493",
+      "offerTitle": "Adam Audio A7V",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "focal-twin6-st6": {
+    "sub": "Actives",
+    "description": "Moniteur actif 2,5 voies à double woofer et tweeter béryllium.",
+    "usage": "Mixage de proximité et contrôle en mode Focus.",
+    "strengths": [
+      "Deux woofers à membrane W",
+      "Mode Focus et filtres de placement"
+    ],
+    "limitations": [
+      "Encombrement et poids de 22 kg",
+      "Prix par enceinte"
+    ],
+    "specs": {
+      "Architecture": "Active · 2,5 voies",
+      "Haut-parleur": "2 × 6,5 pouces + tweeter 1 pouce",
+      "Connexions": "XLR symétrique",
+      "Conditionnement": "Unité",
+      "Réponse en fréquence": "40 Hz – 40 kHz (±3 dB, mode normal)"
+    },
+    "manufacturerUrl": "https://www.focal.com/fr/produits/twin6",
+    "price": {
+      "amount": 1998,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/focal-twin-6-st6-365916",
+      "sourceUrl": "https://woodbrass.com/products/focal-twin-6-st6-365916",
+      "offerTitle": "Focal Twin 6 ST6",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "neumann-kh-310-ii": {
+    "sub": "Actives",
+    "description": "Moniteur professionnel trois voies de deuxième génération avec traitement DSP et correction MA 1.",
+    "usage": "Mixage, mastering et production immersive.",
+    "strengths": [
+      "DSP 32 bits",
+      "Entrées analogique et AES3 coaxiale"
+    ],
+    "limitations": [
+      "Offre illustrée : enceinte droite R",
+      "Acheter une gauche et une droite pour une paire"
+    ],
+    "specs": {
+      "Architecture": "Active · 3 voies · DSP",
+      "Haut-parleur": "Grave, médium et aigu séparés",
+      "Connexions": "Analogique · AES3 coaxiale",
+      "Conditionnement": "Unité, droite R"
+    },
+    "manufacturerUrl": "https://newsroom.neumann.com/neumann-enrichit-sa-gamme-de-moniteurs-trois-voies-avec-les-kh-310-ii-et-kh-350-lpf4uv",
+    "price": {
+      "amount": 2979,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923",
+      "sourceUrl": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923",
+      "offerTitle": "Neumann KH 310 II R",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "genelec-8341a": {
+    "sub": "Actives",
+    "description": "Moniteur coaxial trois voies à traitement SAM, compatible GLM.",
+    "usage": "Mixage de précision et installations multicanales.",
+    "strengths": [
+      "Architecture coaxiale",
+      "Amplification séparée 250/150/150 W"
+    ],
+    "limitations": [
+      "Correction GLM selon équipement",
+      "Offre AP gris foncé, à l’unité"
+    ],
+    "specs": {
+      "Architecture": "Active · 3 voies · SAM",
+      "Haut-parleur": "Coaxial médium/aigu et woofers intégrés",
+      "Connexions": "XLR analogique · AES/EBU · GLM",
+      "Conditionnement": "Unité · gris foncé AP"
+    },
+    "manufacturerUrl": "https://www.genelec.com/8341a",
+    "price": {
+      "amount": 2499,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/genelec-8341-ap-351667",
+      "sourceUrl": "https://woodbrass.com/products/genelec-8341-ap-351667",
+      "offerTitle": "Genelec 8341 AP",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "dynaudio-core-7": {
+    "sub": "Actives",
+    "description": "Enceinte de référence active deux voies de la série Core, avec traitement DSP.",
+    "usage": "Mixage de proximité en studio.",
+    "strengths": [
+      "Traitement DSP intégré",
+      "Placement vertical ou horizontal selon installation"
+    ],
+    "limitations": [
+      "Enceinte vendue à l’unité",
+      "Adaptation du placement nécessaire"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies · DSP",
+      "Haut-parleur": "Grave/médium et tweeter",
+      "Connexions": "Analogique et numérique",
+      "Conditionnement": "Unité"
+    },
+    "manufacturerUrl": "https://dynaudio.fr/professional-audio/core/core-7",
+    "price": {
+      "amount": 1749,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/dynaudio-core-7-294584",
+      "sourceUrl": "https://woodbrass.com/products/dynaudio-core-7-294584",
+      "offerTitle": "Dynaudio Core 7",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "austrian-audio-oc818": {
+    "sub": "Condensateur",
+    "description": "Microphone à large membrane, plusieurs directivités et sortie secondaire pour la capsule arrière.",
+    "usage": "Voix, instruments et prises créatives.",
+    "strengths": [
+      "Capsule CKR12",
+      "Directivités programmables et double sortie"
+    ],
+    "limitations": [
+      "Alimentation 48 V",
+      "Accessoires selon le lot noir retenu"
+    ],
+    "specs": {
+      "Type": "Condensateur large membrane",
+      "Directivité": "Multiples · programmable",
+      "Connectique": "XLR · mini-XLR · 48 V",
+      "Réponse en fréquence": "20 Hz – 20 kHz"
+    },
+    "manufacturerUrl": "https://austrian.audio/product/oc818/",
+    "price": {
+      "amount": 919,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/austrian-audio-oc818-black-396257",
+      "sourceUrl": "https://woodbrass.com/products/austrian-audio-oc818-black-396257",
+      "offerTitle": "Austrian Audio OC818 Black",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "lewitt-pure-tube": {
+    "sub": "Condensateur",
+    "description": "Microphone de studio à lampe optimisé pour la voix, ici en Studio Set.",
+    "usage": "Chant et voix parlée.",
+    "strengths": [
+      "Circuit à lampe",
+      "Suspension et accessoires du Studio Set"
+    ],
+    "limitations": [
+      "Alimentation dédiée nécessaire",
+      "Offre Studio Set, distincte du Essential Set"
+    ],
+    "specs": {
+      "Type": "Condensateur à lampe",
+      "Directivité": "Cardioïde",
+      "Connectique": "Câble 7 broches vers alimentation dédiée",
+      "Conditionnement": "Studio Set · 1 microphone"
+    },
+    "manufacturerUrl": "https://www.lewitt-audio.com/fr/microphones/lct-recording/pure-tube",
+    "price": {
+      "amount": 1239,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745",
+      "sourceUrl": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745",
+      "offerTitle": "Lewitt Pure Tube Studio Set",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "royer-r-121": {
+    "sub": "Rubans",
+    "description": "Microphone à ruban passif de studio à directivité en huit.",
+    "usage": "Amplificateurs de guitare, cuivres et instruments.",
+    "strengths": [
+      "Transducteur à ruban",
+      "Captation bidirectionnelle"
+    ],
+    "limitations": [
+      "Préampli à gain adapté",
+      "Protection contre les souffles d’air directs"
+    ],
+    "specs": {
+      "Type": "Ruban passif",
+      "Directivité": "Figure en 8",
+      "Connectique": "XLR",
+      "Conditionnement": "Un microphone, pas paire appairée"
+    },
+    "manufacturerUrl": "https://www.royerlabs.com/r-121",
+    "price": {
+      "amount": 1579,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/royer-labs-r-121-153869",
+      "sourceUrl": "https://woodbrass.com/products/royer-labs-r-121-153869",
+      "offerTitle": "Royer Labs R-121",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "rode-m5-matched-pair": {
+    "sub": "Condensateur",
+    "description": "Paire appairée de microphones cardioïdes à petite membrane.",
+    "usage": "Prises stéréo acoustiques, overheads et chœurs.",
+    "strengths": [
+      "Écart de sensibilité maximal de 1 dB",
+      "Capsules 1/2 pouce"
+    ],
+    "limitations": [
+      "Alimentation fantôme nécessaire",
+      "Prix pour la paire complète"
+    ],
+    "specs": {
+      "Type": "Condensateur petite membrane",
+      "Directivité": "Cardioïde",
+      "Connectique": "XLR · P24/P48",
+      "Conditionnement": "Paire appairée · 2 microphones"
+    },
+    "manufacturerUrl": "https://rode.com/fr-fr/products/m5",
+    "price": {
+      "amount": 229.99,
+      "seller": "RØDE",
+      "url": "https://rode.com/fr-fr/products/m5",
+      "sourceUrl": "https://rode.com/fr-fr/products/m5",
+      "offerTitle": "RØDE M5 Matched Pair",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche fabricant France : paire appairée 229,99 € taxe incluse; stock à reconfirmer."
+    }
+  },
+  "novation-49-sl-mkiii": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier MIDI avec séquenceur et contrôle de logiciels et instruments externes.",
+    "usage": "Séquençage de synthétiseurs et production DAW.",
+    "strengths": [
+      "49 touches",
+      "Séquenceur et connexions CV/Gate"
+    ],
+    "limitations": [
+      "Pas de générateur sonore",
+      "Version 49 touches, pas 61"
+    ],
+    "specs": {
+      "Connexion": "USB · MIDI · CV/Gate",
+      "Commandes": "49 touches · pads · faders"
+    },
+    "manufacturerUrl": "https://novationmusic.com/products/49sl-mkiii",
+    "price": {
+      "amount": null,
+      "seller": "Soundium",
+      "url": "https://soundium.fr/products/novation-49sl-mk3",
+      "sourceUrl": "https://soundium.fr/products/novation-49sl-mk3",
+      "offerTitle": "Novation 49SL MK3",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche marchande exacte contrôlée; prix EUR affiché mais mode TTC France non confirmé indépendamment. Aucun montant publié."
+    }
+  },
+  "native-instruments-kontrol-s88-mk3": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier de contrôle 88 touches lestées avec aftertouch polyphonique.",
+    "usage": "Composition pianistique et instruments virtuels.",
+    "strengths": [
+      "Clavier Fatar à mécanique marteau",
+      "Aftertouch polyphonique et écran couleur"
+    ],
+    "limitations": [
+      "Nécessite des instruments logiciels ou matériels",
+      "Poids et encombrement importants"
+    ],
+    "specs": {
+      "Connexion": "USB-C · MIDI",
+      "Commandes": "88 touches lestées · aftertouch polyphonique"
+    },
+    "manufacturerUrl": "https://www.native-instruments.com/products/kontrol-s88?tab=learn",
+    "price": {
+      "amount": 1111,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229",
+      "sourceUrl": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229",
+      "offerTitle": "Native Instruments Kontrol S88 MK3",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "novation-launchpad-mini-mk3": {
+    "sub": "Contrôleurs de performance",
+    "description": "Contrôleur compact à grille lumineuse pour Ableton Live et MIDI.",
+    "usage": "Lancement de clips et production électronique.",
+    "strengths": [
+      "Grille 8 × 8 RGB",
+      "Format compact"
+    ],
+    "limitations": [
+      "Pas de générateur sonore",
+      "Pads sans vélocité"
+    ],
+    "specs": {
+      "Connexion": "USB MIDI",
+      "Commandes": "64 pads RGB · boutons de contrôle"
+    },
+    "manufacturerUrl": "https://support.novationmusic.com/hc/en-gb/articles/360000777685-Launchpad-Comparison",
+    "price": {
+      "amount": null,
+      "seller": "Soundium",
+      "url": "https://soundium.fr/products/novation-launchpad-mini-mk3",
+      "sourceUrl": "https://soundium.fr/products/novation-launchpad-mini-mk3",
+      "offerTitle": "Novation Launchpad Mini MK3",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche marchande exacte contrôlée; prix EUR affiché mais mode TTC France non confirmé indépendamment. Aucun montant publié."
+    }
+  },
+  "zoom-h1essential": {
+    "sub": "Portables",
+    "description": "Enregistreur stéréo portable avec microphones XY intégrés et capture 32 bits flottants.",
+    "usage": "Idées musicales et prises d’ambiance.",
+    "strengths": [
+      "Capture 32 bits flottants",
+      "Microphones stéréo intégrés"
+    ],
+    "limitations": [
+      "Pas d’entrées XLR",
+      "Carte mémoire et alimentation à prévoir"
+    ],
+    "specs": {
+      "Type": "Portable · 32 bits flottants",
+      "Pistes": "2 stéréo XY"
+    },
+    "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h1essential-handy-recorder/",
+    "price": {
+      "amount": 99,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/zoom-h1essential-388566",
+      "sourceUrl": "https://woodbrass.com/products/zoom-h1essential-388566",
+      "offerTitle": "Zoom H1essential",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "zoom-h5studio": {
+    "sub": "Portables",
+    "description": "Enregistreur portable avec microphones XY et entrées externes, enregistrement fixe ou flottant.",
+    "usage": "Instruments, répétitions et prise mobile.",
+    "strengths": [
+      "Réglages de gain physiques",
+      "Enregistrement jusqu’à 32 bits flottants"
+    ],
+    "limitations": [
+      "Carte mémoire et alimentation à prévoir",
+      "Version H5studio, pas H5 original"
+    ],
+    "specs": {
+      "Type": "Portable · 16/24 bits ou 32 bits flottants",
+      "Pistes": "4 pistes"
+    },
+    "manufacturerUrl": "https://zoomcorp.com/manuals/h5studio-fr/",
+    "price": {
+      "amount": 344,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/zoom-h5studio-408454",
+      "sourceUrl": "https://woodbrass.com/products/zoom-h5studio-408454",
+      "offerTitle": "Zoom H5studio",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Stock internet affiché."
+    }
+  },
+  "zoom-f8n-pro": {
+    "sub": "Multipistes",
+    "description": "Enregistreur de terrain professionnel à huit entrées et capture 32 bits flottants.",
+    "usage": "Captation multicanal et production audiovisuelle.",
+    "strengths": [
+      "8 entrées et 10 pistes",
+      "Timecode et doubles convertisseurs"
+    ],
+    "limitations": [
+      "Microphones et alimentation à prévoir",
+      "Format terrain"
+    ],
+    "specs": {
+      "Type": "Enregistreur de terrain · 32 bits flottants",
+      "Pistes": "10 (8 entrées + mix stéréo)"
+    },
+    "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f8npro/",
+    "price": {
+      "amount": null,
+      "seller": "Soundium",
+      "url": "https://soundium.fr/products/zoom-f8n-pro",
+      "sourceUrl": "https://soundium.fr/products/zoom-f8n-pro",
+      "offerTitle": "Zoom F8n Pro",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche marchande exacte contrôlée; prix EUR affiché mais mode TTC France non confirmé indépendamment. Aucun montant publié."
+    }
+  },
+  "tascam-dr-40xp": {
+    "sub": "Portables",
+    "description": "Enregistreur portable quatre pistes avec microphones intégrés et interface USB.",
+    "usage": "Captation mobile et répétitions.",
+    "strengths": [
+      "Enregistrement quatre pistes",
+      "Interface audio USB"
+    ],
+    "limitations": [
+      "Carte mémoire et alimentation à prévoir",
+      "Version XP, pas DR-40X"
+    ],
+    "specs": {
+      "Type": "Enregistreur portable",
+      "Pistes": "4"
+    },
+    "manufacturerUrl": "https://www.tascam.eu/fr/dr-40xp",
+    "price": {
+      "amount": 255,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/tascam-dr-40xp-433257",
+      "sourceUrl": "https://woodbrass.com/products/tascam-dr-40xp-433257",
+      "offerTitle": "Tascam DR-40XP",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  },
+  "yamaha-mg10xu": {
+    "sub": "Analogiques",
+    "description": "Console analogique compacte à effets intégrés et interface USB.",
+    "usage": "Petit studio, répétition et sonorisation compacte.",
+    "strengths": [
+      "Effets SPX",
+      "Interface USB intégrée"
+    ],
+    "limitations": [
+      "Pas de capture USB multipiste indépendante",
+      "Version XU à potentiomètres"
+    ],
+    "specs": {
+      "Architecture": "Analogique · effets · USB",
+      "Canaux": "10 entrées · USB stéréo"
+    },
+    "manufacturerUrl": "https://fr.yamaha.com/fr/business/audio/products/mixers/mg/specs.html",
+    "price": {
+      "amount": null,
+      "seller": "Soundium",
+      "url": "https://soundium.fr/products/yamaha-mg10xu",
+      "sourceUrl": "https://soundium.fr/products/yamaha-mg10xu",
+      "offerTitle": "Yamaha MG10XU",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche marchande exacte contrôlée; prix EUR affiché mais mode TTC France non confirmé indépendamment. Aucun montant publié."
+    }
+  },
+  "audient-asp880": {
+    "sub": "Extensions numériques",
+    "description": "Extension huit préamplis avec conversion A/N et sorties numériques.",
+    "usage": "Augmenter les entrées micro d’une interface.",
+    "strengths": [
+      "8 préamplis et accès aux inserts",
+      "Impédance variable et filtres passe-haut"
+    ],
+    "limitations": [
+      "Conversion N/A non incluse",
+      "Interface hôte avec entrée numérique requise"
+    ],
+    "specs": {
+      "Conversion": "8 canaux A/N",
+      "Numérique": "ADAT · AES/S/PDIF",
+      "Préamplis": "8"
+    },
+    "manufacturerUrl": "https://docs.audient.com/fr/asp880/overview/",
+    "price": {
+      "amount": 949,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/audient-asp-880-173192",
+      "sourceUrl": "https://woodbrass.com/products/audient-asp-880-173192",
+      "offerTitle": "Audient ASP 880",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche marchande exacte, prix EUR affiché et offre neuve contrôlés le 03/12/2026. Disponibilité immédiate non confirmée."
+    }
+  }
+}

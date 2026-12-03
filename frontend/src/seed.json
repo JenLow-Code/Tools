@@ -5317,6 +5317,1264 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/ferrofish-pulse8-ae.webp",
       "materialImageCredit": "Ferrofish / Thomann"
+    },
+    {
+      "id": "arturia-minifuse-1",
+      "brand": "Arturia",
+      "model": "MiniFuse 1",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Interface USB-C compacte pour une source micro, ligne ou instrument.",
+      "usage": "Prise de voix et instruments en home studio.",
+      "strengths": [
+        "Monitoring direct",
+        "Loopback stéréo et hub USB"
+      ],
+      "limitations": [
+        "Un seul préampli",
+        "Finition noire pour cette offre"
+      ],
+      "specs": {
+        "Connexion": "USB-C (USB 2.0)",
+        "Entrées / sorties": "1 analogique / 2 ligne",
+        "Préamplis": "1 · gain 56 dB",
+        "Numérique": "Jusqu’à 192 kHz"
+      },
+      "manufacturerUrl": "https://www.arturia.com/fr/products/audio/minifuse/minifuse-1",
+      "sources": [
+        {
+          "label": "Arturia — fiche fabricant",
+          "url": "https://www.arturia.com/fr/products/audio/minifuse/minifuse-1"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/arturia-minifuse-1-black-354162"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/arturia-minifuse-1-black-354162"
+        }
+      ],
+      "image": "/assets/products/arturia-minifuse-1.png",
+      "images": [
+        "/assets/products/arturia-minifuse-1.png"
+      ],
+      "imageCredit": "Arturia / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/7e4771bfab68f9ddc67ea5d3d2004bb32f863fe1_OAR_MINIFUSE1_BK_4dad19c5-fa5d-4466-943c-f25f10f8ade8.png?height=1200&pad_color=ffffff&v=1796320062&width=1200",
+        "page": "https://woodbrass.com/products/arturia-minifuse-1-black-354162"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/arturia-minifuse-1.webp",
+      "materialImageCredit": "Arturia / Woodbrass"
+    },
+    {
+      "id": "ik-multimedia-axe-i-o",
+      "brand": "IK Multimedia",
+      "model": "AXE I/O",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Interface dédiée à l’enregistrement de guitare avec adaptation d’impédance et sortie de réamplification.",
+      "usage": "Guitare, basse et prises de son.",
+      "strengths": [
+        "Circuit Z-TONE",
+        "Sortie ampli dédiée"
+      ],
+      "limitations": [
+        "Alimentation externe",
+        "Modèle AXE I/O, pas AXE I/O One"
+      ],
+      "specs": {
+        "Connexion": "USB 2.0 Type B",
+        "Entrées / sorties": "2 × 5",
+        "Préamplis": "2 entrées combo",
+        "Numérique": "24 bits / 192 kHz · MIDI"
+      },
+      "manufacturerUrl": "https://ikmultimedia.com/fr/products/e-s-axe?pkey=axe-io",
+      "sources": [
+        {
+          "label": "IK Multimedia — fiche fabricant",
+          "url": "https://ikmultimedia.com/fr/products/e-s-axe?pkey=axe-io"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628"
+        }
+      ],
+      "image": "/assets/products/ik-multimedia-axe-i-o.png",
+      "images": [
+        "/assets/products/ik-multimedia-axe-i-o.png"
+      ],
+      "imageCredit": "IK Multimedia / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/9c826f8b2e2e6edaa60497ef19fa4c66b7ae4f4f_2245294K16003.jpg?height=1200&pad_color=ffffff&v=1795954137&width=1200",
+        "page": "https://woodbrass.com/products/ik-multimedia-axe-i-o-301628"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/ik-multimedia-axe-i-o.webp",
+      "materialImageCredit": "IK Multimedia / Woodbrass"
+    },
+    {
+      "id": "behringer-umc22",
+      "brand": "Behringer",
+      "model": "UMC22",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Interface compacte avec entrée micro et entrée instrument séparée.",
+      "usage": "Premiers enregistrements et maquettes.",
+      "strengths": [
+        "Préampli de conception Midas",
+        "Monitoring direct"
+      ],
+      "limitations": [
+        "Échantillonnage limité à 48 kHz",
+        "Un préampli micro"
+      ],
+      "specs": {
+        "Connexion": "USB type B",
+        "Entrées / sorties": "2 × 2",
+        "Préamplis": "1 · 48 V commutable",
+        "Numérique": "32 / 44,1 / 48 kHz"
+      },
+      "manufacturerUrl": "https://www.behringer.com/fr/products/0805-AAJ",
+      "sources": [
+        {
+          "label": "Behringer — fiche fabricant",
+          "url": "https://www.behringer.com/fr/products/0805-AAJ"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237"
+        }
+      ],
+      "image": "/assets/products/behringer-umc22.png",
+      "images": [
+        "/assets/products/behringer-umc22.png"
+      ],
+      "imageCredit": "Behringer / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/e0628f6b3a674900df94e05a920582affb69115a_BEHRINGER_UMC22.jpg?height=1200&pad_color=ffffff&v=1795949424&width=1200",
+        "page": "https://woodbrass.com/products/behringer-u-phoria-umc22-172237"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/behringer-umc22.webp",
+      "materialImageCredit": "Behringer / Woodbrass"
+    },
+    {
+      "id": "cranborne-audio-500r8",
+      "brand": "Cranborne Audio",
+      "model": "500R8",
+      "category": "interfaces",
+      "sub": "Rack",
+      "description": "Rack série 500 intégrant une interface multicanal et une sommation analogique.",
+      "usage": "Studio hybride et intégration de modules 500.",
+      "strengths": [
+        "8 emplacements série 500",
+        "Interface USB 28 × 30"
+      ],
+      "limitations": [
+        "Modules vendus séparément",
+        "Format rack"
+      ],
+      "specs": {
+        "Connexion": "USB",
+        "Entrées / sorties": "28 × 30 (USB)",
+        "Préamplis": "Selon modules installés",
+        "Numérique": "ADAT · S/PDIF"
+      },
+      "manufacturerUrl": "https://www.cranborne-audio.com/500r8",
+      "sources": [
+        {
+          "label": "Cranborne Audio — fiche fabricant",
+          "url": "https://www.cranborne-audio.com/500r8"
+        },
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/cranborne_audio_500r8.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/cranborne-audio-500r8-353074"
+        }
+      ],
+      "image": "/assets/products/cranborne-audio-500r8.png",
+      "images": [
+        "/assets/products/cranborne-audio-500r8.png"
+      ],
+      "imageCredit": "Cranborne Audio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/22fee30f1f04efd97b4ad4d1f34db3952c647bea_CRANBORNE_500R8.jpg?height=1200&pad_color=ffffff&v=1795966095&width=1200",
+        "page": "https://woodbrass.com/products/cranborne-audio-500r8-353074"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/cranborne-audio-500r8.webp",
+      "materialImageCredit": "Cranborne Audio / Woodbrass"
+    },
+    {
+      "id": "rode-rodecaster-duo",
+      "brand": "RØDE",
+      "model": "RØDECaster Duo",
+      "category": "interfaces",
+      "sub": "USB",
+      "description": "Station de production audio compacte avec mixage, traitement et enregistrement intégrés.",
+      "usage": "Podcast, streaming et voix.",
+      "strengths": [
+        "Deux préamplis Revolution",
+        "Récepteur sans fil RØDE Series IV"
+      ],
+      "limitations": [
+        "Deux entrées analogiques combo",
+        "Configuration de routage à adapter"
+      ],
+      "specs": {
+        "Connexion": "Deux USB-C · réseau · Bluetooth",
+        "Entrées / sorties": "2 combo micro/ligne/instrument",
+        "Préamplis": "2 · gain jusqu’à 76 dB",
+        "Numérique": "Enregistrement microSD / USB"
+      },
+      "manufacturerUrl": "https://rode.com/fr-fr/products/rodecaster-duo",
+      "sources": [
+        {
+          "label": "RØDE — fiche fabricant",
+          "url": "https://rode.com/fr-fr/products/rodecaster-duo"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601"
+        }
+      ],
+      "image": "/assets/products/rode-rodecaster-duo.png",
+      "images": [
+        "/assets/products/rode-rodecaster-duo.png"
+      ],
+      "imageCredit": "RØDE / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/b9c3cf4fc3bd9536b218b8e375b14ffa9ba947d5_1RODE_R100401.jpg?height=1200&pad_color=ffffff&v=1795990389&width=1200",
+        "page": "https://woodbrass.com/products/rode-x-x-rodecaster-duo-377601"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/rode-rodecaster-duo.webp",
+      "materialImageCredit": "RØDE / Woodbrass"
+    },
+    {
+      "id": "hedd-heddphone-d1",
+      "brand": "HEDD",
+      "model": "HEDDphone D1",
+      "category": "casques",
+      "sub": "Ouverts",
+      "description": "Casque dynamique ouvert à membrane en carbone mince.",
+      "usage": "Mixage et écoute critique.",
+      "strengths": [
+        "Membrane Thin-Ply Carbon",
+        "Câble détachable"
+      ],
+      "limitations": [
+        "Conception ouverte non isolante",
+        "Pas d’amplification intégrée"
+      ],
+      "specs": {
+        "Conception": "Ouvert, circum-aural, dynamique",
+        "Impédance": "32 Ω",
+        "Connectique": "Jack 3,5 mm · adaptateur 6,35 mm",
+        "Réponse en fréquence": "5 Hz – 40 kHz"
+      },
+      "manufacturerUrl": "https://hedd.audio/products/heddphone-d1",
+      "sources": [
+        {
+          "label": "HEDD — fiche fabricant",
+          "url": "https://hedd.audio/products/heddphone-d1"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/hedd-heddphone-d1-429527"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/hedd-heddphone-d1-429527"
+        }
+      ],
+      "image": "/assets/products/hedd-heddphone-d1.png",
+      "images": [
+        "/assets/products/hedd-heddphone-d1.png"
+      ],
+      "imageCredit": "HEDD / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/7ff7715825c20348f68557cda12dc26016f12259_HEDD_PHONED1.jpg?height=1200&pad_color=ffffff&v=1795980807&width=1200",
+        "page": "https://woodbrass.com/products/hedd-heddphone-d1-429527"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/hedd-heddphone-d1.webp",
+      "materialImageCredit": "HEDD / Woodbrass"
+    },
+    {
+      "id": "austrian-audio-full-score-one",
+      "brand": "Austrian Audio",
+      "model": "Full Score one",
+      "category": "casques",
+      "sub": "Amplificateurs",
+      "description": "Amplificateur casque analogique discret doté d’un traitement des transitoires commutable.",
+      "usage": "Écoute de contrôle, mixage et mastering.",
+      "strengths": [
+        "Circuit analogique discret",
+        "Sorties casque jack et XLR 4 broches"
+      ],
+      "limitations": [
+        "Pas de conversion numérique",
+        "Source ligne externe nécessaire"
+      ],
+      "specs": {
+        "Conception": "Amplificateur casque analogique",
+        "Impédance": "Charge recommandée 10–600 Ω",
+        "Connectique": "Entrées XLR/RCA · sorties 2 × jack 6,35 mm et XLR 4"
+      },
+      "manufacturerUrl": "https://austrian.audio/product/fullscoreone/",
+      "sources": [
+        {
+          "label": "Austrian Audio — fiche fabricant",
+          "url": "https://austrian.audio/product/fullscoreone/"
+        },
+        {
+          "label": "Fiche marchande — Austrian Audio",
+          "url": "https://shop.austrian.audio/en/products/full-score-one-int-headphone-amplifier"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/austrian-audio-full-score-one"
+        }
+      ],
+      "image": "/assets/products/austrian-audio-full-score-one.png",
+      "images": [
+        "/assets/products/austrian-audio-full-score-one.png"
+      ],
+      "imageCredit": "Austrian Audio / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/austrian-audio-full-score-one-hero.jpg?v=1778058881&width=1200",
+        "page": "https://soundium.fr/products/austrian-audio-full-score-one"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/austrian-audio-full-score-one.webp",
+      "materialImageCredit": "Austrian Audio / Soundium"
+    },
+    {
+      "id": "adam-audio-a7v",
+      "brand": "ADAM Audio",
+      "model": "A7V",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur de proximité actif deux voies avec traitement numérique intégré.",
+      "usage": "Production et mixage.",
+      "strengths": [
+        "Woofer 7 pouces",
+        "Tweeter X-ART et réglages DSP"
+      ],
+      "limitations": [
+        "Acoustique de pièce à traiter",
+        "Prix pour une enceinte noire"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies · DSP",
+        "Haut-parleur": "7 pouces + X-ART",
+        "Connexions": "XLR · RCA",
+        "Conditionnement": "Unité, noire"
+      },
+      "manufacturerUrl": "https://www.adam-audio.com/fr/serie-a/a7v/",
+      "sources": [
+        {
+          "label": "ADAM Audio — fiche fabricant",
+          "url": "https://www.adam-audio.com/fr/serie-a/a7v/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/adam-audio-a7v-361493"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/adam-audio-a7v-361493"
+        }
+      ],
+      "image": "/assets/products/adam-audio-a7v.png",
+      "images": [
+        "/assets/products/adam-audio-a7v.png"
+      ],
+      "imageCredit": "ADAM Audio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/d3d382ad8098d6fdd4ab54e97aba1f373138c4e5_RAD_A7V_1.jpg?height=1200&pad_color=ffffff&v=1796227404&width=1200",
+        "page": "https://woodbrass.com/products/adam-audio-a7v-361493"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/adam-audio-a7v.webp",
+      "materialImageCredit": "ADAM Audio / Woodbrass"
+    },
+    {
+      "id": "focal-twin6-st6",
+      "brand": "Focal",
+      "model": "Twin6 ST6",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif 2,5 voies à double woofer et tweeter béryllium.",
+      "usage": "Mixage de proximité et contrôle en mode Focus.",
+      "strengths": [
+        "Deux woofers à membrane W",
+        "Mode Focus et filtres de placement"
+      ],
+      "limitations": [
+        "Encombrement et poids de 22 kg",
+        "Prix par enceinte"
+      ],
+      "specs": {
+        "Architecture": "Active · 2,5 voies",
+        "Haut-parleur": "2 × 6,5 pouces + tweeter 1 pouce",
+        "Connexions": "XLR symétrique",
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "40 Hz – 40 kHz (±3 dB, mode normal)"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/twin6",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/twin6"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-twin-6-st6-365916"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-twin-6-st6-365916"
+        }
+      ],
+      "image": "/assets/products/focal-twin6-st6.png",
+      "images": [
+        "/assets/products/focal-twin6-st6.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/52e7611b2305a72f8dd5f3ba506fb3bd68f10498_RFC_TWIN6BE2021_1.jpg?height=1200&pad_color=ffffff&v=1795980835&width=1200",
+        "page": "https://woodbrass.com/products/focal-twin-6-st6-365916"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-twin6-st6.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "neumann-kh-310-ii",
+      "brand": "Neumann",
+      "model": "KH 310 II",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur professionnel trois voies de deuxième génération avec traitement DSP et correction MA 1.",
+      "usage": "Mixage, mastering et production immersive.",
+      "strengths": [
+        "DSP 32 bits",
+        "Entrées analogique et AES3 coaxiale"
+      ],
+      "limitations": [
+        "Offre illustrée : enceinte droite R",
+        "Acheter une gauche et une droite pour une paire"
+      ],
+      "specs": {
+        "Architecture": "Active · 3 voies · DSP",
+        "Haut-parleur": "Grave, médium et aigu séparés",
+        "Connexions": "Analogique · AES3 coaxiale",
+        "Conditionnement": "Unité, droite R"
+      },
+      "manufacturerUrl": "https://newsroom.neumann.com/neumann-enrichit-sa-gamme-de-moniteurs-trois-voies-avec-les-kh-310-ii-et-kh-350-lpf4uv",
+      "sources": [
+        {
+          "label": "Neumann — fiche fabricant",
+          "url": "https://newsroom.neumann.com/neumann-enrichit-sa-gamme-de-moniteurs-trois-voies-avec-les-kh-310-ii-et-kh-350-lpf4uv"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923"
+        }
+      ],
+      "image": "/assets/products/neumann-kh-310-ii.png",
+      "images": [
+        "/assets/products/neumann-kh-310-ii.png"
+      ],
+      "imageCredit": "Neumann / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/afbd1d13257799d44e4983c771234407fccf9253_KH_310_II_L_ViewRight_Neumann_Studio_Monitor_MR.jpg?height=1200&pad_color=ffffff&v=1795925800&width=1200",
+        "page": "https://woodbrass.com/products/neumann-kh-310-ii-r-436923"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/neumann-kh-310-ii.webp",
+      "materialImageCredit": "Neumann / Woodbrass"
+    },
+    {
+      "id": "genelec-8341a",
+      "brand": "Genelec",
+      "model": "8341A",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur coaxial trois voies à traitement SAM, compatible GLM.",
+      "usage": "Mixage de précision et installations multicanales.",
+      "strengths": [
+        "Architecture coaxiale",
+        "Amplification séparée 250/150/150 W"
+      ],
+      "limitations": [
+        "Correction GLM selon équipement",
+        "Offre AP gris foncé, à l’unité"
+      ],
+      "specs": {
+        "Architecture": "Active · 3 voies · SAM",
+        "Haut-parleur": "Coaxial médium/aigu et woofers intégrés",
+        "Connexions": "XLR analogique · AES/EBU · GLM",
+        "Conditionnement": "Unité · gris foncé AP"
+      },
+      "manufacturerUrl": "https://www.genelec.com/8341a",
+      "sources": [
+        {
+          "label": "Genelec — fiche fabricant",
+          "url": "https://www.genelec.com/8341a"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/genelec-8341-ap-351667"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/genelec-8341-ap-351667"
+        }
+      ],
+      "image": "/assets/products/genelec-8341a.png",
+      "images": [
+        "/assets/products/genelec-8341a.png"
+      ],
+      "imageCredit": "Genelec / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/5317872cd479d71f16f61526e1624fe9f7caca16_GENELEC_8341_AP.jpg?height=1200&pad_color=ffffff&v=1795973566&width=1200",
+        "page": "https://woodbrass.com/products/genelec-8341-ap-351667"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/genelec-8341a.webp",
+      "materialImageCredit": "Genelec / Woodbrass"
+    },
+    {
+      "id": "dynaudio-core-7",
+      "brand": "Dynaudio",
+      "model": "Core 7",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Enceinte de référence active deux voies de la série Core, avec traitement DSP.",
+      "usage": "Mixage de proximité en studio.",
+      "strengths": [
+        "Traitement DSP intégré",
+        "Placement vertical ou horizontal selon installation"
+      ],
+      "limitations": [
+        "Enceinte vendue à l’unité",
+        "Adaptation du placement nécessaire"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies · DSP",
+        "Haut-parleur": "Grave/médium et tweeter",
+        "Connexions": "Analogique et numérique",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://dynaudio.fr/professional-audio/core/core-7",
+      "sources": [
+        {
+          "label": "Dynaudio — fiche fabricant",
+          "url": "https://dynaudio.fr/professional-audio/core/core-7"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/dynaudio-core-7-294584"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/dynaudio-core-7-294584"
+        }
+      ],
+      "image": "/assets/products/dynaudio-core-7.png",
+      "images": [
+        "/assets/products/dynaudio-core-7.png"
+      ],
+      "imageCredit": "Dynaudio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/d9e1c41d6b9776b0a09c007651ad74d4c5a3bf07_DYNAUDIO_CORE7.jpg?height=1200&pad_color=ffffff&v=1795980847&width=1200",
+        "page": "https://woodbrass.com/products/dynaudio-core-7-294584"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/dynaudio-core-7.webp",
+      "materialImageCredit": "Dynaudio / Woodbrass"
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "brand": "Austrian Audio",
+      "model": "OC818",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone à large membrane, plusieurs directivités et sortie secondaire pour la capsule arrière.",
+      "usage": "Voix, instruments et prises créatives.",
+      "strengths": [
+        "Capsule CKR12",
+        "Directivités programmables et double sortie"
+      ],
+      "limitations": [
+        "Alimentation 48 V",
+        "Accessoires selon le lot noir retenu"
+      ],
+      "specs": {
+        "Type": "Condensateur large membrane",
+        "Directivité": "Multiples · programmable",
+        "Connectique": "XLR · mini-XLR · 48 V",
+        "Réponse en fréquence": "20 Hz – 20 kHz"
+      },
+      "manufacturerUrl": "https://austrian.audio/product/oc818/",
+      "sources": [
+        {
+          "label": "Austrian Audio — fiche fabricant",
+          "url": "https://austrian.audio/product/oc818/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/austrian-audio-oc818-black-396257"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/austrian-audio-oc818-black-396257"
+        }
+      ],
+      "image": "/assets/products/austrian-audio-oc818.png",
+      "images": [
+        "/assets/products/austrian-audio-oc818.png"
+      ],
+      "imageCredit": "Austrian Audio / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/d44d091745077424bf9aabf20fc5ca517e2fc820_AUSTRIAN_OC818_BLACK.jpg?height=1200&pad_color=ffffff&v=1795912010&width=1200",
+        "page": "https://woodbrass.com/products/austrian-audio-oc818-black-396257"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/austrian-audio-oc818.webp",
+      "materialImageCredit": "Austrian Audio / Woodbrass"
+    },
+    {
+      "id": "lewitt-pure-tube",
+      "brand": "LEWITT",
+      "model": "PURE TUBE",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Microphone de studio à lampe optimisé pour la voix, ici en Studio Set.",
+      "usage": "Chant et voix parlée.",
+      "strengths": [
+        "Circuit à lampe",
+        "Suspension et accessoires du Studio Set"
+      ],
+      "limitations": [
+        "Alimentation dédiée nécessaire",
+        "Offre Studio Set, distincte du Essential Set"
+      ],
+      "specs": {
+        "Type": "Condensateur à lampe",
+        "Directivité": "Cardioïde",
+        "Connectique": "Câble 7 broches vers alimentation dédiée",
+        "Conditionnement": "Studio Set · 1 microphone"
+      },
+      "manufacturerUrl": "https://www.lewitt-audio.com/fr/microphones/lct-recording/pure-tube",
+      "sources": [
+        {
+          "label": "LEWITT — fiche fabricant",
+          "url": "https://www.lewitt-audio.com/fr/microphones/lct-recording/pure-tube"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745"
+        }
+      ],
+      "image": "/assets/products/lewitt-pure-tube.png",
+      "images": [
+        "/assets/products/lewitt-pure-tube.png"
+      ],
+      "imageCredit": "LEWITT / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/df6d51b6a4f99b91752f4b5c827bc19fcb5d90a5_1LEWITT_PURETUBE.jpg?height=1200&pad_color=ffffff&v=1795961402&width=1200",
+        "page": "https://woodbrass.com/products/lewitt-pure-tube-studio-set-377745"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/lewitt-pure-tube.webp",
+      "materialImageCredit": "LEWITT / Woodbrass"
+    },
+    {
+      "id": "royer-r-121",
+      "brand": "Royer",
+      "model": "R-121",
+      "category": "microphones",
+      "sub": "Rubans",
+      "description": "Microphone à ruban passif de studio à directivité en huit.",
+      "usage": "Amplificateurs de guitare, cuivres et instruments.",
+      "strengths": [
+        "Transducteur à ruban",
+        "Captation bidirectionnelle"
+      ],
+      "limitations": [
+        "Préampli à gain adapté",
+        "Protection contre les souffles d’air directs"
+      ],
+      "specs": {
+        "Type": "Ruban passif",
+        "Directivité": "Figure en 8",
+        "Connectique": "XLR",
+        "Conditionnement": "Un microphone, pas paire appairée"
+      },
+      "manufacturerUrl": "https://www.royerlabs.com/r-121",
+      "sources": [
+        {
+          "label": "Royer — fiche fabricant",
+          "url": "https://www.royerlabs.com/r-121"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/royer-labs-r-121-153869"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/royer-labs-r-121-153869"
+        }
+      ],
+      "image": "/assets/products/royer-r-121.png",
+      "images": [
+        "/assets/products/royer-r-121.png"
+      ],
+      "imageCredit": "Royer / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/c8bada76a3e7b59f5c7630082f32f9f655e707e1_ROYER_ROY_R121.jpg?height=1200&pad_color=ffffff&v=1795928207&width=1200",
+        "page": "https://woodbrass.com/products/royer-labs-r-121-153869"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/royer-r-121.webp",
+      "materialImageCredit": "Royer / Woodbrass"
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "brand": "RØDE",
+      "model": "M5 Matched Pair",
+      "category": "microphones",
+      "sub": "Condensateur",
+      "description": "Paire appairée de microphones cardioïdes à petite membrane.",
+      "usage": "Prises stéréo acoustiques, overheads et chœurs.",
+      "strengths": [
+        "Écart de sensibilité maximal de 1 dB",
+        "Capsules 1/2 pouce"
+      ],
+      "limitations": [
+        "Alimentation fantôme nécessaire",
+        "Prix pour la paire complète"
+      ],
+      "specs": {
+        "Type": "Condensateur petite membrane",
+        "Directivité": "Cardioïde",
+        "Connectique": "XLR · P24/P48",
+        "Conditionnement": "Paire appairée · 2 microphones"
+      },
+      "manufacturerUrl": "https://rode.com/fr-fr/products/m5",
+      "sources": [
+        {
+          "label": "RØDE — fiche fabricant",
+          "url": "https://rode.com/fr-fr/products/m5"
+        },
+        {
+          "label": "Fiche marchande — RØDE",
+          "url": "https://rode.com/fr-fr/products/m5"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/rode-m5-mp"
+        }
+      ],
+      "image": "/assets/products/rode-m5-matched-pair.png",
+      "images": [
+        "/assets/products/rode-m5-matched-pair.png"
+      ],
+      "imageCredit": "RØDE / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/rode-m5-mp-hero.jpg?v=1782146529&width=1200",
+        "page": "https://soundium.fr/products/rode-m5-mp"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/rode-m5-matched-pair.webp",
+      "materialImageCredit": "RØDE / Soundium"
+    },
+    {
+      "id": "novation-49-sl-mkiii",
+      "brand": "Novation",
+      "model": "49 SL MkIII",
+      "category": "midi",
+      "sub": "Claviers maîtres",
+      "description": "Clavier MIDI avec séquenceur et contrôle de logiciels et instruments externes.",
+      "usage": "Séquençage de synthétiseurs et production DAW.",
+      "strengths": [
+        "49 touches",
+        "Séquenceur et connexions CV/Gate"
+      ],
+      "limitations": [
+        "Pas de générateur sonore",
+        "Version 49 touches, pas 61"
+      ],
+      "specs": {
+        "Connexion": "USB · MIDI · CV/Gate",
+        "Commandes": "49 touches · pads · faders"
+      },
+      "manufacturerUrl": "https://novationmusic.com/products/49sl-mkiii",
+      "sources": [
+        {
+          "label": "Novation — fiche fabricant",
+          "url": "https://novationmusic.com/products/49sl-mkiii"
+        },
+        {
+          "label": "Fiche marchande — Soundium",
+          "url": "https://soundium.fr/products/novation-49sl-mk3"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/novation-49sl-mk3"
+        }
+      ],
+      "image": "/assets/products/novation-49-sl-mkiii.png",
+      "images": [
+        "/assets/products/novation-49-sl-mkiii.png"
+      ],
+      "imageCredit": "Novation / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/1438408_1.jpg?v=1756724389&width=1200",
+        "page": "https://soundium.fr/products/novation-49sl-mk3"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/novation-49-sl-mkiii.webp",
+      "materialImageCredit": "Novation / Soundium"
+    },
+    {
+      "id": "native-instruments-kontrol-s88-mk3",
+      "brand": "Native Instruments",
+      "model": "Kontrol S88 MK3",
+      "category": "midi",
+      "sub": "Claviers maîtres",
+      "description": "Clavier de contrôle 88 touches lestées avec aftertouch polyphonique.",
+      "usage": "Composition pianistique et instruments virtuels.",
+      "strengths": [
+        "Clavier Fatar à mécanique marteau",
+        "Aftertouch polyphonique et écran couleur"
+      ],
+      "limitations": [
+        "Nécessite des instruments logiciels ou matériels",
+        "Poids et encombrement importants"
+      ],
+      "specs": {
+        "Connexion": "USB-C · MIDI",
+        "Commandes": "88 touches lestées · aftertouch polyphonique"
+      },
+      "manufacturerUrl": "https://www.native-instruments.com/products/kontrol-s88?tab=learn",
+      "sources": [
+        {
+          "label": "Native Instruments — fiche fabricant",
+          "url": "https://www.native-instruments.com/products/kontrol-s88?tab=learn"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229"
+        }
+      ],
+      "image": "/assets/products/native-instruments-kontrol-s88-mk3.png",
+      "images": [
+        "/assets/products/native-instruments-kontrol-s88-mk3.png"
+      ],
+      "imageCredit": "Native Instruments / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/c3f53db79037b136c9832ec44a81f70518dd134f_NATIVE_S88_MK3.jpg?height=1200&pad_color=ffffff&v=1795970999&width=1200",
+        "page": "https://woodbrass.com/products/native-instruments-kontrol-s88-mk3-378229"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/native-instruments-kontrol-s88-mk3.webp",
+      "materialImageCredit": "Native Instruments / Woodbrass"
+    },
+    {
+      "id": "novation-launchpad-mini-mk3",
+      "brand": "Novation",
+      "model": "Launchpad Mini MK3",
+      "category": "midi",
+      "sub": "Contrôleurs de performance",
+      "description": "Contrôleur compact à grille lumineuse pour Ableton Live et MIDI.",
+      "usage": "Lancement de clips et production électronique.",
+      "strengths": [
+        "Grille 8 × 8 RGB",
+        "Format compact"
+      ],
+      "limitations": [
+        "Pas de générateur sonore",
+        "Pads sans vélocité"
+      ],
+      "specs": {
+        "Connexion": "USB MIDI",
+        "Commandes": "64 pads RGB · boutons de contrôle"
+      },
+      "manufacturerUrl": "https://support.novationmusic.com/hc/en-gb/articles/360000777685-Launchpad-Comparison",
+      "sources": [
+        {
+          "label": "Novation — fiche fabricant",
+          "url": "https://support.novationmusic.com/hc/en-gb/articles/360000777685-Launchpad-Comparison"
+        },
+        {
+          "label": "Fiche marchande — Soundium",
+          "url": "https://soundium.fr/products/novation-launchpad-mini-mk3"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/novation-launchpad-mini-mk3"
+        }
+      ],
+      "image": "/assets/products/novation-launchpad-mini-mk3.png",
+      "images": [
+        "/assets/products/novation-launchpad-mini-mk3.png"
+      ],
+      "imageCredit": "Novation / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/novation-launchpad-mini-mk3-2.jpg?v=1756722488&width=1200",
+        "page": "https://soundium.fr/products/novation-launchpad-mini-mk3"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/novation-launchpad-mini-mk3.webp",
+      "materialImageCredit": "Novation / Soundium"
+    },
+    {
+      "id": "zoom-h1essential",
+      "brand": "Zoom",
+      "model": "H1essential",
+      "category": "enregistreurs",
+      "sub": "Portables",
+      "description": "Enregistreur stéréo portable avec microphones XY intégrés et capture 32 bits flottants.",
+      "usage": "Idées musicales et prises d’ambiance.",
+      "strengths": [
+        "Capture 32 bits flottants",
+        "Microphones stéréo intégrés"
+      ],
+      "limitations": [
+        "Pas d’entrées XLR",
+        "Carte mémoire et alimentation à prévoir"
+      ],
+      "specs": {
+        "Type": "Portable · 32 bits flottants",
+        "Pistes": "2 stéréo XY"
+      },
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h1essential-handy-recorder/",
+      "sources": [
+        {
+          "label": "Zoom — fiche fabricant",
+          "url": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h1essential-handy-recorder/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/zoom-h1essential-388566"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/zoom-h1essential-388566"
+        }
+      ],
+      "image": "/assets/products/zoom-h1essential.png",
+      "images": [
+        "/assets/products/zoom-h1essential.png"
+      ],
+      "imageCredit": "Zoom / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/9b43f2f172f594ff4091a7a310c6d3285120d1ab_ZOOM_H1E.jpg?height=1200&pad_color=ffffff&v=1795925896&width=1200",
+        "page": "https://woodbrass.com/products/zoom-h1essential-388566"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zoom-h1essential.webp",
+      "materialImageCredit": "Zoom / Woodbrass"
+    },
+    {
+      "id": "zoom-h5studio",
+      "brand": "Zoom",
+      "model": "H5studio",
+      "category": "enregistreurs",
+      "sub": "Portables",
+      "description": "Enregistreur portable avec microphones XY et entrées externes, enregistrement fixe ou flottant.",
+      "usage": "Instruments, répétitions et prise mobile.",
+      "strengths": [
+        "Réglages de gain physiques",
+        "Enregistrement jusqu’à 32 bits flottants"
+      ],
+      "limitations": [
+        "Carte mémoire et alimentation à prévoir",
+        "Version H5studio, pas H5 original"
+      ],
+      "specs": {
+        "Type": "Portable · 16/24 bits ou 32 bits flottants",
+        "Pistes": "4 pistes"
+      },
+      "manufacturerUrl": "https://zoomcorp.com/manuals/h5studio-fr/",
+      "sources": [
+        {
+          "label": "Zoom — fiche fabricant",
+          "url": "https://zoomcorp.com/manuals/h5studio-fr/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/zoom-h5studio-408454"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/zoom-h5studio"
+        }
+      ],
+      "image": "/assets/products/zoom-h5studio.png",
+      "images": [
+        "/assets/products/zoom-h5studio.png"
+      ],
+      "imageCredit": "Zoom / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/1877793-reg_2.jpg?v=1756131950&width=1200",
+        "page": "https://soundium.fr/products/zoom-h5studio"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zoom-h5studio.webp",
+      "materialImageCredit": "Zoom / Soundium"
+    },
+    {
+      "id": "zoom-f8n-pro",
+      "brand": "Zoom",
+      "model": "F8n Pro",
+      "category": "enregistreurs",
+      "sub": "Multipistes",
+      "description": "Enregistreur de terrain professionnel à huit entrées et capture 32 bits flottants.",
+      "usage": "Captation multicanal et production audiovisuelle.",
+      "strengths": [
+        "8 entrées et 10 pistes",
+        "Timecode et doubles convertisseurs"
+      ],
+      "limitations": [
+        "Microphones et alimentation à prévoir",
+        "Format terrain"
+      ],
+      "specs": {
+        "Type": "Enregistreur de terrain · 32 bits flottants",
+        "Pistes": "10 (8 entrées + mix stéréo)"
+      },
+      "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f8npro/",
+      "sources": [
+        {
+          "label": "Zoom — fiche fabricant",
+          "url": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f8npro/"
+        },
+        {
+          "label": "Fiche marchande — Soundium",
+          "url": "https://soundium.fr/products/zoom-f8n-pro"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/zoom-f8n-pro"
+        }
+      ],
+      "image": "/assets/products/zoom-f8n-pro.png",
+      "images": [
+        "/assets/products/zoom-f8n-pro.png"
+      ],
+      "imageCredit": "Zoom / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/1646384722_1692954.jpg?v=1745020978&width=1200",
+        "page": "https://soundium.fr/products/zoom-f8n-pro"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zoom-f8n-pro.webp",
+      "materialImageCredit": "Zoom / Soundium"
+    },
+    {
+      "id": "tascam-dr-40xp",
+      "brand": "Tascam",
+      "model": "DR-40XP",
+      "category": "enregistreurs",
+      "sub": "Portables",
+      "description": "Enregistreur portable quatre pistes avec microphones intégrés et interface USB.",
+      "usage": "Captation mobile et répétitions.",
+      "strengths": [
+        "Enregistrement quatre pistes",
+        "Interface audio USB"
+      ],
+      "limitations": [
+        "Carte mémoire et alimentation à prévoir",
+        "Version XP, pas DR-40X"
+      ],
+      "specs": {
+        "Type": "Enregistreur portable",
+        "Pistes": "4"
+      },
+      "manufacturerUrl": "https://www.tascam.eu/fr/dr-40xp",
+      "sources": [
+        {
+          "label": "Tascam — fiche fabricant",
+          "url": "https://www.tascam.eu/fr/dr-40xp"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/tascam-dr-40xp-433257"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/tascam-dr-40xp-433257"
+        }
+      ],
+      "image": "/assets/products/tascam-dr-40xp.png",
+      "images": [
+        "/assets/products/tascam-dr-40xp.png"
+      ],
+      "imageCredit": "Tascam / Woodbrass",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/9af32f82813d764ed69fc7224ff27f6c4ee64c85_TASCAM_DR040XP.jpg?height=1200&pad_color=ffffff&v=1795956694&width=1200",
+        "page": "https://woodbrass.com/products/tascam-dr-40xp-433257"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/tascam-dr-40xp.webp",
+      "materialImageCredit": "Tascam / Woodbrass"
+    },
+    {
+      "id": "yamaha-mg10xu",
+      "brand": "Yamaha",
+      "model": "MG10XU",
+      "category": "consoles",
+      "sub": "Analogiques",
+      "description": "Console analogique compacte à effets intégrés et interface USB.",
+      "usage": "Petit studio, répétition et sonorisation compacte.",
+      "strengths": [
+        "Effets SPX",
+        "Interface USB intégrée"
+      ],
+      "limitations": [
+        "Pas de capture USB multipiste indépendante",
+        "Version XU à potentiomètres"
+      ],
+      "specs": {
+        "Architecture": "Analogique · effets · USB",
+        "Canaux": "10 entrées · USB stéréo"
+      },
+      "manufacturerUrl": "https://fr.yamaha.com/fr/business/audio/products/mixers/mg/specs.html",
+      "sources": [
+        {
+          "label": "Yamaha — fiche fabricant",
+          "url": "https://fr.yamaha.com/fr/business/audio/products/mixers/mg/specs.html"
+        },
+        {
+          "label": "Fiche marchande — Soundium",
+          "url": "https://soundium.fr/products/yamaha-mg10xu"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/yamaha-mg10xu"
+        }
+      ],
+      "image": "/assets/products/yamaha-mg10xu.png",
+      "images": [
+        "/assets/products/yamaha-mg10xu.png"
+      ],
+      "imageCredit": "Yamaha / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/yamaha-mg10xu-1.jpg?v=1764693887&width=1200",
+        "page": "https://soundium.fr/products/yamaha-mg10xu"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/yamaha-mg10xu.webp",
+      "materialImageCredit": "Yamaha / Soundium"
+    },
+    {
+      "id": "audient-asp880",
+      "brand": "Audient",
+      "model": "ASP880",
+      "category": "conversion",
+      "sub": "Extensions numériques",
+      "description": "Extension huit préamplis avec conversion A/N et sorties numériques.",
+      "usage": "Augmenter les entrées micro d’une interface.",
+      "strengths": [
+        "8 préamplis et accès aux inserts",
+        "Impédance variable et filtres passe-haut"
+      ],
+      "limitations": [
+        "Conversion N/A non incluse",
+        "Interface hôte avec entrée numérique requise"
+      ],
+      "specs": {
+        "Conversion": "8 canaux A/N",
+        "Numérique": "ADAT · AES/S/PDIF",
+        "Préamplis": "8"
+      },
+      "manufacturerUrl": "https://docs.audient.com/fr/asp880/overview/",
+      "sources": [
+        {
+          "label": "Audient — fiche fabricant",
+          "url": "https://docs.audient.com/fr/asp880/overview/"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/audient-asp-880-173192"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://soundium.fr/products/audient-asp880"
+        }
+      ],
+      "image": "/assets/products/audient-asp880.png",
+      "images": [
+        "/assets/products/audient-asp880.png"
+      ],
+      "imageCredit": "Audient / Soundium",
+      "checkedAt": "2026-12-03",
+      "imageSource": {
+        "url": "https://soundium.fr/cdn/shop/files/audient-asp880-1.jpg?v=1754922967&width=1200",
+        "page": "https://soundium.fr/products/audient-asp880"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/audient-asp880.webp",
+      "materialImageCredit": "Audient / Soundium"
     }
   ],
   "guides": [
