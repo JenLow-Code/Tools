@@ -1,0 +1,91 @@
+{
+  "run": 47179139043,
+  "artifact": 15761883005,
+  "review": "Visual review of merchant gallery candidates; selected exact model, clean front/hero product view and source-page identity. Original and normalized hashes captured from the intake artifact.",
+  "approved": [
+    {
+      "id": "neumann-tlm103",
+      "file": "neumann-tlm103-0",
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/127970/11380969_800.jpg",
+      "page": "https://www.thomann.fr/neumann_tlm_103.htm",
+      "pageTitle": "Neumann TLM 103",
+      "kind": "merchant",
+      "original_sha256": "cb9b6a321750399228c5013c082757952bdbd36ceabc7669345574402ac2a1c5",
+      "output_sha256": "bacd3f162c75e0aec7526909330ea6f6c83f45aa8ae0b18a3fc2019fbc97613f",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    },
+    {
+      "id": "neumann-u87-ai",
+      "file": "neumann-u87-ai-0",
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_10/105825/13804691_800.jpg",
+      "page": "https://www.thomann.fr/neumann_u87_ai.htm",
+      "pageTitle": "Neumann U 87 Ai",
+      "kind": "merchant",
+      "original_sha256": "4bfb5f95dfe483fb75b8ef8a4f906faa6b55161411ae6eb488068dce0c91030e",
+      "output_sha256": "f348c92b4e0ab85b4a5bfc528fa54a6a42a986c84a8d5c9f0466b885d129f926",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    },
+    {
+      "id": "avid-pro-tools-studio",
+      "file": "avid-pro-tools-studio-0",
+      "url": "https://woodbrass.com/cdn/shop/files/11c420cfd69aef304f1b3bafc7c6542b32e51685_AVID_99383000100.jpg?height=1200&pad_color=ffffff&v=1795916577&width=1200",
+      "page": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919",
+      "pageTitle": "AVID Pro Tools Studio Perpetual",
+      "kind": "merchant",
+      "original_sha256": "225d788a44668c58a3aeb88f6e03ee676fb250ed4c21d46a3b8272771289f6f6",
+      "output_sha256": "ecef5d3efa4172ba316e1109b1d9e144678e653212e70f4028527a51eebdd5c0",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    },
+    {
+      "id": "steinberg-cubase-pro15",
+      "file": "steinberg-cubase-pro15-0",
+      "url": "https://images.musicstore.de/images/0960/steinberg-cubase-pro-15-license-code_1_PCM0018659-000.jpg",
+      "page": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000",
+      "pageTitle": "Steinberg Cubase Pro 15",
+      "kind": "merchant",
+      "original_sha256": "aec7289ad22bbf46db70068a8c58f46fcefcff563979dc7821038deb520d6344",
+      "output_sha256": "ee5c4afaf301722e5410d5535aa12a312ab399eb35a1dbb3b28ef52e52bac5b0",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    },
+    {
+      "id": "ableton-push3-controller",
+      "file": "ableton-push3-controller-0",
+      "url": "https://assets-sb.thomann.de/f/49568/2282x2282/ae8f3e3546/20250822134834_3_ableton-push_n.jpg/m/1600x0/filters%3Aquality%2890%29",
+      "page": "https://www.thomann.fr/ableton_push_3.htm",
+      "pageTitle": "Ableton Push 3 (contrôleur)",
+      "kind": "merchant",
+      "original_sha256": "e026c542855600de5eb8e408220183d420d36c834a211b33b627487ad750357b",
+      "output_sha256": "274eb9530934bf4efd40296227f7e057fe96cb85d5430e3beaa988678d074b84",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    },
+    {
+      "id": "ferrofish-pulse8-ae",
+      "file": "ferrofish-pulse8-ae-0",
+      "url": "https://woodbrass.com/cdn/shop/files/1e136e00a65cb34141c936ea9f3f2f1d28c74b49_FERROFISH_PULSE8.jpg?height=1200&pad_color=ffffff&v=1795932912&width=1200",
+      "page": "https://woodbrass.com/products/ferrofish-pulse8-ae-436918",
+      "pageTitle": "Ferrofish Pulse8 AE",
+      "kind": "merchant",
+      "original_sha256": "ad4eb0f99a5686b5cb0be0416fd12d1e7b94287a3d85f86b038e7143329158dc",
+      "output_sha256": "5144cfdfef5a580f3661d3670849f77b14826df6e8b03b8e6c19399d034cb3f8",
+      "reviewer": "JenLow Tools — visual review, 2026-12-03",
+      "review": "approved",
+      "technical_check": "passed",
+      "rightsNote": "Seller product image credited to the merchant source; independent reproduction licence not verified."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+name: Material integrate remaining merchant products
+run-name: Validate six remaining merchant references — corrected JSON output
+on:
+  push:
+    branches: [feat/material-remaining-6]
+    paths: ['.github/workflows/material-remaining-integrate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-remaining
+          run-id: 47179139043
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review-remaining
+      - run: python frontend/scripts/integrate-remaining-material.py
+      - run: python frontend/scripts/material_images.py validate
+      - run: node frontend/scripts/validate-material.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: frontend
+      - name: Save approved images and catalogue to staging branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          git commit -m 'Material: publish six remaining reviewed product records and images'
+          git push origin HEAD:feat/material-remaining-6

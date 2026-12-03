@@ -1,0 +1,247 @@
+{
+  "neumann-tlm103": {
+    "product": {
+      "sub": "Condensateur",
+      "description": "Microphone à condensateur cardioïde à large membrane, conçu pour la voix et les instruments solistes.",
+      "usage": "Voix chantée ou parlée, guitare, piano et instruments acoustiques.",
+      "strengths": [
+        "Bruit propre très faible : 7 dB-A",
+        "Niveau de pression acoustique maximal de 138 dB",
+        "Capsule large membrane et réponse 20 Hz–20 kHz"
+      ],
+      "limitations": [
+        "Directivité cardioïde fixe",
+        "Alimentation fantôme 48 V nécessaire",
+        "Offre nickel à l'unité, sans suspension élastique"
+      ],
+      "specs": {
+        "Type": "Condensateur à large membrane",
+        "Directivité": "Cardioïde fixe",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Bruit propre": "7 dB-A",
+        "SPL maximal": "138 dB",
+        "Impédance": "50 Ω",
+        "Alimentation": "48 V phantom",
+        "Connectique": "XLR 3 broches"
+      }
+    },
+    "price": {
+      "amount": 1111,
+      "currency": "EUR",
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/neumann_tlm_103.htm",
+      "sourceUrl": "https://www.thomann.fr/neumann_tlm_103.htm",
+      "checkedAt": "2026-12-03",
+      "status": "listed",
+      "unit": "single",
+      "delivery": "unknown",
+      "offerTitle": "Neumann TLM 103",
+      "market": "FR",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche exacte Thomann : 1 111 € TTC, finition nickel, vente à l'unité ; réapprovisionnement annoncé sous 1 à 2 semaines."
+    }
+  },
+  "neumann-u87-ai": {
+    "product": {
+      "sub": "Condensateur",
+      "description": "Microphone de studio à condensateur large membrane avec trois directivités commutables.",
+      "usage": "Voix, chant, diffusion, instruments acoustiques et prises d'ambiance.",
+      "strengths": [
+        "Trois directivités : omni, cardioïde et figure en 8",
+        "Atténuateur commutable de 10 dB",
+        "Filtre coupe-bas et réponse 20 Hz–20 kHz"
+      ],
+      "limitations": [
+        "Alimentation fantôme 48 V nécessaire",
+        "Suspension élastique et pince vendues séparément sur l'offre consultée",
+        "Poids d'environ 500 g"
+      ],
+      "specs": {
+        "Type": "Condensateur à large membrane",
+        "Directivité": "Omni · cardioïde · figure en 8",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Pad": "−10 dB",
+        "Filtre": "Coupe-bas commutable",
+        "Impédance": "200 Ω",
+        "Alimentation": "48 V phantom",
+        "Connectique": "XLR"
+      }
+    },
+    "price": {
+      "amount": 3049,
+      "currency": "EUR",
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/neumann_u87_ai.htm",
+      "sourceUrl": "https://www.thomann.fr/neumann_u87_ai.htm",
+      "checkedAt": "2026-12-03",
+      "status": "available",
+      "unit": "single",
+      "delivery": "unknown",
+      "offerTitle": "Neumann U87 Ai nickel",
+      "market": "FR",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche exacte Thomann : 3 049 € TTC, version nickel à l'unité, disponible immédiatement."
+    }
+  },
+  "avid-pro-tools-studio": {
+    "product": {
+      "sub": "DAW",
+      "description": "Station audio numérique professionnelle en licence perpétuelle, avec 12 mois d'assistance et de mises à jour inclus.",
+      "usage": "Enregistrement multipiste, montage, mixage, post-production et projets immersifs.",
+      "strengths": [
+        "Licence perpétuelle complète, pas un abonnement",
+        "12 mois d'assistance et de mises à jour inclus",
+        "Jusqu'à 64 E/S simultanées et outils de montage avancés"
+      ],
+      "limitations": [
+        "Activation via iLok 2, iLok 3 ou iLok Cloud",
+        "Le plan d'assistance et de mises à jour inclus couvre 12 mois",
+        "Licence numérique, pas de support physique"
+      ],
+      "specs": {
+        "Type": "DAW professionnel",
+        "Licence": "Perpétuelle complète · 12 mois de support et mises à jour",
+        "Pistes": "Jusqu'à 512 audio · 512 instrument · 1 024 MIDI",
+        "E/S": "Jusqu'à 64 E/S simultanées",
+        "Activation": "iLok 2 · iLok 3 · iLok Cloud",
+        "Livraison": "Téléchargement"
+      }
+    },
+    "price": {
+      "amount": 599,
+      "currency": "EUR",
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919",
+      "sourceUrl": "https://woodbrass.com/products/avid-pro-tools-studio-perpetual-258919",
+      "checkedAt": "2026-12-03",
+      "status": "listed",
+      "unit": "license",
+      "delivery": "digital",
+      "offerTitle": "AVID Pro Tools Studio Perpetual",
+      "market": "FR",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Fiche marchande exacte Woodbrass indexée : licence perpétuelle complète à 599 € TTC, produit en téléchargement ; stock instantané non confirmé indépendamment."
+    }
+  },
+  "steinberg-cubase-pro15": {
+    "product": {
+      "sub": "DAW",
+      "description": "Station audio numérique Steinberg Cubase Pro 15, proposée ici en licence complète de téléchargement.",
+      "usage": "Composition, enregistrement multipiste, édition, sound design et mixage.",
+      "strengths": [
+        "Pistes audio, MIDI et instruments illimitées",
+        "Moteur audio 64 bits à virgule flottante",
+        "VariAudio, MixConsole et outils d'édition avancés"
+      ],
+      "limitations": [
+        "Il s'agit bien de Cubase Pro 15, pas de la version 16",
+        "Licence de téléchargement sans support physique",
+        "Les licences enregistrées ne sont pas échangeables"
+      ],
+      "specs": {
+        "Type": "DAW",
+        "Version": "Cubase Pro 15",
+        "Licence": "Licence complète · téléchargement",
+        "Pistes": "Audio · MIDI · instruments illimités",
+        "Moteur audio": "64 bits à virgule flottante",
+        "Fréquence maximale": "Jusqu'à 192 kHz",
+        "Contenu": "Environ 50 Go de sons · 67 plug-ins"
+      }
+    },
+    "price": {
+      "amount": 573.8,
+      "currency": "EUR",
+      "seller": "Music Store",
+      "url": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000",
+      "sourceUrl": "https://www.musicstore.com/fr_FR/EUR/Steinberg-Cubase-Pro-15-License-Code/art-PCM0018659-000",
+      "checkedAt": "2026-12-03",
+      "status": "available",
+      "unit": "license",
+      "delivery": "digital",
+      "offerTitle": "Steinberg Cubase Pro 15 License Code",
+      "market": "FR",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche française exacte Music Store : 573,80 € TVA incluse, licence complète téléchargeable, indiquée disponible immédiatement. La page est lisible via l'index marchand ; l'accès automatisé direct a renvoyé 403."
+    }
+  },
+  "ableton-push3-controller": {
+    "product": {
+      "sub": "Contrôleurs de performance",
+      "description": "Surface de contrôle Ableton Live à 64 pads MPE, avec interface audio intégrée ; version contrôleur sans processeur embarqué.",
+      "usage": "Lancement de clips, jeu expressif, séquençage, composition et contrôle de Live en studio ou sur scène.",
+      "strengths": [
+        "Matrice de 64 pads compatibles MPE",
+        "Interface audio intégrée : 2 entrées ligne/instrument et 2 sorties ligne",
+        "Connexion USB-C, USB-A, MIDI et ADAT"
+      ],
+      "limitations": [
+        "Cette version nécessite un ordinateur et Ableton Live",
+        "Pas de processeur, batterie ni SSD intégrés : ne pas confondre avec Push 3 Standalone",
+        "La licence Live incluse est Live Intro selon l'offre Thomann"
+      ],
+      "specs": {
+        "Type": "Contrôleur DAW",
+        "Pads": "64 pads MPE",
+        "Audio": "2 entrées ligne/instrument · 2 sorties ligne",
+        "Enregistrement / lecture": "10 × 12 canaux",
+        "Connexions": "USB-C · USB-A · MIDI · ADAT",
+        "Standalone": "Non · nécessite un ordinateur"
+      }
+    },
+    "price": {
+      "amount": 949,
+      "currency": "EUR",
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/ableton_push_3.htm",
+      "sourceUrl": "https://www.thomann.fr/ableton_push_3.htm",
+      "checkedAt": "2026-12-03",
+      "status": "available",
+      "unit": "single",
+      "delivery": "unknown",
+      "offerTitle": "Ableton Push 3 contrôleur",
+      "market": "FR",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche exacte Thomann de la version contrôleur non-Standalone : 949 € TTC, disponible immédiatement."
+    }
+  },
+  "ferrofish-pulse8-ae": {
+    "product": {
+      "sub": "A/N",
+      "description": "Convertisseur A/N et N/A compact à huit entrées et huit sorties analogiques, avec double ADAT et contrôle USB-C.",
+      "usage": "Extension d'entrées/sorties analogiques pour interface ADAT, studio hybride et sommation hardware.",
+      "strengths": [
+        "8 entrées et 8 sorties ligne symétriques",
+        "Double ADAT avec modes SMUX selon fréquence",
+        "Word Clock, MIDI et contrôle distant USB-C"
+      ],
+      "limitations": [
+        "Entrées ligne, sans préamplis micro",
+        "Nombre de canaux ADAT dépendant de la fréquence d'échantillonnage",
+        "Alimentation externe nécessaire"
+      ],
+      "specs": {
+        "Conversion": "A/N et N/A · 8 × 8 analogique",
+        "Résolution": "32 bits",
+        "Fréquence maximale": "Jusqu'à 192 kHz selon mode",
+        "Numérique": "2 × ADAT · Word Clock · MIDI",
+        "Connectique analogique": "8 entrées / 8 sorties ligne symétriques TRS",
+        "Contrôle": "USB-C · RemoteFish"
+      }
+    },
+    "price": {
+      "amount": 555,
+      "currency": "EUR",
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/ferrofish_pulse8_ae.htm",
+      "sourceUrl": "https://www.thomann.fr/ferrofish_pulse8_ae.htm",
+      "checkedAt": "2026-12-03",
+      "status": "available",
+      "unit": "single",
+      "delivery": "unknown",
+      "offerTitle": "Ferrofish Pulse8 AE",
+      "market": "FR",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Fiche exacte Thomann : 555 € TTC, convertisseur Pulse8 AE, disponible immédiatement. Le visuel retenu provient de la galerie Woodbrass du même modèle."
+    }
+  }
+}

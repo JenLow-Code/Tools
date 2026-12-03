@@ -1,0 +1,23 @@
+name: Material remaining merchant image review
+run-name: Merchant gallery intake — six remaining references
+on:
+  push:
+    branches: [feat/material-remaining-6]
+    paths: ['frontend/scripts/merchant-intake-remaining.py','.github/workflows/material-remaining-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python frontend/scripts/merchant-intake-remaining.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merchant-review-remaining
+          path: frontend/merchant-review-remaining/
