@@ -129,6 +129,12 @@ try{
   assert.equal(await microphones.getAttribute('aria-pressed'),'true');
   await accountPage.locator('.category-chips button').first().click();
   assert.equal(await sections.count(),10);
+  const priceRows=accountPage.locator('.product-card .material-price');
+  assert.equal(await priceRows.count(),materialSeed.products.length);
+  const priceLinks=await priceRows.locator('.material-buy-link').evaluateAll(links=>links.map(a=>({href:a.href,target:a.target,rel:a.rel,text:a.textContent})));
+  assert.ok(priceLinks.every(a=>a.href.startsWith('https://')&&a.target==='_blank'&&a.rel.includes('noopener')&&a.text.includes('Où acheter')));
+  assert.equal(await accountPage.locator('.product-card .material-price[data-price-status="unverified"]').count(),4);
+  assert.equal(await accountPage.locator('.product-card .material-price[data-price-status="free"]').count(),3);
   const images=await accountPage.locator('.product-photo img').evaluateAll(async imgs=>{
     for(const im of imgs)im.loading='eager';
     await Promise.all(imgs.map(im=>im.decode()));
@@ -139,6 +145,7 @@ try{
   assert.equal(await accountPage.getByText('Unreviewed Fixture',{exact:true}).count(),0);
   await accountPage.locator('.product-photo').first().click();
   assert.match(await accountPage.locator('.pd-media img').getAttribute('src'),/^\/assets\/material-normalized\//);
+  assert.equal(await accountPage.locator('.pd-body .material-buy-link').count(),1);
   await accountPage.keyboard.press('Escape');
   if(await accountPage.locator('.pd-media').count())await accountPage.locator('.modal-head button').click();
   await accountPage.locator('.product-card .compare-pick').nth(0).click();

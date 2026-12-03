@@ -15,6 +15,15 @@ for(const p of products)if(!materialCategories.has(p.category))throw Error(`Prod
 const byId=new Map(reviews.map(r=>[r.id,r]));
 if(byId.size!==reviews.length||new Set(products.map(p=>p.id)).size!==products.length||byId.size!==products.length)throw Error('Catalogue/review IDs must match exactly');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const prices=readJSON('src/material-prices.json');
+if(Object.keys(prices).length!==products.length)throw Error('Every catalogue ID must have a French-market price record');
+for(const p of products){
+ const r=prices[p.id];
+ if(!r||r.brand!==p.brand||r.model!==p.model||r.market!=='FR'||r.currency!=='EUR'||!r.seller||!r.evidence||!/^\d{4}-\d{2}-\d{2}$/.test(r.checkedAt)||!Number.isFinite(Date.parse(r.checkedAt)))throw Error('Missing price provenance: '+p.id);
+ for(const url of [r.url,r.sourceUrl,...(r.deliverySource?[r.deliverySource]:[])])if(new URL(url).protocol!=='https:')throw Error('Invalid price source: '+p.id);
+ if(!['available','listed','free','unverified'].includes(r.status)||!['single','pair','bundle','license'].includes(r.unit)||!['digital','free','unknown'].includes(r.delivery))throw Error('Invalid price metadata: '+p.id);
+ if(r.status==='unverified'?r.amount!==null:r.status==='free'?r.amount!==0:typeof r.amount!=='number'||!Number.isFinite(r.amount)||r.amount<=0)throw Error('Invalid price amount: '+p.id);
+}
 let count=0;
 for(const p of products){
  const r=byId.get(p.id), target=`/assets/material-normalized/${p.id}.webp`;

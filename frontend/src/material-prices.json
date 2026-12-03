@@ -11,7 +11,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Scarlett 2i2 4th Gen"
+    "offerTitle": "Scarlett 2i2 4th Gen",
+    "brand": "Focusrite",
+    "model": "Scarlett 2i2 4th Gen",
+    "market": "FR"
   },
   "ssl-2-plus-mkii": {
     "amount": 298,
@@ -25,7 +28,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SSL 2+ MKII"
+    "offerTitle": "SSL 2+ MKII",
+    "brand": "Solid State Logic",
+    "model": "SSL 2+ MkII",
+    "market": "FR"
   },
   "ssl-12": {
     "amount": 359,
@@ -39,7 +45,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SSL 12"
+    "offerTitle": "SSL 12",
+    "brand": "Solid State Logic",
+    "model": "SSL 12",
+    "market": "FR"
   },
   "motu-m4": {
     "amount": 289,
@@ -53,7 +62,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "M4"
+    "offerTitle": "M4",
+    "brand": "MOTU",
+    "model": "M4",
+    "market": "FR"
   },
   "motu-ultralite-mk5": {
     "amount": 740,
@@ -67,7 +79,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Ultralite MK5"
+    "offerTitle": "Ultralite MK5",
+    "brand": "MOTU",
+    "model": "UltraLite-mk5",
+    "market": "FR"
   },
   "rme-babyface-pro-fs": {
     "amount": 739,
@@ -81,7 +96,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Babyface Pro FS"
+    "offerTitle": "Babyface Pro FS",
+    "brand": "RME",
+    "model": "Babyface Pro FS",
+    "market": "FR"
   },
   "sennheiser-hd490-pro": {
     "amount": 339,
@@ -95,7 +113,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "HD 490 Pro"
+    "offerTitle": "HD 490 Pro",
+    "brand": "Sennheiser",
+    "model": "HD 490 PRO",
+    "market": "FR"
   },
   "sony-mdr7506": {
     "amount": 98,
@@ -109,7 +130,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "MDR-7506"
+    "offerTitle": "MDR-7506",
+    "brand": "Sony",
+    "model": "MDR-7506",
+    "market": "FR"
   },
   "audio-technica-ath-m50x": {
     "amount": 148,
@@ -123,7 +147,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "ATH-M50X"
+    "offerTitle": "ATH-M50X",
+    "brand": "Audio-Technica",
+    "model": "ATH-M50x",
+    "market": "FR"
   },
   "kali-lp6-v2": {
     "amount": 209,
@@ -137,7 +164,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "LP-6 2nd Wave"
+    "offerTitle": "LP-6 2nd Wave",
+    "brand": "Kali Audio",
+    "model": "LP-6 2nd Wave",
+    "market": "FR"
   },
   "kali-in8-v2": {
     "amount": 359,
@@ -151,7 +181,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "IN-8 V2"
+    "offerTitle": "IN-8 V2",
+    "brand": "Kali Audio",
+    "model": "IN-8 2nd Wave",
+    "market": "FR"
   },
   "neumann-kh120-ii": {
     "amount": 799,
@@ -165,7 +198,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "KH 120 II"
+    "offerTitle": "KH 120 II",
+    "brand": "Neumann",
+    "model": "KH 120 II",
+    "market": "FR"
   },
   "hedd-type07-mk2": {
     "amount": 922,
@@ -179,7 +215,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Type 07 MK2"
+    "offerTitle": "Type 07 MK2",
+    "brand": "HEDD",
+    "model": "TYPE 07 MK2",
+    "market": "FR"
   },
   "kali-sm5": {
     "amount": 1399,
@@ -193,7 +232,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SM-5 Active"
+    "offerTitle": "SM-5 Active",
+    "brand": "Kali Audio",
+    "model": "SM-5",
+    "market": "FR"
   },
   "genelec-8361a": {
     "amount": 4920,
@@ -207,7 +249,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "8361 AM"
+    "offerTitle": "8361 AM",
+    "brand": "Genelec",
+    "model": "8361A",
+    "market": "FR"
   },
   "adam-d3v": {
     "amount": 299,
@@ -221,7 +266,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "D3V Black"
+    "offerTitle": "D3V Black",
+    "brand": "ADAM Audio",
+    "model": "D3V",
+    "market": "FR"
   },
   "adam-t7v": {
     "amount": 229,
@@ -235,7 +283,10 @@
     "delivery": "unknown",
     "deliverySource": "https://soundium.fr/pages/shipping-delivery",
     "evidence": "storefront search candidate",
-    "offerTitle": "Adam Audio T7V"
+    "offerTitle": "Adam Audio T7V",
+    "brand": "ADAM Audio",
+    "model": "T7V",
+    "market": "FR"
   },
   "ik-iloud-micro-pro": {
     "amount": 299,
@@ -249,7 +300,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "iLoud Micro Monitor Pro"
+    "offerTitle": "iLoud Micro Monitor Pro",
+    "brand": "IK Multimedia",
+    "model": "iLoud Micro Monitor Pro",
+    "market": "FR"
   },
   "lewitt-lct-440-pure": {
     "amount": 268,
@@ -263,7 +317,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "LCT 440 Pure"
+    "offerTitle": "LCT 440 Pure",
+    "brand": "LEWITT",
+    "model": "LCT 440 PURE",
+    "market": "FR"
   },
   "lewitt-connect-2": {
     "amount": 127,
@@ -277,7 +334,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Connect 2"
+    "offerTitle": "Connect 2",
+    "brand": "LEWITT",
+    "model": "CONNECT 2",
+    "market": "FR"
   },
   "shure-sm57": {
     "amount": 111,
@@ -291,7 +351,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SM57"
+    "offerTitle": "SM57",
+    "brand": "Shure",
+    "model": "SM57",
+    "market": "FR"
   },
   "shure-sm58": {
     "amount": 115,
@@ -305,7 +368,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SM58"
+    "offerTitle": "SM58",
+    "brand": "Shure",
+    "model": "SM58",
+    "market": "FR"
   },
   "sonarworks-soundid-reference": {
     "amount": 249,
@@ -319,7 +385,10 @@
     "delivery": "digital",
     "deliverySource": "https://soundium.fr/pages/shipping-delivery",
     "evidence": "storefront search candidate",
-    "offerTitle": "Sonarworks SoundID Reference for Speakers & Headphones"
+    "offerTitle": "Sonarworks SoundID Reference for Speakers & Headphones",
+    "brand": "Sonarworks",
+    "model": "SoundID Reference for Speakers & Headphones",
+    "market": "FR"
   },
   "warm-audio-tb12": {
     "amount": 566,
@@ -333,7 +402,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "TB12 Tone Beast Black"
+    "offerTitle": "TB12 Tone Beast Black",
+    "brand": "Warm Audio",
+    "model": "Tone Beast TB12",
+    "market": "FR"
   },
   "zoom-livetrak-l20r": {
     "amount": 709,
@@ -347,7 +419,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Livetrak L-20R"
+    "offerTitle": "Livetrak L-20R",
+    "brand": "Zoom",
+    "model": "LiveTrak L-20R",
+    "market": "FR"
   },
   "allen-heath-sq5": {
     "amount": 2599,
@@ -361,7 +436,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SQ5"
+    "offerTitle": "SQ5",
+    "brand": "Allen & Heath",
+    "model": "SQ-5",
+    "market": "FR"
   },
   "behringer-x32": {
     "amount": 1555,
@@ -375,7 +453,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "X32"
+    "offerTitle": "X32",
+    "brand": "Behringer",
+    "model": "X32",
+    "market": "FR"
   },
   "neumann-tlm-102": {
     "amount": 679,
@@ -389,7 +470,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "TLM 102 Black"
+    "offerTitle": "TLM 102 Black",
+    "brand": "Neumann",
+    "model": "TLM 102",
+    "market": "FR"
   },
   "rode-nt1-signature": {
     "amount": 126,
@@ -403,7 +487,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "NT1 Signature Black"
+    "offerTitle": "NT1 Signature Black",
+    "brand": "RØDE",
+    "model": "NT1 Signature Series",
+    "market": "FR"
   },
   "electro-voice-re20": {
     "amount": 619,
@@ -417,7 +504,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "RE 20"
+    "offerTitle": "RE 20",
+    "brand": "Electro-Voice",
+    "model": "RE20",
+    "market": "FR"
   },
   "adam-h715-reference": {
     "amount": 649,
@@ -431,7 +521,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "H715 Reference"
+    "offerTitle": "H715 Reference",
+    "brand": "ADAM Audio",
+    "model": "H715 Reference",
+    "market": "FR"
   },
   "adam-sub8-pro": {
     "amount": 999,
@@ -445,7 +538,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Sub 8 PRO"
+    "offerTitle": "Sub 8 PRO",
+    "brand": "ADAM Audio",
+    "model": "Sub8 PRO",
+    "market": "FR"
   },
   "adam-sub10-pro": {
     "amount": 1299,
@@ -459,7 +555,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "Sub 10 PRO"
+    "offerTitle": "Sub 10 PRO",
+    "brand": "ADAM Audio",
+    "model": "Sub10 PRO",
+    "market": "FR"
   },
   "ssl-umd192": {
     "amount": 2729,
@@ -473,7 +572,10 @@
     "delivery": "unknown",
     "deliverySource": "https://woodbrass.com/policies/shipping-policy",
     "evidence": "storefront search candidate",
-    "offerTitle": "SSL UMD192"
+    "offerTitle": "SSL UMD192",
+    "brand": "Solid State Logic",
+    "model": "UMD192",
+    "market": "FR"
   },
   "adam-a-series-satellite-bundle": {
     "amount": 3399.99,
@@ -487,7 +589,10 @@
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
     "evidence": "product JSON-LD EUR",
-    "offerTitle": "A Series Satellite Bundle"
+    "offerTitle": "A Series Satellite Bundle",
+    "brand": "ADAM Audio",
+    "model": "A Series Satellite Bundle",
+    "market": "FR"
   },
   "adam-a-series-complete-bundle": {
     "amount": 5099.99,
@@ -501,7 +606,10 @@
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
     "evidence": "product JSON-LD EUR",
-    "offerTitle": "A Series Complete Bundle"
+    "offerTitle": "A Series Complete Bundle",
+    "brand": "ADAM Audio",
+    "model": "A Series Complete Bundle",
+    "market": "FR"
   },
   "adam-a-series-professional-bundle": {
     "amount": 7699.99,
@@ -515,7 +623,10 @@
     "delivery": "free",
     "deliverySource": "https://eu.adam-audio.com/delivery",
     "evidence": "product JSON-LD EUR",
-    "offerTitle": "A Series Professional Bundle"
+    "offerTitle": "A Series Professional Bundle",
+    "brand": "ADAM Audio",
+    "model": "A Series Professional Bundle",
+    "market": "FR"
   },
   "placid-audio-carbonphone-ru-80": {
     "amount": 410,
@@ -529,7 +640,10 @@
     "delivery": "unknown",
     "deliverySource": "https://ardasuppliers.com/en-ie/policies/shipping-policy",
     "evidence": "product JSON-LD EUR",
-    "offerTitle": "Placid Audio Carbonphone RU-80"
+    "offerTitle": "Placid Audio Carbonphone RU-80",
+    "brand": "Placid Audio",
+    "model": "Carbonphone RU-80",
+    "market": "FR"
   },
   "focusrite-scarlett-18i20-4th": {
     "amount": 499,
@@ -542,7 +656,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "Focusrite",
+    "model": "Scarlett 18i20 4th Gen",
+    "market": "FR"
   },
   "audient-id4-mkii": {
     "amount": 134.12,
@@ -555,7 +672,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "offerTitle": "Audient iD4 MKII"
+    "offerTitle": "Audient iD4 MKII",
+    "brand": "Audient",
+    "model": "iD4 MkII",
+    "market": "FR"
   },
   "audient-id14-mkii": {
     "amount": 189,
@@ -568,7 +688,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "Audient",
+    "model": "iD14 MkII",
+    "market": "FR"
   },
   "rme-fireface-ucx-ii": {
     "amount": 1222,
@@ -581,7 +704,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "RME",
+    "model": "Fireface UCX II",
+    "market": "FR"
   },
   "mackie-cr3-x": {
     "amount": 99,
@@ -593,7 +719,10 @@
     "status": "listed",
     "unit": "pair",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "Mackie",
+    "model": "CR3-X",
+    "market": "FR"
   },
   "jbl-305p-mkii": {
     "amount": 149,
@@ -605,7 +734,10 @@
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "JBL",
+    "model": "305P MkII",
+    "market": "FR"
   },
   "neumann-kh80-dsp": {
     "amount": 525,
@@ -618,7 +750,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "Neumann",
+    "model": "KH 80 DSP",
+    "market": "FR"
   },
   "psi-a14-m": {
     "amount": 1348,
@@ -631,7 +766,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "PSI Audio",
+    "model": "A14-M Studio",
+    "market": "FR"
   },
   "psi-a17-m": {
     "amount": 1989,
@@ -644,7 +782,10 @@
     "unit": "single",
     "delivery": "free",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "PSI Audio",
+    "model": "A17-M",
+    "market": "FR"
   },
   "psi-a23-m": {
     "amount": 4700,
@@ -656,7 +797,10 @@
     "status": "listed",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "PSI Audio",
+    "model": "A23-M",
+    "market": "FR"
   },
   "arturia-keylab-88-mkii": {
     "amount": 775,
@@ -669,7 +813,10 @@
     "unit": "single",
     "delivery": "free",
     "evidence": "Audiofanzine: offre neuve Star's Music",
-    "linkType": "comparison"
+    "linkType": "comparison",
+    "brand": "Arturia",
+    "model": "KeyLab 88 MkII",
+    "market": "FR"
   },
   "ssl-b-dyn-500": {
     "amount": 555,
@@ -682,7 +829,10 @@
     "unit": "single",
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "Solid State Logic",
+    "model": "B-DYN 500 Series",
+    "market": "FR"
   },
   "qsc-touchmix16": {
     "amount": 1259,
@@ -694,7 +844,10 @@
     "status": "available",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "QSC",
+    "model": "TouchMix-16",
+    "market": "FR"
   },
   "genelec-unio-prm": {
     "amount": 2289,
@@ -706,7 +859,10 @@
     "status": "available",
     "unit": "bundle",
     "delivery": "free",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "Genelec",
+    "model": "UNIO PRM",
+    "market": "FR"
   },
   "focusrite-klevgrand-altitude-harmony": {
     "amount": 44.99,
@@ -718,7 +874,10 @@
     "status": "available",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "Focusrite / Klevgrand",
+    "model": "Altitude Harmony",
+    "market": "FR"
   },
   "focusrite-control-2": {
     "amount": 0,
@@ -730,7 +889,10 @@
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "Focusrite",
+    "model": "Control 2",
+    "market": "FR"
   },
   "adam-control": {
     "amount": 0,
@@ -742,7 +904,10 @@
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "ADAM Audio",
+    "model": "ADAM Control",
+    "market": "FR"
   },
   "pulsar-audio-digitape": {
     "amount": 0,
@@ -754,7 +919,10 @@
     "status": "free",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "Pulsar Audio",
+    "model": "DigiTape",
+    "market": "FR"
   },
   "softube-console-1-compact": {
     "amount": 476,
@@ -768,7 +936,10 @@
     "delivery": "unknown",
     "evidence": "indexed retailer or comparison listing",
     "linkType": "comparison",
-    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html"
+    "deliverySource": "https://www.thomann.fr/helpdesk_shipping.html",
+    "brand": "Softube",
+    "model": "Console 1 Compact",
+    "market": "FR"
   },
   "hedd-type-40-main": {
     "amount": 13998,
@@ -780,7 +951,10 @@
     "status": "listed",
     "unit": "pair",
     "delivery": "unknown",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "HEDD Audio",
+    "model": "TYPE 40 Main",
+    "market": "FR"
   },
   "nugen-vislm-3": {
     "amount": 531,
@@ -792,7 +966,10 @@
     "status": "listed",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "NUGEN Audio",
+    "model": "VisLM 3",
+    "market": "FR"
   },
   "izotope-photon": {
     "amount": 249,
@@ -804,7 +981,10 @@
     "status": "listed",
     "unit": "license",
     "delivery": "digital",
-    "evidence": "indexed retailer or comparison listing"
+    "evidence": "indexed retailer or comparison listing",
+    "brand": "iZotope",
+    "model": "Photon",
+    "market": "FR"
   },
   "izotope-rx-11-standard": {
     "amount": null,
@@ -816,7 +996,10 @@
     "status": "unverified",
     "unit": "license",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed"
+    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "brand": "iZotope",
+    "model": "RX 11 Standard",
+    "market": "FR"
   },
   "rme-adi-2-4-pro-se": {
     "amount": null,
@@ -828,7 +1011,10 @@
     "status": "unverified",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed"
+    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "brand": "RME",
+    "model": "ADI-2/4 Pro SE",
+    "market": "FR"
   },
   "kazrog-vac-rac-tsl": {
     "amount": null,
@@ -840,7 +1026,10 @@
     "status": "unverified",
     "unit": "license",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed"
+    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "brand": "Kazrog",
+    "model": "Vac Rac TSL",
+    "market": "FR"
   },
   "hedd-type-40-xtd": {
     "amount": null,
@@ -852,6 +1041,9 @@
     "status": "unverified",
     "unit": "single",
     "delivery": "unknown",
-    "evidence": "Exact model located; available EUR offer for France not confirmed"
+    "evidence": "Exact model located; available EUR offer for France not confirmed",
+    "brand": "HEDD Audio",
+    "model": "TYPE 40 XTD",
+    "market": "FR"
   }
 }

@@ -18,6 +18,7 @@ import {
 } from "./data.js";
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
+import MaterialPrice from "./MaterialPrice.jsx";
 import { useT, LOCALES } from "./i18n.jsx";
 import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE, routeFromPath, pathForNavigation } from "./ui-state.js";
 import "./styles.css";
@@ -197,6 +198,7 @@ function ProtectedTools({identity,destination}) {
       <span className="overline">{catName(p.category)}{p.sub?" · "+p.sub:""}</span>
       <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {p.model}</h3>
       <p>{p.description}</p>
+      <MaterialPrice product={p}/>
       <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><div className="product-quick-actions"><button type="button" className={"small-heart compare-pick"+(compareIds.includes(p.id)?" active":"")} onClick={()=>compareProduct(p)} aria-pressed={compareIds.includes(p.id)} aria-label={t("Compare")+" "+p.brand+" "+p.model} title={t(compareIds.includes(p.id)?"Remove from comparison":"Add to comparison")}><GitCompareArrows size={17}/></button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div></div>
     </div></article>;
   const compared=compareIds.map(id=>materialProducts.find(p=>p.id===id)).filter(Boolean);
@@ -248,6 +250,7 @@ function ProtectedTools({identity,destination}) {
                 <div className="product-grid">{sectionProducts.map(productCard)}</div>
               </section>)}</div>
             {!displayProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
+            <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: lowest among the offers reviewed, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
             <p className="catalogue-note"><Info size={14}/> {t("{n} products across {m} categories, compiled from manufacturer and press sources. Last checked {date}.",{n:materialProducts.length,m:productCategories.length,date:CHECKED_AT})}</p>
           </>}
           {exploreTab==="compare"&&<div className="panel compare-panel">
@@ -313,6 +316,7 @@ function ProtectedTools({identity,destination}) {
       <div className="pd-media"><img src={detail.materialImage} alt={detail.brand+" "+detail.model}/>{detail.materialImageCredit&&<span className="pd-credit">{detail.materialImageCredit}</span>}</div>
       <div className="pd-body">
         <p className="pd-desc">{detail.description}</p>
+        <MaterialPrice product={detail}/>
         {detail.usage&&<p className="pd-usage"><strong>{t("Typical use.")} </strong>{detail.usage}</p>}
         {detail.strengths?.length>0&&<div className="pd-points"><span className="overline">{t("STRENGTHS")}</span><ul>{detail.strengths.map(s=><li key={s}>{s}</li>)}</ul></div>}
         {detail.limitations?.length>0&&<div className="pd-points pd-limits"><span className="overline">{t("LIMITATIONS")}</span><ul>{detail.limitations.map(s=><li key={s}>{s}</li>)}</ul></div>}
