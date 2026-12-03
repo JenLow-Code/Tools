@@ -1,0 +1,183 @@
+{
+  "universal-audio-volt-1": {
+    "sub": "USB",
+    "description": "Interface audio USB 1 entrée / 2 sorties, première génération.",
+    "usage": "Enregistrement individuel de voix ou d'instrument.",
+    "strengths": [
+      "Mode préampli Vintage",
+      "Alimentation fantôme"
+    ],
+    "limitations": [
+      "Une seule entrée analogique",
+      "Pas de compresseur intégré"
+    ],
+    "specs": {
+      "Entrées": 1,
+      "Sorties": 2,
+      "Résolution": "24 bits / 192 kHz",
+      "MIDI": "Entrée / sortie",
+      "Connexion": "USB"
+    },
+    "manufacturerUrl": "https://www.uaudio.com/products/volt-1-usb-audio-interface",
+    "price": {
+      "amount": 111,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/universal_audio_volt_1.htm",
+      "sourceUrl": "https://www.thomann.fr/universal_audio_volt_1.htm",
+      "offerTitle": "Universal Audio Volt 1 USB Recording Studio",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix neuf 111 € TTC identifié sur la fiche exacte le 03/12/2026, hors B-stock."
+    }
+  },
+  "lynx-aurora-n-16": {
+    "sub": "Convertisseurs",
+    "description": "Convertisseur modulaire Aurora(n) à 16 canaux analogiques ; visuel de la configuration USB.",
+    "usage": "Conversion multicanal professionnelle en studio.",
+    "strengths": [
+      "Configuration modulaire",
+      "Synchronisation word clock"
+    ],
+    "limitations": [
+      "Interface hôte à préciser",
+      "Tarif variable selon configuration"
+    ],
+    "specs": {
+      "Canaux analogiques": 16,
+      "Résolution": "24 bits / 192 kHz",
+      "Format": "1U",
+      "Interface illustrée": "USB"
+    },
+    "manufacturerUrl": "https://www.lynxstudio.com/products/aurora-n/",
+    "price": {
+      "amount": null,
+      "seller": "Lynx",
+      "url": "https://www.lynxstudio.com/products/aurora-n/",
+      "sourceUrl": "https://www.lynxstudio.com/products/aurora-n/",
+      "offerTitle": "Aurora(n) 16 — configuration à préciser",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Aucun prix neuf EUR TTC de cette configuration exacte confirmé."
+    }
+  },
+  "apogee-symphony-i-o-mkii-2x6se": {
+    "sub": "Convertisseurs",
+    "description": "Châssis Symphony I/O MkII complet équipé du module analogique 2x6 SE ; configuration Thunderbolt illustrée.",
+    "usage": "Conversion haut de gamme pour mixage et mastering.",
+    "strengths": [
+      "Conversion 2x6 SE",
+      "Châssis modulaire"
+    ],
+    "limitations": [
+      "Pas de préamplis micro intégrés au module 2x6 SE",
+      "Interface hôte à confirmer"
+    ],
+    "specs": {
+      "Entrées analogiques": 2,
+      "Sorties analogiques": 6,
+      "Configuration illustrée": "Thunderbolt",
+      "Format": "Rack 2U"
+    },
+    "manufacturerUrl": "https://knowledge.apogeedigital.com/symphony-i/o-trade-in-faq",
+    "price": {
+      "amount": null,
+      "seller": "Andertons",
+      "url": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/",
+      "sourceUrl": "https://www.andertons.co.uk/apogee-symphony-i-o-mkii-2x6-se-ad-da-converter-thunderbolt-configuration/",
+      "offerTitle": "Symphony I/O MkII Thunderbolt Chassis with 2x6 SE Module",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Offre en GBP ; aucun prix EUR TTC français confirmé."
+    }
+  },
+  "prism-sound-dream-ada-128": {
+    "sub": "Convertisseurs",
+    "description": "Châssis de conversion multicanal modulaire Dream ADA-128.",
+    "usage": "Infrastructure audio professionnelle et studios multicanaux.",
+    "strengths": [
+      "Jusqu'à 128 canaux selon modules",
+      "Quatre domaines d'horloge indépendants"
+    ],
+    "limitations": [
+      "Modules et interface hôte à préciser",
+      "Devis selon configuration"
+    ],
+    "specs": {
+      "Format": "Rack 2U",
+      "Canaux": "Jusqu'à 128 selon configuration",
+      "Écran": "Tactile 5 pouces",
+      "Architecture": "Modulaire"
+    },
+    "manufacturerUrl": "https://www.prismsound.io/products/ada-128/",
+    "price": {
+      "amount": null,
+      "seller": "Prism Sound",
+      "url": "https://www.prismsound.io/products/ada-128/",
+      "sourceUrl": "https://www.prismsound.io/products/ada-128/",
+      "offerTitle": "Dream ADA-128 — configuration sur devis",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Aucun prix neuf EUR TTC de cette configuration exacte confirmé."
+    }
+  },
+  "cockos-reaper": {
+    "sub": "DAW",
+    "description": "Station audio numérique multipiste pour l'enregistrement, l'édition et le mixage.",
+    "usage": "Production musicale, montage audio et postproduction.",
+    "strengths": [
+      "Routage flexible",
+      "Personnalisation et scripts"
+    ],
+    "limitations": [
+      "Tarif différent selon licence",
+      "Capture illustrative de 2021 : interface actuelle susceptible de différer"
+    ],
+    "specs": {
+      "Plateformes": "Windows, macOS, Linux",
+      "Fonction": "Audio et MIDI multipiste",
+      "Licence": "Commerciale ou à tarif réduit selon conditions"
+    },
+    "manufacturerUrl": "https://www.reaper.fm/",
+    "price": {
+      "amount": null,
+      "seller": "Cockos",
+      "url": "https://www.reaper.fm/purchase.php?l=1",
+      "sourceUrl": "https://www.reaper.fm/purchase.php?l=1",
+      "offerTitle": "REAPER — licence selon conditions",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Prix officiel en USD et deux types de licence ; aucun prix EUR TTC français confirmé."
+    }
+  },
+  "akai-professional-mpd226": {
+    "sub": "Pads",
+    "description": "Contrôleur USB/MIDI MPD226 avec pads MPC sensibles à la vélocité et à la pression.",
+    "usage": "Création rythmique et pilotage de logiciels musicaux.",
+    "strengths": [
+      "16 pads répartis sur quatre banques",
+      "Quatre faders et quatre potentiomètres"
+    ],
+    "limitations": [
+      "Modèle hors catalogue chez Bax Music",
+      "Pas de moteur sonore autonome"
+    ],
+    "specs": {
+      "Pads": 16,
+      "Banques de pads": 4,
+      "Faders": 4,
+      "Potentiomètres": 4,
+      "Connexion": "USB et MIDI"
+    },
+    "manufacturerUrl": "https://www.akaipro.com/downloads-and-support/downloads/?legacy=true",
+    "price": {
+      "amount": null,
+      "seller": "Bax Music",
+      "url": "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi",
+      "sourceUrl": "https://www.bax-shop.fr/controleur-midi/akai-professional-mpd226-controleur-usb-midi",
+      "offerTitle": "Akai Professional MPD226 contrôleur USB/MIDI",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Fiche exacte hors catalogue ; aucun prix neuf EUR TTC disponible confirmé."
+    }
+  }
+}
