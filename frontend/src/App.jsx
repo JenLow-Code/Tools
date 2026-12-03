@@ -250,7 +250,7 @@ function ProtectedTools({identity,destination}) {
           <a className="ecosystem-link" href="https://jenlow.net" target="_blank" rel="noreferrer" title="JenLow ecosystem"><LayoutGrid size={17}/></a>
         </div>
       </header>
-      <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
+      <main className={"main-content"+(page==="equipment"&&exploreTab==="browse"&&exploreCategory!=="all"&&compared.length?(trayCollapsed?" has-compare-tray-collapsed":" has-compare-tray"):"")}>
         <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={openAccount} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
@@ -315,7 +315,7 @@ function ProtectedTools({identity,destination}) {
               </table>
             </div>}
           </div>}
-          {exploreTab==="browse"&&compared.length>0&&<aside className={"compare-tray"+(trayCollapsed?" is-collapsed":"")} aria-label={t("Comparison selection")}>
+          {exploreTab==="browse"&&exploreCategory!=="all"&&compared.length>0&&<aside className={"compare-tray"+(trayCollapsed?" is-collapsed":"")} aria-label={t("Comparison selection")}>
             <div className="compare-tray-head"><div className="compare-tray-title"><GitCompareArrows size={18}/><strong>{t("Comparison selection")} · {compared.length}/{MAX_COMPARE}</strong></div><div className="compare-tray-controls"><button type="button" className="compare-clear" onClick={()=>{setCompareIds([]);setTrayCollapsed(false);}}>{t("Clear comparison")}</button><button type="button" className="compare-collapse" aria-expanded={!trayCollapsed} aria-controls="comparison-tray-body" aria-label={t(trayCollapsed?"Expand comparison tray":"Collapse comparison tray")} title={t(trayCollapsed?"Expand comparison tray":"Collapse comparison tray")} onClick={()=>setTrayCollapsed(v=>!v)}>{trayCollapsed?<ChevronUp size={19}/>:<ChevronDown size={19}/>}</button></div></div>
             <div id="comparison-tray-body" className="compare-tray-body" hidden={trayCollapsed}><div className="compare-tray-products">{compared.map(p=><div className="compare-tray-item" key={p.id}><img src={p.materialImage} alt=""/><span>{p.brand} {p.model}</span><button type="button" className="compare-remove" onClick={()=>setCompareIds(ids=>ids.filter(id=>id!==p.id))} aria-label={t("Remove from comparison")+" "+p.model}><X size={15}/></button></div>)}</div><button type="button" className="primary-button compare-submit" onClick={openComparison} disabled={compared.length<2}><GitCompareArrows size={16}/> {t("Compare")} ({compared.length})</button></div>
           </aside>}
