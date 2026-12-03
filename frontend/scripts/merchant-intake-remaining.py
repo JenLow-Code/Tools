@@ -14,7 +14,6 @@ all_rows=json.loads((ROOT/'material-intake-40.json').read_text())['entries']
 ids={'neumann-tlm103','neumann-u87-ai','avid-pro-tools-studio','steinberg-cubase-pro15','ableton-push3-controller','ferrofish-pulse8-ae'}
 rows=[r for r in all_rows if r['id'] in ids]
 assert len(rows)==6
-sources={r['id']:r for r in json.loads((ROOT/'material-intake-image-candidates.json').read_text())}
 headers={'User-Agent':'JenLowTools editorial review/1.0','Accept-Language':'fr-FR,fr;q=0.9'}
 override={
 'neumann-tlm103':['https://www.thomann.fr/neumann_tlm_103.htm'],
@@ -85,8 +84,6 @@ def inspect(row):
     candidates=override.get(id,[])[:]
     for o in row.get('directObservations',[]):
         if o['url'] not in candidates:candidates.append(o['url'])
-    for o in [row.get('directObservation'),row.get('indexedDirectObservation')]:
-        if o:candidates.append(o['url'])
     # This batch intentionally uses merchant product pages only; no manufacturer-image fallback.
     pool=[]
     for page in list(dict.fromkeys(candidates))[:3]:
