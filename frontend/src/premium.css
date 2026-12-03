@@ -73,6 +73,13 @@ h1,h2,h3{letter-spacing:-.047em}
 .note-outline{border:0;background:transparent;font-size:11px;color:#8496a3}
 .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px 25px;margin-bottom:40px}
 @media(min-width:1440px){.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.material-sections{display:grid;gap:42px}
+.material-category-section{min-width:0}
+.material-category-heading{display:flex;align-items:center;gap:12px;border-bottom:1px solid #dce2e6;padding:0 0 13px;margin:0 0 22px}
+.material-category-heading h2{font:700 clamp(19px,2vw,28px)/1.3 Manrope,sans-serif;letter-spacing:-.035em;color:#1e292f;margin:0}
+.material-category-count{font:600 12px/1.4 Manrope,sans-serif;color:#71818d;font-variant-numeric:tabular-nums;border:1px solid #dce2e6;padding:3px 8px;border-radius:3px}
+.material-category-section .product-grid{margin-bottom:0}
+@media(max-width:600px){.material-sections{gap:28px}.material-category-heading{margin-bottom:14px;padding-bottom:10px;gap:9px}}
 .product-card{border:0;border-radius:0;background:transparent;display:flex;flex-direction:column;height:100%}
 .product-art{height:auto;aspect-ratio:1.22;background:#f2f3f4;border-radius:0}
 .product-art .art-halo{background:#fff9;width:76%;height:76%}

@@ -113,6 +113,22 @@ try{
   await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Réessayer la vérification'}).click();
   await accountPage.locator('.app-shell').waitFor();
   await accountPage.waitForFunction(count=>document.querySelectorAll('.product-photo img').length===count,materialSeed.products.length);
+  const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"];
+  const sections=accountPage.locator('.material-category-section');
+  assert.deepEqual(await sections.evaluateAll(els=>els.map(el=>el.dataset.category)),categoryOrder);
+  for(const category of categoryOrder){
+    const section=accountPage.locator('.material-category-section[data-category="'+category+'"]');
+    const expected=materialSeed.products.filter(p=>p.category===category);
+    assert.deepEqual((await section.locator('.product-photo img').evaluateAll(imgs=>imgs.map(im=>new URL(im.src).pathname))).sort(),expected.map(p=>p.materialImage).sort());
+    assert.equal(await section.locator('.material-category-count').textContent(),String(expected.length));
+  }
+  const microphones=accountPage.locator('.category-chips button').filter({hasText:/^Microphones$/});
+  await microphones.click();
+  assert.equal(await sections.count(),1);
+  assert.equal(await sections.first().getAttribute('data-category'),'microphones');
+  assert.equal(await microphones.getAttribute('aria-pressed'),'true');
+  await accountPage.locator('.category-chips button').first().click();
+  assert.equal(await sections.count(),10);
   const images=await accountPage.locator('.product-photo img').evaluateAll(async imgs=>{
     for(const im of imgs)im.loading='eager';
     await Promise.all(imgs.map(im=>im.decode()));

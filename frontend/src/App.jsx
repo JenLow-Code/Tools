@@ -17,7 +17,7 @@ import {
   market as seedMarket, catName, productByModel
 } from "./data.js";
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
-import { approvedMaterialCatalogue } from "./material-images.js";
+import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import { useT, LOCALES } from "./i18n.jsx";
 import { readNavigation, saveNavigation, toggleCompared, MAX_COMPARE, routeFromPath, pathForNavigation } from "./ui-state.js";
 import "./styles.css";
@@ -157,10 +157,10 @@ function ProtectedTools({identity,destination}) {
 
   // ---- equipment catalogue ----
   const materialProducts=approvedMaterialCatalogue(seedProducts,products);
-  const usedCategories=new Set(materialProducts.map(p=>p.category));
-  const productCategories=categories.filter(c=>usedCategories.has(c.id));
+  const productCategories=orderedMaterialCategories(seedCategories);
   const ownedCategories=new Set(allActive.map(x=>x.category));
   const displayProducts=materialProducts.filter(p=>((p.brand+" "+p.model+" "+catName(p.category)+" "+(p.sub||"")).toLowerCase().includes(exploreSearch.trim().toLowerCase()))&&(exploreCategory==="all"||p.category===exploreCategory)&&(!exploreSaved||store.wishlist.includes(p.id))&&(!fitOnly||!ownedCategories.has(p.category)));
+  const materialSections=groupMaterialProducts(productCategories,displayProducts);
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
   const pickCategory=(c)=>{setExploreCategory(c);setExploreTab("browse");goToList();};
@@ -237,9 +237,16 @@ function ProtectedTools({identity,destination}) {
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
               <button type="button" className="saved-toggle" onClick={openComparison}><GitCompareArrows size={15}/> {t("Compare")}{compared.length?` (${compared.length})`:""}</button></div>
-            <div className="category-chips" role="group" aria-label={t("Filter by category")}><button className={exploreCategory==="all"?"active":""} onClick={()=>setExploreCategory("all")}>{t("All categories")}</button>{productCategories.map(c=><button key={c.id} className={exploreCategory===c.id?"active":""} onClick={()=>setExploreCategory(c.id)}>{c.name}</button>)}</div>
+            <div className="category-chips" role="group" aria-label={t("Filter by category")}><button type="button" aria-pressed={exploreCategory==="all"} className={exploreCategory==="all"?"active":""} onClick={()=>setExploreCategory("all")}>{t("All categories")}</button>{productCategories.map(c=><button type="button" key={c.id} aria-pressed={exploreCategory===c.id} className={exploreCategory===c.id?"active":""} onClick={()=>setExploreCategory(c.id)}>{c.name}</button>)}</div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
-            <div className="product-grid">{displayProducts.map(productCard)}</div>
+            <div className="material-sections">{materialSections.map(({category,products:sectionProducts})=>
+              <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
+                <header className="material-category-heading">
+                  <h2 id={"material-category-"+category.id}>{category.name}</h2>
+                  <span className="material-category-count">{sectionProducts.length}</span>
+                </header>
+                <div className="product-grid">{sectionProducts.map(productCard)}</div>
+              </section>)}</div>
             {!displayProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
             <p className="catalogue-note"><Info size={14}/> {t("{n} products across {m} categories, compiled from manufacturer and press sources. Last checked {date}.",{n:materialProducts.length,m:productCategories.length,date:CHECKED_AT})}</p>
           </>}

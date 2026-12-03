@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {approvedMaterialCatalogue,materialPath} from '../src/material-images.js';
+import {approvedMaterialCatalogue,materialPath,orderedMaterialCategories,groupMaterialProducts,MATERIAL_CATEGORY_ORDER} from '../src/material-images.js';
 const seed=JSON.parse(fs.readFileSync(new URL('../src/seed.json',import.meta.url),'utf8'));
 test('all editorial products carry the canonical normalized image',()=>{
  const rows=approvedMaterialCatalogue(seed.products);
@@ -24,4 +24,28 @@ test('a reused ID with mismatched brand or model cannot override catalogue ident
 });
 test('unapproved seed rows do not enter the material catalogue',()=>{
  assert.deepEqual(approvedMaterialCatalogue([{id:'new-product',brand:'X',model:'Y',image:'/old.jpg'}]),[]);
+});
+
+test('Material taxonomy contains exactly ten sections in the requested order and covers every approved product once',()=>{
+ const categories=orderedMaterialCategories([...seed.categories].reverse());
+ assert.deepEqual(categories.map(c=>c.id),["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"]);
+ const groups=groupMaterialProducts(categories,approvedMaterialCatalogue(seed.products));
+ assert.deepEqual(groups.map(g=>g.category.id),MATERIAL_CATEGORY_ORDER);
+ const ids=groups.flatMap(g=>g.products.map(p=>p.id));
+ assert.equal(ids.length,seed.products.length);
+ assert.equal(new Set(ids).size,seed.products.length);
+ for(const g of groups)assert.ok(g.products.every(p=>p.category===g.category.id));
+});
+test('live enrichment cannot change the approved Material category or subtype',()=>{
+ const first=seed.products[0];
+ const rows=approvedMaterialCatalogue(seed.products,[{...first,category:"accessoires",sub:"Racks"}]);
+ assert.equal(rows[0].category,first.category);
+ assert.equal(rows[0].sub,first.sub);
+});
+test('grouping works with filtered results and omits empty sections',()=>{
+ const rows=approvedMaterialCatalogue(seed.products).filter(p=>p.category==="microphones");
+ const groups=groupMaterialProducts(orderedMaterialCategories(seed.categories),rows);
+ assert.equal(groups.length,1);
+ assert.equal(groups[0].category.id,"microphones");
+ assert.deepEqual(groups[0].products,rows);
 });
