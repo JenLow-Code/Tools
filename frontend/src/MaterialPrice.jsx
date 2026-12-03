@@ -8,10 +8,10 @@ export default function MaterialPrice({product}) {
   const offer=materialPrice(product.id);
   if (!offer) return null;
   const stale=isPriceStale(offer);
-  const verified=offer.status==="available"&&!stale;
+  const indexed=offer.reviewMethod==="direct_page_indexed";
   const label=offer.status==="free"?"Free":offer.amount==null?"Price unconfirmed":null;
   const shipping=offer.delivery==="digital"?"Digital download":offer.delivery==="free"?"Free delivery (mainland France)":"Shipping to be confirmed";
-  const status=stale?"Price needs refreshing":offer.status==="listed"?"Availability to confirm":offer.status==="unverified"?"No confirmed offer in EUR":offer.status==="free"?"Official download":"Lowest price found";
+  const status=stale?"Price needs refreshing":indexed?"Indicative price (indexed page)":offer.status==="listed"?"Availability to confirm":offer.status==="unverified"?"No confirmed offer in EUR":offer.status==="free"?"Official download":"Price observed at seller";
   return <div className="material-price" data-price-status={offer.status}>
     <div className="material-price-top">
       <div className="material-price-value">
