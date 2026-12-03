@@ -1,0 +1,511 @@
+{
+  "focal-lensys-professional": {
+    "sub": "Fermés",
+    "description": "Casque circum-aural fermé pour le travail en studio et en déplacement.",
+    "usage": "Monitoring, enregistrement et montage.",
+    "strengths": [
+      "Isolation passive",
+      "Coussinets à mémoire de forme"
+    ],
+    "limitations": [
+      "Pas de réduction active de bruit",
+      "Connexion filaire"
+    ],
+    "specs": {
+      "Type": "Fermé circum-aural",
+      "Transducteurs": "Aluminium / magnésium",
+      "Connexion": "Filaire"
+    },
+    "manufacturerUrl": "https://www.focal.com/fr/produits/lensys-professional",
+    "price": {
+      "amount": 497,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/focal_lensys_professional.htm",
+      "sourceUrl": "https://www.thomann.fr/focal_lensys_professional.htm",
+      "offerTitle": "Focal Lensys Professional",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "audio-technica-at4040": {
+    "sub": "Condensateur",
+    "description": "Microphone statique cardioïde à large membrane.",
+    "usage": "Voix, instruments acoustiques et prises en studio.",
+    "strengths": [
+      "Filtre coupe-bas",
+      "Atténuateur commutable"
+    ],
+    "limitations": [
+      "Alimentation fantôme nécessaire",
+      "Directivité fixe"
+    ],
+    "specs": {
+      "Directivité": "Cardioïde",
+      "Réponse": "20 Hz – 20 kHz",
+      "Alimentation": "48 V",
+      "Atténuateur": "−10 dB"
+    },
+    "manufacturerUrl": "https://docs.audio-technica.com/us/at4040_french.pdf",
+    "price": {
+      "amount": 459,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/audio-technica-at4040-69641",
+      "sourceUrl": "https://woodbrass.com/products/audio-technica-at4040-69641",
+      "offerTitle": "Audio Technica AT4040",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "api-512c": {
+    "sub": "Préamplis",
+    "description": "Préamplificateur micro, ligne et instrument au format série 500.",
+    "usage": "Prises de voix et instruments avec un rack compatible.",
+    "strengths": [
+      "65 dB de gain micro",
+      "Inverseur de polarité"
+    ],
+    "limitations": [
+      "Châssis série 500 nécessaire",
+      "Un seul canal"
+    ],
+    "specs": {
+      "Format": "Série 500",
+      "Gain micro": "65 dB",
+      "Atténuateur": "−20 dB",
+      "Alimentation micro": "48 V"
+    },
+    "manufacturerUrl": "https://apiaudio.com/product/512c-mic-pre/",
+    "price": {
+      "amount": 1017,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/api-audio-512c-mic-pre-149964",
+      "sourceUrl": "https://woodbrass.com/products/api-audio-512c-mic-pre-149964",
+      "offerTitle": "Api Audio 512C Mic Pre",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "grace-design-m101": {
+    "sub": "Préamplis",
+    "description": "Préamplificateur mono sans transformateur à entrée instrument et mode ruban.",
+    "usage": "Prises de son acoustiques et microphones à faible niveau.",
+    "strengths": [
+      "Mode ruban avec verrouillage 48 V",
+      "Entrée haute impédance"
+    ],
+    "limitations": [
+      "Un canal",
+      "Pas de conversion numérique intégrée"
+    ],
+    "specs": {
+      "Gain micro": "10–65 dB, trim +10 dB",
+      "Entrées": "XLR micro / Hi-Z",
+      "Sorties": "XLR, TRS, TS",
+      "Alimentation": "100–240 V"
+    },
+    "manufacturerUrl": "https://gracedesign.com/products/microphone-preamplifiers/m101/",
+    "price": {
+      "amount": 990,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/grace-design-m101-185003",
+      "sourceUrl": "https://woodbrass.com/products/grace-design-m101-185003",
+      "offerTitle": "Grace Design M101",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "rupert-neve-designs-shelford-channel": {
+    "sub": "Channel strips",
+    "description": "Tranche analogique mono associant préamplificateur, égalisation et compression.",
+    "usage": "Enregistrement et traitement analogique en studio.",
+    "strengths": [
+      "Entrée instrument",
+      "Traitements réunis en une tranche"
+    ],
+    "limitations": [
+      "Un canal",
+      "Conversion numérique externe"
+    ],
+    "specs": {
+      "Type": "Tranche de console",
+      "Entrées": "Micro / ligne / DI",
+      "Traitements": "EQ et compresseur",
+      "Impédance micro": "2,2 kΩ"
+    },
+    "manufacturerUrl": "https://rupertneve.com/products/shelford-channel/",
+    "price": {
+      "amount": 3849,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/rupert-neve-designs-shelford-channel-230911",
+      "sourceUrl": "https://woodbrass.com/products/rupert-neve-designs-shelford-channel-230911",
+      "offerTitle": "Rupert Neve Designs Shelford Channel",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "warm-audio-eqp-wa": {
+    "sub": "Égaliseurs",
+    "description": "Égaliseur analogique à lampes de type EQP-1A.",
+    "usage": "Égalisation de voix, basse et autres sources.",
+    "strengths": [
+      "Boost et cut simultanés",
+      "Circuit à lampes et transformateurs"
+    ],
+    "limitations": [
+      "Un canal",
+      "Pas de mémoires numériques"
+    ],
+    "specs": {
+      "Circuit": "Analogique",
+      "Lampes": "12AX7 et 12AU7",
+      "Entrées/sorties": "XLR et TRS",
+      "Type": "Égaliseur de programme"
+    },
+    "manufacturerUrl": "https://warmaudio.com/eqp-wa",
+    "price": {
+      "amount": 645,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+      "sourceUrl": "https://woodbrass.com/products/warm-audio-eqp-wa-213487",
+      "offerTitle": "Warm Audio EQP-WA",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "elysia-channex-studio": {
+    "sub": "Channel strips",
+    "description": "Tranche de studio analogique classe A avec rappel, préampli et traitement dynamique.",
+    "usage": "Prise de son et mixage analogique.",
+    "strengths": [
+      "Égalisation dynamique",
+      "Monitoring sans latence"
+    ],
+    "limitations": [
+      "Investissement important",
+      "Vérifier l’intégration au studio"
+    ],
+    "specs": {
+      "Architecture": "Classe A",
+      "Traitements": "Préampli, EQ dynamique, compresseur",
+      "Monitoring": "Analogique",
+      "Format": "Rack 19 pouces"
+    },
+    "manufacturerUrl": "https://www.elysia.com/channex/",
+    "price": {
+      "amount": 7333,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/elysia_channexstudio.htm?type=manufacturer",
+      "sourceUrl": "https://www.thomann.fr/elysia_channexstudio.htm?type=manufacturer",
+      "offerTitle": "Elysia channex|studio",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "reason-studios-reason-14": {
+    "sub": "DAW",
+    "description": "Station audionumérique combinant séquenceur et rack virtuel.",
+    "usage": "Composition, arrangement et production musicale.",
+    "strengths": [
+      "Instruments et effets intégrés",
+      "Réverbération RV-9"
+    ],
+    "limitations": [
+      "Vérifier la compatibilité système",
+      "Licence logicielle"
+    ],
+    "specs": {
+      "Version": "14",
+      "Type": "STAN / DAW",
+      "Instruments": "Rack virtuel",
+      "Effet": "RV-9 Reverb Station"
+    },
+    "manufacturerUrl": "https://www.reasonstudios.com/press/reason-studios-introduces-reason-14",
+    "price": {
+      "amount": 299,
+      "seller": "Soundium",
+      "url": "https://soundium.fr/products/reason-studios-reason-14",
+      "sourceUrl": "https://soundium.fr/products/reason-studios-reason-14",
+      "offerTitle": "Reason Studios Reason 14",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "fabfilter-pro-q-4": {
+    "sub": "Plugins",
+    "description": "Plug-in d’égalisation doté de traitements dynamiques et spectraux.",
+    "usage": "Égalisation corrective et créative, mixage et mastering.",
+    "strengths": [
+      "Traitement spectral dynamique",
+      "Analyseur de spectre"
+    ],
+    "limitations": [
+      "Nécessite un hôte compatible",
+      "Licence logicielle"
+    ],
+    "specs": {
+      "Version": "4",
+      "Formats": "VST/VST3, AU, AAX, CLAP",
+      "Phase": "Zéro latence, naturelle, linéaire",
+      "Traitement": "EQ dynamique et spectral"
+    },
+    "manufacturerUrl": "https://www.fabfilter.com/products/pro-q-4-equalizer-plug-in",
+    "price": {
+      "amount": 159,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/fabfilter-pro-q-4-403372",
+      "sourceUrl": "https://woodbrass.com/products/fabfilter-pro-q-4-403372",
+      "offerTitle": "FABFilter Pro-Q 4",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "novation-launchkey-mini-37-mk4": {
+    "sub": "Claviers maîtres",
+    "description": "Clavier maître compact à 37 mini-touches et pads avec aftertouch polyphonique.",
+    "usage": "Composition et contrôle d’une STAN ou de synthétiseurs MIDI.",
+    "strengths": [
+      "Arpégiateur et modes d’accords",
+      "16 pads sensibles à la vélocité"
+    ],
+    "limitations": [
+      "Mini-touches",
+      "Pas de moteur sonore autonome"
+    ],
+    "specs": {
+      "Touches": "37 mini-touches",
+      "Pads": "16",
+      "Encodeurs": "8",
+      "MIDI": "USB et TRS 3,5 mm"
+    },
+    "manufacturerUrl": "https://userguides.novationmusic.com/hc/fr/articles/27441246154642-Pr%C3%A9sentation-du-Launchkey-Mini-37-MK4",
+    "price": {
+      "amount": 145,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/novation-launchkey-mini-37-mk4-398909",
+      "sourceUrl": "https://woodbrass.com/products/novation-launchkey-mini-37-mk4-398909",
+      "offerTitle": "Novation Launchkey Mini 37 MK4",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "tascam-dp-24sd": {
+    "sub": "Multipistes",
+    "description": "Portastudio numérique autonome à 24 pistes sur carte SD.",
+    "usage": "Enregistrement et mixage sans ordinateur.",
+    "strengths": [
+      "8 sources simultanées",
+      "19 faders"
+    ],
+    "limitations": [
+      "8 pistes en enregistrement simultané",
+      "USB de transfert de fichiers"
+    ],
+    "specs": {
+      "Pistes": "24 en lecture / 8 en enregistrement",
+      "Entrées": "8 combo XLR/TRS",
+      "Résolution": "16/24 bits, 44,1/48 kHz",
+      "Support": "SD/SDHC"
+    },
+    "manufacturerUrl": "https://www.tascam.eu/fr/dp-24sd",
+    "price": {
+      "amount": 535,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/tascam-dp-24-sd-206796",
+      "sourceUrl": "https://woodbrass.com/products/tascam-dp-24-sd-206796",
+      "offerTitle": "Tascam DP-24 SD",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "sound-devices-mixpre-10-ii": {
+    "sub": "Multipistes",
+    "description": "Enregistreur portable avec huit préamplificateurs et timecode.",
+    "usage": "Captation de terrain, tournage et enregistrement multipiste.",
+    "strengths": [
+      "32 bits flottants",
+      "Générateur de timecode"
+    ],
+    "limitations": [
+      "Les accessoires d’alimentation dépendent du montage",
+      "Support SD à prévoir"
+    ],
+    "specs": {
+      "Pistes": "12 (10 ISO + stéréo)",
+      "Préamplis": "8",
+      "Résolution": "Jusqu’à 32 bits float / 192 kHz",
+      "USB": "12 entrées / 4 sorties"
+    },
+    "manufacturerUrl": "https://www.sounddevices.com/product/mixpre-10-ii/",
+    "price": {
+      "amount": 2318,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/sound-devices-mixpre-10-ii-373423",
+      "sourceUrl": "https://woodbrass.com/products/sound-devices-mixpre-10-ii-373423",
+      "offerTitle": "Sound Devices MixPre-10 II",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "solid-state-logic-six": {
+    "sub": "Analogiques",
+    "description": "Console analogique compacte avec deux canaux micro SuperAnalogue.",
+    "usage": "Sommation, monitoring et petits ensembles.",
+    "strengths": [
+      "Préamplis micro à 66 dB de gain",
+      "Mixage analogique"
+    ],
+    "limitations": [
+      "Deux entrées micro principales",
+      "Interface audio externe"
+    ],
+    "specs": {
+      "Type": "Console analogique",
+      "Préamplis": "2 SuperAnalogue",
+      "Gain micro": "66 dB",
+      "Traitement": "EQ et compression analogiques"
+    },
+    "manufacturerUrl": "https://www.solidstatelogic.com/products/six",
+    "price": {
+      "amount": 1088,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/solid-state-logic-six-302408",
+      "sourceUrl": "https://woodbrass.com/products/solid-state-logic-six-302408",
+      "offerTitle": "Solid State Logic Six",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "tascam-model-2400": {
+    "sub": "Analogiques",
+    "description": "Console analogique avec enregistreur multipiste autonome et interface USB.",
+    "usage": "Studio, répétitions et sonorisation de groupes.",
+    "strengths": [
+      "Enregistrement autonome sur SD",
+      "5 départs auxiliaires et 4 sous-groupes stéréo"
+    ],
+    "limitations": [
+      "Format encombrant",
+      "Audio numérique jusqu’à 48 kHz"
+    ],
+    "specs": {
+      "Entrées ligne": "22",
+      "Enregistrement": "24 pistes",
+      "USB": "24 entrées / 22 sorties",
+      "Résolution": "16/24 bits, 44,1/48 kHz"
+    },
+    "manufacturerUrl": "https://www.tascam.eu/fr/model2400",
+    "price": {
+      "amount": 1999,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/tascam-model-2400-407588",
+      "sourceUrl": "https://woodbrass.com/products/tascam-model-2400-407588",
+      "offerTitle": "Tascam Model 2400",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "zoom-livetrak-l6": {
+    "sub": "Numériques",
+    "description": "Mélangeur et enregistreur multipiste numérique compact.",
+    "usage": "Synthétiseurs, petits ensembles et captation mobile.",
+    "strengths": [
+      "Enregistrement 32 bits flottants",
+      "MIDI et pads de sons"
+    ],
+    "limitations": [
+      "Deux entrées micro combo",
+      "Pas la variante L6max"
+    ],
+    "specs": {
+      "Canaux": "2 mono + 4 stéréo",
+      "Enregistrement": "10 pistes + mix stéréo",
+      "USB": "12 entrées / 4 sorties",
+      "Support": "microSD"
+    },
+    "manufacturerUrl": "https://zoomcorp.com/fr/fr/m%C3%A9langeurs-num%C3%A9riques--enregistreurs-multipistes/m%C3%A9langeurs-num%C3%A9riques--enregistreurs-multi-pistes/livetrak-l6-final/",
+    "price": {
+      "amount": 249,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/zoom-livetrak-l6-400309",
+      "sourceUrl": "https://woodbrass.com/products/zoom-livetrak-l6-400309",
+      "offerTitle": "Zoom Livetrak L6",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "soundcraft-notepad-12fx": {
+    "sub": "Analogiques",
+    "description": "Console analogique compacte avec connexion USB et effets intégrés.",
+    "usage": "Podcast, petite sonorisation et home studio.",
+    "strengths": [
+      "Effets Lexicon",
+      "Connexion audio USB"
+    ],
+    "limitations": [
+      "Capacité limitée pour grands ensembles",
+      "Pas d’enregistreur autonome"
+    ],
+    "specs": {
+      "Canaux": "12",
+      "Type": "Analogique",
+      "Effets": "Lexicon",
+      "Connexion ordinateur": "USB"
+    },
+    "manufacturerUrl": "https://www.soundcraft.com/fr/products/notepad-12FX",
+    "price": {
+      "amount": 159,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/soundcraft-notepad-12fx-255897",
+      "sourceUrl": "https://woodbrass.com/products/soundcraft-notepad-12fx-255897",
+      "offerTitle": "Soundcraft NOTEPAD-12fx",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  },
+  "cranborne-audio-500adat": {
+    "sub": "Extensions numériques",
+    "description": "Rack série 500 à huit emplacements avec conversion ADAT et sommation analogique.",
+    "usage": "Extension de studio et intégration de modules analogiques.",
+    "strengths": [
+      "8 emplacements série 500",
+      "Synchronisation word clock"
+    ],
+    "limitations": [
+      "Modules vendus séparément",
+      "4 canaux ADAT à 176,4/192 kHz"
+    ],
+    "specs": {
+      "Emplacements": "8",
+      "Conversion": "8 canaux A/N et N/A jusqu’à 96 kHz",
+      "Sommation": "8 vers 2",
+      "Synchronisation": "ADAT / word clock"
+    },
+    "manufacturerUrl": "https://www.cranborne-audio.com/500adat",
+    "price": {
+      "amount": 1666,
+      "seller": "Woodbrass",
+      "url": "https://woodbrass.com/products/cranborne-audio-500adat-353073",
+      "sourceUrl": "https://woodbrass.com/products/cranborne-audio-500adat-353073",
+      "offerTitle": "Cranborne Audio 500ADAT",
+      "status": "listed",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Prix EUR TTC constaté sur la fiche marchande du modèle exact le 03/12/2026 ; disponibilité immédiate non garantie."
+    }
+  }
+}
