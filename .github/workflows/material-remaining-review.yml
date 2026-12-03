@@ -1,4 +1,5 @@
 name: Material remaining merchant image review
+run-name: Merchant gallery intake — six remaining references
 on:
   push:
     branches: [feat/material-remaining-6]
