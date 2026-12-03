@@ -101,7 +101,7 @@ function ProtectedTools({identity,destination}) {
   const [restored]=useState(()=>readNavigation({getItem:key=>localStorage.getItem(key+":"+identity.account.id+":"+identity.account.profileId)}));
   const [route,setRoute]=useState(()=>routeFromPath(isToolsAuthEntry(window.location.href)?destination:window.location.pathname,restored));
   const {page,studioId,studioOpen,exploreTab}=route;
-  const setPage=page=>setRoute(r=>({...r,page}));
+  const setPage=page=>setRoute(r=>({...r,page,...(page==="equipment"?{materialCategory:undefined,exploreTab:"browse"}:{})}));
   const setStudioId=studioId=>setRoute(r=>({...r,studioId}));
   const setStudioOpen=studioOpen=>setRoute(r=>({...r,studioOpen}));
   const setExploreTab=exploreTab=>setRoute(r=>({...r,exploreTab}));
@@ -115,14 +115,16 @@ function ProtectedTools({identity,destination}) {
   useEffect(()=>{if(authView&&!profileView&&identity.account&&!identity.busy)closeAccount();},[authView,profileView,identity.account,identity.busy]);
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
-  const [exploreCategory,setExploreCategory]=useState("all");
+  const exploreCategory=route.materialCategory||"all";
+  const setExploreCategory=category=>setRoute(r=>({...r,materialCategory:category==="all"?undefined:category,exploreTab:"browse"}));
   const [fitOnly,setFitOnly]=useState(false);
   const [filters,setFilters]=useState({});
   const [filterOpen,setFilterOpen]=useState(false);
   const [brandSearch,setBrandSearch]=useState("");
+  useEffect(()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);setFilterOpen(false);},[exploreCategory]);
   const setFacet=(key,value)=>setFilters(f=>({...f,[key]:value}));
   const toggleFacet=(key,value)=>setFilters(f=>({...f,[key]:(f[key]||[]).includes(value)?f[key].filter(x=>x!==value):[...(f[key]||[]),value]}));
-  const resetMaterial=()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreCategory("all");setExploreSaved(false);setFitOnly(false);};
+  const resetMaterial=()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);};
   const [compareIds,setCompareIds]=useState(restored.compareIds);
   const [trayCollapsed,setTrayCollapsed]=useState(restored.trayCollapsed);
   const [marketTab,setMarketTab]=useState("all");
@@ -142,7 +144,7 @@ function ProtectedTools({identity,destination}) {
   const pageTitle=t((NAV.find(n=>n.key===page)||NAV[0]).label);
   useEffect(()=>{document.title=authView?t(profileView?"Account":"Sign in"):page==="equipment"&&exploreTab==="compare"?t("Compare products"):pageTitle;},[authView,profileView,locale,page,exploreTab,pageTitle]);
   useEffect(()=>{if(previousPage.current!==page){window.scrollTo(0,0);previousPage.current=page;}},[page]);
-  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed},{setItem:(key,value)=>localStorage.setItem(key+":"+identity.account.id+":"+identity.account.profileId,value)});},[page,studioId,studioOpen,exploreTab,compareIds,trayCollapsed]);
+  useEffect(()=>{saveNavigation({page,studioId,studioOpen,exploreTab,materialCategory:route.materialCategory,compareIds,trayCollapsed},{setItem:(key,value)=>localStorage.setItem(key+":"+identity.account.id+":"+identity.account.profileId,value)});},[page,studioId,studioOpen,exploreTab,route.materialCategory,compareIds,trayCollapsed]);
   useEffect(()=>{const onPop=()=>{const auth=isToolsAuthEntry(window.location.href);setAuthView(auth);setProfileView(false);if(!auth)setRoute(r=>routeFromPath(window.location.pathname,r));};window.addEventListener("popstate",onPop);return()=>window.removeEventListener("popstate",onPop);},[]);
   useEffect(()=>{if(authView)return;const path=pathForNavigation(route);if(window.location.pathname!==path){if(initialRoute.current)window.history.replaceState(null,"",path);else window.history.pushState(null,"",path);}initialRoute.current=false;},[route,authView]);
 
@@ -186,7 +188,7 @@ function ProtectedTools({identity,destination}) {
   });
   const materialSections=groupMaterialProducts(productCategories,filteredProducts);
   const specKeys=exploreCategory==="all"?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
-  const chooseMaterialCategory=id=>{setExploreCategory(id);setFilters(f=>({...f,sub:[],specs:{},brand:[],seller:[],unit:[]}));};
+  const chooseMaterialCategory=id=>{setExploreCategory(id);};
   const facetChecks=(key,options,label=v=>v)=>options.map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters[key]||[]).includes(v)} onChange={()=>toggleFacet(key,v)}/><span>{label(v)}</span></label>);
   const unitLabel=v=>({single:fl("Per unit","À l’unité"),pair:fl("Per pair","À la paire"),bundle:fl("Bundle","Pack"),license:fl("License","Licence")}[v]||v);
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
@@ -254,14 +256,17 @@ function ProtectedTools({identity,destination}) {
         {page==="equipment"&&<div className="page-equipment">
           <PageHero
             kicker={t("JENLOW TOOLS / EQUIPMENT")} title={t("Know your gear.")} accent={t("Find what's next.")}
-            text={t("Everything in one catalogue. Search it, compare it, or narrow it to what suits your setup.")}
+            text={fl("Choose a category to explore the equipment that suits your setup.","Choisissez une catégorie pour découvrir le matériel adapté à votre configuration.")}
             foot={[t("CATALOGUE · COMPARE · SAVE"),t("BUILT FOR YOUR SETUP")]} variant="mic"
           >
-            <div className="hero-search"><Search size={18}/><input aria-label={t("Search equipment")} placeholder={t("Search any brand, model or category…")} value={exploreSearch} onChange={e=>{setExploreSearch(e.target.value);setExploreTab("browse");}} onKeyDown={e=>{if(e.key==="Enter")goToList();}}/></div>
-            <div className="hero-chips">{productCategories.map(c=><button key={c.id} onClick={()=>pickCategory(c.id)}>{c.name}</button>)}</div>
           </PageHero>
-          <div className="explore-tabs" id="equipment-list">{[{id:"browse",name:"All equipment"},{id:"compare",name:"Compare"}].map(tb=><button key={tb.id} className={exploreTab===tb.id?"current":""} onClick={()=>setExploreTab(tb.id)}>{t(tb.name)}</button>)}</div>
-          {exploreTab==="browse"&&<>
+          <div className="explore-tabs" id="equipment-list">{[{id:"browse",name:"All equipment"},{id:"compare",name:"Compare"}].map(tb=><button key={tb.id} className={exploreTab===tb.id?"current":""} onClick={()=>tb.id==="browse"?setExploreCategory("all"):setExploreTab("compare")}>{tb.id==="browse"?fl("Categories","Catégories"):t(tb.name)}</button>)}</div>
+          {exploreTab==="browse"&&exploreCategory==="all"&&<section className="material-category-home" aria-labelledby="material-home-heading">
+            <h2 id="material-home-heading">{fl("Our categories","Nos catégories")}</h2>
+            <div className="material-category-directory">{productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}</div>
+          </section>}
+          {exploreTab==="browse"&&exploreCategory!=="all"&&<>
+            <div className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
             <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
@@ -271,7 +276,7 @@ function ProtectedTools({identity,destination}) {
                 <button type="button" className="material-filter-mobile" aria-expanded={filterOpen} aria-controls="material-filter-body" onClick={()=>setFilterOpen(v=>!v)}><Filter size={17}/> {t("Filters")} <ChevronDown size={16}/></button>
                 <div id="material-filter-body" className={filterOpen?"material-filter-body is-open":"material-filter-body"}>
                   <div className="material-filter-heading"><strong>{t("Filters")}</strong><button type="button" onClick={resetMaterial}>{t("Reset")}</button></div>
-                  <details open><summary>{fl("Categories","Catégories")}</summary><label className="material-filter-check"><input type="radio" name="material-category" checked={exploreCategory==="all"} onChange={()=>chooseMaterialCategory("all")}/>{t("All categories")}</label>{productCategories.map(c=><label className="material-filter-check" key={c.id}><input type="radio" name="material-category" checked={exploreCategory===c.id} onChange={()=>chooseMaterialCategory(c.id)}/>{c.name}</label>)}</details>
+                  <details open><summary>{fl("Categories","Catégories")}</summary><label className="material-filter-check"><input type="radio" name="material-category" checked={exploreCategory==="all"} onChange={()=>pickCategory("all")}/>{t("All categories")}</label>{productCategories.map(c=><label className="material-filter-check" key={c.id}><input type="radio" name="material-category" checked={exploreCategory===c.id} onChange={()=>pickCategory(c.id)}/>{c.name}</label>)}</details>
                   <details><summary>{fl("Subcategories","Sous-catégories")}</summary>{facetChecks("sub",values(p=>p.sub))}</details>
                   <details open><summary>{fl("Brands","Marques")}</summary><input className="material-filter-input" aria-label={fl("Search brands","Rechercher une marque")} placeholder={fl("Search brands","Rechercher une marque")} value={brandSearch} onChange={e=>setBrandSearch(e.target.value)}/><div className="material-filter-options">{facetChecks("brand",values(p=>p.brand).filter(v=>v.toLowerCase().includes(brandSearch.toLowerCase())))}</div></details>
                   <details open><summary>{fl("Price (€)","Prix (€)")}</summary><div className="material-price-inputs">{["min","max"].map(k=><label key={k}>{k==="min"?"Min":"Max"}<input type="number" min="0" step="any" value={filters[k]||""} onChange={e=>setFacet(k,e.target.value)}/></label>)}</div></details>
@@ -283,7 +288,7 @@ function ProtectedTools({identity,destination}) {
                 </div>
               </aside>
               <div className="material-filter-results">
-                <div className="material-result-count" aria-live="polite">{filteredProducts.length} {fl("products","produits")} <span>/ {materialProducts.length}</span></div>
+                <div className="material-result-count" aria-live="polite">{filteredProducts.length} {fl("products","produits")} <span>/ {facetProducts.length}</span></div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
             <div className="material-sections">{materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
