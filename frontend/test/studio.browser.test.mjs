@@ -115,6 +115,15 @@ try{
   const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"];
   const entries=accountPage.locator('.material-category-entry');
   await entries.first().waitFor();
+  for(const [width,columns,minPhoto] of [[1920,3,160],[1280,3,112],[900,2,128],[390,1,116]]){
+    await accountPage.setViewportSize({width,height:1000});
+    const layout=await accountPage.locator('.material-category-directory').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,width:el.clientWidth,photo:el.querySelector('img').getBoundingClientRect().width,overflow:el.scrollWidth>el.clientWidth+1}));
+    assert.equal(layout.columns,columns,`category grid at ${width}px`);
+    assert.ok(layout.photo>=minPhoto,`larger category photo at ${width}px`);
+    assert.equal(layout.overflow,false);
+    if(width===1920)assert.ok(layout.width>=1500,'directory uses wide desktop space');
+  }
+  await accountPage.setViewportSize({width:1440,height:1000});
   assert.deepEqual(await entries.evaluateAll(els=>els.map(el=>el.dataset.category)),categoryOrder);
   assert.equal(await accountPage.locator('.product-card').count(),0,'landing contains categories only');
   assert.equal(await accountPage.locator('.material-filter-sidebar').count(),0);
