@@ -122,12 +122,12 @@ try{
     assert.deepEqual((await section.locator('.product-photo img').evaluateAll(imgs=>imgs.map(im=>new URL(im.src).pathname))).sort(),expected.map(p=>p.materialImage).sort());
     assert.equal(await section.locator('.material-category-count').textContent(),String(expected.length));
   }
-  const microphones=accountPage.locator('.category-chips button').filter({hasText:/^Microphones$/});
+  const microphones=accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Microphones',exact:true});
   await microphones.click();
   assert.equal(await sections.count(),1);
   assert.equal(await sections.first().getAttribute('data-category'),'microphones');
-  assert.equal(await microphones.getAttribute('aria-pressed'),'true');
-  await accountPage.locator('.category-chips button').first().click();
+  assert.equal(await microphones.isChecked(),true);
+  await accountPage.locator('.material-filter-sidebar input[type=radio]').first().check();
   assert.equal(await sections.count(),10);
   const priceRows=accountPage.locator('.product-card .material-price');
   assert.equal(await priceRows.count(),materialSeed.products.length);
@@ -155,10 +155,14 @@ try{
   assert.ok((await accountPage.locator('.multi-compare-product img').evaluateAll(imgs=>imgs.map(im=>im.getAttribute('src')))).every(p=>p.startsWith('/assets/material-normalized/')));
   await accountPage.goto('http://127.0.0.1:4179/equipment');
   await accountPage.locator('.product-photo').first().waitFor();
-  for (const [width, columns] of [[1920,4],[1440,4],[1439,3],[1024,3],[800,2],[390,2]]) {
+  for (const width of [1920,1440,1439,1024,800,390]) {
     await accountPage.setViewportSize({width,height:1000});
     const actual=await accountPage.locator('.product-grid').first().evaluate(el=>getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length);
+    const available=await accountPage.locator('.material-filter-results').evaluate(el=>el.clientWidth);
+    const columns=available>=1140?5:available>=900?4:available>=660?3:available>=440?2:1;
     assert.equal(actual,columns,`Material grid at ${width}px`);
+    if(width===1920)assert.equal(actual,5,'five columns on large desktop');
+    if(width===390){await accountPage.locator('.material-filter-mobile').click();assert.ok(await accountPage.locator('.material-filter-body').isVisible());await accountPage.locator('.material-filter-mobile').click();}
   }
   await accountPage.setViewportSize({width:390,height:844});
   assert.ok(await accountPage.locator('.product-photo').first().evaluate(el=>Math.abs(el.clientWidth/el.clientHeight-1200/984)<0.035),'material tile preserves canvas ratio on mobile');
