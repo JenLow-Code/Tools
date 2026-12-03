@@ -1,0 +1,30 @@
+name: Material 60 product-page and image review
+run-name: Audit the remaining 60 selected professional products
+on:
+  push:
+    branches: [feat/material-selection-60]
+    paths:
+      - 'frontend/material-intake-60.json'
+      - 'frontend/scripts/merchant-intake-60.py'
+      - '.github/workflows/material-selection-60-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install image and page audit dependencies
+        run: pip install Pillow numpy scipy requests beautifulsoup4
+      - name: Audit exact seller/manufacturer pages and prepare gallery contact sheets
+        run: python frontend/scripts/merchant-intake-60.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merchant-review-60
+          path: frontend/merchant-review-60/
+          if-no-files-found: error
+          retention-days: 14
