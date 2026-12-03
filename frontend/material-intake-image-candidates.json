@@ -7,7 +7,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "TEC award badge overlaps product"
+    "visualNote": "TEC award badge overlaps product",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "rme-fireface-ufx-iii",
@@ -16,7 +25,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "arturia-audiofuse-16rig",
@@ -25,7 +37,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "ssl-18",
@@ -34,7 +49,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "beyerdynamic-dt770-pro-x",
@@ -44,7 +62,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "beyerdynamic-dt900-pro-x",
@@ -54,7 +81,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "sennheiser-hd650",
@@ -64,7 +100,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "spl-phonitor-x",
@@ -74,7 +119,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "yamaha-hs5",
@@ -84,7 +138,17 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    },
+    "rightsReference": "https://www.yamaha.com/en/terms-of-use/"
   },
   {
     "id": "yamaha-hs8",
@@ -94,7 +158,17 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Automatic mask erases part of cabinet/right edge; reject.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    },
+    "rightsReference": "https://www.yamaha.com/en/terms-of-use/"
   },
   {
     "id": "krk-rokit-rp5-g5",
@@ -104,7 +178,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Automatic mask removes characteristic yellow woofer color through transparency; reject.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "focal-shape-65",
@@ -114,7 +197,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "shure-sm7b",
@@ -124,7 +216,17 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Mount clipped at top edge; select isolated complete microphone"
+    "visualNote": "Mount clipped at top edge; select isolated complete microphone",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    },
+    "rightsReference": "https://www.shure.com/en-EU/legal/terms-and-conditions-of-website-use"
   },
   {
     "id": "neumann-tlm103",
@@ -134,7 +236,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Stand and cable clipped at edge; use isolated microphone and included mount"
+    "visualNote": "Stand and cable clipped at edge; use isolated microphone and included mount",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "neumann-u87-ai",
@@ -143,7 +254,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "akg-c414-xlii",
@@ -152,7 +266,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "focusrite-isa-one",
@@ -162,7 +279,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "ams-neve-1073spx",
@@ -172,7 +298,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "warm-audio-wa76-d",
@@ -182,7 +317,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Front and rear views on same image; select one device view"
+    "visualNote": "Front and rear views on same image; select one device view",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "empirical-labs-el8-x",
@@ -191,7 +335,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "ableton-live12-suite",
@@ -200,7 +347,11 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    },
+    "rightsReference": "https://www.ableton.com/en/legal/branding-trademark-guidelines/"
   },
   {
     "id": "apple-logic-pro",
@@ -209,7 +360,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "avid-pro-tools-studio",
@@ -218,7 +372,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "steinberg-cubase-pro15",
@@ -227,7 +384,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "akai-mpk-mini-iv",
@@ -237,7 +397,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Grey/white color pictured; verify exact color of selected merchant listing"
+    "visualNote": "Grey/white color pictured; verify exact color of selected merchant listing",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "arturia-keystep-pro",
@@ -247,7 +416,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Keyboard clipped on right; select complete instrument"
+    "visualNote": "Keyboard clipped on right; select complete instrument",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "ableton-push3-controller",
@@ -256,7 +434,11 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    },
+    "rightsReference": "https://www.ableton.com/en/legal/branding-trademark-guidelines/"
   },
   {
     "id": "ssl-uf8",
@@ -266,7 +448,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Automatic mask removes portions of fader surface; reject.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "zoom-h6essential",
@@ -276,7 +467,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "zoom-f6",
@@ -286,7 +486,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "tascam-portacapture-x8",
@@ -296,7 +505,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "sound-devices-mixpre6-ii",
@@ -306,7 +524,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "ssl-big-six",
@@ -316,7 +543,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "tascam-model12",
@@ -326,7 +562,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "yamaha-dm3",
@@ -336,7 +581,17 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    },
+    "rightsReference": "https://www.yamaha.com/en/terms-of-use/"
   },
   {
     "id": "allen-heath-cq18t",
@@ -346,7 +601,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Feature icons below product; select clean product photograph"
+    "visualNote": "Feature icons below product; select clean product photograph",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "ssl-alpha8",
@@ -355,7 +619,10 @@
     "visualApproval": "pending",
     "publicationRights": "unconfirmed",
     "note": "No suitable candidate in first-pass extraction",
-    "visualInspection": "no_candidate"
+    "visualInspection": "no_candidate",
+    "normalization": {
+      "technical": "not_run_no_candidate"
+    }
   },
   {
     "id": "ferrofish-pulse8-ae",
@@ -365,7 +632,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "rejected_or_variant_unconfirmed",
-    "visualNote": "Marketing text surrounding product; find clean product photograph"
+    "visualNote": "Marketing text surrounding product; find clean product photograph",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "rework_required"
+    }
   },
   {
     "id": "focusrite-clarett-plus-octopre",
@@ -375,7 +651,16 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   },
   {
     "id": "lynx-hilo2",
@@ -385,6 +670,15 @@
     "publicationRights": "unconfirmed",
     "note": "Candidate only; inspect exact model, accessories, alpha and rights before publication",
     "visualInspection": "source_subject_visually_plausible",
-    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending."
+    "visualNote": "Reviewed original contact sheet; final normalized mask, identity, packaging and publication rights still pending.",
+    "normalization": {
+      "run": 47160580908,
+      "artifact": 15753461486,
+      "technical": "passed",
+      "format": "WebP RGBA",
+      "width": 1200,
+      "height": 984,
+      "visual": "candidate_pass_contact_sheet_only"
+    }
   }
 ]
