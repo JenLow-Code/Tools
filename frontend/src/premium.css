@@ -72,6 +72,7 @@ h1,h2,h3{letter-spacing:-.047em}
 .explore-tabs button.current,.market-tabs button.current{color:#1d303d;border-bottom-color:#3779aa}
 .note-outline{border:0;background:transparent;font-size:11px;color:#8496a3}
 .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px 25px;margin-bottom:40px}
+@media(min-width:1440px){.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .product-card{border:0;border-radius:0;background:transparent;display:flex;flex-direction:column;height:100%}
 .product-art{height:auto;aspect-ratio:1.22;background:#f2f3f4;border-radius:0}
 .product-art .art-halo{background:#fff9;width:76%;height:76%}

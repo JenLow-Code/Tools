@@ -132,6 +132,11 @@ try{
   assert.ok((await accountPage.locator('.multi-compare-product img').evaluateAll(imgs=>imgs.map(im=>im.getAttribute('src')))).every(p=>p.startsWith('/assets/material-normalized/')));
   await accountPage.goto('http://127.0.0.1:4179/equipment');
   await accountPage.locator('.product-photo').first().waitFor();
+  for (const [width, columns] of [[1920,4],[1440,4],[1439,3],[1024,3],[800,2],[390,2]]) {
+    await accountPage.setViewportSize({width,height:1000});
+    const actual=await accountPage.locator('.product-grid').first().evaluate(el=>getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length);
+    assert.equal(actual,columns,`Material grid at ${width}px`);
+  }
   await accountPage.setViewportSize({width:390,height:844});
   assert.ok(await accountPage.locator('.product-photo').first().evaluate(el=>Math.abs(el.clientWidth/el.clientHeight-1200/984)<0.035),'material tile preserves canvas ratio on mobile');
   await accountPage.setViewportSize({width:1440,height:1000});
