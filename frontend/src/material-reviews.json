@@ -100,12 +100,13 @@
   },
   "focusrite-scarlett-2i2-4th": {
     "rating": 4.7,
-    "count": 331,
+    "count": 375,
     "seller": "Thomann",
-    "url": "https://www.thomann.fr/focusrite_scarlett_2i2_4th_Generation.htm",
+    "url": "https://www.thomann.de/de/focusrite_scarlett_2i2_4th_generation.htm",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 2
+    "snapshotAge": "today",
+    "evidence": "Today's indexed exact product heading and aggregate, corroborated by user screenshot."
   },
   "beyerdynamic-dt770-pro-x": {
     "rating": 4.8,
@@ -135,22 +136,25 @@
     "snapshotAgeMonths": 2
   },
   "audient-id4-mkii": {
-    "rating": 4.7,
-    "count": 273,
-    "seller": "Thomann",
-    "url": "https://www.thomann.fr/audient_id4_mkii.htm",
+    "rating": 4.8,
+    "count": 73,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/iD4mk2--audient-id4-mkii-usb-c-audio-interface/reviews",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 2
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact MKII review page aggregate 4.8/5, 73 reviews; recent product listing also has 73 reviews. Replaces Thomann FR withdrawn page reported by user."
   },
   "focusrite-scarlett-18i20-4th": {
     "rating": 4.8,
-    "count": 34,
+    "count": 39,
     "seller": "Thomann",
     "url": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 2
+    "snapshotAge": "today",
+    "evidenceUrl": "https://www.thomann.de/be/audio_interfaces1.html?ls=50&pg=8",
+    "evidence": "Today's indexed exact product listing aggregate (4.8/5, 39 ratings); user screenshot confirms count on product page. Product-page fetch itself returned older data."
   },
   "yamaha-hs8": {
     "rating": 4.9,

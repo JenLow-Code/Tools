@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {groupMaterialFinishes} from "../src/material-finishes.js";
-import {sortMaterialGroups} from "../src/material-sort.js";
+import {MATERIAL_SORT_OPTIONS,sortMaterialGroups} from "../src/material-sort.js";
 const catalogue=[{id:"a",brand:"Alpha",model:"2"},{id:"wavebone-headquarter-wood",brand:"Wavebone",model:"Wood"},{id:"b",brand:"Beta",model:"10"},{id:"c",brand:"Gamma",model:"1"},{id:"wavebone-headquarter-black",brand:"Wavebone",model:"Black"},{id:"d",brand:"Delta",model:"1"}];
 const groups=groupMaterialFinishes(catalogue);
 const prices={a:0,b:20,c:null,d:600,"wavebone-headquarter-wood":619,"wavebone-headquarter-black":589};
@@ -26,4 +26,9 @@ test("reviews are sorted by count or weighted score; unknown reviews go last and
  assert.deepEqual(ranked("rating"),["a","wavebone-headquarter","d","b","c"]);
  assert.deepEqual(ranked("reviews"),["d","a","wavebone-headquarter","b","c"]);
  assert.deepEqual(ranked("popular",{"wavebone-headquarter":"wavebone-headquarter-black"}),["wavebone-headquarter","d","a","b","c"]);
+});
+
+test("only one count sort is visible; old popularity mode remains an alias",()=>{
+ assert.equal(MATERIAL_SORT_OPTIONS.filter(x=>["popular","reviews"].includes(x.id)).length,1);
+ assert.deepEqual(sort("popular"),sort("reviews"));
 });

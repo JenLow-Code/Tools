@@ -50,8 +50,11 @@ def nodes(obj):
         if "Product" in ([typ] if isinstance(typ,str) else typ):yield obj
         for k in ("@graph","mainEntity"):
             if k in obj:yield from nodes(obj[k])
+def withdrawn(soup):
+    headings=" ".join(x.get_text(" ",strip=True) for x in soup.select("h1, h2"))
+    return bool(re.search(r"\b(?:no longer available|no longer in our catalogue|nicht mehr lieferbar|nicht mehr im sortiment|n[’']est plus disponible|n[’']est plus dans notre catalogue)\b",headings,re.I))
 def parse(soup,expected):
-    if re.search(r"\b(?:no longer available|nicht mehr lieferbar|n’est plus disponible|n\x27est plus disponible)\b", " ".join(x.get_text(" ",strip=True) for x in soup.select("h1, h2")),re.I):return None
+    if withdrawn(soup):return None
     candidates=[]
     for script in soup.select('script[type="application/ld+json"]'):
         try: data=json.loads(script.string or script.get_text())
@@ -73,9 +76,10 @@ def main():
     for p in seed:
         id=p["id"]; previous=old.get(id); offer=prices.get(id,{})
         # Check existing review page and exact price source separately; never guess a product URL.
-        sources=list(dict.fromkeys(u for u in [(previous or {}).get("url"),offer.get("url")] if u))
+        sources=list(dict.fromkeys(u for u in [(previous or {}).get("url"),offer.get("url"),*[x.get("url") for x in p.get("sources",[]) if "marchande" in x.get("label","").lower()]] if u))
         attempts=[]
         verified=None
+        previous_withdrawn=False
         for source in sources:
             host=urlsplit(source).hostname
             if host not in HOSTS:
@@ -85,8 +89,10 @@ def main():
             if previous and previous.get("url")==source:
                 names.update(norm(x) for x in {"focusrite-scarlett-2i2-4th":["Focusrite Scarlett 2i2 4th Generation"],"shure-sm7b":["Shure SM 7 B"],"focusrite-isa-one":["Focusrite ISA One Analog"]}.get(id,[]))
             soup=get(source)
-            parsed=parse(soup,names) if soup else None
-            attempts.append({"url":source,"status":"rating_found" if parsed else ("no_verified_aggregate" if soup else "unavailable_or_restricted")})
+            retired=bool(soup and withdrawn(soup))
+            if retired and previous and source==previous.get("url"):previous_withdrawn=True
+            parsed=parse(soup,names) if soup and not retired else None
+            attempts.append({"url":source,"status":"withdrawn" if retired else ("rating_found" if parsed else ("no_verified_aggregate" if soup else "unavailable_or_restricted"))})
             if parsed:
                 rating,count=parsed
                 verified={"rating":rating,"count":count,"seller":HOSTS[host],"url":source,"checkedAt":datetime.datetime.now(datetime.timezone.utc).date().isoformat(),"method":"direct"}
@@ -95,9 +101,12 @@ def main():
         audit[id]={"status":"rating_found" if verified else "not_verified","attempts":attempts}
         if verified:
             result[id]=verified
-        elif previous and previous.get("method")=="direct":
+        elif previous:
             audit[id]["previousObservation"]=previous
-            # Retain the previous observation and its original date; do not erase on connectivity failure.
+            if previous_withdrawn:
+                audit[id]["status"]="withdrawn_without_replacement"
+                result.pop(id,None)
+            # Only explicit withdrawal removes a candidate; blocked/failed access retains the previous observation.
     print("DIRECT VERIFIED",sum(v.get("status")=="rating_found" for v in audit.values()),"/",len(seed),"AUDITED",len(audit),flush=True)
     (ROOT/"src/material-reviews.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"material-review-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")

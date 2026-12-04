@@ -4,8 +4,8 @@ on:
     - cron: '17 4 * * *'
   workflow_dispatch:
   push:
-    branches: [fix/material-review-freshness]
-    paths: ['.github/workflows/material-reviews-refresh.yml']
+    branches: [fix/material-review-freshness, fix/material-review-source-consistency]
+    paths: ['.github/workflows/material-reviews-refresh.yml', 'frontend/scripts/refresh-material-reviews.py', 'frontend/scripts/test_refresh_material_reviews.py']
 permissions:
   contents: read
 jobs:
@@ -21,6 +21,7 @@ jobs:
         with:
           node-version: '22'
       - run: pip install requests beautifulsoup4
+      - run: python frontend/scripts/test_refresh_material_reviews.py
       - run: python frontend/scripts/refresh-material-reviews.py
       - run: node --test test/material-reviews.test.js test/material-sort.test.js
         working-directory: frontend
