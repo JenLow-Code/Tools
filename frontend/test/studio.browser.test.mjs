@@ -282,7 +282,9 @@ try{
     assert.equal(ids.length,originalIds.length);
     let unknown=false,last=Infinity;
     for(const id of ids){
-      const r=reviewData[id];
+      const candidate=reviewData[id];
+      const age=(Date.parse(new Date().toISOString().slice(0,10))-Date.parse(candidate?.checkedAt))/86400000;
+      const r=candidate?.method==="direct"&&age>=0&&age<=7?candidate:null;
       if(!r){
         unknown=true;
         const missing=accountPage.locator('.product-card[data-product-id="'+id+'"] .material-review');
@@ -299,7 +301,7 @@ try{
       assert.equal(Number(await review.getAttribute('data-review-count')),r.count);
       assert.equal(Number(await review.getAttribute('data-review-rating')),r.rating);
       assert.equal(await review.locator('a').getAttribute('href'),r.url);
-      if(r.method==='indexed')assert.ok((await review.locator('small').innerText()).includes(r.checkedAt));
+      assert.ok((await review.locator('small').innerText()).includes(r.checkedAt));
     }
   }
   await sort.selectOption('catalogue');
