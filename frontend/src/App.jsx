@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import PageHero from "./PageHero.jsx";
 import MaterialBrandStrip from "./MaterialBrandStrip.jsx";
+import MaterialCategoryReveal from "./MaterialCategoryReveal.jsx";
 import {useToolsIdentity} from "./identity.jsx";
 import {LoginPage} from "./LoginPage.jsx";
 import {isToolsAuthEntry,protectedDestination} from "./auth-route.js";
@@ -257,10 +258,9 @@ function ProtectedTools({identity,destination}) {
         {page==="equipment"&&<div className="page-equipment">
           <PageHero title={t("Explore the gear.")} accent={t("Equip your studio.")} variant="mic"/>
           <MaterialBrandStrip products={materialProducts} locale={locale}/>
-          {exploreTab==="browse"&&exploreCategory==="all"&&<section id="equipment-list" className="material-category-home" aria-labelledby="material-home-heading">
-            <h2 id="material-home-heading">{fl("Our categories","Nos catégories")}</h2>
-            <div className="material-category-directory">{productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}</div>
-          </section>}
+          {exploreTab==="browse"&&exploreCategory==="all"&&<MaterialCategoryReveal title={fl("Our categories","Nos catégories")}>
+            {productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}
+          </MaterialCategoryReveal>}
           {exploreTab==="browse"&&exploreCategory!=="all"&&<>
             <div id="equipment-list" className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
             <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
