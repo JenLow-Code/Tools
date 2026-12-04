@@ -1,6 +1,11 @@
 import unittest
 from bs4 import BeautifulSoup
-from refresh_material_reviews import parse, withdrawn, norm
+import importlib.util
+from pathlib import Path
+spec=importlib.util.spec_from_file_location("refresh_material_reviews",Path(__file__).with_name("refresh-material-reviews.py"))
+module=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+parse, withdrawn, norm=module.parse,module.withdrawn,module.norm
 
 def page(title, product, rating, count):
     import json
