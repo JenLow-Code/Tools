@@ -1241,5 +1241,95 @@
     "method": "indexed",
     "snapshotAgeMonths": 3,
     "evidence": "Exact product page heading and aggregate rating: 5/5 from 42 customer ratings."
+  },
+  "ams-neve-1073spx": {
+    "rating": 4.8,
+    "count": 67,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ams_neve_1073spx_mono_preamp_eq.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.8/5, 67 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "api-512c": {
+    "rating": 4.9,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/api_audio_512c_mic_pre.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page aggregate: 4.9/5, 15 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "rupert-neve-designs-shelford-channel": {
+    "rating": 4.9,
+    "count": 12,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rupert_neve_designs_shelford_channel.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4.9/5, 12 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "focal-listen-professional": {
+    "rating": 4.4,
+    "count": 100,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_listen_professional.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4.4/5, 100 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "sound-devices-mixpre6-ii": {
+    "rating": 4.7,
+    "count": 54,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sound_devices_mixpre_6_ii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.7/5, 54 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "warm-audio-wa76-d": {
+    "rating": 4,
+    "count": 2,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/WA76-D--warm-audio-wa76-d-discrete-fet-compressor-limiter/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4/5, 2 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "audient-asp880": {
+    "rating": 3.9,
+    "count": 39,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/ASP880--audient-asp880/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 3.9/5, 39 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "zoom-livetrak-l6": {
+    "rating": 4.4,
+    "count": 12,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/L6--zoom-livetrak-l6-10-channel-compact-digital-mixer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.4/5, 12 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "warm-audio-eqp-wa": {
+    "rating": 4.7,
+    "count": 43,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/EQPWA--warm-audio-eqp-wa-tube-equalizer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.7/5, 43 customer ratings or reviews; indexed snapshot, not live."
   }
 }
