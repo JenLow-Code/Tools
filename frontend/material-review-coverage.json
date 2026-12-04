@@ -3,8 +3,8 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 202,
   "userRated": 169,
-  "professionalReviewed": 26,
-  "withEither": 180,
+  "professionalReviewed": 29,
+  "withEither": 183,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -598,7 +598,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://tapeop.com/reviews/gear/175/type-40-mains-monitor-speakers"
+      ]
     },
     {
       "id": "hedd-type-40-xtd",
@@ -721,7 +723,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.theabsolutesound.com/articles/spl-phonitor-x-headphone-amplifier/"
+      ]
     },
     {
       "id": "yamaha-hs5",
@@ -1633,7 +1637,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/apogee-symphony-io-mkii-2x6se"
+      ]
     },
     {
       "id": "prism-sound-dream-ada-128",
