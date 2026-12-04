@@ -69,3 +69,10 @@
 @media(max-width:1150px){.material-category-entry .material-all-art{width:128px}}
 @media(max-width:600px){.material-category-entry .material-all-art{width:116px}.material-home-search{gap:6px;padding:0 4px}.material-home-search>button{padding:0 10px;font-size:12px}}
 @media(min-width:1151px) and (prefers-reduced-motion:no-preference){.page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 460px)))}}
+
+.material-results-toolbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 20px;min-width:0}
+.material-results-toolbar .material-result-count{margin:0}
+.material-sort-control{display:inline-flex;align-items:center;gap:8px;font:600 13px Manrope,sans-serif;color:#405266;min-width:0;max-width:100%}
+.material-sort-control select{font:inherit;font-weight:500;color:#253849;background:#fff;border:1px solid #cbd7e0;padding:7px 28px 7px 10px;max-width:100%;min-width:0;cursor:pointer}
+.material-sort-control select:focus-visible{outline:2px solid #2f6c9a;outline-offset:2px}
+@media(max-width:600px){.material-results-toolbar{gap:8px;margin-bottom:14px}.material-sort-control{flex-wrap:wrap}.material-sort-control select{max-width:100%}}
