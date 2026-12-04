@@ -21,6 +21,7 @@ import {
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import MaterialPrice from "./MaterialPrice.jsx";
+import MaterialProductDetail from "./MaterialProductDetail.jsx";
 import {ALL_MATERIAL_PRODUCTS,matchesMaterialSearch} from "./material-search.js";
 import {MATERIAL_SORT_OPTIONS,sortMaterialGroups} from "./material-sort.js";
 import MaterialReview from "./MaterialReview.jsx";
@@ -64,10 +65,32 @@ function ProductGlyph({kind="mic"}) {
 function ProductArt({kind="mic",accent="blue",small=false}) {
   return <div className={"product-art product-art-" + accent + (small ? " product-art-small" : "")}><div className="art-halo"/><ProductGlyph kind={kind}/></div>;
 }
-function Modal({title,subtitle,onClose,children}) {
-  return <div className="modal-backdrop" onMouseDown={e=>{if(e.target===e.currentTarget)onClose();}}>
-    <div className="modal" role="dialog" aria-modal="true" aria-label={title}>
-      <div className="modal-head"><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div><button className="icon-button" onClick={onClose} aria-label="Close"><X size={19}/></button></div>
+function Modal({title,subtitle,onClose,children,variant}) {
+  const panel=useRef(null);
+  const close=useRef(onClose);
+  close.current=onClose;
+  const wide=variant==="product";
+  useEffect(()=>{
+    if(!wide)return;
+    const previous=document.activeElement;
+    const overflow=document.body.style.overflow;
+    document.body.style.overflow="hidden";
+    panel.current?.querySelector(".modal-head button")?.focus({preventScroll:true});
+    function keyboard(e){
+      if(e.key==="Escape"){e.preventDefault();close.current();return;}
+      if(e.key!=="Tab"||!panel.current)return;
+      const nodes=Array.from(panel.current.querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex="0"]')).filter(el=>el.getClientRects().length&&!el.closest('[hidden]'));
+      if(!nodes.length)return;
+      const first=nodes[0],last=nodes[nodes.length-1],current=document.activeElement;
+      if(e.shiftKey&&(current===first||!panel.current.contains(current))){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&(current===last||!panel.current.contains(current))){e.preventDefault();first.focus();}
+    }
+    document.addEventListener("keydown",keyboard);
+    return ()=>{document.body.style.overflow=overflow;document.removeEventListener("keydown",keyboard);if(previous instanceof HTMLElement&&previous.isConnected)previous.focus({preventScroll:true});};
+  },[wide]);
+  return <div className={"modal-backdrop"+(wide?" product-modal-backdrop":"")} onMouseDown={e=>{if(e.target===e.currentTarget)onClose();}}>
+    <div ref={panel} className={"modal"+(wide?" product-modal":"")} role="dialog" aria-modal="true" aria-label={title}>
+      <div className="modal-head"><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div><button type="button" className="icon-button" onClick={onClose} aria-label="Close"><X size={19}/></button></div>
       <div className="modal-body">{children}</div>
     </div>
   </div>;
@@ -376,20 +399,11 @@ function ProtectedTools({identity,destination}) {
 
     {modal?.type==="offer"&&<Modal title="Offer equipment" subtitle="Pick an item from My Studio, or describe one here. Its inventory record stays private." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createOffer}><label className="full">Equipment<select required value={offerForm.itemId} onChange={e=>setOfferForm(f=>({...f,itemId:e.target.value}))}>{allActive.map(i=><option key={i.id} value={i.id}>{i.name} · {i.location||"No location"}{studios.length>1?" · "+(studios.find(s=>s.id===i.studioId)?.name||""):""} · {i.id.slice(-5)}</option>)}<option value="__new">+ Something not in My Studio yet…</option></select></label>{offerForm.itemId==="__new"&&<><label className="full">Equipment model / name<input required autoFocus value={offerForm.newName} onChange={e=>setOfferForm(f=>({...f,newName:e.target.value}))} list="suggested-models" placeholder="e.g. Shure SM58"/><datalist id="suggested-models">{products.map(p=><option value={p.model} key={p.id}/>)}</datalist></label><label>Brand<input value={offerForm.newBrand} onChange={e=>setOfferForm(f=>({...f,newBrand:e.target.value}))} placeholder="e.g. Shure"/></label><label>Category<select value={offerForm.newCategory} onChange={e=>setOfferForm(f=>({...f,newCategory:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label></>}<label className="full">Transaction<select value={offerForm.type} onChange={e=>setOfferForm(f=>({...f,type:e.target.value}))}><option value="rent">Rent out (paid, return expected)</option><option value="lend">Lend (free, return expected)</option><option value="sell">Sell (ownership transfer)</option></select></label>{offerForm.type!=="lend"&&<label>Price (€) {offerForm.type==="rent"?"per day":""}<input required min="0" type="number" value={offerForm.price} onChange={e=>setOfferForm(f=>({...f,price:e.target.value}))} placeholder="0"/></label>}<label>Location<input value={offerForm.location} onChange={e=>setOfferForm(f=>({...f,location:e.target.value}))} placeholder="City or region"/></label><label className="full">Availability<select value={offerForm.availability} onChange={e=>setOfferForm(f=>({...f,availability:e.target.value}))}><option>Available</option><option>Flexible</option><option>By request</option></select></label><div className="form-note full"><Info size={16}/>{offerForm.itemId==="__new"?"Local offer draft only. It does not create an inventory item or publish an offer.":"This creates a local draft only. Online bookings, payments, deposits and insurance are not enabled."}</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button className="primary-button" type="submit">Save offer draft <ArrowRight size={16}/></button></div></form></Modal>}
     {modal?.type==="request"&&<Modal title="Post an equipment request" subtitle="Looking to borrow, buy or rent something? Start with a simple request." onClose={()=>setModal(null)}><form className="form-grid" onSubmit={createRequest}><label className="full">What equipment do you need?<input required autoFocus placeholder="e.g. Two condenser microphones" value={requestForm.title} onChange={e=>setRequestForm(f=>({...f,title:e.target.value}))}/></label><label>Category<select value={requestForm.category} onChange={e=>setRequestForm(f=>({...f,category:e.target.value}))}>{categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Request type<select value={requestForm.type} onChange={e=>setRequestForm(f=>({...f,type:e.target.value}))}><option value="borrow">Borrow for free</option><option value="rent">Looking to rent</option><option value="sell">Looking to buy</option></select></label><label className="full">Location<input placeholder="City or region" value={requestForm.location} onChange={e=>setRequestForm(f=>({...f,location:e.target.value}))}/></label><div className="form-note full"><Info size={16}/>Saved in your browser only. Publishing to other people requires a backend.</div><div className="form-actions full"><button type="button" className="secondary-button" onClick={()=>setModal(null)}>Cancel</button><button type="submit" className="primary-button">Save request draft <ArrowRight size={16}/></button></div></form></Modal>}
-    {detail&&<Modal title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}><div className="product-detail">
-      <div className="pd-media"><img src={detail.materialImage} alt={detail.brand+" "+detail.model}/>{detail.materialImageCredit&&<span className="pd-credit">{detail.materialImageCredit}</span>}</div>
-      <div className="pd-body">
-        <MaterialReview product={detail} detail/>
-        <MaterialFinishSwatches product={detail} products={materialProducts} locale={locale} onSelect={id=>{chooseFinish(finishFamily(detail.id).id,id);setModal({type:"product",id});}}/>
-        <p className="pd-desc">{detail.description}</p>
-        <MaterialPrice product={detail}/>
-        {detail.usage&&<p className="pd-usage"><strong>{t("Typical use.")} </strong>{detail.usage}</p>}
-        {detail.strengths?.length>0&&<div className="pd-points"><span className="overline">{t("STRENGTHS")}</span><ul>{detail.strengths.map(s=><li key={s}>{s}</li>)}</ul></div>}
-        {detail.limitations?.length>0&&<div className="pd-points pd-limits"><span className="overline">{t("LIMITATIONS")}</span><ul>{detail.limitations.map(s=><li key={s}>{s}</li>)}</ul></div>}
-        {detail.specs&&Object.keys(detail.specs).length>0&&<div className="pd-specs">{Object.entries(detail.specs).map(([k,v])=><div key={k}><span>{k}</span><strong>{v}</strong></div>)}</div>}
-        {detail.sources?.length>0&&<div className="pd-sources"><span className="overline">{t("SOURCES")}</span><div>{detail.sources.map(s=><a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.label} ↗</a>)}</div></div>}
-        <div className="form-actions"><button type="button" className="secondary-button" onClick={()=>toggleWish(detail.id)}><Heart size={16} fill={store.wishlist.includes(detail.id)?"currentColor":"none"}/> {store.wishlist.includes(detail.id)?t("Saved"):t("Save")}</button><button type="button" className="primary-button" onClick={()=>openAdd(detail)}><Plus size={16}/> {t("Add to my studio")}</button></div>
-      </div></div></Modal>}
+    {detail&&<Modal variant="product" title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}>
+      <MaterialProductDetail product={detail} products={materialProducts} locale={locale}
+        onSelect={id=>{chooseFinish(finishFamily(detail.id).id,id);setModal({type:"product",id});}}
+        saved={store.wishlist.includes(detail.id)} onSave={()=>toggleWish(detail.id)} onAdd={()=>openAdd(detail)}/>
+    </Modal>}
     {toast&&<div className="toast" role="status"><CheckCircle2 size={18}/>{toast}<button onClick={()=>setToast("")} aria-label="Dismiss"><X size={15}/></button></div>}
   </div>;
 }
