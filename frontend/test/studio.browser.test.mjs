@@ -283,7 +283,14 @@ try{
     let unknown=false,last=Infinity;
     for(const id of ids){
       const r=reviewData[id];
-      if(!r){unknown=true;continue;}
+      if(!r){
+        unknown=true;
+        const missing=accountPage.locator('.product-card[data-product-id="'+id+'"] .material-review');
+        assert.equal(await missing.getAttribute('data-review-status'),'unrated');
+        assert.equal(await missing.locator('.material-review-stars, a').count(),0);
+        assert.ok((await missing.innerText()).trim().length>0);
+        continue;
+      }
       assert.ok(!unknown,'unrated products last');
       const score=mode==='rating'?(r.rating*r.count+80)/(r.count+20):r.count;
       assert.ok(score<=last+1e-9);
@@ -292,6 +299,7 @@ try{
       assert.equal(Number(await review.getAttribute('data-review-count')),r.count);
       assert.equal(Number(await review.getAttribute('data-review-rating')),r.rating);
       assert.equal(await review.locator('a').getAttribute('href'),r.url);
+      if(r.method==='indexed')assert.ok((await review.locator('small').innerText()).includes(r.checkedAt));
     }
   }
   await sort.selectOption('catalogue');
