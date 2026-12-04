@@ -1086,16 +1086,6 @@
     "snapshotAgeMonths": 4,
     "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 636 customer ratings."
   },
-  "jbl-305p-mkii": {
-    "rating": 4.7,
-    "count": 195,
-    "seller": "Sweetwater",
-    "url": "https://www.sweetwater.com/store/detail/LSR305MK2--jbl-305p-mkii-5-inch-powered-studio-monitor/reviews",
-    "checkedAt": "2026-12-04",
-    "method": "indexed",
-    "snapshotAge": "3 months",
-    "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
-  },
   "kali-lp6-v2": {
     "rating": 4.8,
     "count": 90,
@@ -1535,16 +1525,6 @@
     "method": "indexed",
     "snapshotAge": "1 month",
     "evidence": "Product-specific published user aggregate: 4.7/5; 25 reviews. Indexed source."
-  },
-  "mackie-cr3-x": {
-    "rating": 4,
-    "count": 1,
-    "seller": "Cultura",
-    "url": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html",
-    "checkedAt": "2026-12-04",
-    "method": "indexed",
-    "snapshotAge": "7 months",
-    "evidence": "Product-specific published user aggregate: 4/5; 1 reviews. Indexed source."
   },
   "arturia-keylab-88-mkii": {
     "rating": 4.5,
