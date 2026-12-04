@@ -785,5 +785,41 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Extraits indexés de l’essai de terrain ; lecture intégrale non confirmée."
     }
+  ],
+  "zoom-h6essential": [
+    {
+      "publisher": "Audiofanzine",
+      "title": "Test du Zoom H6essential : Zoom va à l’essentiel",
+      "url": "https://fr.audiofanzine.com/enregistreur-poche/zoom/h6-essential/editorial/tests/test-du-zoom-h6essential.html",
+      "summaryFr": "La rédaction apprécie la simplicité des prises multipistes, la souplesse du format flottant et l’accessibilité des menus. Elle aurait préféré les circuits d’entrée de la gamme F et rappelle que cet appareil ne remplace pas un studio multipiste de production.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, conclusion et points forts/réserves consultés. La note éditoriale n’est pas une note client."
+    }
+  ],
+  "zoom-h1essential": [
+    {
+      "publisher": "Bonedo",
+      "title": "Zoom H1 Essential Test",
+      "url": "https://www.bonedo.de/artikel/zoom-h1-essential-test/",
+      "published": "2024-03",
+      "author": "Max Gebhardt",
+      "summaryFr": "Le test apprécie la qualité des prises, le format flottant, les fonctions d’accessibilité et l’overdub. Il relève des bruits de manipulation sensibles et l’absence d’accessoires fournis.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, essais pratiques et verdict consultés."
+    }
+  ],
+  "beyerdynamic-dt900-pro-x": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Beyerdynamic DT 700 Pro X & DT 900 Pro X",
+      "url": "https://www.soundonsound.com/reviews/beyerdynamic-dt-700-pro-x-dt-900-pro-x",
+      "published": "2022",
+      "summaryFr": "Dans cet essai conjoint, le DT 900 Pro X est explicitement présenté comme concurrent du Sennheiser HD 400 Pro. L’auteur souligne le confort des deux modèles Beyerdynamic ; l’extrait consulté ne permet pas de restituer un verdict acoustique complet.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé seulement, ouverture directe inaccessible ; le DT 900 Pro X est explicitement testé."
+    }
   ]
 }

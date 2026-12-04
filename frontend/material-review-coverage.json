@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 77,
+  "professionalReviewed": 80,
   "withEither": 189,
   "products": [
     {
@@ -726,7 +726,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/beyerdynamic_dt_900_pro_x.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/beyerdynamic-dt-700-pro-x-dt-900-pro-x"
+      ]
     },
     {
       "id": "sennheiser-hd650",
@@ -916,7 +918,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/zoom_h6essential.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://fr.audiofanzine.com/enregistreur-poche/zoom/h6-essential/editorial/tests/test-du-zoom-h6essential.html"
+      ]
     },
     {
       "id": "zoom-f6",
@@ -1309,7 +1313,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/zoom_h1essential.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.bonedo.de/artikel/zoom-h1-essential-test/"
+      ]
     },
     {
       "id": "zoom-h5studio",

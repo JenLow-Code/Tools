@@ -355,7 +355,13 @@
         "Connexion": "USB-C",
         "Entrées / sorties": "2 entrées / 2 sorties ligne + casque",
         "Préamplis": "1",
-        "Numérique": "Pas d’E/S audio numériques"
+        "Numérique": "Pas d’E/S audio numériques",
+        "Gain micro": "58 dB",
+        "Gain DI": "40 dB",
+        "Dynamique A/N": "120 dB(A)",
+        "Dynamique N/A ligne": "125,5 dB(A)",
+        "Niveau maximal micro / ligne": "+12 / +21 dBu",
+        "Alimentation": "USB 3.0, minimum 0,9 A à 5 V"
       },
       "manufacturerUrl": "https://audient.com/products/audio-interfaces/id4/overview/",
       "sources": [
@@ -366,6 +372,10 @@
         {
           "label": "Sound On Sound — essai iD4 et iD14 MkII",
           "url": "https://www.soundonsound.com/reviews/audient-id4-id14-mkii"
+        },
+        {
+          "label": "Documentation technique officielle — Audient",
+          "url": "https://support.audient.com/hc/en-us/articles/360055048851-iD4-MKII-Technical-Specifications"
         }
       ],
       "image": "/assets/products/audient-id4-mkii.webp",
@@ -402,7 +412,13 @@
         "Connexion": "USB-C ; alimentation USB 3.0 minimum",
         "Entrées / sorties": "10 entrées / 6 sorties au maximum",
         "Préamplis": "2",
-        "Numérique": "Entrée ADAT ou S/PDIF optique"
+        "Numérique": "Entrée ADAT ou S/PDIF optique",
+        "Gain micro": "58 dB",
+        "Gain DI": "40 dB",
+        "Dynamique A/N": "120 dB(A)",
+        "Dynamique N/A ligne": "125,5 dB(A)",
+        "Niveau maximal micro / ligne": "+12 / +21 dBu",
+        "Latence mixeur DSP (aller-retour)": "0,6 ms à 48 kHz ; 0,31 ms à 96 kHz (hors latence hôte)"
       },
       "manufacturerUrl": "https://audient.com/products/audio-interfaces/id14/overview/",
       "sources": [
@@ -413,6 +429,10 @@
         {
           "label": "MusicRadar — essai",
           "url": "https://www.musicradar.com/reviews/audient-id14-mkii"
+        },
+        {
+          "label": "Documentation technique officielle — Audient",
+          "url": "https://support.audient.com/hc/en-us/articles/360054621132-iD14-MKII-Technical-Specifications"
         }
       ],
       "image": "/assets/products/audient-id14-mkii.webp",
@@ -3492,7 +3512,11 @@
       "specs": {
         "Conception": "Fermé, circum-aural",
         "Impédance": "48 Ω",
-        "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+        "Connectique": "Câble détachable mini-XLR côté casque ; jack 3,5 mm et adaptateur 6,3 mm",
+        "Transducteurs": "STELLAR.45",
+        "Réponse en fréquence": "5–40 000 Hz",
+        "Poids sans câble": "305 g",
+        "Coussinets": "Velours"
       },
       "manufacturerUrl": "https://global.beyerdynamic.com/p/dt-770-pro-x",
       "sources": [
@@ -3542,7 +3566,12 @@
       "specs": {
         "Conception": "Ouvert, circum-aural",
         "Impédance": "48 Ω",
-        "Connectique": "Jack 3,5 mm / adaptateur 6,3 mm"
+        "Connectique": "Mini-XLR 3 broches côté casque ; jack 3,5 mm et adaptateur 6,35 mm",
+        "Transducteurs": "STELLAR.45",
+        "Réponse en fréquence": "5–40 000 Hz",
+        "Poids sans câble": "345 g",
+        "Sensibilité": "100 dB SPL à 1 mW / 500 Hz",
+        "Câbles": "1,8 m et 3 m, détachables"
       },
       "manufacturerUrl": "https://europe.beyerdynamic.com/p/dt-900-pro-x",
       "sources": [
@@ -4447,7 +4476,12 @@
       ],
       "specs": {
         "Type": "Portable · 32 bits flottants",
-        "Pistes": "6"
+        "Pistes": "6 canaux sources + mix stéréo, 8 pistes maximum ; 6 en lecture",
+        "Format": "WAV 32 bits flottants, 44,1/48/96 kHz",
+        "Stockage": "microSDHC 4–32 Go ; microSDXC 64 Go–1 To",
+        "Interface USB": "6 entrées / 2 sorties en mode multipiste ; 2/2 en stéréo",
+        "Fréquence USB": "44,1/48/96 kHz en interface seule ; 44,1/48 kHz en enregistrement simultané",
+        "Autonomie indicative": "3,5 h (alcalines) en capture 6 pistes, 48 kHz/32 bits flottants, casque branché, sans alimentation fantôme"
       },
       "manufacturerUrl": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h6essential/",
       "sources": [
@@ -4462,6 +4496,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/zoom-h6essential-388568"
+        },
+        {
+          "label": "Documentation technique officielle — Zoom",
+          "url": "https://zoomcorp.com/manuals/h6essential-en/"
         }
       ],
       "image": "/assets/products/zoom-h6essential.png",
@@ -4496,7 +4534,12 @@
       ],
       "specs": {
         "Type": "Enregistreur de terrain",
-        "Pistes": "6 entrées + mix stéréo selon mode"
+        "Pistes": "6 entrées + mix stéréo selon mode",
+        "Préamplis": "6 entrées micro/ligne, gain jusqu’à 75 dB",
+        "Bruit rapporté à l’entrée": "−127 dBu (fabricant)",
+        "Résolution": "32 bits flottants avec double conversion A/N ; mode 24 bits avec limiteurs",
+        "Timecode": "TCXO, précision annoncée 0,2 ppm",
+        "Contrôle sans fil": "Application F Control iOS, adaptateur BTA-1 optionnel"
       },
       "manufacturerUrl": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f6/",
       "sources": [
@@ -4511,6 +4554,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/zoom-f6-305977"
+        },
+        {
+          "label": "Documentation technique officielle — Zoom",
+          "url": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f6/"
         }
       ],
       "image": "/assets/products/zoom-f6.png",
@@ -6284,7 +6331,13 @@
       ],
       "specs": {
         "Type": "Portable · 32 bits flottants",
-        "Pistes": "2 stéréo XY"
+        "Pistes": "2 canaux XY stéréo (ou mono)",
+        "Microphones": "XY 90°, SPL maximal 120 dB",
+        "Format": "WAV 32 bits flottants, 44,1/48/96 kHz",
+        "Stockage": "microSDHC 4–32 Go ; microSDXC 64 Go–1 To",
+        "Mode microphone USB": "2 entrées / 2 sorties, 48 kHz / 16 bits (manuel consulté)",
+        "Alimentation": "2 piles AAA ou USB 5 V",
+        "Autonomie indicative": "10 h avec piles alcalines, stéréo 48 kHz/32 bits flottants, sans casque, économie d’énergie active"
       },
       "manufacturerUrl": "https://zoomcorp.com/fr/fr/enregistreurs-portatifs/handheld-recorders/h1essential-handy-recorder/",
       "sources": [
@@ -6299,6 +6352,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/zoom-h1essential-388566"
+        },
+        {
+          "label": "Documentation technique officielle — Zoom",
+          "url": "https://zoomcorp.com/manuals/h1essential-en/"
         }
       ],
       "image": "/assets/products/zoom-h1essential.png",
@@ -6581,8 +6638,14 @@
       ],
       "specs": {
         "Type": "Fermé circum-aural",
-        "Transducteurs": "Aluminium / magnésium",
-        "Connexion": "Filaire"
+        "Transducteurs": "40 mm aluminium/magnésium, dôme M",
+        "Connexion": "Filaire",
+        "Impédance": "26 Ω",
+        "Réponse en fréquence": "5 Hz–22 kHz (±3 dB)",
+        "Sensibilité": "100 dB SPL à 1 mW / 1 kHz",
+        "THD": "0,3 % à 1 kHz / 100 dB SPL",
+        "Poids": "306 g (fiche fabricant)",
+        "Accessoires": "Étui ; câble droit 1,2 m et spiralé 3 m"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/lensys-professional",
       "sources": [
