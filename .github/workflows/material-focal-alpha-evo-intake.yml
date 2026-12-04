@@ -1,0 +1,22 @@
+name: Material Focal Alpha Evo intake
+on:
+  push:
+    branches: [feat/material-focal-alpha-evo]
+    paths: ['.github/workflows/material-focal-alpha-evo-intake.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install Pillow numpy scipy requests beautifulsoup4
+      - run: python frontend/scripts/merchant-intake-focal.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merchant-review-focal
+          path: frontend/merchant-review-focal
