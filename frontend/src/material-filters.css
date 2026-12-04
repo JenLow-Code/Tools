@@ -38,3 +38,8 @@
 .material-category-breadcrumb button{display:inline-flex;align-items:center;gap:7px;border:0;padding:0;background:none;font:inherit;color:#2f6c9a;cursor:pointer}
 @media(max-width:1150px){.material-category-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.material-category-entry{min-height:132px}.material-category-entry img{width:128px}}
 @media(max-width:600px){.material-category-directory{grid-template-columns:minmax(0,1fr)}.material-category-entry{min-height:116px;padding:14px 8px}.material-category-entry img{width:116px}.material-category-home{padding-top:24px}}
+
+/* Scale the directory as one composition, keeping its original grid footprint. */
+.material-category-home .material-category-directory{transform:scale(var(--material-directory-scale,1));transform-origin:top center}
+.material-category-home .material-category-directory:has(:focus-visible){transform:none}
+@media(prefers-reduced-motion:reduce){.material-category-home .material-category-directory{transform:none}}
