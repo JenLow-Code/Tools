@@ -254,19 +254,13 @@ function ProtectedTools({identity,destination}) {
         <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={openAccount} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
-          <PageHero
-            kicker={t("JENLOW TOOLS / EQUIPMENT")} title={t("Know your gear.")} accent={t("Find what's next.")}
-            text={fl("Choose a category to explore the equipment that suits your setup.","Choisissez une catégorie pour découvrir le matériel adapté à votre configuration.")}
-            foot={[t("CATALOGUE · COMPARE · SAVE"),t("BUILT FOR YOUR SETUP")]} variant="mic"
-          >
-          </PageHero>
-          <div className="explore-tabs" id="equipment-list">{[{id:"browse",name:"All equipment"},{id:"compare",name:"Compare"}].map(tb=><button key={tb.id} className={exploreTab===tb.id?"current":""} onClick={()=>tb.id==="browse"?setExploreCategory("all"):setExploreTab("compare")}>{tb.id==="browse"?fl("Categories","Catégories"):t(tb.name)}</button>)}</div>
-          {exploreTab==="browse"&&exploreCategory==="all"&&<section className="material-category-home" aria-labelledby="material-home-heading">
+          <PageHero title={t("Know your gear.")} accent={t("Find what's next.")} variant="mic"/>
+          {exploreTab==="browse"&&exploreCategory==="all"&&<section id="equipment-list" className="material-category-home" aria-labelledby="material-home-heading">
             <h2 id="material-home-heading">{fl("Our categories","Nos catégories")}</h2>
             <div className="material-category-directory">{productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}</div>
           </section>}
           {exploreTab==="browse"&&exploreCategory!=="all"&&<>
-            <div className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
+            <div id="equipment-list" className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
             <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
@@ -304,7 +298,7 @@ function ProtectedTools({identity,destination}) {
               </div>
             </div>
           </>}
-          {exploreTab==="compare"&&<div className="panel compare-panel">
+          {exploreTab==="compare"&&<div id="equipment-list" className="panel compare-panel">
             <div className="compare-title"><GitCompareArrows size={24}/><div><h2>{t("Compare products")}</h2><p>{t("Side-by-side specifications from the catalogue.")}</p></div></div>
             <div className="compare-panel-actions"><button type="button" className="secondary-button" onClick={()=>{setExploreTab("browse");goToList();}}><ArrowLeft size={16}/> {t("Select products")}</button>{compared.length>0&&<button type="button" className="secondary-button" onClick={()=>setCompareIds([])}>{t("Clear comparison")}</button>}</div>
             {compared.length<2?<div className="empty-state"><p>{t("Select at least two products from the catalogue to compare them.")}</p></div>:<div className="compare-table-scroll" tabIndex={0} role="region" aria-label={t("Compare products")}>
