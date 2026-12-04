@@ -1697,5 +1697,16 @@
     "method": "indexed",
     "snapshotAge": "1 mois",
     "evidence": "Aggregate exact product page, indexed snapshot; not live."
+  },
+  "apple-logic-pro": {
+    "rating": 4.3,
+    "count": 508,
+    "seller": "Apple App Store",
+    "url": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12&platform=mac&see-all=reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "scope": "mac_app_across_versions",
+    "evidence": "France Mac App Store product id 634148309 reviews page, 4.3/5 and 508 ratings; aggregate covers versions, not only Logic Pro 12. Current main page aggregate not displayed; historical snapshot."
   }
 }

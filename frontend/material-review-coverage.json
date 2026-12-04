@@ -2,9 +2,9 @@
   "asOf": "2026-12-04",
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
-  "userRated": 172,
-  "professionalReviewed": 61,
-  "withEither": 186,
+  "userRated": 173,
+  "professionalReviewed": 66,
+  "withEither": 188,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -304,7 +304,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/lewitt_lct_440_pure.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/lewitt-lct-440-pure"
+      ]
     },
     {
       "id": "lewitt-connect-2",
@@ -856,9 +858,13 @@
       "brand": "Apple",
       "model": "Logic Pro",
       "userRating": {
-        "status": "no_confirmed_rating"
+        "status": "sourced",
+        "source": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12&platform=mac&see-all=reviews"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/apple-logic-pro-12",
+        "https://musictech.com/reviews/digital-audio-workstations/logic-pro-12-3-review-by-a-cubase-version-1-user/"
+      ]
     },
     {
       "id": "akai-mpk-mini-iv",
@@ -1123,7 +1129,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/rode_rodecaster_duo.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/rode-rodecaster-duo"
+      ]
     },
     {
       "id": "hedd-heddphone-d1",
@@ -1353,7 +1361,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/focal_lensys_professional.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://musictech.com/reviews/studio-recording-gear/focal-lensys-pro-review-best-studio-headphones-under-700/"
+      ]
     },
     {
       "id": "audio-technica-at4040",
@@ -1664,7 +1674,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.recordingmag.com/resources/featured-reviews/lynx-aurora-n/"
+      ]
     },
     {
       "id": "apogee-symphony-i-o-mkii-2x6se",
