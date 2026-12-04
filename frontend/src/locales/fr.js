@@ -1,5 +1,7 @@
 // French translations. Keys are the English source strings used in the components.
 export default {
+  "All products": "Tous les produits",
+  "Search catalogue": "Rechercher",
   "Where to buy": "Où acheter",
   "Free": "Gratuit",
   "Price unconfirmed": "Prix non confirmé",
