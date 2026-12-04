@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 172,
-  "professionalReviewed": 33,
+  "professionalReviewed": 42,
   "withEither": 186,
   "products": [
     {
@@ -14,7 +14,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/de/focusrite_scarlett_2i2_4th_generation.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/focusrite-scarlett-4th-gen"
+      ]
     },
     {
       "id": "focusrite-scarlett-18i20-4th",
@@ -24,7 +26,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/focusrite-scarlett-18i20-4th-gen"
+      ]
     },
     {
       "id": "audient-id4-mkii",
@@ -34,7 +38,9 @@
         "status": "sourced",
         "source": "https://www.sweetwater.com/store/detail/iD4mk2--audient-id4-mkii-usb-c-audio-interface/reviews"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/audient-id4-id14-mkii"
+      ]
     },
     {
       "id": "audient-id14-mkii",
@@ -44,7 +50,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/audient_id14_mkii.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/audient-id4-id14-mkii"
+      ]
     },
     {
       "id": "ssl-2-plus-mkii",
@@ -74,7 +82,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/motu_m4.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/motu-m4-m2"
+      ]
     },
     {
       "id": "motu-ultralite-mk5",
@@ -94,7 +104,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/rme_babyface_pro_fs.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/rme-babyface-pro-fs"
+      ]
     },
     {
       "id": "rme-fireface-ucx-ii",
@@ -174,7 +186,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/neumann_kh_120_ii.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/neumann-kh120-ii"
+      ]
     },
     {
       "id": "hedd-type07-mk2",
@@ -1108,7 +1122,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/adam_a7v.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/adam-audio-a7v"
+      ]
     },
     {
       "id": "focal-twin6-st6",
@@ -1118,7 +1134,9 @@
         "status": "sourced",
         "source": "https://www.sweetwater.com/store/detail/Twin6--focal-twin6-6.5-inch-2.5-way-powered-studio-monitor/reviews"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/focal-st6-twin6"
+      ]
     },
     {
       "id": "neumann-kh-310-ii",
@@ -2074,7 +2092,8 @@
         "source": "https://www.thomann.fr/focal_alpha_twin_evo.htm"
       },
       "professionalTests": [
-        "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+        "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/",
+        "https://www.soundonsound.com/reviews/focal-alpha-twin-evo"
       ]
     },
     {
