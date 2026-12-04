@@ -201,10 +201,10 @@ try{
       const box=el.getBoundingClientRect();
       return {count:el.children.length,width:box.width,bottom:box.bottom,center:(box.left+box.right)/2,viewport:document.documentElement.clientWidth,scale:new DOMMatrix(getComputedStyle(el).transform).a};
     });
-    assert.equal(overview.count,categoryOrder.length);
+    assert.equal(overview.count,categoryOrder.length+1);
     assert.ok(overview.width<=overview.viewport*.28+1,JSON.stringify({width,height,...overview}));
     assert.ok(Math.abs(overview.center-overview.viewport/2)<2,'centered first-screen overview');
-    assert.ok(overview.bottom<=height+1,'all eleven categories fit before scrolling');
+    assert.ok(overview.bottom<=height+1,'all twelve entries fit before scrolling');
     assert.ok(overview.scale<=.4);
   }
   await accountPage.setViewportSize({width:1440,height:1000});
@@ -239,9 +239,44 @@ try{
   await waitCompact();
   await accountPage.evaluate(()=>window.scrollTo({top:document.scrollingElement.scrollHeight,behavior:'instant'}));
   await waitScale(1);
-  assert.deepEqual(await entries.evaluateAll(els=>els.map(el=>el.dataset.category)),categoryOrder);
+  assert.deepEqual(await entries.evaluateAll(els=>els.map(el=>el.dataset.category)),[...categoryOrder,'all-products']);
   assert.equal(await accountPage.locator('.product-card').count(),0,'landing contains categories only');
   assert.equal(await accountPage.locator('.material-filter-sidebar').count(),0);
+  // The final tile opens a single unpartitioned grid with all existing models.
+  await accountPage.locator('.material-category-entry[data-category="all-products"]').click();
+  await accountPage.waitForURL('**/equipment/all-products');
+  assert.equal(await accountPage.locator('.material-category-section').count(),1);
+  assert.equal(await accountPage.locator('.material-category-section').getAttribute('data-category'),'all-products');
+  assert.equal(await accountPage.locator('.product-card').count(),groupMaterialFinishes(materialSeed.products).length);
+  assert.ok(await accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Toutes les catégories',exact:true}).isChecked());
+  const globalInput=accountPage.locator('.explore-toolbar input[type="search"]');
+  await globalInput.fill('Zaor chene');
+  assert.equal(await accountPage.locator('.product-card').count(),1);
+  assert.equal(await accountPage.locator('.product-card').getAttribute('data-product-id'),'zaor-onda-mkii-angled-oak');
+  await globalInput.fill('no-such-product-991');
+  assert.equal(await accountPage.locator('.product-card').count(),0);
+  assert.ok(await accountPage.locator('.material-filter-results .empty-state').isVisible());
+  await globalInput.fill('');
+  assert.equal(await accountPage.locator('.product-card').count(),groupMaterialFinishes(materialSeed.products).length);
+  await accountPage.locator('.material-category-breadcrumb button').click();
+  await accountPage.waitForURL('**/equipment');
+  await accountPage.locator('.material-home-search input').fill('Zaor chene');
+  await accountPage.locator('.material-home-search input').press('Enter');
+  await accountPage.waitForURL('**/equipment/all-products');
+  assert.equal(await globalInput.inputValue(),'Zaor chene');
+  assert.equal(await accountPage.locator('.product-card').count(),1);
+  await accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Mobilier studio',exact:true}).check();
+  await accountPage.waitForURL('**/equipment/mobilier');
+  assert.equal(await globalInput.inputValue(),'Zaor chene');
+  assert.equal(await accountPage.locator('.product-card').count(),1);
+  await accountPage.locator('.material-category-breadcrumb button').click();
+  await accountPage.waitForURL('**/equipment');
+  assert.equal(await accountPage.locator('.material-home-search input').inputValue(),'');
+  await accountPage.goto('http://127.0.0.1:4179/equipment/all-products');
+  await accountPage.locator('.product-card').first().waitFor();
+  assert.equal(await accountPage.locator('.product-card').count(),groupMaterialFinishes(materialSeed.products).length);
+  await accountPage.locator('.material-category-breadcrumb button').click();
+  await accountPage.waitForURL('**/equipment');
   const sections=accountPage.locator('.material-category-section');
   let unverified=0,free=0,observed=0;
   for(const category of categoryOrder){
