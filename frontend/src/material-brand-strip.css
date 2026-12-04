@@ -1,12 +1,12 @@
 /* Full-bleed continuation of the existing Material hero. */
 .page-equipment > section.material-brand-strip {
-  margin:0; display:flex; align-items:stretch; min-width:0;
+  margin:0; width:100%; max-width:100%; display:flex; align-items:stretch; min-width:0; overflow:hidden; contain:inline-size;
   background:#111e2c; color:#b7d3e5;
   border-top:1px solid #ffffff18; border-bottom:1px solid #ffffff12;
 }
-.material-brand-window {flex:1;min-width:0;overflow:hidden}
+.material-brand-window {flex:1 1 0;min-width:0;overflow:hidden;contain:inline-size}
 .material-brand-track {display:flex;width:max-content;animation:material-brand-scroll var(--brand-duration) linear infinite;will-change:transform}
-.material-brand-group {display:flex;flex:none;align-items:center;justify-content:space-around;min-width:100vw;gap:clamp(30px,4vw,64px);padding:0 clamp(15px,2vw,32px);margin:0;list-style:none;box-sizing:border-box}
+.material-brand-group {display:flex;flex:none;align-items:center;justify-content:space-around;min-width:0;gap:clamp(30px,4vw,64px);padding:0 clamp(15px,2vw,32px);margin:0;list-style:none;box-sizing:border-box}
 .material-brand-group li {flex:none;white-space:nowrap;line-height:1.2;padding:16px 0;font-family:Manrope,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 @keyframes material-brand-scroll {from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .material-brand-strip[data-paused="true"] .material-brand-track,.material-brand-window:hover .material-brand-track {animation-play-state:paused}
