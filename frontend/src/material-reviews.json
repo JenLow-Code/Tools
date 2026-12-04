@@ -1331,5 +1331,165 @@
     "method": "indexed",
     "snapshotAgeMonths": 3,
     "evidence": "Exact product page aggregate: 4.7/5, 43 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "kali-sm5": {
+    "rating": 5,
+    "count": 2,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/SM5--kali-audio-sm-5-5-inch-powered-3-way-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 5/5; 2 customer ratings or reviews. Indexed source."
+  },
+  "rode-nt1-signature": {
+    "rating": 4.8,
+    "count": 161,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/rode_nt1_signature_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 161 customer ratings or reviews. Indexed source."
+  },
+  "focusrite-clarett-plus-octopre": {
+    "rating": 4.9,
+    "count": 17,
+    "seller": "Thomann",
+    "url": "https://www.thomann.ie/focusrite_clarett_octopre_542893.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 week",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 17 customer ratings or reviews. Indexed source."
+  },
+  "warm-audio-tb12": {
+    "rating": 4.7,
+    "count": 21,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/warm_audio_tb12_tone_beast_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 4.7/5; 21 customer ratings or reviews. Indexed source."
+  },
+  "empirical-labs-el8-x": {
+    "rating": 4.9,
+    "count": 18,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/ELI8XM--empirical-labs-el8x-distressor-with-british-mod-and-image-link/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 18 customer ratings or reviews. Indexed source."
+  },
+  "sonarworks-soundid-reference": {
+    "rating": 4.9,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.ch/sonarworks_soundid_reference_for_speakers_headphones_esd.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 15 customer ratings or reviews. Indexed source."
+  },
+  "ik-multimedia-axe-i-o": {
+    "rating": 4.6,
+    "count": 62,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ik_multimedia_axe_i_o.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 4.6/5; 62 customer ratings or reviews. Indexed source."
+  },
+  "dynaudio-core-7": {
+    "rating": 5,
+    "count": 5,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/dynaudio_core_7.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "Product-specific merchant aggregate: 5/5; 5 customer ratings or reviews. Indexed source."
+  },
+  "genelec-8341a": {
+    "rating": 4.8,
+    "count": 9,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/genelec_8341_ap.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 9 customer ratings or reviews. Indexed source."
+  },
+  "austrian-audio-oc818": {
+    "rating": 5,
+    "count": 7,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/austrian_audio_oc818_black_studio_set.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 5/5; 7 customer ratings or reviews. Indexed source."
+  },
+  "lewitt-pure-tube": {
+    "rating": 5,
+    "count": 11,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/lewitt_pure_tube_studio_set.htm?type=category",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 5/5; 11 customer ratings or reviews. Indexed source."
+  },
+  "sound-devices-mixpre-10-ii": {
+    "rating": 4.8,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sound_devices_mixpre_10_ii.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 weeks",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 15 customer ratings or reviews. Indexed source."
+  },
+  "warm-audio-wa-47": {
+    "rating": 4.7,
+    "count": 91,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/WA47--warm-audio-wa-47-large-diaphragm-tube-condenser-microphone/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.7/5; 91 customer ratings or reviews. Indexed source."
+  },
+  "grace-design-m101": {
+    "rating": 4.8,
+    "count": 36,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/m101--grace-design-m101/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 36 customer ratings or reviews. Indexed source."
+  },
+  "native-instruments-kontrol-s88-mk3": {
+    "rating": 4.4,
+    "count": 13,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/KontS3-88--native-instruments-kontrol-s88-mk3-88-key-smart-keyboard-controller/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.4/5; 13 customer ratings or reviews. Indexed source."
+  },
+  "novation-49-sl-mkiii": {
+    "rating": 3.5,
+    "count": 10,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/SLmk3-49--novation-49sl-mkiii-keyboard-controller-with-sequencer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 3.5/5; 10 customer ratings or reviews. Indexed source."
   }
 }
