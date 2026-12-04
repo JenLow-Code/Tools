@@ -1491,5 +1491,75 @@
     "method": "indexed",
     "snapshotAge": "4 months",
     "evidence": "Product-specific merchant aggregate: 3.5/5; 10 customer ratings or reviews. Indexed source."
+  },
+  "focal-twin6-st6": {
+    "rating": 4.7,
+    "count": 6,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/Twin6--focal-twin6-6.5-inch-2.5-way-powered-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 6 reviews. Indexed source."
+  },
+  "rode-m5-matched-pair": {
+    "rating": 4.8,
+    "count": 60,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/M5MP--rode-m5-matched-pair-compact-condenser-microphones/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific published user aggregate: 4.8/5; 60 reviews. Indexed source."
+  },
+  "solid-state-logic-the-bus-plus": {
+    "rating": 4.7,
+    "count": 23,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/BusPlusSSL--solid-state-logic-bus-2-channel-bus-compressor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 23 reviews. Indexed source."
+  },
+  "akai-mpk-mini-iv": {
+    "rating": 4.7,
+    "count": 25,
+    "seller": "Thomann",
+    "url": "https://www.thomann.lu/akai_professional_mpk_mini_iv_black.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 25 reviews. Indexed source."
+  },
+  "mackie-cr3-x": {
+    "rating": 4,
+    "count": 1,
+    "seller": "Cultura",
+    "url": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "7 months",
+    "evidence": "Product-specific published user aggregate: 4/5; 1 reviews. Indexed source."
+  },
+  "arturia-keylab-88-mkii": {
+    "rating": 4.5,
+    "count": 4,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/clavier-maitre-midi-88-touches/arturia/keylab-88-mkii/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "9 months",
+    "evidence": "Product-specific published user aggregate: 4.5/5; 4 reviews. Indexed source."
+  },
+  "psi-a23-m": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/enceinte-active/psi-audio/a23-m/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1.3 years",
+    "evidence": "Product-specific published user aggregate: 5/5; 4 reviews. Indexed source."
   }
 }
