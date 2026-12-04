@@ -2014,7 +2014,11 @@
       ],
       "specs": {
         "Architecture": "Numérique · 96 kHz",
-        "Canaux": "48 traitements · 16 préamplis micro locaux + talkback"
+        "Canaux": "48 traitements · 16 préamplis micro locaux + talkback",
+        "Faders": "16 + 1 motorisés",
+        "Interface USB-B": "32 entrées / 32 sorties à 48 ou 96 kHz",
+        "Enregistrement direct SQ-Drive": "32 canaux à 48 kHz ; 16 à 96 kHz",
+        "Extension réseau": "Dante via carte optionnelle, non intégré de série"
       },
       "manufacturerUrl": "https://www.allen-heath.com/hardware/sq/",
       "sources": [
@@ -2025,6 +2029,10 @@
         {
           "label": "Allen & Heath — guide de prise en main",
           "url": "https://support.allen-heath.com/hc/en-gb/articles/41332471203985-SQ-5-SQ-6-SQ-7-Getting-Started-Guide"
+        },
+        {
+          "label": "Documentation technique officielle — Allen & Heath",
+          "url": "https://support.allen-heath.com/hc/fr/articles/41332471203985-SQ-5-SQ-6-SQ-7-Guide-de-d%C3%A9marrage"
         }
       ],
       "image": "/assets/products/allen-heath-sq5.jpg",
@@ -4033,7 +4041,14 @@
       ],
       "specs": {
         "Type": "Préampli micro / DI",
-        "Format": "Bureau · mono"
+        "Format": "Bureau · mono",
+        "Gain micro": "0 à 60 dB par pas de 10 dB + trim continu de 0 à 20 dB",
+        "Impédance micro": "600 Ω / 1,4 kΩ / 2,4 kΩ / 6,8 kΩ",
+        "Filtre passe-haut": "75 Hz, 18 dB/octave",
+        "Niveau maximal d’entrée": "Micro +7 dBu ; ligne +25 dBu ; instrument +18 dBu",
+        "Carte numérique": "ISA ADN2 en option",
+        "Dimensions (L × H × P)": "220 × 104 × 290 mm",
+        "Poids": "3,9 kg"
       },
       "manufacturerUrl": "https://focusrite.com/products/isa-one",
       "sources": [
@@ -4048,6 +4063,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/focusrite-isa-one-138562"
+        },
+        {
+          "label": "Documentation technique officielle — Focusrite",
+          "url": "https://userguides.focusrite.com/hc/fr/articles/17525660671634-ISA-One-performances-et-sp%C3%A9cifications"
         }
       ],
       "image": "/assets/products/focusrite-isa-one.png",
@@ -4082,7 +4101,13 @@
       ],
       "specs": {
         "Type": "Préampli / EQ",
-        "Format": "Rack 1U · mono"
+        "Format": "Rack 1U · mono",
+        "Gain micro": "Jusqu’à 80 dB",
+        "Circuit": "Classe A, transformateurs Marinair sur les étages micro, ligne et sortie ligne",
+        "Égalisation": "3 bandes à inductances, aigu fixe et deux bandes commutables",
+        "Filtre passe-haut": "18 dB/octave",
+        "Entrée instrument": "DI en façade",
+        "Insert": "Boucle symétrique à position variable"
       },
       "manufacturerUrl": "https://www.ams-neve.com/outboard/1073spx/",
       "sources": [
@@ -4787,8 +4812,15 @@
         "Stock fournisseur à confirmer"
       ],
       "specs": {
-        "Architecture": "Numérique · 96 kHz · Dante",
-        "Canaux": "16 entrées / 8 sorties analogiques"
+        "Architecture": "Numérique · 48/96 kHz · Dante",
+        "Canaux": "16 entrées / 8 sorties analogiques",
+        "Entrées physiques": "12 XLR + 4 combo XLR/TRS",
+        "Sorties physiques": "8 XLR",
+        "Dante": "16 entrées / 16 sorties, ports primaire et secondaire",
+        "USB vers ordinateur": "18 entrées / 18 sorties",
+        "Enregistrement sur support USB": "2 pistes",
+        "Commandes": "9 faders motorisés de 100 mm ; écran tactile 9 pouces",
+        "Latence entrée-sortie": "Inférieure à 1,3 ms à 96 kHz (CH INPUT vers OMNI OUT)"
       },
       "manufacturerUrl": "https://fr.yamaha.com/fr/audio/portable-pa/products/mixers/dm3/",
       "sources": [
@@ -4803,6 +4835,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/yamaha-dm3-377123"
+        },
+        {
+          "label": "Documentation technique officielle — Yamaha",
+          "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/7424474891.html"
         }
       ],
       "image": "/assets/products/yamaha-dm3.png",
@@ -4885,8 +4921,13 @@
         "Canaux ADAT selon fréquence"
       ],
       "specs": {
-        "Conversion": "A/N et N/A · 8 × 8 analogique",
-        "Numérique": "ADAT · S/PDIF · Word Clock · USB"
+        "Conversion": "8 entrées / 8 sorties analogiques ; convertisseurs 32 bits / 192 kHz",
+        "Numérique": "ADAT · S/PDIF · Word Clock · USB",
+        "Interface USB": "Jusqu’à 18 entrées / 18 sorties analogiques et numériques combinées",
+        "Niveaux analogiques": "Réglables individuellement : +24 / +20 / +18 / +9 dBu",
+        "Sorties": "Couplage DC pour signaux de commande CV",
+        "Contrôle": "Vumètres LED, sortie casque de contrôle",
+        "Format": "Rack 1U"
       },
       "manufacturerUrl": "https://solidstatelogic.com/products/alpha8",
       "sources": [
@@ -4901,6 +4942,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/solid-state-logic-ssl-alpha-8-404935"
+        },
+        {
+          "label": "Documentation technique officielle — Solid State Logic",
+          "url": "https://support.solidstatelogic.com/hc/en-gb/articles/24677088231709-SSL-ALPHA-8-User-Guide"
         }
       ],
       "image": "/assets/products/ssl-alpha8.png",
@@ -6589,7 +6634,14 @@
       "specs": {
         "Conversion": "8 canaux A/N",
         "Numérique": "ADAT · AES/S/PDIF",
-        "Préamplis": "8"
+        "Préamplis": "8",
+        "Gain micro": "0 à 60 dB ; pad −10 dB selon canal",
+        "Impédance micro": "220 Ω / 1,2 kΩ / 2,8 kΩ",
+        "Bruit équivalent d’entrée": "Inférieur à −127,5 dBu (fabricant)",
+        "Dynamique A/N": "113 dB non pondérés / 115 dB(A)",
+        "Fréquence d’échantillonnage": "44,1–96 kHz",
+        "Synchronisation": "Word Clock BNC 75 Ω, horloge interne ou externe",
+        "Poids": "4 kg"
       },
       "manufacturerUrl": "https://docs.audient.com/fr/asp880/overview/",
       "sources": [
@@ -6604,6 +6656,10 @@
         {
           "label": "Source du visuel",
           "url": "https://soundium.fr/products/audient-asp880"
+        },
+        {
+          "label": "Documentation technique officielle — Audient",
+          "url": "https://audient.com/products/mic-pres/asp880/tech-specs/"
         }
       ],
       "image": "/assets/products/audient-asp880.png",
