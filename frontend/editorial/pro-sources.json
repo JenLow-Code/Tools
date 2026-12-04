@@ -1,0 +1,132 @@
+{
+  "checkedOn": "2026-12-04",
+  "publication": "review_required",
+  "sources": [
+    {
+      "name": "Sound On Sound",
+      "url": "https://www.soundonsound.com/news",
+      "kind": "specialist_media",
+      "coverage": [
+        "studio",
+        "recording",
+        "mixing",
+        "mastering",
+        "instruments"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "Audiofanzine",
+      "url": "https://fr.audiofanzine.com/news",
+      "kind": "specialist_media",
+      "coverage": [
+        "studio",
+        "instruments",
+        "live",
+        "software"
+      ],
+      "feed": "https://fr.audiofanzine.com/news/a.rss.xml",
+      "feedDocumentation": "https://fr.audiofanzine.com/infos/webmasters/",
+      "mode": "rss_candidate"
+    },
+    {
+      "name": "MusicTech",
+      "url": "https://musictech.com/",
+      "kind": "specialist_media",
+      "coverage": [
+        "production",
+        "plugins",
+        "DAW",
+        "studio"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "Production Expert",
+      "url": "https://www.production-expert.com/",
+      "kind": "specialist_media",
+      "coverage": [
+        "DAW",
+        "mixing",
+        "postproduction",
+        "plugins"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "ProSoundWeb",
+      "url": "https://www.prosoundweb.com/news/",
+      "kind": "trade_media",
+      "coverage": [
+        "live",
+        "PA",
+        "consoles",
+        "recording"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "Mix Online",
+      "url": "https://www.mixonline.com/tag/pro-sound-news",
+      "kind": "trade_media",
+      "coverage": [
+        "studio",
+        "live",
+        "broadcast"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "AudioTechnology",
+      "url": "https://www.audiotechnology.com/reviews",
+      "kind": "specialist_media",
+      "coverage": [
+        "studio",
+        "recording",
+        "live"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "MusicRadar",
+      "url": "https://www.musicradar.com/",
+      "kind": "specialist_media",
+      "coverage": [
+        "instruments",
+        "guitar",
+        "synth",
+        "production"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "NAMM",
+      "url": "https://www.namm.org/",
+      "kind": "organizer",
+      "coverage": [
+        "events"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "AES",
+      "url": "https://aes.org/events/",
+      "kind": "organizer",
+      "coverage": [
+        "events",
+        "engineering"
+      ],
+      "mode": "manual_review"
+    },
+    {
+      "name": "SUPERBOOTH",
+      "url": "https://www.superbooth.com/en/",
+      "kind": "organizer",
+      "coverage": [
+        "events",
+        "synth"
+      ],
+      "mode": "manual_review"
+    }
+  ]
+}
