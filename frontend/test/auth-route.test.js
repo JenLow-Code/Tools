@@ -20,6 +20,7 @@ test("only internal Tools destinations may be restored",()=>{
 
 test("only exact Material category routes restore after login",()=>{
  assert.equal(protectedDestination("/equipment/interfaces"),"/equipment/interfaces");
+ assert.equal(protectedDestination("/equipment/all-products"),"/equipment/all-products");
  assert.equal(protectedDestination("/equipment/invalid"),"/studio");
  assert.equal(protectedDestination("/equipment/interfaces/extra"),"/studio");
 });
