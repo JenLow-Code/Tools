@@ -266,5 +266,215 @@
     "method": "indexed",
     "snapshotAgeMonths": 4,
     "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 5 customer ratings."
+  },
+  "audio-technica-ath-m50x": {
+    "rating": 4.7,
+    "count": 1910,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/audio_technica_ath_m50_x.htm?type=category",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 1910 customer ratings."
+  },
+  "rme-fireface-ucx-ii": {
+    "rating": 5,
+    "count": 80,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rme_fireface_ucx_ii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 80 customer ratings."
+  },
+  "behringer-umc22": {
+    "rating": 4.4,
+    "count": 1425,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/behringer_u_phoria_umc22.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 1425 customer ratings."
+  },
+  "ssl-2-plus-mkii": {
+    "rating": 4.7,
+    "count": 81,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_2_mkii_601306.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 81 customer ratings."
+  },
+  "rme-fireface-ufx-iii": {
+    "rating": 4.9,
+    "count": 46,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rme_fireface_ufx_iii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 46 customer ratings."
+  },
+  "motu-m4": {
+    "rating": 4.7,
+    "count": 370,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/motu_m4.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 370 customer ratings."
+  },
+  "ssl-12": {
+    "rating": 4.8,
+    "count": 146,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_12.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 146 customer ratings."
+  },
+  "motu-ultralite-mk5": {
+    "rating": 4.9,
+    "count": 67,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/motu_ultralite_mk5.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 67 customer ratings."
+  },
+  "ssl-alpha8": {
+    "rating": 4.8,
+    "count": 11,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_alpha_8.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 11 customer ratings."
+  },
+  "sennheiser-hd490-pro": {
+    "rating": 4.7,
+    "count": 84,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sennheiser_hd_490_pro.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 84 customer ratings."
+  },
+  "hedd-heddphone-d1": {
+    "rating": 4.7,
+    "count": 23,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/hedd_heddphone_d1.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 23 customer ratings."
+  },
+  "adam-t7v": {
+    "rating": 4.8,
+    "count": 884,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/adam_t7v.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 884 customer ratings."
+  },
+  "neumann-kh120-ii": {
+    "rating": 4.9,
+    "count": 70,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/neumann_kh_120_ii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 70 customer ratings."
+  },
+  "neumann-kh80-dsp": {
+    "rating": 4.9,
+    "count": 104,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/neumann_kh_80_dsp.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 104 customer ratings."
+  },
+  "adam-audio-a7v": {
+    "rating": 4.9,
+    "count": 89,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/adam_a7v.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 89 customer ratings."
+  },
+  "millenium-steel-box-2": {
+    "rating": 4.6,
+    "count": 188,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_steel_box_2.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 188 customer ratings."
+  },
+  "millenium-steel-box-3": {
+    "rating": 4.7,
+    "count": 115,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_steel_box_3.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 115 customer ratings."
+  },
+  "millenium-steel-box-6": {
+    "rating": 4.6,
+    "count": 115,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_steel_box_6.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 115 customer ratings."
+  },
+  "sony-mdr7506": {
+    "rating": 4.7,
+    "count": 1278,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sony_mdr7506_kopfhoerer.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 1278 customer ratings."
+  },
+  "beyerdynamic-dt900-pro-x": {
+    "rating": 4.6,
+    "count": 254,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/beyerdynamic_dt_900_pro_x.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 254 customer ratings."
+  },
+  "sennheiser-hd650": {
+    "rating": 4.8,
+    "count": 307,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sennheiser_hd_650_new_version_2019.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 307 customer ratings."
   }
 }
