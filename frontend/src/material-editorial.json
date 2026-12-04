@@ -751,5 +751,39 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Essai en usage réel, verdict et réserves accessibles dans l’extrait indexé ; date précise non vérifiée."
     }
+  ],
+  "sony-mdr7506": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Sony MDR-7506 headphones review",
+      "url": "https://www.musicradar.com/reviews/sony-mdr-7506-headphones-review",
+      "summaryFr": "L’essai souligne l’intérêt de cette restitution détaillée pour repérer les défauts d’une production ou d’un mixage.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé du verdict ; lecture intégrale non confirmée."
+    }
+  ],
+  "audio-technica-ath-m50x": [
+    {
+      "publisher": "TechRadar",
+      "title": "Audio-Technica ATH-M50X review",
+      "url": "https://www.techradar.com/reviews/audio-technica-ath-m50x",
+      "summaryFr": "L’essai signale une restitution qui n’est pas strictement neutre, même si sa coloration reste relativement discrète. Ce point est à prendre en compte pour le mixage.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé de l’appréciation sonore ; lecture intégrale non confirmée."
+    }
+  ],
+  "zoom-h5studio": [
+    {
+      "publisher": "Transom",
+      "title": "Zoom H5studio",
+      "url": "https://transom.org/2026/zoom-h5studio/",
+      "published": "2026",
+      "summaryFr": "L’essai met en avant la discrétion du bruit des préamplis et la qualité des microphones intégrés pour la prise de son de terrain. Certaines capsules optionnelles n’ont pas été essayées.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extraits indexés de l’essai de terrain ; lecture intégrale non confirmée."
+    }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Six official technical dossiers, six exact-model SOS reader distinctions and three independent editorial extracts; not exhaustive external audit",
+  "technicalChecks": [
+    {
+      "id": "shure-sm57",
+      "url": "https://www.shure.com/en-US/docs/guide/SM57",
+      "status": "official_specs"
+    },
+    {
+      "id": "shure-sm58",
+      "url": "https://www.shure.com/en-US/docs/guide/SM58",
+      "status": "official_specs"
+    },
+    {
+      "id": "shure-sm7b",
+      "url": "https://www.shure.com/en-US/docs/guide/SM7b",
+      "status": "official_specs"
+    },
+    {
+      "id": "lewitt-lct-440-pure",
+      "url": "https://www.lewitt-audio.com/fr/microphones/lct-recording/lct-440-pure",
+      "status": "official_specs"
+    },
+    {
+      "id": "sony-mdr7506",
+      "url": "https://electronics.sony.com/audio/headphones/all-headphones/p/mdr7506",
+      "status": "official_specs"
+    },
+    {
+      "id": "zoom-h5studio",
+      "url": "https://zoomcorp.com/manuals/h5studio-fr/",
+      "status": "official_specs"
+    }
+  ],
+  "awards": {
+    "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results",
+    "type": "reader_vote",
+    "year": 2026,
+    "accepted": [
+      "fabfilter-pro-q-4",
+      "adam-d3v",
+      "zoom-h5studio",
+      "ssl-18",
+      "ik-iloud-micro-pro",
+      "zoom-livetrak-l6"
+    ],
+    "excluded": [
+      "Apollo X Gen 2 family: Twin X Gen 2 DUO membership not established from awards page",
+      "WA76 Series: exact WA76-D scope not established",
+      "Apple Logic Pro and Avid Pro Tools: software version/edition scope not confirmed",
+      "DT 70 Series and DT 1990 Pro MkII: different models from catalogue DT 770 PRO X / DT 900 PRO X"
+    ]
+  },
+  "editorialChecks": [
+    {
+      "id": "sony-mdr7506",
+      "url": "https://www.musicradar.com/reviews/sony-mdr-7506-headphones-review",
+      "scope": "indexed excerpt only"
+    },
+    {
+      "id": "audio-technica-ath-m50x",
+      "url": "https://www.techradar.com/reviews/audio-technica-ath-m50x",
+      "scope": "indexed excerpt only"
+    },
+    {
+      "id": "zoom-h5studio",
+      "url": "https://transom.org/2026/zoom-h5studio/",
+      "scope": "indexed excerpt only"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "izotope-rx-11-standard",
+      "note": "Current shop page now RX 12; exact RX 11 PDF inaccessible in direct open. No version substitution."
+    },
+    {
+      "id": "audio-technica-ath-m50x",
+      "note": "Official PDF indexed but direct open inaccessible; no new technical specifications accepted."
+    }
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 77,
+    "withSummary": 43,
+    "withEither": 189,
+    "userRated": 173,
+    "awards": 10
+  }
+}
