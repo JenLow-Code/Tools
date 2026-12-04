@@ -727,5 +727,29 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Essai dans le numéro officiel d'octobre, extrait indexé; appréciation recoupée dans la rétrospective https://www.soundonsound.com/reviews/2026-gear-of-the-year. Lecture intégrale non attestée."
     }
+  ],
+  "pmc-result6": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "PMC Result6",
+      "url": "https://www.soundonsound.com/reviews/pmc-result6",
+      "published": "2018-05",
+      "author": "Hugh Robjohns",
+      "summaryFr": "L’essayeur apprécie le registre grave plus précis que celui des TB2, la meilleure dispersion de l’aigu et la simplicité de mise en place. Il indique que certains utilisateurs pourraient regretter l’absence d’égalisation intégrée.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Verdict et points forts/réserves indexés ; lecture intégrale non confirmée."
+    }
+  ],
+  "cranborne-audio-500r8": [
+    {
+      "publisher": "Mixonline",
+      "title": "Cranborne Audio 500R8",
+      "url": "https://www.mixonline.com/technology/reviews/cranborne-audio-500r8",
+      "summaryFr": "Après plusieurs semaines d’utilisation comme interface, l’essayeur salue le rendu sonore, la souplesse de la configuration analogique et les possibilités d’extension. Il relève deux mixes de retour simultanés seulement et l’absence de crans sur les réglages de niveau de mixage des canaux.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Essai en usage réel, verdict et réserves accessibles dans l’extrait indexé ; date précise non vérifiée."
+    }
   ]
 }
