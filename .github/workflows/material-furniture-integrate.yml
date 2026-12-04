@@ -34,7 +34,7 @@ jobs:
       - run: python frontend/scripts/integrate-furniture-reviewed.py
       - run: node frontend/scripts/validate-material.mjs
       - run: python frontend/scripts/material_images.py validate
-      - run: npm ci && npm test && npm run build
+      - run: npm ci && node --test test/*.test.js && npm run build
         working-directory: frontend
       - run: npm install --no-save --package-lock=false playwright@1.64.1 && npx playwright install --with-deps chromium && node test/studio.browser.test.mjs
         working-directory: frontend
