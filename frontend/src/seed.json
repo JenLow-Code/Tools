@@ -899,7 +899,15 @@
         "Architecture": "2 voies bi-amplifiées",
         "Haut-parleur": "6,5 pouces + tweeter 1 pouce",
         "Connexions": "XLR, TRS, RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "47 Hz–21 kHz (±3 dB) ; 39 Hz–25 kHz (−10 dB)",
+        "SPL maximal": "115 dB (fabricant ; protocole non précisé dans le tableau)",
+        "Amplification": "Classe D : 40 W grave + 40 W aigu",
+        "Fréquence de coupure": "1,5 kHz",
+        "Distance d’écoute recommandée": "0,5–2,5 m",
+        "Dimensions (H × L × P)": "35,9 × 22,2 × 26 cm",
+        "Poids": "7,05 kg",
+        "Distorsion": "À 90 dB SPL/1 m : <3 % de 80 Hz à 1,7 kHz ; <2 % au-delà de 1,7 kHz"
       },
       "manufacturerUrl": "https://www.kaliaudio.com/lone-pine-studio-monitors",
       "sources": [
@@ -951,7 +959,14 @@
         "Architecture": "3 voies tri-amplifiées",
         "Haut-parleur": "8 pouces + médium 4 pouces + tweeter 1 pouce",
         "Connexions": "XLR, TRS, RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "45 Hz–21 kHz (±3 dB) ; 37 Hz–25 kHz (−10 dB)",
+        "SPL maximal": "117 dB (fabricant ; protocole non précisé dans le tableau)",
+        "Amplification": "Classe D : 60 W grave + 40 W médium + 40 W aigu",
+        "Fréquences de coupure": "280 Hz et 2,8 kHz",
+        "Distance d’écoute recommandée": "0,5–4 m",
+        "Dimensions (H × L × P)": "45,1 × 25,4 × 28,5 cm",
+        "Correction": "DSP : filtrage, limiteur, EQ de placement"
       },
       "manufacturerUrl": "https://www.kaliaudio.com/independence",
       "sources": [
@@ -1439,13 +1454,24 @@
         "Architecture": "2 voies bi-amplifiées",
         "Haut-parleur": "7 pouces + tweeter U-ART",
         "Connexions": "XLR et RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "39 Hz–25 kHz (−6 dB)",
+        "SPL maximal": "≥110 dB par paire à 1 m (fabricant)",
+        "Amplification": "Classe D : 50 W grave + 20 W aigu, 70 W RMS cumulés",
+        "Fréquence de coupure": "2,6 kHz",
+        "Dimensions (H × L × P)": "347 × 210 × 293 mm",
+        "Poids": "7,1 kg",
+        "Évent": "Arrière"
       },
       "manufacturerUrl": "https://www.adam-audio.com/en/t-series/t7v/",
       "sources": [
         {
           "label": "Documentation fabricant",
           "url": "https://www.adam-audio.com/en/t-series/t7v/"
+        },
+        {
+          "label": "Documentation technique officielle — ADAM Audio",
+          "url": "https://www.adam-audio.com/fr/serie-t/t7v/"
         }
       ],
       "image": "/assets/products/adam-t7v.png",
@@ -3781,7 +3807,9 @@
         "Architecture": "Active · 2 voies · 120 W",
         "Haut-parleur": "8 pouces + tweeter 1 pouce",
         "Connexions": "XLR · TRS",
-        "Conditionnement": "Unité, noire"
+        "Conditionnement": "Unité, noire",
+        "Réponse en fréquence": "47 Hz–24 kHz (−3 dB) ; 38 Hz–30 kHz (−10 dB)",
+        "Amplification": "75 W grave + 45 W aigu, puissance dynamique totale 120 W"
       },
       "manufacturerUrl": "https://europe.yamaha.com/en/audio/music-audio-production/products/studio-monitors/hs-series/",
       "sources": [
@@ -3796,6 +3824,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/yamaha-hs8-158017"
+        },
+        {
+          "label": "Documentation technique officielle — Yamaha",
+          "url": "https://fr.yamaha.com/fr/audio/music-audio-production/products/studio-monitors/hs-series/"
         }
       ],
       "image": "/assets/products/yamaha-hs8.png",
@@ -5771,7 +5803,15 @@
         "Architecture": "Active · 2 voies · DSP",
         "Haut-parleur": "7 pouces + X-ART",
         "Connexions": "XLR · RCA",
-        "Conditionnement": "Unité, noire"
+        "Conditionnement": "Unité, noire",
+        "Réponse en fréquence": "44 Hz–41 kHz (−3 dB) ; 40 Hz–45 kHz (−6 dB)",
+        "SPL maximal": "105 dB crête à 1 m par enceinte, salves sinusoïdales ; 113 dB avec bruit pondéré IEC (fabricant)",
+        "Amplification": "90 W RMS PWM grave + 15 W RMS classe A/B aigu (1 % THD, limiteur désactivé)",
+        "Fréquence de coupure": "2,8 kHz",
+        "Directivité du guide d’onde": "120° H × 70° V, orientable",
+        "Correction": "6 EQ paramétriques, niveau, délai via Ethernet ; import SoundID Reference",
+        "Dimensions (H × L × P)": "337 × 200 × 280 mm",
+        "Poids": "8,7 kg"
       },
       "manufacturerUrl": "https://www.adam-audio.com/fr/serie-a/a7v/",
       "sources": [
@@ -5786,6 +5826,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/adam-audio-a7v-361493"
+        },
+        {
+          "label": "Documentation technique officielle — ADAM Audio",
+          "url": "https://www.adam-audio.com/en/a-series/a7v/"
         }
       ],
       "image": "/assets/products/adam-audio-a7v.png",
@@ -10203,7 +10247,10 @@
         "Dimensions (H × L × P)": "31 × 22,8 × 23,9 cm",
         "Poids": "5,95 kg",
         "Connexions": "XLR · TRS · RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Amplification": "Classe D : 35 W grave/médium + 25 W aigu",
+        "Réglages": "Graves ±6 dB, aigus ±3 dB ; veille automatique désactivable",
+        "Impédance des entrées": "10 kΩ"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-50-evo",
       "sources": [
@@ -10258,7 +10305,10 @@
         "Dimensions (H × L × P)": "33,9 × 26,1 × 28,9 cm",
         "Poids": "7,6 kg",
         "Connexions": "XLR · TRS · RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Amplification": "Classe D : 55 W grave/médium + 30 W aigu (fiche fabricant actuelle)",
+        "Réglages": "Graves ±6 dB, aigus ±3 dB ; veille automatique désactivable",
+        "Impédance des entrées": "10 kΩ"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-65-evo",
       "sources": [
@@ -10313,7 +10363,10 @@
         "Dimensions (H × L × P)": "39 × 29,6 × 33 cm",
         "Poids": "9,8 kg",
         "Connexions": "XLR · TRS · RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Amplification": "Classe D : 80 W grave/médium + 35 W aigu",
+        "Réglages": "Graves ±6 dB, aigus ±3 dB ; veille automatique désactivable",
+        "Impédance des entrées": "10 kΩ"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-80-evo",
       "sources": [
@@ -10368,7 +10421,10 @@
         "Dimensions (H × L × P)": "26 × 55 × 29 cm",
         "Poids": "12,2 kg",
         "Connexions": "XLR · TRS · RCA",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Amplification": "Classe D : 2 × 50 W grave/médium + 30 W aigu",
+        "Orientation": "Horizontale ; sélectionner le woofer médium côté intérieur de la paire",
+        "Réglages": "Graves ±6 dB, veille automatique désactivable"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-twin-evo",
       "sources": [
@@ -10423,7 +10479,10 @@
         "Dimensions (H × L × P)": "47,5 × 31 × 52 cm",
         "Poids": "18,5 kg",
         "Connexions": "XLR L/R, LFE, footswitch",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Amplification": "200 W RMS au total, classe D",
+        "Filtres": "Passe-bas réglable ; passe-haut pour moniteurs, débrayable",
+        "Réglages": "Niveau, phase, polarité, mute, bypass 2.1 par pédale externe"
       },
       "manufacturerUrl": "https://www.focal.com/fr/produits/sub-one",
       "sources": [
