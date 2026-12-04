@@ -3432,5 +3432,39 @@
     "checkedAt": "2026-12-04",
     "unit": "single",
     "delivery": "unknown"
+  },
+  "zaor-onda-mkii-angled-oak": {
+    "amount": 1799,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+    "offerTitle": "Zaor ONDA MKII Angled Oak",
+    "status": "listed",
+    "reviewMethod": "direct_page_indexed",
+    "evidence": "User screenshot and indexed French merchant product page consulted 2026-12-04; 1799 EUR TTC. Live price and stock not independently confirmed.",
+    "currency": "EUR",
+    "market": "FR",
+    "brand": "Zaor",
+    "model": "ONDA MKII Angled Oak",
+    "sourceUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+    "checkedAt": "2026-12-04",
+    "unit": "single",
+    "delivery": "unknown"
+  },
+  "zaor-onda-mkii-angled-grey": {
+    "amount": 1799,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+    "offerTitle": "Zaor ONDA MKII Angled Grey",
+    "status": "listed",
+    "reviewMethod": "direct_page_indexed",
+    "evidence": "User screenshot and indexed French merchant product page consulted 2026-12-04; 1799 EUR TTC. Live price and stock not independently confirmed.",
+    "currency": "EUR",
+    "market": "FR",
+    "brand": "Zaor",
+    "model": "ONDA MKII Angled Grey",
+    "sourceUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+    "checkedAt": "2026-12-04",
+    "unit": "single",
+    "delivery": "unknown"
   }
 }

@@ -9983,6 +9983,100 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-cherry.webp",
       "materialImageCredit": "Zaor / Thomann"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-oak",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Oak",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir et chêne",
+        "Capacité rack": "24 U (4 × 6 U)",
+        "Poids": "64 kg"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-oak.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-oak.png"
+      ],
+      "imageCredit": "Zaor / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590608.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-oak.webp",
+      "materialImageCredit": "Zaor / Thomann"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-grey",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Grey",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir et gris",
+        "Capacité rack": "24 U (4 × 6 U)",
+        "Poids": "64 kg"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-grey.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-grey.png"
+      ],
+      "imageCredit": "Zaor / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590612.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-grey.webp",
+      "materialImageCredit": "Zaor / Thomann"
     }
   ],
   "guides": [
