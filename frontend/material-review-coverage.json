@@ -1,10 +1,10 @@
 {
   "asOf": "2026-12-04",
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
-  "total": 207,
-  "userRated": 174,
+  "total": 205,
+  "userRated": 172,
   "professionalReviewed": 33,
-  "withEither": 188,
+  "withEither": 186,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -133,26 +133,6 @@
       "userRating": {
         "status": "sourced",
         "source": "https://www.thomann.de/be/audio_technica_ath_m50_x.htm?type=category"
-      },
-      "professionalTests": []
-    },
-    {
-      "id": "mackie-cr3-x",
-      "brand": "Mackie",
-      "model": "CR3-X",
-      "userRating": {
-        "status": "sourced",
-        "source": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html"
-      },
-      "professionalTests": []
-    },
-    {
-      "id": "jbl-305p-mkii",
-      "brand": "JBL",
-      "model": "305P MkII",
-      "userRating": {
-        "status": "sourced",
-        "source": "https://www.sweetwater.com/store/detail/LSR305MK2--jbl-305p-mkii-5-inch-powered-studio-monitor/reviews"
       },
       "professionalTests": []
     },
