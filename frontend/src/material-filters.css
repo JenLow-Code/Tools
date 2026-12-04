@@ -44,11 +44,6 @@
 .material-category-home .material-category-directory:has(:focus-visible){transform:none}
 @media(prefers-reduced-motion:reduce){.material-category-home .material-category-directory{transform:none}}
 
-/* Reserve a small first-screen overview on desktop only when the normal hero
-   would leave insufficient room. Keep the original photo and full-size grid. */
-@media(min-width:1151px) and (prefers-reduced-motion:no-preference){
-  .page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 390px)))}
-}
 
 .material-finishes{display:flex;align-items:center;gap:10px;min-height:32px;margin:4px 0 8px;flex-wrap:wrap}
 .material-finish-options{display:flex;align-items:center;gap:7px;padding:6px;flex:none}
@@ -68,7 +63,6 @@
 .material-category-entry .material-all-art{width:clamp(112px,9vw,180px);aspect-ratio:1200/984;display:grid;place-items:center;flex:none}
 @media(max-width:1150px){.material-category-entry .material-all-art{width:128px}}
 @media(max-width:600px){.material-category-entry .material-all-art{width:116px}.material-home-search{gap:6px;padding:0 4px}.material-home-search>button{padding:0 10px;font-size:12px}}
-@media(min-width:1151px) and (prefers-reduced-motion:no-preference){.page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 460px)))}}
 
 .material-results-toolbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 20px;min-width:0}
 .material-results-toolbar .material-result-count{margin:0}

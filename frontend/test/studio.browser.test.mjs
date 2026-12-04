@@ -459,6 +459,33 @@ try{
   assert.ok(await accountPage.locator('.product-photo').first().evaluate(el=>Math.abs(el.clientWidth/el.clientHeight-1200/984)<0.035),'material tile preserves canvas ratio on mobile');
   await accountPage.setViewportSize({width:1440,height:1000});
   assert.ok(await accountPage.evaluate(()=>!JSON.parse(localStorage.getItem('jenlow-tools-front-v1:fixture-account:fixture-profile')||'{}').wishlist?.includes('private-legacy-draft')),'unowned legacy drafts cannot be assigned to a different user');
+  // All editorial landing pages share the compact Equipment hero geometry.
+  for(const [width,height,expected] of [[1920,1080,620],[1440,1000,540],[1280,800,340],[390,844,600]]){
+    await accountPage.setViewportSize({width,height});
+    for(const [label,slug] of [["Matériel","equipment"],["Actualités","news"],["Marché","market"],["Outils","tools"]]){
+      await accountPage.locator('.premium-nav').getByRole('button',{name:label,exact:true}).click();
+      const hero=accountPage.locator('.page-'+slug+' > .page-hero');
+      await hero.waitFor({state:'visible'});
+      const layout=await hero.evaluate(el=>{
+        const rect=el.getBoundingClientRect();
+        const copy=el.querySelector('.page-hero-copy,.nc-slide.on .nc-copy');
+        const foot=el.querySelector('.premium-hero-foot,.nc-foot');
+        const c=copy.getBoundingClientRect();
+        return {height:rect.height,width:rect.width,parentWidth:el.parentElement.clientWidth,copyTop:c.top-rect.top,copyBottom:c.bottom-rect.top,footTop:foot?foot.getBoundingClientRect().top-rect.top:rect.height};
+      });
+      assert.ok(Math.abs(layout.height-expected)<2,JSON.stringify({slug,width,height,expected,...layout}));
+      assert.ok(Math.abs(layout.width-layout.parentWidth)<2,'full-width landing hero');
+      assert.ok(layout.copyTop>=-1&&layout.copyBottom<=layout.footTop+1,'hero content must not overlap footer controls');
+      if(slug==="news"){
+        for(const chapter of await hero.locator('.nc-chapters button').all()){
+          await chapter.click();
+          assert.ok(Math.abs((await hero.boundingBox()).height-expected)<2,'carousel must not change hero height');
+        }
+      }
+    }
+  }
+  await accountPage.setViewportSize({width:1440,height:1000});
+  await accountPage.locator('.premium-nav').getByRole('button',{name:'Matériel',exact:true}).click();
   await accountPage.locator('.premium-avatar').click();
   await accountPage.locator('.tools-auth-page').getByRole('button',{name:'Se déconnecter'}).click();
   await accountPage.waitForURL('**/login');

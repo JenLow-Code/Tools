@@ -629,3 +629,39 @@ h1,h2,h3{letter-spacing:-.047em}
 .product-card .material-price+.product-actions{margin-top:0}
 .pd-body .material-price{margin:12px 0}
 @media(max-width:600px){.material-price-top{align-items:flex-start}.material-price-value strong{font-size:17px}.material-buy-link{padding:6px 8px;font-size:10px}.material-price-meta{font-size:9px}}
+
+
+/* Unified landing heroes — preserve the compact Equipment reference.
+   A fixed shared outer height prevents news content and carousel changes from
+   resizing the page. Long content remains scrollable, not clipped. */
+:root{--section-hero-h:var(--hero-h);--section-hero-x:clamp(24px,5.9vw,112px)}
+@media(min-width:1151px){
+ :root{--section-hero-h:min(var(--hero-h),max(340px,calc(100svh - 460px)))}
+}
+.page-hero,.page-hero.is-short,.news-carousel{
+ box-sizing:border-box;height:var(--section-hero-h);min-height:var(--section-hero-h);max-height:var(--section-hero-h);
+}
+.page-hero:not(.news-carousel){padding:min(80px,8vh,calc(var(--section-hero-h) * .15)) var(--section-hero-x) min(136px,13.6vh,calc(var(--section-hero-h) * .25))}
+.page-hero.is-short{padding:clamp(18px,4vh,40px) var(--section-hero-x) 78px}
+.page-hero-copy{min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7d3e577 transparent}
+.page-hero.is-short h1{font-size:clamp(34px,min(5.4vw,8vh),76px);margin:12px 0 14px}
+.page-hero.is-short p{margin:0;line-height:1.55}
+.page-hero.is-short .hero-buttons,.news-carousel .hero-buttons{margin-top:18px}
+.page-hero.is-short .premium-hero-foot{bottom:20px;padding-top:12px}
+.news-carousel{padding:0}
+.nc-slides{height:100%;min-height:0;grid-template-rows:minmax(0,1fr)}
+.nc-slide{height:100%;min-height:0;box-sizing:border-box;padding:58px var(--section-hero-x) 78px}
+.nc-top{top:22px}
+.nc-copy{min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7d3e577 transparent}
+.news-carousel .nc-copy h1{font-size:clamp(30px,min(4.1vw,6.1vh),66px);margin:12px 0;line-height:1.1}
+.news-carousel .nc-copy p{margin:0;max-width:760px;line-height:1.5}
+.nc-meta{margin-top:12px}
+.nc-foot{bottom:20px}
+.page-hero-copy:focus-visible,.nc-copy:focus-visible{outline:2px solid #b7d3e5;outline-offset:-2px}
+@media(max-width:600px){
+ .page-hero:not(.news-carousel){padding:36px 24px 80px}
+ .page-hero.is-short{padding:24px 24px 72px}
+ .page-hero.is-short h1,.news-carousel .nc-copy h1{font-size:clamp(30px,8vw,46px)}
+ .nc-slide{padding:58px 24px 84px}
+ .nc-foot{bottom:20px}
+}
