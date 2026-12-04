@@ -298,13 +298,13 @@
   },
   "ssl-2-plus-mkii": {
     "rating": 4.7,
-    "count": 81,
+    "count": 87,
     "seller": "Thomann",
     "url": "https://www.thomann.de/be/ssl_2_mkii_601306.htm",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 3,
-    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 81 customer ratings."
+    "snapshotAge": "2 months",
+    "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
   },
   "rme-fireface-ufx-iii": {
     "rating": 4.9,
@@ -1024,13 +1024,13 @@
   },
   "tascam-dp-24sd": {
     "rating": 4.7,
-    "count": 176,
+    "count": 181,
     "seller": "Thomann",
-    "url": "https://www.thomann.de/be/tascam_dp_24_sd.htm",
+    "url": "https://www.thomann.de/be/tascam_dp_24_sd.htm?type=category",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 4,
-    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 176 customer ratings."
+    "snapshotAge": "1 week",
+    "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
   },
   "tascam-model-2400": {
     "rating": 4.4,
@@ -1084,13 +1084,13 @@
   },
   "jbl-305p-mkii": {
     "rating": 4.7,
-    "count": 689,
-    "seller": "Thomann",
-    "url": "https://www.thomann.de/be/jbl_lsr_305p_mkii.htm?glp=1",
+    "count": 195,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/LSR305MK2--jbl-305p-mkii-5-inch-powered-studio-monitor/reviews",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 2,
-    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 689 customer ratings."
+    "snapshotAge": "3 months",
+    "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
   },
   "kali-lp6-v2": {
     "rating": 4.8,
@@ -1104,13 +1104,13 @@
   },
   "hedd-type07-mk2": {
     "rating": 4.6,
-    "count": 18,
+    "count": 19,
     "seller": "Thomann",
-    "url": "https://www.thomann.de/be/hedd_type_07_mk2.htm?type=category",
+    "url": "https://www.thomann.de/be/hedd_type_07_mk2.htm",
     "checkedAt": "2026-12-04",
     "method": "indexed",
-    "snapshotAgeMonths": 2,
-    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 18 customer ratings."
+    "snapshotAge": "1 day",
+    "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
   },
   "krk-rokit-rp5-g5": {
     "rating": 4.8,
