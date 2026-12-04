@@ -736,5 +736,225 @@
     "method": "indexed",
     "snapshotAgeMonths": 4,
     "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 35 customer ratings."
+  },
+  "arturia-keystep-pro": {
+    "rating": 4.7,
+    "count": 107,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/arturia_keystep_pro.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 107 customer ratings."
+  },
+  "ssl-uf8": {
+    "rating": 4.6,
+    "count": 68,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_uf8.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 68 customer ratings."
+  },
+  "novation-launchpad-mini-mk3": {
+    "rating": 4.7,
+    "count": 129,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/novation_launchpad_mini_mk3.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 129 customer ratings."
+  },
+  "novation-launchkey-mini-37-mk4": {
+    "rating": 4.5,
+    "count": 12,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/novation_launchkey_mini_37_mk4.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 12 customer ratings."
+  },
+  "ableton-push3-controller": {
+    "rating": 4.9,
+    "count": 16,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ableton_push_3.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 16 customer ratings."
+  },
+  "ssl-b-dyn-500": {
+    "rating": 4.9,
+    "count": 7,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_500_b_series_dynamic_modul.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 7 customer ratings."
+  },
+  "ferrofish-pulse8-ae": {
+    "rating": 4.7,
+    "count": 17,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ferrofish_pulse8_ae.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 17 customer ratings."
+  },
+  "ferrofish-pulse-16-dx": {
+    "rating": 5,
+    "count": 5,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ferrofish_pulse16_dx.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 5 customer ratings."
+  },
+  "cranborne-audio-500r8": {
+    "rating": 4.6,
+    "count": 11,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/cranborne_audio_500r8.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 5,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 11 customer ratings."
+  },
+  "cranborne-audio-500adat": {
+    "rating": 4.8,
+    "count": 6,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/cranborne_audio_500adat.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 5,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 6 customer ratings."
+  },
+  "universal-audio-volt-1": {
+    "rating": 4.7,
+    "count": 169,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/universal_audio_volt_1.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 169 customer ratings."
+  },
+  "ua-apollo-twin-x-gen2-duo": {
+    "rating": 4.9,
+    "count": 50,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/universal_audio_apollo_twin_x_duo_gen2_ess.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 50 customer ratings."
+  },
+  "solid-state-logic-six": {
+    "rating": 4.8,
+    "count": 70,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_six.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 70 customer ratings."
+  },
+  "focal-lensys-professional": {
+    "rating": 4.7,
+    "count": 13,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_lensys_professional.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 13 customer ratings."
+  },
+  "thon-studio-desktop-6u-maple": {
+    "rating": 5,
+    "count": 2,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/thon_studio_desktop_6u_maple.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 2 customer ratings."
+  },
+  "wavebone-fin-rackmount-case": {
+    "rating": 4.7,
+    "count": 33,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/wavebone_fin_rackmount_case.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 33 customer ratings."
+  },
+  "gator-frameworks-elite-10u-rack-brn": {
+    "rating": 4.6,
+    "count": 28,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/gator_frameworks_elite_10u_rack_brn.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 5,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 28 customer ratings."
+  },
+  "wavebone-space-station-rack-desk": {
+    "rating": 4.5,
+    "count": 2,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/wavebone_space_station_rack_desk.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 2 customer ratings."
+  },
+  "ableton-live12-suite": {
+    "rating": 4.9,
+    "count": 23,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ableton_live_12_suite.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 23 customer ratings."
+  },
+  "fabfilter-pro-q-4": {
+    "rating": 4.9,
+    "count": 32,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/fabfilter_pro_q_4.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 32 customer ratings."
+  },
+  "izotope-rx-11-standard": {
+    "rating": 4.9,
+    "count": 8,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/izotope_rx_11_standard.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 7,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 8 customer ratings."
+  },
+  "steinberg-cubase-pro15": {
+    "rating": 5,
+    "count": 7,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/steinberg_cubase_pro_15.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 7 customer ratings."
   }
 }
