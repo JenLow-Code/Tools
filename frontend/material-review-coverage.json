@@ -2057,7 +2057,7 @@
       "model": "Alpha 50 Evo",
       "userRating": {
         "status": "sourced",
-        "source": "https://www.thomann.de/be/focal_alpha_50_evo.htm?type=manufacturer"
+        "source": "https://www.thomann.de/be/focal_alpha_50_evo.htm"
       },
       "professionalTests": []
     },
@@ -2067,7 +2067,7 @@
       "model": "Alpha 65 Evo",
       "userRating": {
         "status": "sourced",
-        "source": "https://www.thomann.de/be/focal_alpha_65_evo.htm?type=manufacturer"
+        "source": "https://www.thomann.de/be/focal_alpha_65_evo.htm"
       },
       "professionalTests": [
         "https://www.soundonsound.com/reviews/focal-alpha-65-evo"
@@ -2079,7 +2079,7 @@
       "model": "Alpha 80 Evo",
       "userRating": {
         "status": "sourced",
-        "source": "https://www.thomann.de/be/focal_alpha_80_evo.htm?type=manufacturer"
+        "source": "https://www.thomann.fr/focal_alpha_80_evo.htm"
       },
       "professionalTests": [
         "https://www.recordingmag.com/review-focal-alpha-80-evo/"
@@ -2091,7 +2091,7 @@
       "model": "Alpha Twin Evo",
       "userRating": {
         "status": "sourced",
-        "source": "https://www.thomann.de/be/focal_alpha_twin_evo.htm?type=quickSearch"
+        "source": "https://www.thomann.fr/focal_alpha_twin_evo.htm"
       },
       "professionalTests": [
         "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
