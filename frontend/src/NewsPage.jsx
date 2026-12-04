@@ -40,7 +40,7 @@ function Carousel({slides, goTo}) {
     <div className="nc-slides">{slides.map((sl, n) => <div key={sl.id} className={"nc-slide" + (n === i ? " on" : "")} aria-hidden={n !== i} role="group" aria-roledescription="slide">
       <div className="page-hero-art nc-art" style={sl.image ? {backgroundImage: `linear-gradient(90deg,#07121eea,#0b1929b0 45%,#0b192955),url('${sl.image}')`} : undefined} aria-hidden="true"/>
       <div className="page-hero-shade" aria-hidden="true"/>
-      <div className="nc-copy">
+      <div className="nc-copy" tabIndex={n === i ? 0 : -1}>
         <span className="nc-label">{sl.label}</span>
         <h1>{sl.title}</h1>
         <p>{sl.text}</p>
