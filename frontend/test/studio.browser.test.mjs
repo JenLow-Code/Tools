@@ -132,6 +132,14 @@ try{
   await entries.first().waitFor();
   for(const [width,columns,minPhoto] of [[1920,3,160],[1280,3,112],[900,2,128],[390,1,116]]){
     await accountPage.setViewportSize({width,height:1000});
+    const art=await accountPage.locator('.page-hero-art.art-mic').evaluate(el=>{
+      const c=getComputedStyle(el);
+      return {image:c.backgroundImage,size:c.backgroundSize,position:c.backgroundPosition,repeat:c.backgroundRepeat};
+    });
+    assert.ok(art.image.includes('photo-1590602847861-f357a9332bbc'),'keep original hero photograph');
+    assert.equal(art.size,'contain','show the whole original photo');
+    assert.equal(art.repeat,'no-repeat');
+    assert.equal(art.position,width<=700?'50% 50%':'82% 50%');
     const layout=await accountPage.locator('.material-category-directory').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,width:el.clientWidth,photo:el.querySelector('img').getBoundingClientRect().width,overflow:el.scrollWidth>el.clientWidth+1}));
     assert.equal(layout.columns,columns,`category grid at ${width}px`);
     assert.ok(layout.photo>=minPhoto,`larger category photo at ${width}px`);
