@@ -49,3 +49,17 @@ test('grouping works with filtered results and omits empty sections',()=>{
  assert.equal(groups[0].category.id,"microphones");
  assert.deepEqual(groups[0].products,rows);
 });
+
+test('retired monitors cannot be resurrected by a stale live catalogue; historical data is retained',()=>{
+ const archived=JSON.parse(fs.readFileSync(new URL('../material-retired-products.json',import.meta.url),'utf8'));
+ const ids=['jbl-305p-mkii','mackie-cr3-x'];
+ assert.deepEqual(archived.map(r=>r.product.id).sort(),ids);
+ const live=archived.map(r=>r.product);
+ const active=approvedMaterialCatalogue(seed.products,live);
+ for(const id of ids){
+  assert.ok(!seed.products.some(p=>p.id===id),id);
+  assert.ok(!active.some(p=>p.id===id),id);
+ }
+ assert.equal(active.length,seed.products.length);
+ for(const r of archived){assert.ok(r.imageApproval&&r.price&&r.review);assert.ok(fs.existsSync(new URL('../public'+r.product.materialImage,import.meta.url)));}
+});

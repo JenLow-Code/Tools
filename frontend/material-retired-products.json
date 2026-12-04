@@ -1,0 +1,209 @@
+[
+  {
+    "product": {
+      "id": "mackie-cr3-x",
+      "brand": "Mackie",
+      "model": "CR3-X",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Écoute multimédia compacte pour montage et préparation de projets.",
+      "usage": "Montage / bureau",
+      "strengths": [
+        "Paire compacte",
+        "Volume et casque en façade"
+      ],
+      "limitations": [
+        "Ancienne génération",
+        "Grave limité pour les décisions de mixage"
+      ],
+      "specs": {
+        "Architecture": "2 voies ; une enceinte amplifiée alimente la seconde",
+        "Haut-parleur": "3 pouces + tweeter 0,75 pouce",
+        "Connexions": "TRS 6,35 mm, RCA, mini-jack",
+        "Conditionnement": "Paire"
+      },
+      "manufacturerUrl": "https://mackie-jp.com/downloads/CR-X_SpecSheet_JP.pdf",
+      "sources": [
+        {
+          "label": "Documentation fabricant",
+          "url": "https://mackie-jp.com/downloads/CR-X_SpecSheet_JP.pdf"
+        },
+        {
+          "label": "Dossier vidéo — monitoring, janvier 2025",
+          "url": "https://www.youtube.com/watch?v=gjA7qwnURHk"
+        }
+      ],
+      "image": "/assets/products/mackie-cr3-x.jpg",
+      "verifiedAt": "2026-10-26",
+      "images": [
+        "/assets/products/mackie-cr3-x.jpg"
+      ],
+      "imageCredit": "Mackie / distributeur A&T Trade",
+      "checkedAt": "2026-10-26",
+      "imageSource": {
+        "url": "https://www.mackie.ru/upload/iblock/765/mcotts9vepievoky3c7m4mpmh2gk8x6h/A102942_186215_1.jpg",
+        "page": "https://www.mackie.ru/catalog/2-studiya/mackie-cr3-x/"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/mackie-cr3-x.webp",
+      "materialImageCredit": "Mackie / distributeur A&T Trade"
+    },
+    "price": {
+      "amount": 99,
+      "currency": "EUR",
+      "seller": "Audiosystem",
+      "url": "https://audiosystem.fr/enceintes-monitors/33922-mackie-cr3-x-la-paire-0663961059632.html",
+      "sourceUrl": "https://audiosystem.fr/enceintes-monitors/33922-mackie-cr3-x-la-paire-0663961059632.html",
+      "checkedAt": "2026-12-03",
+      "status": "listed",
+      "unit": "pair",
+      "delivery": "unknown",
+      "evidence": "Direct product page 2026-12-03: exact product heading and displayed EUR price",
+      "brand": "Mackie",
+      "model": "CR3-X",
+      "market": "FR",
+      "offerTitle": "Mackie - CR3-X (la paire)",
+      "reviewMethod": "direct_page_audit"
+    },
+    "review": {
+      "rating": 4,
+      "count": 1,
+      "seller": "Cultura",
+      "url": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "7 months",
+      "evidence": "Product-specific published user aggregate: 4/5; 1 reviews. Indexed source."
+    },
+    "imageApproval": {
+      "id": "mackie-cr3-x",
+      "source": "mackie-cr3-x.jpg",
+      "status": "candidate_reviewed",
+      "method": "existing or automatic alpha",
+      "issue": "",
+      "sha256": "61923d7870ec85f15240becd86b61f0668ff6d1ed34e36e31d1ccffa8f66ede8",
+      "original_sha256": "cc2c90083251d4afcf8180e08445e55a2389df2af4935e7b6506b04b8d66d152",
+      "source_sha256": "cc2c90083251d4afcf8180e08445e55a2389df2af4935e7b6506b04b8d66d152",
+      "output_sha256": "61923d7870ec85f15240becd86b61f0668ff6d1ed34e36e31d1ccffa8f66ede8",
+      "standard": "material-v1",
+      "width": 1200,
+      "height": 984,
+      "occupancy": 0.7558,
+      "source_catalogue": {
+        "url": "https://www.mackie.ru/upload/iblock/765/mcotts9vepievoky3c7m4mpmh2gk8x6h/A102942_186215_1.jpg",
+        "page": "https://www.mackie.ru/catalog/2-studiya/mackie-cr3-x/"
+      },
+      "technical_check": "passed",
+      "review": "approved",
+      "brand": "Mackie",
+      "model": "CR3-X",
+      "reviewer": "JenLow founder — 2026-12-01",
+      "approvalNote": "Founder accepted all 64 visuals."
+    },
+    "retiredAt": "2026-12-04",
+    "reason": "Retrait éditorial demandé par le fondateur ; conserver les actifs et les références historiques."
+  },
+  {
+    "product": {
+      "id": "jbl-305p-mkii",
+      "brand": "JBL",
+      "model": "305P MkII",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur de proximité à guide d’onde et entrées symétriques, adapté à une première régie.",
+      "usage": "Production / mixage",
+      "strengths": [
+        "Guide d’onde Image Control",
+        "Réglages HF Trim et Boundary EQ"
+      ],
+      "limitations": [
+        "Pas de calibration automatique intégrée",
+        "Prévoir deux unités pour la stéréo"
+      ],
+      "specs": {
+        "Architecture": "2 voies bi-amplifiées",
+        "Haut-parleur": "5 pouces + tweeter 1 pouce",
+        "Connexions": "XLR et TRS symétriques",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://jblpro.com/en-US/products/305p-mkii.html",
+      "sources": [
+        {
+          "label": "Documentation fabricant",
+          "url": "https://jblpro.com/en-US/products/305p-mkii.html"
+        },
+        {
+          "label": "Dossier vidéo — monitoring, janvier 2025",
+          "url": "https://www.youtube.com/watch?v=gjA7qwnURHk"
+        }
+      ],
+      "image": "/assets/products/jbl-305p-mkii.webp",
+      "verifiedAt": "2026-10-26",
+      "images": [
+        "/assets/products/jbl-305p-mkii.webp"
+      ],
+      "imageCredit": "JBL",
+      "checkedAt": "2026-10-26",
+      "imageSource": {
+        "url": "https://adn.harmanpro.com/productattachment/9285/product_attachment/x_large-f9022152dabe3804e140c2299e7249f3.webp",
+        "page": "https://jblpro.com/en-US/products/305p-mkii.html"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/jbl-305p-mkii.webp",
+      "materialImageCredit": "JBL"
+    },
+    "price": {
+      "amount": null,
+      "currency": "EUR",
+      "seller": "MUSIC STORE",
+      "url": "https://www.musicstore.com/fr_FR/EUR/JBL-305P-MKII/art-REC0013911-000",
+      "sourceUrl": "https://www.musicstore.com/fr_FR/EUR/JBL-305P-MKII/art-REC0013911-000",
+      "checkedAt": "2026-12-03",
+      "status": "unverified",
+      "unit": "single",
+      "delivery": "unknown",
+      "evidence": "Original seller access blocked; alternative Woodbrass product URL redirects to a generic category, so exact current price is unconfirmed.",
+      "brand": "JBL",
+      "model": "305P MkII",
+      "market": "FR",
+      "reviewMethod": "unconfirmed"
+    },
+    "review": {
+      "rating": 4.7,
+      "count": 195,
+      "seller": "Sweetwater",
+      "url": "https://www.sweetwater.com/store/detail/LSR305MK2--jbl-305p-mkii-5-inch-powered-studio-monitor/reviews",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "3 months",
+      "evidence": "Exact product review aggregate shown in retrieved merchant page or indexed result."
+    },
+    "imageApproval": {
+      "id": "jbl-305p-mkii",
+      "source": "jbl-305p-mkii.webp",
+      "status": "candidate_reviewed",
+      "method": "automatic mask with manual advertising badge removal",
+      "issue": "",
+      "sha256": "76b42ff8b87aea80172e9fa376719e870eb4ab0b715b2baf7ab10e885f411b6e",
+      "original_sha256": "0e8d28c48bb5eca2d90136375e9234316b388e8745dd9ccf8a80b94a2e3f0533",
+      "source_sha256": "0e8d28c48bb5eca2d90136375e9234316b388e8745dd9ccf8a80b94a2e3f0533",
+      "output_sha256": "76b42ff8b87aea80172e9fa376719e870eb4ab0b715b2baf7ab10e885f411b6e",
+      "standard": "material-v1",
+      "width": 1200,
+      "height": 984,
+      "occupancy": 0.751,
+      "source_catalogue": {
+        "url": "https://adn.harmanpro.com/productattachment/9285/product_attachment/x_large-f9022152dabe3804e140c2299e7249f3.webp",
+        "page": "https://jblpro.com/en-US/products/305p-mkii.html"
+      },
+      "technical_check": "passed",
+      "review": "approved",
+      "brand": "JBL",
+      "model": "305P MkII",
+      "reviewer": "JenLow founder — 2026-12-01",
+      "approvalNote": "Founder accepted all 64 visuals."
+    },
+    "retiredAt": "2026-12-04",
+    "reason": "Retrait éditorial demandé par le fondateur ; conserver les actifs et les références historiques."
+  }
+]
