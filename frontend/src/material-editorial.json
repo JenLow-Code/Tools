@@ -627,5 +627,18 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Extrait indexé du verdict éditorial."
     }
+  ],
+  "lynx-aurora-n-16": [
+    {
+      "publisher": "Recording Magazine",
+      "title": "Lynx Aurora (n)",
+      "url": "https://www.recordingmag.com/resources/featured-reviews/lynx-aurora-n/",
+      "published": "2019-06",
+      "author": "Paul Vnuk Jr.",
+      "summaryFr": "L'essai porte sur une configuration Thunderbolt avec 16 entrées et sorties ligne, 8 entrées et sorties numériques et quatre préamplis supplémentaires. L'auteur apprécie la transparence de la conversion lors de comparaisons d'écoute et la prise en main des commandes en façade. Les possibilités d'extension dépendent des cartes choisies.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Accessible archived article text, tested configuration explicitly stated; current configuration options not inferred."
+    }
   ]
 }
