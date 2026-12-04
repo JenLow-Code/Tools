@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 172,
-  "professionalReviewed": 42,
+  "professionalReviewed": 56,
   "withEither": 186,
   "products": [
     {
@@ -62,7 +62,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ssl_2_mkii_601306.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/ssl-2-2-plus-mkii"
+      ]
     },
     {
       "id": "ssl-12",
@@ -72,7 +74,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ssl_12.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/ssl-12"
+      ]
     },
     {
       "id": "motu-m4",
@@ -94,7 +98,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/motu_ultralite_mk5.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/motu-ultralite-mk5"
+      ]
     },
     {
       "id": "rme-babyface-pro-fs",
@@ -116,7 +122,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/rme_fireface_ucx_ii.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/rme-fireface-ucx-ii"
+      ]
     },
     {
       "id": "sennheiser-hd490-pro",
@@ -126,7 +134,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/sennheiser_hd_490_pro.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/sennheiser-hd-490-pro"
+      ]
     },
     {
       "id": "sony-mdr7506",
@@ -260,7 +270,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/adam_audio_d3v_black.htm?type=quickSearch"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/adam-audio-d3v"
+      ]
     },
     {
       "id": "adam-t7v",
@@ -270,7 +282,9 @@
         "status": "sourced",
         "source": "https://soundium.fr/products/adam-audio-t7v"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/adam-t7v"
+      ]
     },
     {
       "id": "ik-iloud-micro-pro",
@@ -300,7 +314,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/lewitt_connect_2.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/lewitt-connect-2"
+      ]
     },
     {
       "id": "shure-sm57",
@@ -654,7 +670,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/rme_fireface_ufx_iii.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/rme-fireface-ufx-iii"
+      ]
     },
     {
       "id": "arturia-audiofuse-16rig",
@@ -759,7 +777,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/focal_shape_65.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/focal-shape-65"
+      ]
     },
     {
       "id": "shure-sm7b",
@@ -858,7 +878,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/arturia_keystep_pro.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/arturia-keystep-pro"
+      ]
     },
     {
       "id": "ssl-uf8",
@@ -898,7 +920,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/tascam_portacapture_x8.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/tascam-portacapture-x8"
+      ]
     },
     {
       "id": "sound-devices-mixpre6-ii",
@@ -948,7 +972,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/allen_heath_cq18t.htm?type=manufacturer"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/allen-heath-cq-18t"
+      ]
     },
     {
       "id": "ssl-alpha8",
@@ -1481,7 +1507,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/cranborne_audio_500adat.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/cranborne-audio-500adat"
+      ]
     },
     {
       "id": "akg-k712-pro",

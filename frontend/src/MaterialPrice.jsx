@@ -26,7 +26,7 @@ export default function MaterialPrice({product,observation}) {
     <div className="material-price-meta">
       <span>{offer.seller}{offer.linkType==="comparison"?" · "+t("Comparison source"):""}</span>
       {offer.amount!==null&&<span>{t(shipping)}</span>}
-      <span>{t("Checked {date}",{date:new Intl.DateTimeFormat(locale,{dateStyle:"short",timeZone:"UTC"}).format(new Date(offer.checkedAt))})}</span>
+      <span>{t("Checked {date}",{date:new Intl.DateTimeFormat(locale,{dateStyle:"short",timeZone:"UTC"}).format(new Date(offer.checkedAt))})}{indexed&&offer.snapshotAge?" · "+({fr:"ancienneté du relevé",en:"snapshot age",de:"Alter des Preisstands",pt:"idade do registo"}[locale]||"snapshot age")+": "+offer.snapshotAge:""}</span>
       {offer.sourceUrl!==offer.url&&<a href={offer.sourceUrl} target="_blank" rel="noopener noreferrer">{t("Price source")} ↗</a>}
       {offer.deliverySource&&offer.delivery==="unknown"&&<a href={offer.deliverySource} target="_blank" rel="noopener noreferrer">{t("Delivery terms")} ↗</a>}
     </div>
