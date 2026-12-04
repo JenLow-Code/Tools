@@ -1,5 +1,11 @@
 // German translations — to be filled. Missing keys fall back to the English source.
 export default {
+  "Popularity (review count)": "Beliebtheit (Anzahl Bewertungen)",
+  "Best rated (weighted)": "Beste Bewertungen (gewichtet)",
+  "Number of reviews": "Anzahl Bewertungen",
+  "Weighted rating: 20 prior reviews at 4/5; unrated products last.": "Gewichtete Bewertung: 20 fiktive Vorbewertungen mit 4/5; unbewertete Produkte zuletzt.",
+  "Popularity uses retailer review counts, not sales; unrated products last.": "Beliebtheit basiert auf Händlerbewertungen, nicht auf Verkäufen; unbewertete Produkte zuletzt.",
+  "Ratings from retailer snapshots, not live data.": "Bewertungen aus Händlerdaten, nicht in Echtzeit.",
   "Sort by": "Sortieren nach",
   "Catalogue order": "Katalogreihenfolge",
   "Price: low to high": "Preis: aufsteigend",
