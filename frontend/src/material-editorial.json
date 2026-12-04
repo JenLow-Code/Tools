@@ -913,5 +913,29 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "direct_editorial_page"
     }
+  ],
+  "neumann-kh80-dsp": [
+    {
+      "publisher": "Erin’s Audio Corner",
+      "title": "Neumann KH 80 Studio Monitor Review",
+      "url": "https://www.erinsaudiocorner.com/loudspeakers/neumann_kh80/",
+      "summaryFr": "Les mesures montrent une réponse régulière à ±1,5 dB et une dispersion verticale utile pour le champ proche. L’auteur relève une chute rapide du grave sous la fréquence de coupure mesurée et recommande d’envisager un caisson pour descendre sous 50 Hz.",
+      "evidenceScope": "Article accessible, résumé des mesures CTA-2034 et réserves consultés.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
+    }
+  ],
+  "genelec-8361a": [
+    {
+      "publisher": "Recording Magazine",
+      "title": "December 2021: Genelec 8361A",
+      "url": "https://www.recordingmag.com/resources/featured-reviews/december-2021-genelec-8361a/",
+      "author": "Paul Vnuk Jr.",
+      "published": "2021-12",
+      "summaryFr": "Dans son studio traité, l’auteur apprécie la profondeur de l’image, la clarté et la stabilité tonale hors axe. La calibration GLM améliore la précision des graves dans sa pièce malgré une réduction subjective de leur niveau. Il rappelle le coût élevé du système.",
+      "evidenceScope": "Article accessible, expérience en studio et conclusion consultées.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
+    }
   ]
 }
