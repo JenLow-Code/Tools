@@ -17,7 +17,7 @@ export default function MaterialCategoryReveal({title,children}){
       const scale=categoryRevealScale({
         scrollY:y,sectionTop:el.getBoundingClientRect().top+y,
         viewportHeight,maxScroll:Math.max(0,root.scrollHeight-viewportHeight),
-        compactScale:mobile.matches?.9:tablet.matches?.78:.68,
+        compactScale:mobile.matches ? .9 : tablet.matches ? .78 : .68,
         reducedMotion:motion.matches
       });
       el.style.setProperty("--material-directory-scale",scale.toFixed(5));
