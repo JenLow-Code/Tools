@@ -449,6 +449,14 @@ try{
     assert.ok(geometry.scrollWidth<=geometry.bodyWidth+1,'no horizontal scroll in product detail');
     assert.ok(geometry.bodyHeight>0);
     for(const id of ['pd-overview','pd-offers','pd-history','pd-editorial','pd-specifications','pd-documentation'])assert.equal(await dialog.locator('#'+id).count(),1,id);
+    const currentId=await accountPage.locator('.product-card').first().getAttribute('data-product-id');
+    const history=JSON.parse(fs.readFileSync(new URL('../src/material-price-history.json',import.meta.url),'utf8'));
+    const observations=history[currentId]||[];
+    assert.equal(await dialog.locator('.pd-history-chart').count(),observations.length?1:0);
+    if(observations.length){
+      assert.equal(Number(await dialog.locator('.pd-price-history').getAttribute('data-observation-count')),observations.length);
+      assert.equal(await dialog.locator('.pd-history-chart circle').count(),observations.length);
+    }
     await dialog.locator('.modal-body').evaluate(el=>{el.scrollTop=el.scrollHeight;});
     assert.ok(Math.abs(await dialog.locator('.modal-head').evaluate(el=>el.getBoundingClientRect().top)-geometry.headTop)<1,'header stays visible while body scrolls');
     await dialog.locator('.modal-body').evaluate(el=>{el.scrollTop=0;});
