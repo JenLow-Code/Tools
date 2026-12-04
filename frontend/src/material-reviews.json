@@ -476,5 +476,185 @@
     "method": "indexed",
     "snapshotAgeMonths": 3,
     "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 307 customer ratings."
+  },
+  "shure-sm57": {
+    "rating": 4.8,
+    "count": 5881,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/shure_sm57_lc.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 5881 customer ratings."
+  },
+  "shure-sm58": {
+    "rating": 4.8,
+    "count": 5785,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/shure_sm58.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 5785 customer ratings."
+  },
+  "neumann-tlm103": {
+    "rating": 4.8,
+    "count": 90,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/neumann_tlm_103.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 90 customer ratings."
+  },
+  "neumann-u87-ai": {
+    "rating": 4.9,
+    "count": 62,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/neumann_u87_ai.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 62 customer ratings."
+  },
+  "lewitt-lct-440-pure": {
+    "rating": 4.8,
+    "count": 344,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/lewitt_lct_440_pure.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 344 customer ratings."
+  },
+  "akg-c414-xlii": {
+    "rating": 4.9,
+    "count": 179,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/akg_c414_xlii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 179 customer ratings."
+  },
+  "zoom-h6essential": {
+    "rating": 4.6,
+    "count": 17,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_h6essential.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 17 customer ratings."
+  },
+  "zoom-f6": {
+    "rating": 4.8,
+    "count": 129,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_f6.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 129 customer ratings."
+  },
+  "millenium-ir-2022": {
+    "rating": 3.7,
+    "count": 46,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_ir_2022.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 3.7/5 from 46 customer ratings."
+  },
+  "millenium-ir-2012": {
+    "rating": 4.2,
+    "count": 119,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_ir_2012.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.2/5 from 119 customer ratings."
+  },
+  "millenium-sr-2008": {
+    "rating": 4.3,
+    "count": 133,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_sr_2008.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.3/5 from 133 customer ratings."
+  },
+  "millenium-sr2024": {
+    "rating": 4.1,
+    "count": 169,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_sr2024.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.1/5 from 169 customer ratings."
+  },
+  "millenium-sr2018": {
+    "rating": 4.2,
+    "count": 196,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_sr2018.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.2/5 from 196 customer ratings."
+  },
+  "on-stage-wsr7500b": {
+    "rating": 4.4,
+    "count": 38,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/on_stage_wsr7500b.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 38 customer ratings."
+  },
+  "on-stage-ws7500rb": {
+    "rating": 4.3,
+    "count": 34,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/on_stage_ws7500rb.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.3/5 from 34 customer ratings."
+  },
+  "on-stage-ws7500w": {
+    "rating": 5,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/on_stage_ws7500w.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 7,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 1 customer ratings."
+  },
+  "zaor-onda-mkii-angled-cherry": {
+    "rating": 5,
+    "count": 6,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zaor_onda_mkii_angled_cherry.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 5,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 6 customer ratings."
+  },
+  "zaor-onda-mkii-angled-grey": {
+    "rating": 5,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zaor_onda_mkii_angled_grey.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 1 customer ratings."
   }
 }
