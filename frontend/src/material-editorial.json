@@ -937,5 +937,41 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "direct_editorial_page"
     }
+  ],
+  "neumann-tlm-102": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Neumann TLM 102 review",
+      "url": "https://www.musicradar.com/reviews/neumann-tlm-102-review",
+      "summaryFr": "L’essai apprécie la précision sur la voix parlée et chantée, la tenue des fortes pressions et la polyvalence. Il relève la sensibilité aux vibrations du pied et aux plosives, recommandant une suspension et un écran anti-pop externes.",
+      "evidenceScope": "Article accessible, prises de voix et verdict consultés.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
+    }
+  ],
+  "rode-nt1-signature": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Rode NT1 Signature review",
+      "url": "https://www.musicradar.com/reviews/rode-nt1-signature-review",
+      "author": "Matt McCracken",
+      "summaryFr": "Les prises sur batterie, ampli et voix soulignent la polyvalence et le rendu détaillé. L’essayeur préfère éloigner légèrement le micro de l’ampli à fort volume, et apprécie particulièrement son équilibre tonal sur le chant.",
+      "evidenceScope": "Article accessible, prises de son et verdict consultés ; édition Signature analogique.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
+    }
+  ],
+  "royer-r-121": [
+    {
+      "publisher": "Audiofanzine",
+      "title": "Test du micro Royer Labs R121 - Le nouveau standard?",
+      "url": "https://fr.audiofanzine.com/microphone-ruban/royer-labs/r-121/editorial/tests/test-du-micro-royerlabs-r121.html",
+      "author": "Nico Sacman",
+      "published": "2025",
+      "summaryFr": "L’essai apprécie la restitution des guitares et cuivres, la maîtrise des transitoires et la polyvalence du ruban. Il relève le besoin de gain sur les sources faibles, le prix et la suspension fournie. Le R-122 actif est traité séparément.",
+      "evidenceScope": "Article accessible, prises comparatives et conclusion consultées ; mise à jour le 1er décembre 2025.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
+    }
   ]
 }
