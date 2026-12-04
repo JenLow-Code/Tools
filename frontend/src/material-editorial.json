@@ -348,5 +348,157 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract"
     }
+  ],
+  "ssl-2-plus-mkii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "SSL 2 & 2+ MkII",
+      "url": "https://www.soundonsound.com/reviews/ssl-2-2-plus-mkii",
+      "published": "2024-10",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "ssl-12": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "SSL 12",
+      "url": "https://www.soundonsound.com/reviews/ssl-12",
+      "summaryFr": "L'article précise que le transfert de données reste compatible avec USB 2. Il aborde également les exigences d'alimentation lorsque plusieurs microphones et casques sont connectés.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "motu-ultralite-mk5": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "MOTU UltraLite Mk5",
+      "url": "https://www.soundonsound.com/reviews/motu-ultralite-mk5",
+      "summaryFr": "L'auteur revient sur les limites du logiciel de contrôle signalées lors de son essai précédent et sur les améliorations apportées par une mise à jour.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "rme-fireface-ucx-ii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "RME Fireface UCX II",
+      "url": "https://www.soundonsound.com/reviews/rme-fireface-ucx-ii",
+      "summaryFr": "L'auteur apprécie les performances audio et la qualité sonore. Il relève que l'UltraLite Mk5 propose une connectique proche à moindre coût, sans les mêmes fonctions d'enregistrement autonome.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "sennheiser-hd490-pro": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Sennheiser HD 490 Pro",
+      "url": "https://www.soundonsound.com/reviews/sennheiser-hd-490-pro",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "adam-d3v": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "ADAM Audio D3V",
+      "url": "https://www.soundonsound.com/reviews/adam-audio-d3v",
+      "summaryFr": "L'essayeur apprécie la rapidité du grave et la précision de la scène sonore pour un système compact ; la petite taille limite néanmoins le niveau et le poids du grave par rapport à des enceintes plus grandes.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "adam-t7v": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "ADAM T7V",
+      "url": "https://www.soundonsound.com/reviews/adam-t7v",
+      "summaryFr": "L'auteur juge ces enceintes agréables à utiliser et adaptées à des projets exigeants.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "rme-fireface-ufx-iii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "RME Fireface UFX III",
+      "url": "https://www.soundonsound.com/reviews/rme-fireface-ufx-iii",
+      "summaryFr": "L'essai souligne la vaste connectique héritée du modèle UFX+, la révision des circuits analogiques et de conversion, ainsi que la possibilité de personnaliser les commandes de façade.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "lewitt-connect-2": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "LEWITT Connect 2",
+      "url": "https://www.soundonsound.com/reviews/lewitt-connect-2",
+      "published": "2024-10",
+      "summaryFr": "L'auteur apprécie la simplicité des commandes et l'aide apportée à la préparation des prises de voix et de guitare.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "arturia-keystep-pro": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Arturia KeyStep Pro",
+      "url": "https://www.soundonsound.com/reviews/arturia-keystep-pro",
+      "summaryFr": "L'essai décrit le rappel des scènes, incluant la piste sélectionnée, une fonction utile en jeu direct.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "focal-shape-65": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Focal Shape 65",
+      "url": "https://www.soundonsound.com/reviews/focal-shape-65",
+      "summaryFr": "L'auteur recommande d'écouter ce modèle pour son rendu équilibré, ouvert et révélateur en proximité.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "allen-heath-cq18t": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Allen & Heath CQ-18T",
+      "url": "https://www.soundonsound.com/reviews/allen-heath-cq-18t",
+      "summaryFr": "L'essayeur apprécie la qualité sonore et la stabilité de fonctionnement, même avec la version bêta du logiciel utilisée au début de son évaluation.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "tascam-portacapture-x8": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Tascam Portacapture X8",
+      "url": "https://www.soundonsound.com/reviews/tascam-portacapture-x8",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
+  ],
+  "cranborne-audio-500adat": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Cranborne Audio 500ADAT",
+      "url": "https://www.soundonsound.com/reviews/cranborne-audio-500adat",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "article identity and available excerpt; full article not independently read"
+    }
   ]
 }
