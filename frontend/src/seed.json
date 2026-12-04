@@ -1014,7 +1014,14 @@
         "Architecture": "2 voies actives avec DSP",
         "Haut-parleur": "4 pouces + tweeter 1 pouce",
         "Connexions": "Combo XLR/TRS analogique ; Ethernet de contrôle",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "57 Hz–21 kHz (±3 dB) ; 53 Hz–21 kHz (±6 dB)",
+        "SPL maximal": "102,8 dB en champ libre à 1 m, 3 % THD, moyenne 100 Hz–6 kHz ; 104 dB(C) court terme avec bruit IEC à 1 m en conditions typiques",
+        "Distance d’écoute recommandée": "0,75–2 m",
+        "Fréquence de coupure": "1,8 kHz, 48 dB/octave",
+        "Correction": "MA 1 via réseau ; filtre FIR à phase linéaire",
+        "Latence": "2 ms A/N–N/A en phase linéaire",
+        "Traitement numérique": "48 kHz"
       },
       "manufacturerUrl": "https://www.neumann.com/en-gb/products/monitors/kh-80-dsp-a-g",
       "sources": [
@@ -1025,6 +1032,10 @@
         {
           "label": "Dossier vidéo — monitoring, janvier 2025",
           "url": "https://www.youtube.com/watch?v=gjA7qwnURHk"
+        },
+        {
+          "label": "Documentation technique officielle — Neumann",
+          "url": "https://www.neumann.com/fr-fr/products/Moniteurs/kh-80-dsp-a-g"
         }
       ],
       "image": "/assets/products/neumann-kh80-dsp.webp",
@@ -1061,8 +1072,13 @@
       "specs": {
         "Architecture": "2 voies actives avec DSP",
         "Haut-parleur": "5,25 pouces + tweeter 1 pouce",
-        "Connexions": "XLR analogique, S/PDIF RCA, Ethernet de contrôle",
-        "Conditionnement": "Unité"
+        "Connexions": "XLR analogique, entrée/sortie S/PDIF RCA 75 Ω, Ethernet de contrôle",
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "44 Hz–21 kHz (±3 dB) ; 41 Hz–21,4 kHz (±6 dB)",
+        "SPL maximal": "110,8 dB en champ libre à 1 m, 3 % THD, moyenne 100 Hz–6 kHz ; 108 dB(C) court terme avec bruit IEC à 1 m en conditions typiques",
+        "Distance d’écoute recommandée": "1–2 m",
+        "Correction": "DSP, calibration MA 1 ; AES67 uniquement sur variante dédiée",
+        "Latence": "<2,6 ms en mode phase linéaire (fabricant)"
       },
       "manufacturerUrl": "https://www.neumann.com/en-en/products/monitors/kh-120-ii",
       "sources": [
@@ -1077,6 +1093,10 @@
         {
           "label": "Dossier vidéo — monitoring, janvier 2025",
           "url": "https://www.youtube.com/watch?v=gjA7qwnURHk"
+        },
+        {
+          "label": "Documentation technique officielle — Neumann",
+          "url": "https://www.neumann.com/en-gb/products/monitors/kh-120-ii"
         }
       ],
       "image": "/assets/products/neumann-kh120-ii.webp",
@@ -1114,7 +1134,15 @@
         "Architecture": "2 voies actives avec DSP",
         "Haut-parleur": "7 pouces + tweeter AMT",
         "Connexions": "XLR analogique, AES sur XLR et sortie AES",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "38 Hz–40 kHz ; 30 Hz–40 kHz avec extension LFE (tolérance non indiquée dans le tableau)",
+        "Amplification": "2 × 100 W ICEpower classe D",
+        "SPL maximal": "116 dB par paire à 1 m (fabricant)",
+        "Fréquence de coupure": "2,3 kHz",
+        "Correction": "Lineariser, CoP, GDC, LFE, filtres bureau et shelf",
+        "Conversion": "A/N et N/A 96 kHz / 32 bits",
+        "Dimensions (H × L × P)": "370 × 220 × 300 mm",
+        "Poids": "9,9 kg"
       },
       "manufacturerUrl": "https://hedd.audio/products/type-07-mk2",
       "sources": [
@@ -1166,7 +1194,15 @@
         "Architecture": "2 voies actives analogiques",
         "Haut-parleur": "Grave : châssis 147 mm, membrane 104 mm ; aigu 27 mm",
         "Connexions": "XLR symétrique",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "56 Hz–23 kHz (−6 dB)",
+        "Amplification": "Classe A/B, puissance de crête potentielle 110 + 45 W",
+        "SPL à 1 m": "98 dB continu, 103 dB court terme, 113 dB crête",
+        "Fréquence de coupure": "3,6 kHz",
+        "Directivité (H × V)": "80° × 35°",
+        "Distance d’écoute recommandée": "0,5–1 m",
+        "Dimensions (H × L × P)": "243 × 163 × 170 mm",
+        "Poids": "4,9 kg"
       },
       "manufacturerUrl": "https://www.psiaudio.swiss/a14-m-studio/",
       "sources": [
@@ -1214,7 +1250,15 @@
         "Architecture": "2 voies actives analogiques",
         "Haut-parleur": "Grave : châssis 180 mm, membrane 130 mm ; aigu 27 mm",
         "Connexions": "XLR symétrique",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "44 Hz–23 kHz (−6 dB)",
+        "Amplification": "Classe A/B, puissance de crête potentielle 170 + 45 W",
+        "SPL à 1 m": "102 dB continu, 105 dB court terme, 115 dB crête",
+        "Fréquence de coupure": "3,5 kHz",
+        "Directivité (H × V)": "75° × 40°",
+        "Distance d’écoute recommandée": "0,7–2 m",
+        "Dimensions (H × L × P)": "320 × 200 × 230 mm",
+        "Poids": "7,4 kg"
       },
       "manufacturerUrl": "https://www.psiaudio.swiss/a17-m-powerful-near-field-studio-monitor/",
       "sources": [
@@ -1262,7 +1306,10 @@
         "Architecture": "3 voies actives analogiques",
         "Haut-parleur": "Grave : châssis 210 mm ; médium 56 mm ; aigu 25 mm",
         "Connexions": "XLR symétrique",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "34 Hz–23 kHz (−6 dB ; extrait fabricant indexé)",
+        "Amplification": "Puissance de crête potentielle 310 + 120 + 55 W (extrait fabricant indexé)",
+        "SPL continu à 1 m": "108 dB (extrait fabricant indexé)"
       },
       "manufacturerUrl": "https://www.psiaudio.swiss/custom-pro/",
       "sources": [
@@ -1273,6 +1320,10 @@
         {
           "label": "Dossier vidéo — monitoring, janvier 2025",
           "url": "https://www.youtube.com/watch?v=gjA7qwnURHk"
+        },
+        {
+          "label": "Documentation technique officielle — PSI Audio",
+          "url": "https://www.psiaudio.swiss/a23-m-three-way-studio-monitor-perfection/"
         }
       ],
       "image": "/assets/products/psi-a23-m.jpg",
@@ -1358,7 +1409,13 @@
         "Architecture": "3 voies actives coaxiales avec DSP",
         "Haut-parleur": "Deux graves 263 × 137 mm ; médium 130 mm ; aigu 25 mm",
         "Connexions": "XLR analogique, AES/EBU entrée/sortie, RJ45 de contrôle",
-        "Conditionnement": "Unité"
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "36 Hz–20 kHz (±1,5 dB) ; 30 Hz–43 kHz (−6 dB)",
+        "Amplification": "Classe D : 700 W grave, 150 W médium, 150 W aigu",
+        "SPL maximal": "≥124 dB crête ; ≥118 dB court terme ; ≥109 dB RMS long terme avec bruit IEC à 1 m (fabricant)",
+        "Bruit propre": "≤5 dB SPL(A), à 1 m dans l’axe en champ libre",
+        "Dimensions (H × L × P)": "593 × 357 × 347 mm avec Iso-Pod",
+        "Poids": "31,9 kg"
       },
       "manufacturerUrl": "https://www.genelec.com/8361A",
       "sources": [
@@ -5967,9 +6024,14 @@
       ],
       "specs": {
         "Architecture": "Active · 3 voies · SAM",
-        "Haut-parleur": "Coaxial médium/aigu et woofers intégrés",
-        "Connexions": "XLR analogique · AES/EBU · GLM",
-        "Conditionnement": "Unité · gris foncé AP"
+        "Haut-parleur": "2 graves 90 × 170 mm, médium 90 mm, aigu 19 mm",
+        "Connexions": "XLR analogique, entrée/sortie AES/EBU XLR, 2 RJ45 de contrôle",
+        "Conditionnement": "Unité · gris foncé AP",
+        "Réponse en fréquence": "45 Hz–20 kHz (±1,5 dB) ; 38 Hz–37 kHz (−6 dB)",
+        "Amplification": "Classe D : 250 W grave, 150 W médium, 150 W aigu",
+        "SPL maximal": "≥118 dB crête par paire à 1 m avec musique en salle ; ≥110 dB court terme en demi-espace (100 Hz–3 kHz) ; ≥101 dB long terme avec bruit IEC",
+        "Dimensions (H × L × P)": "370 × 237 × 243 mm avec Iso-Pod",
+        "Poids": "9,8 kg"
       },
       "manufacturerUrl": "https://www.genelec.com/8341a",
       "sources": [
@@ -6018,9 +6080,15 @@
       ],
       "specs": {
         "Architecture": "Active · 2 voies · DSP",
-        "Haut-parleur": "Grave/médium et tweeter",
-        "Connexions": "Analogique et numérique",
-        "Conditionnement": "Unité"
+        "Haut-parleur": "7 pouces MSP + tweeter Esotar Pro 1,1 pouce",
+        "Connexions": "XLR analogique ; entrée/sortie AES3 XLR",
+        "Conditionnement": "Unité",
+        "Réponse en fréquence": "40 Hz–27 kHz (±3 dB à 85 dB) ; 36 Hz–29 kHz (−6 dB, mesure dynamique)",
+        "Amplification": "Classe D : 500 W grave, 150 W aigu",
+        "SPL maximal": "112 dB anéchoïque à 1 m ; 118 dB demi-espace à 1 m",
+        "Fréquence de coupure": "2,3 kHz",
+        "Dimensions (H × L × P)": "390 × 220 × 355 mm",
+        "Poids": "14,6 kg"
       },
       "manufacturerUrl": "https://dynaudio.fr/professional-audio/core/core-7",
       "sources": [
@@ -6035,6 +6103,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/dynaudio-core-7-294584"
+        },
+        {
+          "label": "Documentation technique officielle — Dynaudio",
+          "url": "https://dynaudio.com/professional-audio/core/core-7"
         }
       ],
       "image": "/assets/products/dynaudio-core-7.png",
@@ -7763,7 +7835,9 @@
         "Aigu": "27 mm",
         "Puissance par enceinte": "165 W",
         "Réponse": "45 Hz – 22 kHz",
-        "Entrée": "XLR"
+        "Entrée": "XLR",
+        "SPL maximal": "112 dB crête à 1 m (extrait fabricant indexé)",
+        "Charge acoustique": "Ligne ATL de longueur effective 1,5 m (extrait fabricant indexé)"
       },
       "manufacturerUrl": "https://pmc-speakers.com/studio/active/result6/",
       "sources": [
