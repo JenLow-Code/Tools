@@ -1,0 +1,40 @@
+name: Material Focal Alpha Evo integration
+on:
+  push:
+    branches: [feat/material-focal-alpha-evo]
+    paths: ['.github/workflows/material-focal-alpha-evo-integrate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-focal
+          run-id: 47331326176
+          github-token: ${{ github.token }}
+          path: frontend/merchant-review-focal
+      - run: python frontend/scripts/integrate-focal-reviewed.py
+      - run: python frontend/scripts/material_images.py validate
+      - run: node frontend/scripts/validate-material.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: frontend
+      - name: Save approved catalogue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/src/material-reviews.json frontend/src/material-editorial.json frontend/material-review-coverage.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          if test -f frontend/material-price-sources.json; then git add frontend/material-price-sources.json; fi
+          git commit -m 'Material: integrate five reviewed Focal Alpha Evo products'
+          git push origin HEAD:feat/material-focal-alpha-evo
