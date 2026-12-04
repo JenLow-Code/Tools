@@ -84,8 +84,8 @@ export default {
 
   // Equipment
   "JENLOW TOOLS / EQUIPMENT": "JENLOW TOOLS / MATÉRIEL",
-  "Know your gear.": "Connaissez votre matériel.",
-  "Find what's next.": "Trouvez la suite.",
+  "Explore the gear.": "Explorez le matériel.",
+  "Equip your studio.": "Équipez votre studio.",
   "Everything in one catalogue. Search it, compare it, or narrow it to what suits your setup.": "Tout dans un seul catalogue. Recherchez, comparez ou filtrez selon votre configuration.",
   "CATALOGUE · COMPARE · SAVE": "CATALOGUE · COMPARER · ENREGISTRER",
   "BUILT FOR YOUR SETUP": "ADAPTÉ À VOTRE CONFIGURATION",
