@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Eight official model-specific technical checks and three independent editorial summaries; not exhaustive external audit",
+  "technicalChecks": [
+    {
+      "id": "audient-id4-mkii",
+      "url": "https://support.audient.com/hc/en-us/articles/360055048851-iD4-MKII-Technical-Specifications",
+      "note": "Separate mic gain, DI gain, ADC and DAC weighted dynamics.",
+      "status": "official_specs"
+    },
+    {
+      "id": "audient-id14-mkii",
+      "url": "https://support.audient.com/hc/en-us/articles/360054621132-iD14-MKII-Technical-Specifications",
+      "note": "Separate ADC/DAC values; DSP mixer round-trip not host latency. Older help table conflicts with current overview on channel counts; existing 10/6 maximum retained per https://docs.audient.com/id14/overview/.",
+      "status": "official_specs"
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "url": "https://global.beyerdynamic.com/p/dt-770-pro-x",
+      "note": "305 g without cable, exact current PRO X not older PRO or Limited Edition.",
+      "status": "official_specs"
+    },
+    {
+      "id": "beyerdynamic-dt900-pro-x",
+      "url": "https://europe.beyerdynamic.com/p/dt-900-pro-x",
+      "note": "345 g without cable; sensitivity at 500 Hz.",
+      "status": "official_specs"
+    },
+    {
+      "id": "focal-lensys-professional",
+      "url": "https://www.focal.com/fr/produits/lensys-professional",
+      "note": "Manufacturer published weight 306 g; frequency response tolerance and distortion conditions preserved.",
+      "status": "official_specs"
+    },
+    {
+      "id": "zoom-h6essential",
+      "url": "https://zoomcorp.com/manuals/h6essential-en/",
+      "note": "Eight recording tracks maximum, six source channels; sampling rates differ when recording simultaneously with USB interface; battery runtime conditional.",
+      "status": "official_specs"
+    },
+    {
+      "id": "zoom-h1essential",
+      "url": "https://zoomcorp.com/manuals/h1essential-en/",
+      "note": "USB mic format distinguished from 32-bit float internal WAV; runtime conditional.",
+      "status": "official_specs"
+    },
+    {
+      "id": "zoom-f6",
+      "url": "https://zoomcorp.com/fr/fr/enregistreurs-de-terrain/field-recorders/f6/",
+      "note": "Manufacturer preamp gain, EIN, TCXO, dual converters, optional Bluetooth. PDF-only track-count modes not added.",
+      "status": "official_specs"
+    }
+  ],
+  "editorialChecks": [
+    {
+      "id": "zoom-h6essential",
+      "url": "https://fr.audiofanzine.com/enregistreur-poche/zoom/h6-essential/editorial/tests/test-du-zoom-h6essential.html",
+      "status": "accepted",
+      "scope": "conclusion and pros/cons visible"
+    },
+    {
+      "id": "zoom-h1essential",
+      "url": "https://www.bonedo.de/artikel/zoom-h1-essential-test/",
+      "status": "accepted",
+      "scope": "hands-on review and verdict visible"
+    },
+    {
+      "id": "beyerdynamic-dt900-pro-x",
+      "url": "https://www.soundonsound.com/reviews/beyerdynamic-dt-700-pro-x-dt-900-pro-x",
+      "status": "accepted_excerpt",
+      "scope": "indexed excerpt only; direct open inaccessible"
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "url": "https://www.digitalcameraworld.com/tech/headphones/beyerdynamic-dt-770-pro-x-headphones-review-the-kings-of-the-studio",
+      "status": "excluded",
+      "note": "Body includes inconsistent DT 700 model naming; technical weight differs from manufacturer. No review transferred."
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "url": "https://musictech.com/reviews/studio-recording-gear/beyerdynamic-dt-770-pro-x-limited-edition-review/",
+      "status": "excluded",
+      "note": "Centenary Limited Edition, not catalogue standard model."
+    }
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 80,
+    "withSummary": 46,
+    "withEither": 189,
+    "userRated": 173,
+    "prices": 192,
+    "awards": 10
+  }
+}
