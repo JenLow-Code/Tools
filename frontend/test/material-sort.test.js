@@ -15,6 +15,15 @@ test("alphabetical and latest additions preserve groups without treating a new f
  assert.deepEqual(sort("name-asc"),["a","b","d","c","wavebone-headquarter"]);
  assert.deepEqual(sort("name-desc"),["wavebone-headquarter","c","d","b","a"]);
  assert.deepEqual(sort("newest"),["d","c","b","wavebone-headquarter","a"]);
- assert.deepEqual(sort("popular"),groups.map(g=>g.id));
+ assert.deepEqual(sort("popular"),sort("name-asc"));
  assert.deepEqual(sort("catalogue"),groups.map(g=>g.id));
+});
+
+test("reviews are sorted by count or weighted score; unknown reviews go last and variants stay distinct",()=>{
+ const row=(rating,count)=>({rating,count,seller:"Example",url:"https://example.com/product",checkedAt:"2026-12-04",method:"direct"});
+ const reviews={a:row(4.8,500),b:row(5,1),d:row(4.4,800),"wavebone-headquarter-wood":row(4.7,30),"wavebone-headquarter-black":row(4.9,1000)};
+ const ranked=(mode,selection={})=>sortMaterialGroups(groups,{sort:mode,selection,reviewFor:id=>reviews[id],catalogue}).map(g=>g.id);
+ assert.deepEqual(ranked("rating"),["a","wavebone-headquarter","d","b","c"]);
+ assert.deepEqual(ranked("reviews"),["d","a","wavebone-headquarter","b","c"]);
+ assert.deepEqual(ranked("popular",{"wavebone-headquarter":"wavebone-headquarter-black"}),["wavebone-headquarter","d","a","b","c"]);
 });

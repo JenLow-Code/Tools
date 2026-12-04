@@ -1,5 +1,11 @@
 // French translations. Keys are the English source strings used in the components.
 export default {
+  "Popularity (review count)": "Popularité (nombre d’avis)",
+  "Best rated (weighted)": "Meilleures évaluations (pondérées)",
+  "Number of reviews": "Nombre d’avis",
+  "Weighted rating: 20 prior reviews at 4/5; unrated products last.": "Note pondérée : a priori de 20 avis à 4/5 ; produits sans évaluation en dernier.",
+  "Popularity uses retailer review counts, not sales; unrated products last.": "La popularité repose sur les avis des revendeurs, pas sur les ventes ; produits sans évaluation en dernier.",
+  "Ratings from retailer snapshots, not live data.": "Notes issues de relevés marchands, non actualisées en temps réel.",
   "Sort by": "Trier par",
   "Catalogue order": "Ordre du catalogue",
   "Price: low to high": "Prix : du moins cher au plus cher",

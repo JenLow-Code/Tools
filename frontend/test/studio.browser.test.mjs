@@ -1,3 +1,4 @@
+import {readFileSync as reviewFileRead} from "node:fs";
 import {groupMaterialFinishes} from '../src/material-finishes.js';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
@@ -274,8 +275,25 @@ try{
   }
   await sort.selectOption('newest');
   assert.equal(await accountPage.locator('.product-card').count(),originalIds.length);
-  assert.ok(await sort.locator('option[value="popular"]').evaluate(el=>el.disabled));
-  assert.ok(await sort.locator('option[value="rating"]').evaluate(el=>el.disabled));
+  const reviewData=JSON.parse(reviewFileRead(new URL('../src/material-reviews.json',import.meta.url),'utf8'));
+  for(const mode of ['popular','rating','reviews']){
+    await sort.selectOption(mode);
+    const ids=await cardIds();
+    assert.equal(ids.length,originalIds.length);
+    let unknown=false,last=Infinity;
+    for(const id of ids){
+      const r=reviewData[id];
+      if(!r){unknown=true;continue;}
+      assert.ok(!unknown,'unrated products last');
+      const score=mode==='rating'?(r.rating*r.count+80)/(r.count+20):r.count;
+      assert.ok(score<=last+1e-9);
+      last=score;
+      const review=accountPage.locator('.product-card[data-product-id="'+id+'"] .material-review');
+      assert.equal(Number(await review.getAttribute('data-review-count')),r.count);
+      assert.equal(Number(await review.getAttribute('data-review-rating')),r.rating);
+      assert.equal(await review.locator('a').getAttribute('href'),r.url);
+    }
+  }
   await sort.selectOption('catalogue');
   assert.deepEqual(await cardIds(),originalIds);
   const globalInput=accountPage.locator('.explore-toolbar input[type="search"]');
