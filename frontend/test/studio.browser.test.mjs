@@ -304,6 +304,8 @@ try{
   }
   await sort.selectOption('catalogue');
   assert.deepEqual(await cardIds(),originalIds);
+  const editorialCard=accountPage.locator('.product-card[data-product-id="hedd-type07-mk2"]');
+  assert.equal(await editorialCard.locator('.material-editorial a').getAttribute('href'),'https://www.soundonsound.com/reviews/hedd-type-07-mk2');
   const globalInput=accountPage.locator('.explore-toolbar input[type="search"]');
   await globalInput.fill('Zaor chene');
   assert.equal(await accountPage.locator('.product-card').count(),1);
