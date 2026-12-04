@@ -1,0 +1,88 @@
+{
+  "scope": "Targeted editorial audit and price exclusions; not exhaustive external verification of 205 products",
+  "checkedAt": "2026-12-04",
+  "editorialChecks": [
+    {
+      "id": "kali-lp6-v2",
+      "url": "https://www.musicradar.com/reviews/kali-audio-lp-6-2nd-wave-review",
+      "status": "accepted",
+      "note": "Exact 2nd Wave, review published 17 May 2024; white finish tested. Original 2018 LP-6 review excluded."
+    },
+    {
+      "id": "kali-in8-v2",
+      "url": "https://fr.audiofanzine.com/enceinte-active/kali-audio/in-8-2nd-wave/editorial/tests/test-des-kali-in8-2nd-wave.html",
+      "status": "accepted",
+      "note": "Exact V2, hands-on listening and measurements. Editorial 9/10 and Innovation 2022 award observed; never treated as customer rating. Award not yet added to distinct awards ledger."
+    },
+    {
+      "id": "arturia-minifuse-1",
+      "url": "https://www.soundonsound.com/reviews/arturia-minifuse-1-2",
+      "status": "accepted_excerpt",
+      "note": "Exact model included, monitoring controls differentiated from MiniFuse 2."
+    },
+    {
+      "id": "fabfilter-pro-q-4",
+      "url": "https://www.soundonsound.com/reviews/fabfilter-pro-q-4",
+      "status": "accepted_excerpt",
+      "note": "Version 4; predecessor reviews not substituted."
+    },
+    {
+      "id": "novation-launchkey-mini-37-mk4",
+      "url": "https://www.soundonsound.com/reviews/novation-launchkey-mk4",
+      "status": "accepted_excerpt",
+      "note": "Mini 37 explicitly tested in range; before firmware 2.0."
+    },
+    {
+      "id": "elysia-channex-studio",
+      "url": "https://embed-rech-01.dialog.cm/soundonsoundmag/docs/sound_on_sound_uk_october_2026",
+      "status": "accepted_excerpt",
+      "note": "October 2026 issue review; independent retrospective confirms attribution: https://www.soundonsound.com/reviews/2026-gear-of-the-year. Direct short link unavailable."
+    },
+    {
+      "id": "oeksound-soothe3",
+      "url": "https://waveinformer.com/2026/06/01/oeksound-soothe3-review/",
+      "status": "accepted_excerpt",
+      "note": "Exact v3, independent additional editorial reference; existing MusicTech article retained."
+    },
+    {
+      "id": "izotope-rx-11-standard",
+      "url": "https://www.musicradar.com/reviews/izotope-rx-11-advanced-review",
+      "status": "excluded",
+      "note": "Advanced edition rather than Standard. No whole-product test transferred."
+    },
+    {
+      "id": "nugen-vislm-3",
+      "url": "https://fr.audiofanzine.com/plugin-analyseur/nugen-audio/vislm-3/news/a.play%2Cn.83330.html",
+      "status": "excluded",
+      "note": "Release announcement, not hands-on review."
+    },
+    {
+      "id": "pulsar-audio-digitape",
+      "url": "https://pulsar.audio/digitape/",
+      "status": "excluded_as_review",
+      "note": "Manufacturer page, not independent review."
+    }
+  ],
+  "priceChecks": [
+    {
+      "id": "nektar-impact-lx88-plus",
+      "url": "https://www.kirstein.fr/Claviers/Midi-Masterkeyboards/Nektar-Impact-LX88-USB-MIDI-Controller-Keyboard.html",
+      "status": "not_confirmed",
+      "note": "Exact model indexed and tax statement visible but amount and stock not confirmed; direct page inaccessible."
+    },
+    {
+      "id": "nugen-vislm-3",
+      "status": "not_confirmed",
+      "note": "Search did not establish exact full-license French TTC retail price."
+    }
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 72,
+    "userRated": 173,
+    "withEither": 189,
+    "withSummary": 38,
+    "prices": 192,
+    "directPriceHistory": 146
+  }
+}

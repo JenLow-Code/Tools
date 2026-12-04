@@ -167,6 +167,16 @@
       "publisher": "MusicTech",
       "title": "Oeksound soothe3 review",
       "url": "https://musictech.com/reviews/plug-ins/oeksound-soothe3-review/"
+    },
+    {
+      "publisher": "WaveInformer",
+      "title": "oeksound soothe3 Review",
+      "url": "https://waveinformer.com/2026/06/01/oeksound-soothe3-review/",
+      "published": "2026-06",
+      "summaryFr": "L'essayeur relève une amélioration du rendu par rapport à soothe2, en particulier sur les résonances changeantes des voix principales en mode Soft. Cette appréciation est qualitative et ne constitue pas une mesure de transparence.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé de l'essai de la version 3; lecture intégrale non attestée."
     }
   ],
   "prism-sound-dream-ada-128": [
@@ -639,6 +649,83 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Accessible archived article text, tested configuration explicitly stated; current configuration options not inferred."
+    }
+  ],
+  "kali-lp6-v2": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Kali Audio LP-6 2nd Wave review",
+      "url": "https://www.musicradar.com/reviews/kali-audio-lp-6-2nd-wave-review",
+      "published": "2024-05",
+      "author": "Simon Fellows",
+      "summaryFr": "Le test souligne la neutralité et le faible bruit propre de cette deuxième génération, ainsi que les réglages adaptés au placement. Il juge la finition correcte pour le tarif et les petits commutateurs peu pratiques.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, verdict et réserves consultés; finition blanche testée, même modèle acoustique."
+    }
+  ],
+  "kali-in8-v2": [
+    {
+      "publisher": "Audiofanzine",
+      "title": "Test des Kali IN8 2nd Wave",
+      "url": "https://fr.audiofanzine.com/enceinte-active/kali-audio/in-8-2nd-wave/editorial/tests/test-des-kali-in8-2nd-wave.html",
+      "published": "2022-08",
+      "author": "Manuel & Dimitri / Studios Megaphone",
+      "summaryFr": "Les essayeurs apprécient la précision de l'image stéréo et le format compact de cette trois-voies coaxiale. Ils signalent que les réglages de correction du placement n'ont pas tous été essayés et que la documentation des corrections de grave et d'aigu manque de précision.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, version V2 explicitement testée; observations et mesures en régie."
+    }
+  ],
+  "fabfilter-pro-q-4": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "FabFilter Pro-Q 4",
+      "url": "https://www.soundonsound.com/reviews/fabfilter-pro-q-4",
+      "published": "2025-02",
+      "author": "Sam Inglis",
+      "summaryFr": "L'auteur apprécie les nouveaux réglages temporels de l'EQ dynamique et la visualisation des instances. Il trouve le dessin libre des courbes moins rapide que l'édition classique dans son propre usage et note que la liste des instances ne permet pas de les réordonner.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extraits indexés détaillés, observations personnelles de l'auteur; lecture intégrale non attestée."
+    }
+  ],
+  "arturia-minifuse-1": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Arturia MiniFuse 1 & 2",
+      "url": "https://www.soundonsound.com/reviews/arturia-minifuse-1-2",
+      "published": "2021-12",
+      "summaryFr": "L'essai commun aux MiniFuse 1 et 2 décrit des préamplis jugés satisfaisants et distingue le bouton de monitoring direct de la MiniFuse 1 du réglage de mélange de la MiniFuse 2.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé, modèle MiniFuse 1 explicitement distingué; lecture intégrale non attestée."
+    }
+  ],
+  "novation-launchkey-mini-37-mk4": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Novation Launchkey MK4",
+      "url": "https://www.soundonsound.com/reviews/novation-launchkey-mk4",
+      "published": "2025-02",
+      "author": "Robin Vincent",
+      "summaryFr": "L'essai de la gamme MK4 inclut explicitement le Mini 37. L'auteur apprécie les mini-touches et les fonctions créatives améliorées; la version compacte utilise des rubans tactiles au lieu de molettes et ne possède pas les faders des modèles 49 et 61.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extraits indexés; essai de gamme incluant explicitement Mini 37, avant firmware 2.0."
+    }
+  ],
+  "elysia-channex-studio": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "elysia channex|studio — October 2026 issue",
+      "url": "https://embed-rech-01.dialog.cm/soundonsoundmag/docs/sound_on_sound_uk_october_2026",
+      "published": "2026-10",
+      "author": "Nick Mavridis",
+      "summaryFr": "La rédaction présente une tranche analogique particulièrement complète. Dans sa rétrospective 2026, l'auteur met en avant la souplesse de coloration, le routage, la mesure et le monitoring, ainsi que le rendu sur un microphone Coles 4038.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Essai dans le numéro officiel d'octobre, extrait indexé; appréciation recoupée dans la rétrospective https://www.soundonsound.com/reviews/2026-gear-of-the-year. Lecture intégrale non attestée."
     }
   ]
 }

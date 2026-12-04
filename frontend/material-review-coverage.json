@@ -3,8 +3,8 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 66,
-  "withEither": 188,
+  "professionalReviewed": 72,
+  "withEither": 189,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -166,7 +166,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/kali_audio_lp_6_2nd_wave.htm?type=manufacturer"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/kali-audio-lp-6-2nd-wave-review"
+      ]
     },
     {
       "id": "kali-in8-v2",
@@ -176,7 +178,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/kali_audio_in_8_2nd_wave.htm?type=category"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://fr.audiofanzine.com/enceinte-active/kali-audio/in-8-2nd-wave/editorial/tests/test-des-kali-in8-2nd-wave.html"
+      ]
     },
     {
       "id": "neumann-kh80-dsp",
@@ -1089,7 +1093,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/arturia_minifuse_1_black.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/arturia-minifuse-1-2"
+      ]
     },
     {
       "id": "ik-multimedia-axe-i-o",
@@ -1422,7 +1428,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://embed-rech-01.dialog.cm/soundonsoundmag/docs/sound_on_sound_uk_october_2026"
+      ]
     },
     {
       "id": "reason-studios-reason-14",
@@ -1443,7 +1451,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/fabfilter_pro_q_4.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/fabfilter-pro-q-4"
+      ]
     },
     {
       "id": "novation-launchkey-mini-37-mk4",
@@ -1453,7 +1463,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/novation_launchkey_mini_37_mk4.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/novation-launchkey-mk4"
+      ]
     },
     {
       "id": "tascam-dp-24sd",
@@ -1624,7 +1636,8 @@
         "status": "no_confirmed_rating"
       },
       "professionalTests": [
-        "https://musictech.com/reviews/plug-ins/oeksound-soothe3-review/"
+        "https://musictech.com/reviews/plug-ins/oeksound-soothe3-review/",
+        "https://waveinformer.com/2026/06/01/oeksound-soothe3-review/"
       ]
     },
     {
