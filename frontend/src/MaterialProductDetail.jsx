@@ -3,7 +3,8 @@ import {Heart,Plus,ArrowUpRight} from "lucide-react";
 import MaterialReview from "./MaterialReview.jsx";
 import MaterialPrice from "./MaterialPrice.jsx";
 import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
-import {materialPrice} from "./material-prices.js";
+import {merchantOffers} from "./material-price-history.js";
+import MaterialPriceHistory from "./MaterialPriceHistory.jsx";
 import editorial from "./material-editorial.json";
 import {useT} from "./i18n.jsx";
 import "./material-product-detail.css";
@@ -18,6 +19,7 @@ function Section({id,title,children}){return <section className="pd-section" ari
 export default function MaterialProductDetail({product,products,locale,onSelect,saved,onSave,onAdd}){
  const {t}=useT();const l=labels[locale]||labels.en;
  const articles=editorial[product.id]||[];
+ const offers=merchantOffers(product.id);
  const specs=Object.entries(product.specs||{}).filter(([,v])=>v!==null&&v!==undefined&&v!=="");
  const sources=[...(product.sources||[])];
  if(product.manufacturerUrl&&!sources.some(s=>s.url===product.manufacturerUrl))sources.unshift({label:product.brand,url:product.manufacturerUrl});
@@ -28,7 +30,7 @@ export default function MaterialProductDetail({product,products,locale,onSelect,
     <MaterialReview product={product} detail showEditorial={false}/>
     <MaterialFinishSwatches product={product} products={products} locale={locale} onSelect={onSelect}/>
     <p className="pd-desc">{product.description}</p>
-    <Section id="pd-offers" title={l.offers}>{materialPrice(product.id)?<MaterialPrice product={product}/>:<p className="pd-muted">{l.offersEmpty}</p>}</Section>
+    <Section id="pd-offers" title={l.offers}>{offers.length?<div className="pd-offer-list">{offers.map(offer=><MaterialPrice key={offer.url} product={product} observation={offer}/>)}</div>:<p className="pd-muted">{l.offersEmpty}</p>}</Section>
     <div className="form-actions"><button type="button" className="secondary-button" onClick={onSave}><Heart size={16} fill={saved?"currentColor":"none"}/> {saved?t("Saved"):t("Save")}</button><button type="button" className="primary-button" onClick={onAdd}><Plus size={16}/> {t("Add to my studio")}</button></div>
    </div>
   </div>
@@ -39,7 +41,7 @@ export default function MaterialProductDetail({product,products,locale,onSelect,
     {product.limitations?.length>0&&<div className="pd-points pd-limits"><span className="overline">{l.limits}</span><ul>{product.limitations.map(s=><li key={s}>{s}</li>)}</ul></div>}
    </Section>
    <div className="pd-side-sections">
-    <Section id="pd-history" title={l.history}><p className="pd-muted">{l.historyEmpty}</p></Section>
+    <Section id="pd-history" title={l.history}><MaterialPriceHistory id={product.id} locale={locale}/></Section>
     <Section id="pd-editorial" title={l.reviews}>{articles.length?<ul className="pd-links">{articles.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noopener noreferrer">{a.title} <ArrowUpRight size={14}/></a><small>{a.publisher}{a.published?" · "+a.published:""}</small></li>)}</ul>:<p className="pd-muted">{l.reviewsEmpty}</p>}</Section>
    </div>
   </div>

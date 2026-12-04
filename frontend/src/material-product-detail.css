@@ -44,3 +44,15 @@
  .product-modal .product-detail.pd-layout{gap:24px}
  .product-modal .pd-spec-table>div{padding:12px 8px;gap:8px}
 }
+
+.product-modal .pd-offer-list{display:grid;gap:12px}
+.product-modal .pd-offer-list .material-price{padding:14px;border:1px solid #dce5eb;background:#f8fafb}
+.product-modal .pd-price-history{display:grid;gap:12px}
+.product-modal .pd-history-chart{width:100%;height:auto;display:block}
+.product-modal .pd-history-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:#42596b}
+.product-modal .pd-history-legend span{display:inline-flex;align-items:center;gap:6px}
+.product-modal .pd-history-legend i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.product-modal .pd-price-history summary{cursor:pointer;font-size:13px;font-weight:650;color:#2f6c9a}
+.product-modal .pd-history-rows{display:grid;gap:8px;margin-top:12px}
+.product-modal .pd-history-rows>div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;font-size:12px;padding:8px 0;border-top:1px solid #dce5eb}
+.product-modal .pd-history-rows a{color:#2f6c9a}
