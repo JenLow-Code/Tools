@@ -1,4 +1,5 @@
 import {selectedFinish} from "./material-finishes.js";
+import {validMaterialReview,weightedReviewScore} from "./material-review-utils.js";
 export const MATERIAL_SORT_OPTIONS=[
  {id:"catalogue",label:"Catalogue order"},
  {id:"price-asc",label:"Price: low to high"},
@@ -6,10 +7,11 @@ export const MATERIAL_SORT_OPTIONS=[
  {id:"newest",label:"Latest catalogue additions"},
  {id:"name-asc",label:"Alphabetical order (A–Z)"},
  {id:"name-desc",label:"Alphabetical order (Z–A)"},
- {id:"popular",label:"Popularity (data unavailable)",disabled:true},
- {id:"rating",label:"Best rated (data unavailable)",disabled:true}
+ {id:"popular",label:"Popularity (review count)"},
+ {id:"rating",label:"Best rated (weighted)"},
+ {id:"reviews",label:"Number of reviews"}
 ];
-export function sortMaterialGroups(groups,{sort="catalogue",selection={},priceFor=()=>null,catalogue=[],locale="fr"}={}){
+export function sortMaterialGroups(groups,{sort="catalogue",selection={},priceFor=()=>null,reviewFor=()=>null,catalogue=[],locale="fr"}={}){
  if(sort==="catalogue"||!MATERIAL_SORT_OPTIONS.some(o=>o.id===sort&&!o.disabled))return [...groups];
  const collator=new Intl.Collator(locale,{numeric:true,sensitivity:"base"});
  const positions=new Map(catalogue.map((p,i)=>[p.id,i]));
@@ -27,6 +29,12 @@ export function sortMaterialGroups(groups,{sort="catalogue",selection={},priceFo
      const x=amount(a),y=amount(b);
      if(x===null||y===null)cmp=x===y?0:x===null?1:-1;
      else cmp=(x-y)*(sort==="price-desc"?-1:1);
+   }else if(["popular","rating","reviews"].includes(sort)){
+     const x=reviewFor(selectedFinish(a,selection).id),y=reviewFor(selectedFinish(b,selection).id);
+     const vx=validMaterialReview(x),vy=validMaterialReview(y);
+     if(!vx||!vy)cmp=vx===vy?0:vx?-1:1;
+     else if(sort==="rating")cmp=weightedReviewScore(y)-weightedReviewScore(x)||y.count-x.count;
+     else cmp=y.count-x.count||(sort==="popular"?weightedReviewScore(y)-weightedReviewScore(x):0);
    }else if(sort==="newest"){
      const x=firstPosition(a),y=firstPosition(b);
      cmp=x===y?0:x===Infinity?1:y===Infinity?-1:y-x;
