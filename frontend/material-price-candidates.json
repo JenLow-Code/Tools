@@ -1209,8 +1209,24 @@
   ],
   "warm-audio-wa-47": [],
   "solid-state-logic-the-bus-plus": [],
-  "image-line-fl-studio-2026-producer-edition": [],
-  "bitwig-studio-6": [],
+  "image-line-fl-studio-2026-producer-edition": [
+    {
+      "url": "https://www.thomann.fr/image_line_fl_studio_12_producer_edition.htm",
+      "title": "Image-Line FL Studio Producer Edition (version 26)",
+      "unit": "license",
+      "origin": "indexed_exact_offer",
+      "approvedConfiguration": false
+    }
+  ],
+  "bitwig-studio-6": [
+    {
+      "url": "https://www.thomann.fr/bitwig_studio_4.htm",
+      "title": "Bitwig Studio (version 6)",
+      "unit": "license",
+      "origin": "indexed_exact_offer",
+      "approvedConfiguration": false
+    }
+  ],
   "oeksound-soothe3": [],
   "nektar-impact-lx88-plus": [],
   "soundcraft-signature-22-mtk": [],
