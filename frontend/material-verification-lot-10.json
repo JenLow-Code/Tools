@@ -1,0 +1,122 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Ten monitor technical dossiers, five additional independent tests, one existing test excerpt enriched, one award; targeted audit, not complete catalogue certification.",
+  "technicalChecks": [
+    {
+      "id": "focal-alpha-50-evo",
+      "url": "https://www.focal.com/fr/produits/alpha-50-evo",
+      "status": "official_specs"
+    },
+    {
+      "id": "focal-alpha-65-evo",
+      "url": "https://www.focal.com/fr/produits/alpha-65-evo",
+      "status": "official_specs"
+    },
+    {
+      "id": "focal-alpha-80-evo",
+      "url": "https://www.focal.com/fr/produits/alpha-80-evo",
+      "status": "official_specs"
+    },
+    {
+      "id": "focal-alpha-twin-evo",
+      "url": "https://www.focal.com/fr/produits/alpha-twin-evo",
+      "status": "official_specs"
+    },
+    {
+      "id": "focal-sub-one",
+      "url": "https://www.focal.com/fr/produits/sub-one",
+      "status": "official_specs"
+    },
+    {
+      "id": "adam-t7v",
+      "url": "https://www.adam-audio.com/fr/serie-t/t7v/",
+      "status": "official_specs"
+    },
+    {
+      "id": "adam-audio-a7v",
+      "url": "https://www.adam-audio.com/en/a-series/a7v/",
+      "status": "official_specs"
+    },
+    {
+      "id": "kali-lp6-v2",
+      "url": "https://www.kaliaudio.com/lone-pine-studio-monitors",
+      "status": "official_specs"
+    },
+    {
+      "id": "kali-in8-v2",
+      "url": "https://www.kaliaudio.com/independence",
+      "status": "official_specs"
+    },
+    {
+      "id": "yamaha-hs8",
+      "url": "https://fr.yamaha.com/fr/audio/music-audio-production/products/studio-monitors/hs-series/",
+      "status": "official_specs"
+    }
+  ],
+  "measurementPolicy": "Preserve tolerances, stimulus, distance, speaker count, RMS/peak and THD conditions where published; no normalization across incompatible protocols. No chart or numeric reconstruction from image-only plots.",
+  "editorialChecks": [
+    {
+      "id": "yamaha-hs8",
+      "url": "https://www.lesnumeriques.com/enceintes-home-cinema/yamaha-hs8-p22847/test.html",
+      "status": "direct_page"
+    },
+    {
+      "id": "kali-lp6-v2",
+      "url": "https://www.erinsaudiocorner.com/loudspeakers/kali_lp-6v2/",
+      "status": "direct_page"
+    },
+    {
+      "id": "adam-t7v",
+      "url": "https://www.audioholics.com/bookshelf-speaker-reviews/adam-audio-t7v",
+      "status": "direct_page"
+    },
+    {
+      "id": "adam-audio-a7v",
+      "url": "https://fr.audiofanzine.com/enceinte-active/adam/a7v/editorial/tests/test-des-enceintes-de-monitoring-adam-audio-a7v.html",
+      "status": "direct_page"
+    },
+    {
+      "id": "focal-alpha-65-evo",
+      "url": "https://www.musicradar.com/reviews/focal-alpha-65-evo",
+      "status": "direct_page"
+    }
+  ],
+  "limitations": [
+    {
+      "id": "focal-alpha-65-evo",
+      "note": "Current manufacturer reports 30 W HF; 2021 MusicRadar review lists 25 W. Current manufacturer value labeled; conflicting historical value not transferred."
+    },
+    {
+      "id": "focal-alpha-50-evo",
+      "note": "Sound On Sound Alpha 65 Evo article explicitly tests 65, not 50; no transfer of listening conclusions."
+    },
+    {
+      "id": "focal-alpha-80-evo",
+      "note": "Recording Magazine direct open blocked; existing link enriched only with narrow indexed observation."
+    },
+    {
+      "id": "kali-lp6-v2",
+      "note": "Manufacturer page has inconsistent THD header vs detailed table; use detailed table with 90 dB/1m condition."
+    },
+    {
+      "id": "yamaha-hs8",
+      "note": "Detailed USA specifications page direct open blocked; use France overview for frequency response and amplification."
+    }
+  ],
+  "award": {
+    "id": "adam-audio-a7v",
+    "publisher": "Audiofanzine",
+    "year": 2022,
+    "category": "Innovation",
+    "url": "https://fr.audiofanzine.com/enceinte-active/adam/a7v/editorial/tests/test-des-enceintes-de-monitoring-adam-audio-a7v.html"
+  },
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 84,
+    "withSummary": 51,
+    "withEither": 189,
+    "userRated": 173,
+    "prices": 192,
+    "awards": 11
+  }
+}

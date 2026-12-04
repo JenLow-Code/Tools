@@ -224,13 +224,28 @@
       "summaryFr": "L’auteur apprécie la maîtrise du grave, la précision du médium et la stabilité de l’image stéréo. Il regrette l’interrupteur arrière et l’absence de réglage variable de sensibilité.",
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract"
+    },
+    {
+      "publisher": "MusicRadar",
+      "title": "Focal Alpha 65 Evo review",
+      "url": "https://www.musicradar.com/reviews/focal-alpha-65-evo",
+      "author": "Jon Musgrave",
+      "published": "2021-10",
+      "summaryFr": "L’essayeur apprécie la cohésion du grave et la séparation spatiale, mais trouve les aigus assez présents dans sa salle. Il a préféré réduire leur niveau de 1,5 dB. Les deux filtres larges ne remplacent pas une correction ciblée.",
+      "evidenceScope": "Article accessible ; amplification aiguë divergente du fabricant actuel, non reprise.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
     }
   ],
   "focal-alpha-80-evo": [
     {
       "publisher": "Recording Magazine",
       "title": "Review: Focal Alpha 80 Evo",
-      "url": "https://www.recordingmag.com/review-focal-alpha-80-evo/"
+      "url": "https://www.recordingmag.com/review-focal-alpha-80-evo/",
+      "summaryFr": "L’essayeur indique avoir dû s’habituer à la profondeur de restitution des Alpha 80 Evo par rapport aux Solo et Trio qu’il utilisait auparavant. L’extrait disponible ne permet pas de restituer un verdict complet.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Ouverture directe inaccessible ; observation limitée à l’extrait indexé."
     }
   ],
   "focal-alpha-twin-evo": [
@@ -347,6 +362,17 @@
       "summaryFr": "L’essai décrit les réglages de correction et de voicing via A Control. L’auteur regrette la position arrière de l’interrupteur et du réglage de sensibilité dans son espace de travail.",
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract"
+    },
+    {
+      "publisher": "Audiofanzine",
+      "title": "Test des enceintes de monitoring Adam Audio A7V",
+      "url": "https://fr.audiofanzine.com/enceinte-active/adam/a7v/editorial/tests/test-des-enceintes-de-monitoring-adam-audio-a7v.html",
+      "author": "Manuel & Dimitri / Studios Megaphone",
+      "published": "2022-11",
+      "summaryFr": "Les essayeurs saluent la progression par rapport à l’A7X et la flexibilité du pilotage et du calibrage. Ils jugent les corrections embarquées assez modestes et signalent le coût de la licence SoundID Reference pour exploiter durablement cette intégration.",
+      "evidenceScope": "Article accessible, points forts et faibles consultés.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
     }
   ],
   "neumann-kh120-ii": [
@@ -433,6 +459,15 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "article identity and available excerpt; full article not independently read"
+    },
+    {
+      "publisher": "Audioholics",
+      "title": "ADAM Audio T7V Powered Monitor Speaker Review",
+      "url": "https://www.audioholics.com/bookshelf-speaker-reviews/adam-audio-t7v",
+      "summaryFr": "Le test apprécie la précision de l’image, la maîtrise du rayonnement hors axe et l’extension du grave. Il relève un léger bruit électronique et ne considère pas l’enceinte comme parfaitement neutre.",
+      "evidenceScope": "Article accessible, mesures et conclusion consultées.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
     }
   ],
   "rme-fireface-ufx-iii": [
@@ -662,6 +697,15 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Article accessible, verdict et réserves consultés; finition blanche testée, même modèle acoustique."
+    },
+    {
+      "publisher": "Erin’s Audio Corner",
+      "title": "Kali Audio LP-6v2 (Second Wave) 2-Way Studio Monitor Review",
+      "url": "https://www.erinsaudiocorner.com/loudspeakers/kali_lp-6v2/",
+      "summaryFr": "Les mesures Klippel montrent une directivité horizontale régulière, avec des variations verticales autour du raccordement des voies. Le test de compression à 1 m détecte une limitation du niveau au-delà de 96 dB ; l’essayeur juge le modèle adapté à l’écoute de proximité.",
+      "evidenceScope": "Mesures et protocole accessibles ; seuil observé lors de balayages sinusoïdaux, pas un SPL de crête universel.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
     }
   ],
   "kali-in8-v2": [
@@ -855,6 +899,19 @@
       "checkedAt": "2026-12-04",
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Extrait indexé du modèle SPX analogique, lecture intégrale non attestée."
+    }
+  ],
+  "yamaha-hs8": [
+    {
+      "publisher": "Les Numériques",
+      "title": "Test HS8, les monitoring grand format de Yamaha",
+      "url": "https://www.lesnumeriques.com/enceintes-home-cinema/yamaha-hs8-p22847/test.html",
+      "author": "Benoît Campion",
+      "published": "2015-01",
+      "summaryFr": "Les mesures et écoutes mettent en évidence une restitution régulière au-dessus de 300 Hz, une bonne image stéréo et une faible distorsion. Les irrégularités du grave et les possibilités limitées de correction constituent les réserves principales.",
+      "evidenceScope": "Article accessible, mesures, écoute et verdict consultés.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "direct_editorial_page"
     }
   ]
 }
