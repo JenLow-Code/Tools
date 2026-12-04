@@ -1086,5 +1086,125 @@
     "method": "indexed",
     "snapshotAgeMonths": 4,
     "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 636 customer ratings."
+  },
+  "jbl-305p-mkii": {
+    "rating": 4.7,
+    "count": 689,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/jbl_lsr_305p_mkii.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 689 customer ratings."
+  },
+  "kali-lp6-v2": {
+    "rating": 4.8,
+    "count": 90,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/kali_audio_lp_6_2nd_wave.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 1,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 90 customer ratings."
+  },
+  "hedd-type07-mk2": {
+    "rating": 4.6,
+    "count": 18,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/hedd_type_07_mk2.htm?type=category",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 18 customer ratings."
+  },
+  "krk-rokit-rp5-g5": {
+    "rating": 4.8,
+    "count": 89,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/krk_rokit_rp5_g5.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 1,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 89 customer ratings."
+  },
+  "adam-d3v": {
+    "rating": 4.7,
+    "count": 127,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/adam_audio_d3v_black.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 127 customer ratings."
+  },
+  "kali-in8-v2": {
+    "rating": 4.7,
+    "count": 75,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/kali_audio_in_8_2nd_wave.htm?type=category",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 75 customer ratings."
+  },
+  "soundcraft-notepad-12fx": {
+    "rating": 4.5,
+    "count": 168,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/soundcraft_notepad_12fx.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 168 customer ratings."
+  },
+  "behringer-x32": {
+    "rating": 4.8,
+    "count": 664,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/behringer_x_32.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 664 customer ratings."
+  },
+  "thomann-studio-table-xl-mkii-wood": {
+    "rating": 4.6,
+    "count": 5,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/thomann_studio_table_xl_mkii_wood.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 1,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 5 customer ratings."
+  },
+  "yamaha-dm3": {
+    "rating": 4.5,
+    "count": 16,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/yamaha_dm3.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 16 customer ratings."
+  },
+  "allen-heath-cq18t": {
+    "rating": 4.9,
+    "count": 122,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/allen_heath_cq18t.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 1,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 122 customer ratings."
+  },
+  "allen-heath-sq5": {
+    "rating": 4.8,
+    "count": 91,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/allen_heath_sq5.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 91 customer ratings."
   }
 }
