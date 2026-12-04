@@ -181,27 +181,52 @@ try{
   await accountPage.setViewportSize({width:1440,height:1000});
   const getScale=()=>accountPage.locator('.material-category-directory').evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a);
   const waitScale=scale=>accountPage.waitForFunction(v=>Math.abs(new DOMMatrix(getComputedStyle(document.querySelector('.material-category-directory')).transform).a-v)<.002,scale);
+  const waitCompact=()=>accountPage.waitForFunction(()=>{
+    const home=document.querySelector('.material-category-home');
+    const value=parseFloat(home.style.getPropertyValue('--material-directory-compact'));
+    return Number.isFinite(value)&&Math.abs(new DOMMatrix(getComputedStyle(home.querySelector('.material-category-directory')).transform).a-value)<.002;
+  });
+  for(const [width,height] of [[2560,1280],[1920,1080],[1440,1000],[1280,800]]){
+    await accountPage.setViewportSize({width,height});
+    await accountPage.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+    await waitCompact();
+    await accountPage.waitForFunction(()=>{
+      const grid=document.querySelector('.material-category-directory');
+      return [...grid.children].every(el=>el.getBoundingClientRect().bottom<=innerHeight+1);
+    });
+    const overview=await accountPage.locator('.material-category-directory').evaluate(el=>{
+      const box=el.getBoundingClientRect();
+      return {count:el.children.length,width:box.width,bottom:box.bottom,center:(box.left+box.right)/2,viewport:document.documentElement.clientWidth,scale:new DOMMatrix(getComputedStyle(el).transform).a};
+    });
+    assert.equal(overview.count,10);
+    assert.ok(overview.width<=overview.viewport*.28+1,JSON.stringify({width,height,...overview}));
+    assert.ok(Math.abs(overview.center-overview.viewport/2)<2,'centered first-screen overview');
+    assert.ok(overview.bottom<=height+1,'all ten categories fit before scrolling');
+    assert.ok(overview.scale<=.4);
+  }
+  await accountPage.setViewportSize({width:1440,height:1000});
   await accountPage.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
-  await waitScale(.68);
+  await waitCompact();
+  const compact=await getScale();
   const compactWidth=await accountPage.locator('.material-category-entry').first().evaluate(el=>el.getBoundingClientRect().width);
   const end=await accountPage.evaluate(()=>Math.max(1,Math.min(document.scrollingElement.scrollHeight-innerHeight,document.querySelector('.material-category-home').getBoundingClientRect().top+scrollY-innerHeight*.32)));
   await accountPage.evaluate(y=>window.scrollTo({top:y,behavior:'instant'}),end/2);
-  await waitScale(.84);
-  assert.ok(await getScale()>.68&&await getScale()<1);
+  await waitScale((1+compact)/2);
+  assert.ok(await getScale()>compact&&await getScale()<1);
   await accountPage.evaluate(y=>window.scrollTo({top:Math.ceil(y),behavior:'instant'}),end);
   await waitScale(1);
   const normalWidth=await accountPage.locator('.material-category-entry').first().evaluate(el=>el.getBoundingClientRect().width);
-  assert.ok(normalWidth>compactWidth*1.45);
+  assert.ok(normalWidth>compactWidth*2.4);
   await accountPage.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
-  await waitScale(.68);
+  await waitCompact();
   await accountPage.emulateMedia({reducedMotion:'reduce'});
   await waitScale(1);
   await accountPage.emulateMedia({reducedMotion:'no-preference'});
-  await waitScale(.68);
+  await waitCompact();
   await accountPage.setViewportSize({width:390,height:844});
   await waitScale(.9);
   await accountPage.setViewportSize({width:1440,height:1000});
-  await waitScale(.68);
+  await waitCompact();
   await accountPage.evaluate(()=>window.scrollTo({top:document.scrollingElement.scrollHeight,behavior:'instant'}));
   await waitScale(1);
   assert.deepEqual(await entries.evaluateAll(els=>els.map(el=>el.dataset.category)),categoryOrder);
