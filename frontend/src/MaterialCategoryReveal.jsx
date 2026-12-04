@@ -1,7 +1,7 @@
 import React,{useLayoutEffect,useRef} from "react";
 import {categoryOverviewScale,categoryRevealScale} from "./material-category-reveal.js";
 
-export default function MaterialCategoryReveal({title,children}){
+export default function MaterialCategoryReveal({title,search,children}){
   const section=useRef(null);
   useLayoutEffect(()=>{
     const el=section.current;
@@ -52,6 +52,7 @@ export default function MaterialCategoryReveal({title,children}){
   },[]);
   return <section ref={section} id="equipment-list" className="material-category-home" aria-labelledby="material-home-heading">
     <h2 id="material-home-heading">{title}</h2>
+    {search}
     <div className="material-category-directory">{children}</div>
   </section>;
 }
