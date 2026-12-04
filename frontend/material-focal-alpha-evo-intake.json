@@ -1,0 +1,256 @@
+[
+  {
+    "id": "focal-alpha-50-evo",
+    "brand": "Focal",
+    "model": "Alpha 50 Evo",
+    "category": "monitoring",
+    "unit": "single",
+    "merchant": "https://woodbrass.com/products/focal-alpha-evo-50-347559",
+    "manufacturer": "https://www.focal.com/fr/produits/alpha-50-evo",
+    "aliases": [
+      "Focal Alpha 50 Evo",
+      "Focal Alpha Evo 50",
+      "Alpha 50 Evo"
+    ],
+    "sub": "Actives",
+    "description": "Moniteur actif deux voies à woofer Slatefiber de 5 pouces et tweeter à dôme inversé.",
+    "usage": "Écoute de contrôle, production et mixage.",
+    "strengths": [
+      "Entrées analogiques XLR, TRS et RCA",
+      "Réglages de niveau grave et aigu"
+    ],
+    "limitations": [
+      "Pas d’entrée numérique",
+      "Tarif par enceinte ; acoustique de la pièce à considérer"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies",
+      "Haut-parleur": "5″ Slatefiber + 1″ aluminium",
+      "Réponse en fréquence": "45 Hz – 22 kHz (±3 dB)",
+      "SPL maximal": "101 dB (crête à 1 m)",
+      "Dimensions (H × L × P)": "31 × 22,8 × 23,9 cm",
+      "Poids": "5,95 kg",
+      "Connexions": "XLR · TRS · RCA",
+      "Conditionnement": "Unité"
+    },
+    "review": {
+      "rating": 4.8,
+      "count": 48,
+      "seller": "Thomann",
+      "url": "https://www.thomann.de/be/focal_alpha_50_evo.htm?type=manufacturer",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "1 mois",
+      "evidence": "Aggregate exact product page, indexed snapshot; not live."
+    },
+    "editorial": []
+  },
+  {
+    "id": "focal-alpha-65-evo",
+    "brand": "Focal",
+    "model": "Alpha 65 Evo",
+    "category": "monitoring",
+    "unit": "single",
+    "merchant": "https://woodbrass.com/products/focal-alpha-evo-65-347560",
+    "manufacturer": "https://www.focal.com/fr/produits/alpha-65-evo",
+    "aliases": [
+      "Focal Alpha 65 Evo",
+      "Focal Alpha Evo 65",
+      "Alpha 65 Evo"
+    ],
+    "sub": "Actives",
+    "description": "Moniteur actif deux voies à woofer Slatefiber de 6,5 pouces et tweeter à dôme inversé.",
+    "usage": "Écoute de contrôle, production et mixage.",
+    "strengths": [
+      "Entrées analogiques XLR, TRS et RCA",
+      "Réglages de niveau grave et aigu"
+    ],
+    "limitations": [
+      "Pas d’entrée numérique",
+      "Tarif par enceinte ; acoustique de la pièce à considérer"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies",
+      "Haut-parleur": "6,5″ Slatefiber + 1″ aluminium",
+      "Réponse en fréquence": "40 Hz – 22 kHz (±3 dB)",
+      "SPL maximal": "104 dB (crête à 1 m)",
+      "Dimensions (H × L × P)": "33,9 × 26,1 × 28,9 cm",
+      "Poids": "7,6 kg",
+      "Connexions": "XLR · TRS · RCA",
+      "Conditionnement": "Unité"
+    },
+    "review": {
+      "rating": 4.9,
+      "count": 60,
+      "seller": "Thomann",
+      "url": "https://www.thomann.de/be/focal_alpha_65_evo.htm?type=manufacturer",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "1 mois",
+      "evidence": "Aggregate exact product page, indexed snapshot; not live."
+    },
+    "editorial": [
+      {
+        "publisher": "Sound On Sound",
+        "title": "Focal Alpha 65 Evo",
+        "url": "https://www.soundonsound.com/reviews/focal-alpha-65-evo"
+      }
+    ]
+  },
+  {
+    "id": "focal-alpha-80-evo",
+    "brand": "Focal",
+    "model": "Alpha 80 Evo",
+    "category": "monitoring",
+    "unit": "single",
+    "merchant": "https://woodbrass.com/products/focal-alpha-evo-80-355499",
+    "manufacturer": "https://www.focal.com/fr/produits/alpha-80-evo",
+    "aliases": [
+      "Focal Alpha 80 Evo",
+      "Focal Alpha Evo 80",
+      "Alpha 80 Evo"
+    ],
+    "sub": "Actives",
+    "description": "Moniteur actif deux voies à woofer Slatefiber de 8 pouces et tweeter à dôme inversé.",
+    "usage": "Écoute de contrôle, production et mixage.",
+    "strengths": [
+      "Entrées analogiques XLR, TRS et RCA",
+      "Réglages de niveau grave et aigu"
+    ],
+    "limitations": [
+      "Pas d’entrée numérique",
+      "Tarif par enceinte ; acoustique de la pièce à considérer"
+    ],
+    "specs": {
+      "Architecture": "Active · 2 voies",
+      "Haut-parleur": "8″ Slatefiber + 1″ aluminium",
+      "Réponse en fréquence": "38 Hz – 22 kHz (±3 dB)",
+      "SPL maximal": "106 dB (crête à 1 m)",
+      "Dimensions (H × L × P)": "39 × 29,6 × 33 cm",
+      "Poids": "9,8 kg",
+      "Connexions": "XLR · TRS · RCA",
+      "Conditionnement": "Unité"
+    },
+    "review": {
+      "rating": 4.7,
+      "count": 33,
+      "seller": "Thomann",
+      "url": "https://www.thomann.de/be/focal_alpha_80_evo.htm?type=manufacturer",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "1 mois",
+      "evidence": "Aggregate exact product page, indexed snapshot; not live."
+    },
+    "editorial": [
+      {
+        "publisher": "Recording Magazine",
+        "title": "Review: Focal Alpha 80 Evo",
+        "url": "https://www.recordingmag.com/review-focal-alpha-80-evo/"
+      }
+    ]
+  },
+  {
+    "id": "focal-alpha-twin-evo",
+    "brand": "Focal",
+    "model": "Alpha Twin Evo",
+    "category": "monitoring",
+    "unit": "single",
+    "merchant": "https://woodbrass.com/products/focal-alpha-evo-twin-355500",
+    "manufacturer": "https://www.focal.com/fr/produits/alpha-twin-evo",
+    "aliases": [
+      "Focal Alpha Twin Evo",
+      "Focal Alpha Evo Twin",
+      "Alpha Twin Evo"
+    ],
+    "sub": "Actives",
+    "description": "Moniteur actif horizontal 2,5 voies à deux woofers de 6,5 pouces.",
+    "usage": "Écoute de contrôle, production et mixage.",
+    "strengths": [
+      "Entrées analogiques XLR, TRS et RCA",
+      "Réglages de niveau grave et aigu"
+    ],
+    "limitations": [
+      "Pas d’entrée numérique",
+      "Tarif par enceinte ; acoustique de la pièce à considérer"
+    ],
+    "specs": {
+      "Architecture": "Active · 2,5 voies",
+      "Haut-parleur": "2 × 6,5″ Slatefiber + 1″ aluminium",
+      "Réponse en fréquence": "38 Hz – 22 kHz (±3 dB)",
+      "SPL maximal": "108 dB (crête à 1 m)",
+      "Dimensions (H × L × P)": "26 × 55 × 29 cm",
+      "Poids": "12,2 kg",
+      "Connexions": "XLR · TRS · RCA",
+      "Conditionnement": "Unité"
+    },
+    "review": {
+      "rating": 4.9,
+      "count": 41,
+      "seller": "Thomann",
+      "url": "https://www.thomann.de/be/focal_alpha_twin_evo.htm?type=quickSearch",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "4 semaines",
+      "evidence": "Aggregate exact product page, indexed snapshot; not live."
+    },
+    "editorial": [
+      {
+        "publisher": "MusicTech",
+        "title": "Focal Alpha Twin Evo and Sub One review",
+        "url": "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+      }
+    ]
+  },
+  {
+    "id": "focal-sub-one",
+    "brand": "Focal",
+    "model": "Sub One",
+    "category": "monitoring",
+    "unit": "single",
+    "merchant": "https://woodbrass.com/products/focal-sub-one-355501",
+    "manufacturer": "https://www.focal.com/fr/produits/sub-one",
+    "aliases": [
+      "Focal Sub One",
+      "Focal Sub One",
+      "Sub One"
+    ],
+    "sub": "Caissons de basse",
+    "description": "Caisson actif à deux woofers de 8 pouces, avec gestion du grave et entrée LFE.",
+    "usage": "Extension du grave en configuration 2.1 ou multicanale.",
+    "strengths": [
+      "Réglages de phase et de coupure",
+      "Entrées et sorties XLR, LFE, bypass"
+    ],
+    "limitations": [
+      "Placement et calibration du grave nécessaires",
+      "18,5 kg"
+    ],
+    "specs": {
+      "Architecture": "Caisson actif 200 W RMS",
+      "Haut-parleur": "2 × 8″ Slatefiber",
+      "Réponse en fréquence": "32 Hz – 120 Hz (±3 dB)",
+      "SPL maximal": "114 dB (crête à 1 m)",
+      "Dimensions (H × L × P)": "47,5 × 31 × 52 cm",
+      "Poids": "18,5 kg",
+      "Connexions": "XLR L/R, LFE, footswitch",
+      "Conditionnement": "Unité"
+    },
+    "review": {
+      "rating": 4.5,
+      "count": 16,
+      "seller": "Thomann",
+      "url": "https://www.thomann.de/be/focal_sub_one.htm?type=manufacturer",
+      "checkedAt": "2026-12-04",
+      "method": "indexed",
+      "snapshotAge": "1 mois",
+      "evidence": "Aggregate exact product page, indexed snapshot; not live."
+    },
+    "editorial": [
+      {
+        "publisher": "MusicTech",
+        "title": "Focal Alpha Twin Evo and Sub One review",
+        "url": "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+      }
+    ]
+  }
+]
