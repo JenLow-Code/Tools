@@ -1,0 +1,30 @@
+{
+  "approved": [
+    {
+      "file": "zaor-onda-mkii-angled-oak-0",
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590608.jpg",
+      "page": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+      "pageTitle": "Zaor ONDA MKII Angled Oak",
+      "kind": "merchant-gallery",
+      "original_sha256": "cbb5b7d4144d28ba7ede6e3182d8d97635606a9c104da96a63f4f867962a75d5",
+      "output_sha256": "a17bdfc7dc9328da7e5d166348af9d14e4ee0ca8bfb6a19883de88815b4f96c5",
+      "id": "zaor-onda-mkii-angled-oak",
+      "reviewer": "ChatGPT — visual review 2026-12-04",
+      "credit": "Zaor / Thomann",
+      "rightsNote": "Public merchant photo; republication permission not independently verified."
+    },
+    {
+      "file": "zaor-onda-mkii-angled-grey-0",
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590612.jpg",
+      "page": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+      "pageTitle": "Zaor ONDA MKII Angled Grey",
+      "kind": "merchant-gallery",
+      "original_sha256": "68a08179846d45630776e3d3687d8920b4041251505e6aae21b274e44e925ddf",
+      "output_sha256": "3e0baf7624ff3a95b5eb71e24319568bd2a3c9d2d30c9c2594ce25338e270734",
+      "id": "zaor-onda-mkii-angled-grey",
+      "reviewer": "ChatGPT — visual review 2026-12-04",
+      "credit": "Zaor / Thomann",
+      "rightsNote": "Public merchant photo; republication permission not independently verified."
+    }
+  ]
+}
