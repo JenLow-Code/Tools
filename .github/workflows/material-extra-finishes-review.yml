@@ -1,0 +1,31 @@
+name: Material extra finishes gallery review
+on:
+  push:
+    branches: [feat/material-furniture-extra-finishes]
+    paths: ['.github/workflows/material-extra-finishes-review.yml','frontend/material-extra-finishes-gallery.json','frontend/scripts/merchant-intake-extra-finishes.py']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4 Pillow numpy scipy
+      - run: python -m py_compile frontend/scripts/merchant-intake-extra-finishes.py
+      - run: python frontend/scripts/merchant-intake-extra-finishes.py
+      - name: Visual review sheets
+        run: |
+          python - <<'PY'
+          import base64,pathlib
+          for p in sorted(pathlib.Path('frontend/merchant-review-extra-finishes').glob('sheet-*.jpg')):
+              print('CONTACT '+p.name+' '+base64.b64encode(p.read_bytes()).decode())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: merchant-review-extra-finishes
+          path: frontend/merchant-review-extra-finishes/

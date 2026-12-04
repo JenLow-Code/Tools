@@ -9578,6 +9578,505 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/gator-frameworks-elite-10u-rack-brn.webp",
       "materialImageCredit": "Thomann / Gator Frameworks"
+    },
+    {
+      "id": "millenium-sd-120-w-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 W StudioDesk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau compact avec étagère haute et tiroir clavier.",
+      "specs": {
+        "Matériaux": "MDF revêtu, métal",
+        "Finition": "Blanc"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu, métal",
+        "Finition : Blanc"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sd-120-w-studiodesk.png",
+      "images": [
+        "/assets/products/millenium-sd-120-w-studiodesk.png"
+      ],
+      "imageCredit": "Millenium / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/446808.jpg",
+        "page": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sd-120-w-studiodesk.webp",
+      "materialImageCredit": "Millenium / Thomann"
+    },
+    {
+      "id": "thomann-studio-table-l-black",
+      "brand": "Thomann",
+      "model": "Studio Table L Black",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste compact de composition avec supports orientables pour enceintes.",
+      "specs": {
+        "Matériaux": "MDF revêtu",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu",
+        "Finition : Noir"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_l_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_studio_table_l_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_studio_table_l_black.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-studio-table-l-black.png",
+      "images": [
+        "/assets/products/thomann-studio-table-l-black.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/554422.jpg",
+        "page": "https://www.thomann.fr/thomann_studio_table_l_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-studio-table-l-black.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "thomann-creative-desk-159-black",
+      "brand": "Thomann",
+      "model": "Creative Desk 159 Black",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau avec étagère de monitoring et guidage arrière des câbles.",
+      "specs": {
+        "Rack": "19 pouces, 3 × 3 U",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Rack : 19 pouces, 3 × 3 U",
+        "Finition : Noir"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_creative_desk_159_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_creative_desk_159_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_creative_desk_159_black.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-creative-desk-159-black.png",
+      "images": [
+        "/assets/products/thomann-creative-desk-159-black.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/573507.jpg",
+        "page": "https://www.thomann.fr/thomann_creative_desk_159_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-creative-desk-159-black.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "wavebone-headquarter-black",
+      "brand": "Wavebone",
+      "model": "Headquarter Black Studio Desk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+      "specs": {
+        "Clavier": "Jusqu’à 88 touches",
+        "Rack": "3 × 3 U, 19 pouces",
+        "Réglage tablette": "6 positions",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Clavier : Jusqu’à 88 touches",
+        "Rack : 3 × 3 U, 19 pouces"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_headquarter_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_headquarter_black.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-headquarter-black.png",
+      "images": [
+        "/assets/products/wavebone-headquarter-black.png"
+      ],
+      "imageCredit": "Wavebone / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/548307.jpg",
+        "page": "https://www.thomann.fr/wavebone_headquarter_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-headquarter-black.webp",
+      "materialImageCredit": "Wavebone / Thomann"
+    },
+    {
+      "id": "wavebone-headquarter-woodgrain",
+      "brand": "Wavebone",
+      "model": "Headquarter Woodgrain Desk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+      "specs": {
+        "Clavier": "Jusqu’à 88 touches",
+        "Rack": "3 × 3 U, 19 pouces",
+        "Réglage tablette": "6 positions",
+        "Finition": "Bois clair"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Clavier : Jusqu’à 88 touches",
+        "Rack : 3 × 3 U, 19 pouces"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-headquarter-woodgrain.png",
+      "images": [
+        "/assets/products/wavebone-headquarter-woodgrain.png"
+      ],
+      "imageCredit": "Wavebone / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/617625.jpg",
+        "page": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-headquarter-woodgrain.webp",
+      "materialImageCredit": "Wavebone / Thomann"
+    },
+    {
+      "id": "wavebone-headquarter-white",
+      "brand": "Wavebone",
+      "model": "Headquarter White Studio Desk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+      "specs": {
+        "Clavier": "Jusqu’à 88 touches",
+        "Rack": "3 × 3 U, 19 pouces",
+        "Réglage tablette": "6 positions",
+        "Finition": "Blanc"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Clavier : Jusqu’à 88 touches",
+        "Rack : 3 × 3 U, 19 pouces"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-headquarter-white.png",
+      "images": [
+        "/assets/products/wavebone-headquarter-white.png"
+      ],
+      "imageCredit": "Wavebone / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/564530.jpg",
+        "page": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-headquarter-white.webp",
+      "materialImageCredit": "Wavebone / Thomann"
+    },
+    {
+      "id": "on-stage-ws7500rb",
+      "brand": "On-Stage",
+      "model": "WS7500RB",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau pour home studio sur structure en Z.",
+      "specs": {
+        "Structure": "Acier",
+        "Surfaces": "Stratifiées",
+        "Finition": "Bois de rose"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Structure : Acier",
+        "Surfaces : Stratifiées"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500rb.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/on_stage_ws7500rb.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/on_stage_ws7500rb.htm"
+        }
+      ],
+      "image": "/assets/products/on-stage-ws7500rb.png",
+      "images": [
+        "/assets/products/on-stage-ws7500rb.png"
+      ],
+      "imageCredit": "On-Stage / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/451302.jpg",
+        "page": "https://www.thomann.fr/on_stage_ws7500rb.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/on-stage-ws7500rb.webp",
+      "materialImageCredit": "On-Stage / Thomann"
+    },
+    {
+      "id": "on-stage-ws7500w",
+      "brand": "On-Stage",
+      "model": "WS7500W",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau pour home studio sur structure en Z.",
+      "specs": {
+        "Structure": "Acier",
+        "Surfaces": "Stratifiées",
+        "Finition": "Blanc"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Structure : Acier",
+        "Surfaces : Stratifiées"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500w.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/on_stage_ws7500w.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/on_stage_ws7500w.htm"
+        }
+      ],
+      "image": "/assets/products/on-stage-ws7500w.png",
+      "images": [
+        "/assets/products/on-stage-ws7500w.png"
+      ],
+      "imageCredit": "On-Stage / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/598268.jpg",
+        "page": "https://www.thomann.fr/on_stage_ws7500w.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/on-stage-ws7500w.webp",
+      "materialImageCredit": "On-Stage / Thomann"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-cherry",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Cherry",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir et cerisier"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-cherry.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-cherry.png"
+      ],
+      "imageCredit": "Zaor / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590602.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-cherry.webp",
+      "materialImageCredit": "Zaor / Thomann"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-oak",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Oak",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir et chêne",
+        "Capacité rack": "24 U (4 × 6 U)",
+        "Poids": "64 kg"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-oak.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-oak.png"
+      ],
+      "imageCredit": "Zaor / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590608.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-oak.webp",
+      "materialImageCredit": "Zaor / Thomann"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-grey",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Grey",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir et gris",
+        "Capacité rack": "24 U (4 × 6 U)",
+        "Poids": "64 kg"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-grey.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-grey.png"
+      ],
+      "imageCredit": "Zaor / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590612.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-grey.webp",
+      "materialImageCredit": "Zaor / Thomann"
     }
   ],
   "guides": [

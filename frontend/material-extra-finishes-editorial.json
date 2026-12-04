@@ -1,0 +1,245 @@
+{
+  "millenium-sd-120-w-studiodesk": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau compact avec étagère haute et tiroir clavier.",
+    "specs": {
+      "Matériaux": "MDF revêtu, métal",
+      "Finition": "Blanc"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu, métal",
+      "Finition : Blanc"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm",
+    "price": {
+      "amount": 189,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm",
+      "offerTitle": "Millenium SD-120 W StudioDesk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 189 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "thomann-studio-table-l-black": {
+    "sub": "Bureaux de studio",
+    "description": "Poste compact de composition avec supports orientables pour enceintes.",
+    "specs": {
+      "Matériaux": "MDF revêtu",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu",
+      "Finition : Noir"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_l_black.htm",
+    "price": {
+      "amount": 298,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_studio_table_l_black.htm",
+      "offerTitle": "Thomann Studio Table L Black",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 298 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "thomann-creative-desk-159-black": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau avec étagère de monitoring et guidage arrière des câbles.",
+    "specs": {
+      "Rack": "19 pouces, 3 × 3 U",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Rack : 19 pouces, 3 × 3 U",
+      "Finition : Noir"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_creative_desk_159_black.htm",
+    "price": {
+      "amount": 599,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_creative_desk_159_black.htm",
+      "offerTitle": "Thomann Creative Desk 159 Black",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 599 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-headquarter-black": {
+    "sub": "Bureaux de studio",
+    "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+    "specs": {
+      "Clavier": "Jusqu’à 88 touches",
+      "Rack": "3 × 3 U, 19 pouces",
+      "Réglage tablette": "6 positions",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Clavier : Jusqu’à 88 touches",
+      "Rack : 3 × 3 U, 19 pouces"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_black.htm",
+    "price": {
+      "amount": 589,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_headquarter_black.htm",
+      "offerTitle": "Wavebone Headquarter Black Studio Desk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 589 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-headquarter-woodgrain": {
+    "sub": "Bureaux de studio",
+    "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+    "specs": {
+      "Clavier": "Jusqu’à 88 touches",
+      "Rack": "3 × 3 U, 19 pouces",
+      "Réglage tablette": "6 positions",
+      "Finition": "Bois clair"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Clavier : Jusqu’à 88 touches",
+      "Rack : 3 × 3 U, 19 pouces"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm",
+    "price": {
+      "amount": 619,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm",
+      "offerTitle": "Wavebone Headquarter Woodgrain Desk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 619 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-headquarter-white": {
+    "sub": "Bureaux de studio",
+    "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+    "specs": {
+      "Clavier": "Jusqu’à 88 touches",
+      "Rack": "3 × 3 U, 19 pouces",
+      "Réglage tablette": "6 positions",
+      "Finition": "Blanc"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Clavier : Jusqu’à 88 touches",
+      "Rack : 3 × 3 U, 19 pouces"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm",
+    "price": {
+      "amount": 619,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm",
+      "offerTitle": "Wavebone Headquarter White Studio Desk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 619 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "on-stage-ws7500rb": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau pour home studio sur structure en Z.",
+    "specs": {
+      "Structure": "Acier",
+      "Surfaces": "Stratifiées",
+      "Finition": "Bois de rose"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Structure : Acier",
+      "Surfaces : Stratifiées"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500rb.htm",
+    "price": {
+      "amount": 157,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/on_stage_ws7500rb.htm",
+      "offerTitle": "On-Stage WS7500RB",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 157 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "on-stage-ws7500w": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau pour home studio sur structure en Z.",
+    "specs": {
+      "Structure": "Acier",
+      "Surfaces": "Stratifiées",
+      "Finition": "Blanc"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Structure : Acier",
+      "Surfaces : Stratifiées"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500w.htm",
+    "price": {
+      "amount": 157,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/on_stage_ws7500w.htm",
+      "offerTitle": "On-Stage WS7500W",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 157 EUR TTC, current price and stock not independently confirmed."
+    }
+  },
+  "zaor-onda-mkii-angled-cherry": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau angulaire de studio avec organisation des câbles.",
+    "specs": {
+      "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+      "Finition": "Noir et cerisier"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm",
+    "price": {
+      "amount": 1799,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm",
+      "offerTitle": "Zaor ONDA MKII Angled Cherry",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User-supplied product screenshot and indexed French merchant listing observed 2026-12-04; price 1799 EUR TTC, current price and stock not independently confirmed."
+    }
+  }
+}

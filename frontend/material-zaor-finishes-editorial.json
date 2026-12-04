@@ -1,0 +1,60 @@
+{
+  "zaor-onda-mkii-angled-oak": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau angulaire de studio avec organisation des câbles.",
+    "specs": {
+      "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+      "Finition": "Noir et chêne",
+      "Capacité rack": "24 U (4 × 6 U)",
+      "Poids": "64 kg"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+    "price": {
+      "amount": 1799,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm",
+      "offerTitle": "Zaor ONDA MKII Angled Oak",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User screenshot and indexed French merchant product page consulted 2026-12-04; 1799 EUR TTC. Live price and stock not independently confirmed."
+    }
+  },
+  "zaor-onda-mkii-angled-grey": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau angulaire de studio avec organisation des câbles.",
+    "specs": {
+      "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+      "Finition": "Noir et gris",
+      "Capacité rack": "24 U (4 × 6 U)",
+      "Poids": "64 kg"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+    "price": {
+      "amount": 1799,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/zaor_onda_mkii_angled_grey.htm",
+      "offerTitle": "Zaor ONDA MKII Angled Grey",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "User screenshot and indexed French merchant product page consulted 2026-12-04; 1799 EUR TTC. Live price and stock not independently confirmed."
+    }
+  }
+}
