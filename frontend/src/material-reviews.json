@@ -956,5 +956,135 @@
     "method": "indexed",
     "snapshotAgeMonths": 3,
     "evidence": "Exact product page heading and aggregate rating: 5/5 from 7 customer ratings."
+  },
+  "rme-babyface-pro-fs": {
+    "rating": 4.9,
+    "count": 186,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rme_babyface_pro_fs.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 186 customer ratings."
+  },
+  "psi-a14-m": {
+    "rating": 4.7,
+    "count": 3,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/psi_audio_a14_m_studio_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 3 customer ratings."
+  },
+  "psi-a17-m": {
+    "rating": 4.9,
+    "count": 19,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/psi_audio_a17_m_studio_red.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 19 customer ratings."
+  },
+  "ik-iloud-micro-pro": {
+    "rating": 4.5,
+    "count": 19,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ik_multimedia_iloud_micro_monitor_pro.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 19 customer ratings."
+  },
+  "lewitt-connect-2": {
+    "rating": 4.9,
+    "count": 12,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/lewitt_connect_2.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 12 customer ratings."
+  },
+  "softube-console-1-compact": {
+    "rating": 5,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/softube_console_1_compact.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 1 customer ratings."
+  },
+  "pmc-result6": {
+    "rating": 5,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/pmc_result_6.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 1 customer ratings."
+  },
+  "tascam-dp-24sd": {
+    "rating": 4.7,
+    "count": 176,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/tascam_dp_24_sd.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 176 customer ratings."
+  },
+  "tascam-model-2400": {
+    "rating": 4.4,
+    "count": 8,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/tascam_model_2400.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 8 customer ratings."
+  },
+  "zoom-livetrak-l20r": {
+    "rating": 4.4,
+    "count": 36,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_livetrak_l_20r.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 36 customer ratings."
+  },
+  "arturia-minifuse-1": {
+    "rating": 4.5,
+    "count": 34,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/arturia_minifuse_1_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 34 customer ratings."
+  },
+  "rode-rodecaster-duo": {
+    "rating": 4.4,
+    "count": 40,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rode_rodecaster_duo.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 40 customer ratings."
+  },
+  "akg-k712-pro": {
+    "rating": 4.7,
+    "count": 636,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/akg_k_712_pro.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 636 customer ratings."
   }
 }
