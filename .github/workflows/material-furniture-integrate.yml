@@ -1,4 +1,4 @@
-name: Integrate reviewed studio furniture
+name: Integrate reviewed studio furniture (responsive validation)
 on:
   push:
     branches: [feat/material-studio-furniture]
