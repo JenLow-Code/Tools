@@ -1,0 +1,60 @@
+[
+  {
+    "id": "sound-devices-8-series-v12-2026",
+    "entryType": "release",
+    "title": "Sound Devices : automatisation du mixage sur les enregistreurs 8-Series",
+    "date": "2026-12-03",
+    "family": "Enregistreurs professionnels",
+    "summary": "Le firmware 12 apporte aux 833, 888 et Scorpio l’enregistrement des mouvements de niveau et de panoramique avec l’audio. Le mix peut ensuite être retouché dans Wave Agent X. Il s’agit d’une annonce relayée par la presse, pas d’un essai JenLow.",
+    "source": "https://www.prosoundweb.com/sound-devices-introduces-mix-automation-with-new-8-series-version-12-firmware/",
+    "sourceName": "ProSoundWeb",
+    "image": null,
+    "productIds": [],
+    "status": "pending_review"
+  },
+  {
+    "id": "ua-paradise-guitar-studio-2-2026",
+    "entryType": "release",
+    "title": "Universal Audio enrichit Paradise Guitar Studio",
+    "date": "2026-11-30",
+    "family": "Plugins et logiciels",
+    "summary": "La deuxième version du logiciel de modélisation pour guitare ajoute trois amplificateurs virtuels et de nouveaux effets. Sound On Sound rapporte cette évolution dans sa rubrique nouveautés.",
+    "source": "https://www.soundonsound.com/news/universal-audio-release-paradise-guitar-studio-2?amp=",
+    "sourceName": "Sound On Sound",
+    "image": null,
+    "productIds": [],
+    "status": "pending_review"
+  },
+  {
+    "id": "hk-lunar-112-xa-test-2026",
+    "entryType": "news",
+    "section": "Tests",
+    "title": "HK Audio Lunar 112 XA : un essai consacré à la sonorisation active",
+    "date": "2026-11-17",
+    "category": "TEST EXTERNE · SONORISATION",
+    "tags": [
+      "Sonorisation"
+    ],
+    "summary": "Audiofanzine a soumis cette enceinte active à des essais avec des microphones, des claviers et des enregistrements musicaux. Le compte rendu original détaille les conditions de test et les observations de son auteur.",
+    "source": "https://fr.audiofanzine.com/enceinte-sono-amplifiee/hk-audio/lunar-112-xa/editorial/tests/test-de-l-enceinte-hk-audio-lunar-112-xa.html",
+    "sourceName": "Audiofanzine",
+    "image": null,
+    "productIds": [],
+    "status": "pending_review"
+  },
+  {
+    "id": "superbooth-2027",
+    "entryType": "event",
+    "title": "SUPERBOOTH27",
+    "kind": "SYNTHÉTISEURS · MUSIQUE ÉLECTRONIQUE",
+    "start": "2027-05-06",
+    "end": "2027-05-08",
+    "location": "Berlin · Allemagne",
+    "venue": "FEZ-Berlin",
+    "summary": "Le salon consacré aux instruments électroniques et aux synthétiseurs a annoncé les dates de son édition 2027. Le programme détaillé est à vérifier auprès de l’organisateur.",
+    "source": "https://www.superbooth.com/en/welcome/news/date-for-superbooth27.html",
+    "sourceName": "SUPERBOOTH",
+    "image": null,
+    "status": "pending_review"
+  }
+]
