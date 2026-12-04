@@ -213,6 +213,21 @@
         "Format"
       ],
       "icon": "/assets/cat/accessoires.svg"
+    },
+    {
+      "id": "mobilier",
+      "name": "Mobilier studio",
+      "subs": [
+        "Bureaux de studio",
+        "Racks de studio"
+      ],
+      "fields": [
+        "Dimensions",
+        "Matériaux",
+        "Capacité",
+        "Finition"
+      ],
+      "icon": "/assets/cat/accessoires.svg"
     }
   ],
   "products": [
@@ -8357,6 +8372,1212 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/akai-professional-mpd226.webp",
       "materialImageCredit": "Akai Professional / seconcept.com"
+    },
+    {
+      "id": "millenium-sd-180-b-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-180 B StudioDesk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau de production spacieux avec tablette clavier et étagères de monitoring.",
+      "specs": {
+        "Matériaux": "MDF revêtu, métal",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu, métal",
+        "Finition : Noir"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sd-180-b-studiodesk.png",
+      "images": [
+        "/assets/products/millenium-sd-180-b-studiodesk.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446802/13792401_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sd-180-b-studiodesk.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "thomann-studio-table-l-wood",
+      "brand": "Thomann",
+      "model": "Studio Table L Wood",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste compact de composition avec supports orientables pour enceintes.",
+      "specs": {
+        "Matériaux": "MDF revêtu",
+        "Finition": "Bois"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu",
+        "Finition : Bois"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_l_wood.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_studio_table_l_wood.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_studio_table_l_wood.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-studio-table-l-wood.png",
+      "images": [
+        "/assets/products/thomann-studio-table-l-wood.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_55/554423/18128242_800.jpg",
+        "page": "https://www.thomann.fr/thomann_studio_table_l_wood.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-studio-table-l-wood.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "thomann-combodesk-88-r-base-black",
+      "brand": "Thomann",
+      "model": "ComboDesk 88 R-Base Black",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste de travail conçu par Zaor pour les studios de projet.",
+      "specs": {
+        "Finition": "Noir",
+        "Conception": "Zaor"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Finition : Noir",
+        "Conception : Zaor"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-combodesk-88-r-base-black.png",
+      "images": [
+        "/assets/products/thomann-combodesk-88-r-base-black.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_60/603721/19617074_800.jpg",
+        "page": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-combodesk-88-r-base-black.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "thomann-studio-table-xl-mkii-wood",
+      "brand": "Thomann",
+      "model": "Studio Table XL MKII Wood",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Table de production avec supports de moniteurs orientables.",
+      "specs": {
+        "Matériaux": "MDF revêtu",
+        "Finition": "Bois",
+        "Charge par support moniteur": "15 kg max."
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu",
+        "Finition : Bois"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-studio-table-xl-mkii-wood.png",
+      "images": [
+        "/assets/products/thomann-studio-table-xl-mkii-wood.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_63/639508/21560790_800.jpg",
+        "page": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-studio-table-xl-mkii-wood.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "thomann-creative-desk-159-oak",
+      "brand": "Thomann",
+      "model": "Creative Desk 159 Oak",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau avec étagère de monitoring et guidage arrière des câbles.",
+      "specs": {
+        "Rack": "19 pouces, 3 × 3 U",
+        "Finition": "Chêne"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Rack : 19 pouces, 3 × 3 U",
+        "Finition : Chêne"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-creative-desk-159-oak.png",
+      "images": [
+        "/assets/products/thomann-creative-desk-159-oak.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_57/573473/18739506_800.jpg",
+        "page": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-creative-desk-159-oak.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "millenium-sd-120-c-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 C StudioDesk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau compact avec plateau supérieur et tablette clavier.",
+      "specs": {
+        "Matériaux": "MDF revêtu, métal",
+        "Finition": "Variante C"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu, métal",
+        "Finition : Variante C"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sd-120-c-studiodesk.png",
+      "images": [
+        "/assets/products/millenium-sd-120-c-studiodesk.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446809/13792651_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sd-120-c-studiodesk.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-sd-180-n-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-180 N StudioDesk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau spacieux avec étagères de monitoring et tiroir clavier.",
+      "specs": {
+        "Matériaux": "MDF revêtu, métal",
+        "Finition": "Naturel"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu, métal",
+        "Finition : Naturel"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sd-180-n-studiodesk.png",
+      "images": [
+        "/assets/products/millenium-sd-180-n-studiodesk.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446801/13792351_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sd-180-n-studiodesk.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-sd-120-b-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 B StudioDesk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau compact avec étagère haute et tiroir clavier.",
+      "specs": {
+        "Matériaux": "MDF revêtu, métal",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu, métal",
+        "Finition : Noir"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sd-120-b-studiodesk.png",
+      "images": [
+        "/assets/products/millenium-sd-120-b-studiodesk.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446806/13792461_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sd-120-b-studiodesk.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "wavebone-headquarter-wood",
+      "brand": "Wavebone",
+      "model": "Headquarter Wood Studio Desk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+      "specs": {
+        "Clavier": "Jusqu’à 88 touches",
+        "Rack": "3 × 3 U, 19 pouces",
+        "Réglage tablette": "6 positions",
+        "Finition": "Bois"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Clavier : Jusqu’à 88 touches",
+        "Rack : 3 × 3 U, 19 pouces"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_wood.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_headquarter_wood.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_headquarter_wood.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-headquarter-wood.png",
+      "images": [
+        "/assets/products/wavebone-headquarter-wood.png"
+      ],
+      "imageCredit": "Thomann / Wavebone",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_54/548226/17453995_800.jpg",
+        "page": "https://www.thomann.fr/wavebone_headquarter_wood.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-headquarter-wood.webp",
+      "materialImageCredit": "Thomann / Wavebone"
+    },
+    {
+      "id": "wavebone-space-station-rack-desk",
+      "brand": "Wavebone",
+      "model": "Space Station Rack Desk",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Table d'extension pour système de bureau modulaire.",
+      "specs": {
+        "Matériaux": "Acier, MDF",
+        "Dimensions L × H × P": "535 × 877 × 750 mm"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Acier, MDF",
+        "Dimensions L × H × P : 535 × 877 × 750 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-space-station-rack-desk.png",
+      "images": [
+        "/assets/products/wavebone-space-station-rack-desk.png"
+      ],
+      "imageCredit": "Thomann / Wavebone",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_61/618556/20667588_800.jpg",
+        "page": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-space-station-rack-desk.webp",
+      "materialImageCredit": "Thomann / Wavebone"
+    },
+    {
+      "id": "thomann-studio-table-xl-mkii-black",
+      "brand": "Thomann",
+      "model": "Studio Table XL MKII Black",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Table de composition avec supports d'enceintes orientables.",
+      "specs": {
+        "Matériaux": "MDF revêtu",
+        "Finition": "Noir",
+        "Charge par support moniteur": "15 kg max."
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : MDF revêtu",
+        "Finition : Noir"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm"
+        }
+      ],
+      "image": "/assets/products/thomann-studio-table-xl-mkii-black.png",
+      "images": [
+        "/assets/products/thomann-studio-table-xl-mkii-black.png"
+      ],
+      "imageCredit": "Thomann / Thomann",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/639510.jpg",
+        "page": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thomann-studio-table-xl-mkii-black.webp",
+      "materialImageCredit": "Thomann / Thomann"
+    },
+    {
+      "id": "on-stage-ws7500b",
+      "brand": "On-Stage",
+      "model": "WS7500B",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau pour home studio sur structure en Z.",
+      "specs": {
+        "Structure": "Acier",
+        "Surfaces": "Stratifiées",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Structure : Acier",
+        "Surfaces : Stratifiées"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500b.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/on_stage_ws7500b.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/on_stage_ws7500b.htm"
+        }
+      ],
+      "image": "/assets/products/on-stage-ws7500b.png",
+      "images": [
+        "/assets/products/on-stage-ws7500b.png"
+      ],
+      "imageCredit": "Thomann / On-Stage",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_45/451300/14951330_800.jpg",
+        "page": "https://www.thomann.fr/on_stage_ws7500b.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/on-stage-ws7500b.webp",
+      "materialImageCredit": "Thomann / On-Stage"
+    },
+    {
+      "id": "zaor-onda-mkii-angled-black",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Black",
+      "category": "mobilier",
+      "sub": "Bureaux de studio",
+      "description": "Bureau angulaire de studio avec organisation des câbles.",
+      "specs": {
+        "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+        "Finition": "Noir"
+      },
+      "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+      "strengths": [
+        "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+        "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm"
+        }
+      ],
+      "image": "/assets/products/zaor-onda-mkii-angled-black.png",
+      "images": [
+        "/assets/products/zaor-onda-mkii-angled-black.png"
+      ],
+      "imageCredit": "Thomann / Zaor",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_59/590599/19100138_800.jpg",
+        "page": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-black.webp",
+      "materialImageCredit": "Thomann / Zaor"
+    },
+    {
+      "id": "millenium-sr2012-studiorack",
+      "brand": "Millenium",
+      "model": "SR-2012",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack en acier sur quatre roulettes pour équipement de studio.",
+      "specs": {
+        "Matériau": "Acier",
+        "Roulettes": 4,
+        "Capacité": "12 U"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériau : Acier",
+        "Roulettes : 4"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sr2012_studiorack.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sr2012_studiorack.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sr2012_studiorack.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sr2012-studiorack.png",
+      "images": [
+        "/assets/products/millenium-sr2012-studiorack.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129416/18986833_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sr2012_studiorack.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sr2012-studiorack.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-ir-2022",
+      "brand": "Millenium",
+      "model": "IR-2022",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Armoire rack avec portes avant et arrière verrouillables.",
+      "specs": {
+        "Format": "19 pouces",
+        "Capacité": "22 U",
+        "Matériau": "Acier"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Format : 19 pouces",
+        "Capacité : 22 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_ir_2022.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_ir_2022.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_ir_2022.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-ir-2022.png",
+      "images": [
+        "/assets/products/millenium-ir-2022.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351449/18980483_800.jpg",
+        "page": "https://www.thomann.fr/millenium_ir_2022.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-ir-2022.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "thon-studio-desktop-6u-maple",
+      "brand": "Thon",
+      "model": "Studio Desktop 6U maple",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack de bureau à finition érable.",
+      "specs": {
+        "Capacité": "6 U",
+        "Finition": "Érable"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Capacité : 6 U",
+        "Finition : Érable"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm"
+        }
+      ],
+      "image": "/assets/products/thon-studio-desktop-6u-maple.png",
+      "images": [
+        "/assets/products/thon-studio-desktop-6u-maple.png"
+      ],
+      "imageCredit": "Thomann / Thon",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_52/524404/16460171_800.jpg",
+        "page": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/thon-studio-desktop-6u-maple.webp",
+      "materialImageCredit": "Thomann / Thon"
+    },
+    {
+      "id": "millenium-steel-box-4",
+      "brand": "Millenium",
+      "model": "Steel Box 4",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Boîtier rack de table en acier.",
+      "specs": {
+        "Matériau": "Acier",
+        "Capacité": "4 U",
+        "Profondeur utile": "290 mm",
+        "Dimensions": "490 × 300 × 204 mm"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériau : Acier",
+        "Capacité : 4 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_4.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_steel_box_4.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_steel_box_4.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-steel-box-4.png",
+      "images": [
+        "/assets/products/millenium-steel-box-4.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441218/13553201_800.jpg",
+        "page": "https://www.thomann.fr/millenium_steel_box_4.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-steel-box-4.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-ir-2012",
+      "brand": "Millenium",
+      "model": "IR-2012",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Armoire rack de studio à portes verrouillables.",
+      "specs": {
+        "Format": "19 pouces",
+        "Capacité": "12 U",
+        "Matériau": "Acier"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Format : 19 pouces",
+        "Capacité : 12 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_ir_2012.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_ir_2012.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_ir_2012.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-ir-2012.png",
+      "images": [
+        "/assets/products/millenium-ir-2012.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351450/15147823_800.jpg",
+        "page": "https://www.thomann.fr/millenium_ir_2012.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-ir-2012.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-steel-box-2",
+      "brand": "Millenium",
+      "model": "Steel Box 2",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Boîtier rack compact en acier.",
+      "specs": {
+        "Matériau": "Acier",
+        "Capacité": "2 U",
+        "Profondeur utile": "290 mm",
+        "Dimensions": "490 × 300 × 115 mm"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériau : Acier",
+        "Capacité : 2 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_2.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_steel_box_2.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_steel_box_2.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-steel-box-2.png",
+      "images": [
+        "/assets/products/millenium-steel-box-2.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441217/13339076_800.jpg",
+        "page": "https://www.thomann.fr/millenium_steel_box_2.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-steel-box-2.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-sr-2008",
+      "brand": "Millenium",
+      "model": "SR-2008",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack ouvert sur roulettes.",
+      "specs": {
+        "Format": "19 pouces",
+        "Capacité": "8 U",
+        "Matériau": "Acier"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Format : 19 pouces",
+        "Capacité : 8 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sr_2008.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sr_2008.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sr_2008.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sr-2008.png",
+      "images": [
+        "/assets/products/millenium-sr-2008.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351448/18980423_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sr_2008.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sr-2008.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-steel-box-3",
+      "brand": "Millenium",
+      "model": "Steel Box 3",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Boîtier rack en acier pour installation sur table.",
+      "specs": {
+        "Matériau": "Acier",
+        "Capacité": "3 U",
+        "Profondeur utile": "290 mm",
+        "Dimensions": "490 × 300 × 160 mm"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériau : Acier",
+        "Capacité : 3 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_3.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_steel_box_3.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_steel_box_3.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-steel-box-3.png",
+      "images": [
+        "/assets/products/millenium-steel-box-3.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_49/490167/15322952_800.jpg",
+        "page": "https://www.thomann.fr/millenium_steel_box_3.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-steel-box-3.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-sr2024",
+      "brand": "Millenium",
+      "model": "SR-2024",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack vertical en acier avec roulettes et renforts latéraux.",
+      "specs": {
+        "Format": "19 pouces",
+        "Capacité": "24 U",
+        "Matériau": "Acier"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Format : 19 pouces",
+        "Capacité : 24 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sr2024.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sr2024.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sr2024.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sr2024.png",
+      "images": [
+        "/assets/products/millenium-sr2024.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129419/11839185_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sr2024.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sr2024.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "on-stage-wsr7500b",
+      "brand": "On-Stage",
+      "model": "WSR7500B",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Armoire rack utilisable seule ou associée au bureau WS7500.",
+      "specs": {
+        "Capacité": "12 U",
+        "Série": "WS7500",
+        "Finition": "Noir"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Capacité : 12 U",
+        "Série : WS7500"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/on_stage_wsr7500b.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/on_stage_wsr7500b.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/on_stage_wsr7500b.htm"
+        }
+      ],
+      "image": "/assets/products/on-stage-wsr7500b.png",
+      "images": [
+        "/assets/products/on-stage-wsr7500b.png"
+      ],
+      "imageCredit": "Thomann / On-Stage",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_45/451315/15092068_800.jpg",
+        "page": "https://www.thomann.fr/on_stage_wsr7500b.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/on-stage-wsr7500b.webp",
+      "materialImageCredit": "Thomann / On-Stage"
+    },
+    {
+      "id": "millenium-sr2018",
+      "brand": "Millenium",
+      "model": "SR-2018",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack en acier sur roulettes, muni de renforts latéraux.",
+      "specs": {
+        "Capacité": "18 U",
+        "Matériau": "Acier"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Capacité : 18 U",
+        "Matériau : Acier"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_sr2018.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_sr2018.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_sr2018.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-sr2018.png",
+      "images": [
+        "/assets/products/millenium-sr2018.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129418/7380925_800.jpg",
+        "page": "https://www.thomann.fr/millenium_sr2018.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-sr2018.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "millenium-steel-box-6",
+      "brand": "Millenium",
+      "model": "Steel Box 6",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Boîtier rack en acier pour équipement au format rack.",
+      "specs": {
+        "Matériau": "Acier",
+        "Capacité": "6 U"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériau : Acier",
+        "Capacité : 6 U"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_6.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/millenium_steel_box_6.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/millenium_steel_box_6.htm"
+        }
+      ],
+      "image": "/assets/products/millenium-steel-box-6.png",
+      "images": [
+        "/assets/products/millenium-steel-box-6.png"
+      ],
+      "imageCredit": "Thomann / Millenium",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441219/13339221_800.jpg",
+        "page": "https://www.thomann.fr/millenium_steel_box_6.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/millenium-steel-box-6.webp",
+      "materialImageCredit": "Thomann / Millenium"
+    },
+    {
+      "id": "wavebone-fin-rackmount-case",
+      "brand": "Wavebone",
+      "model": "Fin Rackmount Case Wood",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Rack incliné avec aérations latérales.",
+      "specs": {
+        "Matériaux": "Acier, MDF",
+        "Finition": "Bois"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Matériaux : Acier, MDF",
+        "Finition : Bois"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm"
+        }
+      ],
+      "image": "/assets/products/wavebone-fin-rackmount-case.png",
+      "images": [
+        "/assets/products/wavebone-fin-rackmount-case.png"
+      ],
+      "imageCredit": "Thomann / Wavebone",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_54/548317/18975113_800.jpg",
+        "page": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/wavebone-fin-rackmount-case.webp",
+      "materialImageCredit": "Thomann / Wavebone"
+    },
+    {
+      "id": "gator-frameworks-elite-10u-rack-brn",
+      "brand": "Gator Frameworks",
+      "model": "Elite 10U Rack BRN",
+      "category": "mobilier",
+      "sub": "Racks de studio",
+      "description": "Meuble rack de la série Elite avec tablette coulissante.",
+      "specs": {
+        "Capacité": "10 U",
+        "Finition": "Noyer brun"
+      },
+      "usage": "Installation et organisation des équipements de studio.",
+      "strengths": [
+        "Capacité : 10 U",
+        "Finition : Noyer brun"
+      ],
+      "limitations": [
+        "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+      ],
+      "manufacturerUrl": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm",
+      "sources": [
+        {
+          "label": "Fiche marchande — Thomann",
+          "url": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm"
+        }
+      ],
+      "image": "/assets/products/gator-frameworks-elite-10u-rack-brn.png",
+      "images": [
+        "/assets/products/gator-frameworks-elite-10u-rack-brn.png"
+      ],
+      "imageCredit": "Thomann / Gator Frameworks",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_52/523222/17462490_800.jpg",
+        "page": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/gator-frameworks-elite-10u-rack-brn.webp",
+      "materialImageCredit": "Thomann / Gator Frameworks"
     }
   ],
   "guides": [

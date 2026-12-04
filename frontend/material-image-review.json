@@ -3617,5 +3617,545 @@
     "technical_check": "passed",
     "width": 1200,
     "height": 984
+  },
+  {
+    "id": "millenium-sd-180-b-studiodesk",
+    "source": "millenium-sd-180-b-studiodesk-1.png",
+    "brand": "Millenium",
+    "model": "SD-180 B StudioDesk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446802/13792401_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm"
+    },
+    "original_sha256": "7e7f2e3437dd79d82c38e5722f63e92c6f53c7c188f75696f9ed45e718ef719e",
+    "source_sha256": "7e7f2e3437dd79d82c38e5722f63e92c6f53c7c188f75696f9ed45e718ef719e",
+    "output_sha256": "b7e320625b8791e39429da6554f5b3fd9d7031598bd0386c6cb64ed890b0009f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-studio-table-l-wood",
+    "source": "thomann-studio-table-l-wood-1.png",
+    "brand": "Thomann",
+    "model": "Studio Table L Wood",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_55/554423/18128242_800.jpg",
+      "page": "https://www.thomann.fr/thomann_studio_table_l_wood.htm"
+    },
+    "original_sha256": "22ca2059dba473f6fe9cb207499c88ad9886a21a607d863e8516c8e88dbb70f4",
+    "source_sha256": "22ca2059dba473f6fe9cb207499c88ad9886a21a607d863e8516c8e88dbb70f4",
+    "output_sha256": "6bb80593aa58ff75d9ccf182e661ef2f940e84161fc3caa51bdafd7e5bd39dc0",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-combodesk-88-r-base-black",
+    "source": "thomann-combodesk-88-r-base-black-1.png",
+    "brand": "Thomann",
+    "model": "ComboDesk 88 R-Base Black",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_60/603721/19617074_800.jpg",
+      "page": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm"
+    },
+    "original_sha256": "b5f960aa7a016d5cdb317ab82d4d4b88e3a91af10531cf8b12fb4301077db2cd",
+    "source_sha256": "b5f960aa7a016d5cdb317ab82d4d4b88e3a91af10531cf8b12fb4301077db2cd",
+    "output_sha256": "7251f3495ab371212f72f5755a36728e89312604053da36ff8929c2aba21d5a4",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-studio-table-xl-mkii-wood",
+    "source": "thomann-studio-table-xl-mkii-wood-1.png",
+    "brand": "Thomann",
+    "model": "Studio Table XL MKII Wood",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_63/639508/21560790_800.jpg",
+      "page": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm"
+    },
+    "original_sha256": "5f512d24d026fb218656aec2c2d9847544627f10d114303734cfca306a7e947a",
+    "source_sha256": "5f512d24d026fb218656aec2c2d9847544627f10d114303734cfca306a7e947a",
+    "output_sha256": "8059861cc4066cb3adc2b491b641e8ee62920b5916d2d2d5dcab4b3cf29d68d1",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-creative-desk-159-oak",
+    "source": "thomann-creative-desk-159-oak-0.png",
+    "brand": "Thomann",
+    "model": "Creative Desk 159 Oak",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_57/573473/18739506_800.jpg",
+      "page": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm"
+    },
+    "original_sha256": "05cdf3452dcab4aebdb8115765bd25cc27e839c8d926d312c75dedb332de0da9",
+    "source_sha256": "05cdf3452dcab4aebdb8115765bd25cc27e839c8d926d312c75dedb332de0da9",
+    "output_sha256": "9f7df4ae08f899c0ad10f3b939f4261394961818aeacdb0ae873f317c9668e7a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sd-120-c-studiodesk",
+    "source": "millenium-sd-120-c-studiodesk-0.png",
+    "brand": "Millenium",
+    "model": "SD-120 C StudioDesk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446809/13792651_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm"
+    },
+    "original_sha256": "7c3e1a1c3f3a3d303ccbcc76f7834165b86bec7391e87b519058e964d46294af",
+    "source_sha256": "7c3e1a1c3f3a3d303ccbcc76f7834165b86bec7391e87b519058e964d46294af",
+    "output_sha256": "579828e4c06941bde12b463658f963081f061f77a45255e12266509eaf294ad6",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sd-180-n-studiodesk",
+    "source": "millenium-sd-180-n-studiodesk-0.png",
+    "brand": "Millenium",
+    "model": "SD-180 N StudioDesk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446801/13792351_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm"
+    },
+    "original_sha256": "19c2f41291b6763c93a0b501c44d234c0d1fd912f9839d57f1f41aefb5bc0d5d",
+    "source_sha256": "19c2f41291b6763c93a0b501c44d234c0d1fd912f9839d57f1f41aefb5bc0d5d",
+    "output_sha256": "773bb83cfe96ffaf52f9d0c44faa07ffcb0ff26ecd653c4d5c02469067c5f413",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sd-120-b-studiodesk",
+    "source": "millenium-sd-120-b-studiodesk-0.png",
+    "brand": "Millenium",
+    "model": "SD-120 B StudioDesk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/446806/13792461_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm"
+    },
+    "original_sha256": "c48ee94806581e23afac02f9f390bf895aaca29c11daa916dcf258846de18542",
+    "source_sha256": "c48ee94806581e23afac02f9f390bf895aaca29c11daa916dcf258846de18542",
+    "output_sha256": "012d053d7dae3505834675c5315420d0bdee8c49a2ebab941af9d197bd84a134",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-headquarter-wood",
+    "source": "wavebone-headquarter-wood-0.png",
+    "brand": "Wavebone",
+    "model": "Headquarter Wood Studio Desk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_54/548226/17453995_800.jpg",
+      "page": "https://www.thomann.fr/wavebone_headquarter_wood.htm"
+    },
+    "original_sha256": "87f8de72179acd97596e03515df4206f874d266f310ad7b491e9c5bbafa7d945",
+    "source_sha256": "87f8de72179acd97596e03515df4206f874d266f310ad7b491e9c5bbafa7d945",
+    "output_sha256": "2672b5669349eb7345b6bb519a8fdea84fcc0fe1d6da237fe4f869a4859dbcf2",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-space-station-rack-desk",
+    "source": "wavebone-space-station-rack-desk-0.png",
+    "brand": "Wavebone",
+    "model": "Space Station Rack Desk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_61/618556/20667588_800.jpg",
+      "page": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm"
+    },
+    "original_sha256": "4d0a193a629210b8becd382845b7fa811a6c94f63a287a6147e40671ad332e44",
+    "source_sha256": "4d0a193a629210b8becd382845b7fa811a6c94f63a287a6147e40671ad332e44",
+    "output_sha256": "9e8707979048e3aa45b0d4d0893619c4334ef070788c432fd872afc1315f6c88",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-studio-table-xl-mkii-black",
+    "source": "thomann-studio-table-xl-mkii-black-0.png",
+    "brand": "Thomann",
+    "model": "Studio Table XL MKII Black",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/639510.jpg",
+      "page": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm"
+    },
+    "original_sha256": "5093b73ea4fcf97091c61d491bb26c8a4384c81e26424cdd53a11507b81cc680",
+    "source_sha256": "5093b73ea4fcf97091c61d491bb26c8a4384c81e26424cdd53a11507b81cc680",
+    "output_sha256": "22c23941c448958871d29a764da94b59c67001846c29e5f73253207614aa0c92",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "on-stage-ws7500b",
+    "source": "on-stage-ws7500b-0.png",
+    "brand": "On-Stage",
+    "model": "WS7500B",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_45/451300/14951330_800.jpg",
+      "page": "https://www.thomann.fr/on_stage_ws7500b.htm"
+    },
+    "original_sha256": "afb161bae4f1a7e3314705213c49712c042f1902f34d231eecb398207666c4ec",
+    "source_sha256": "afb161bae4f1a7e3314705213c49712c042f1902f34d231eecb398207666c4ec",
+    "output_sha256": "bbe98fe29ae28a227a83d63aadecd9a0591d6edfa4e8358793e11ceed5d7f68a",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zaor-onda-mkii-angled-black",
+    "source": "zaor-onda-mkii-angled-black-0.png",
+    "brand": "Zaor",
+    "model": "ONDA MKII Angled Black",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_59/590599/19100138_800.jpg",
+      "page": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm"
+    },
+    "original_sha256": "b94d38fb7a4c67f729707fb321fce81adb20bf9797d28bc93c37ce4d16c96c54",
+    "source_sha256": "b94d38fb7a4c67f729707fb321fce81adb20bf9797d28bc93c37ce4d16c96c54",
+    "output_sha256": "8ef3874de09141c7621b813a4722db439737b8b420fc400577c815694fc98643",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sr2012-studiorack",
+    "source": "millenium-sr2012-studiorack-0.png",
+    "brand": "Millenium",
+    "model": "SR-2012",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129416/18986833_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sr2012_studiorack.htm"
+    },
+    "original_sha256": "b81ad1ba5ae932882fc45ff78cba0bd30ca276ff7d89f02d8555ea5588e99f35",
+    "source_sha256": "b81ad1ba5ae932882fc45ff78cba0bd30ca276ff7d89f02d8555ea5588e99f35",
+    "output_sha256": "2fde563e58c841ec4b161f2331818638cd9ac5dc39cf84a5761fa3272a7f672e",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-ir-2022",
+    "source": "millenium-ir-2022-0.png",
+    "brand": "Millenium",
+    "model": "IR-2022",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351449/18980483_800.jpg",
+      "page": "https://www.thomann.fr/millenium_ir_2022.htm"
+    },
+    "original_sha256": "cf8921159340a5ab0b8f7c81d42ef0f6a3dbabe5b41fe51ee11359b941a1607c",
+    "source_sha256": "cf8921159340a5ab0b8f7c81d42ef0f6a3dbabe5b41fe51ee11359b941a1607c",
+    "output_sha256": "27bfafe0e5a664deb6dae8ccd5bb7684ad3a2ecf1614e1a3ea1d06d9a4653fbb",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thon-studio-desktop-6u-maple",
+    "source": "thon-studio-desktop-6u-maple-0.png",
+    "brand": "Thon",
+    "model": "Studio Desktop 6U maple",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_52/524404/16460171_800.jpg",
+      "page": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm"
+    },
+    "original_sha256": "fa0d26365ea53e65279e92552b2feba1a6c3c08ca37344787cd4fa3304d36e4f",
+    "source_sha256": "fa0d26365ea53e65279e92552b2feba1a6c3c08ca37344787cd4fa3304d36e4f",
+    "output_sha256": "fc5ad18dcd88b634a270ba2eb26c630c1380f290a425c083e9e96f8c4cc1a0c7",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-steel-box-4",
+    "source": "millenium-steel-box-4-0.png",
+    "brand": "Millenium",
+    "model": "Steel Box 4",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441218/13553201_800.jpg",
+      "page": "https://www.thomann.fr/millenium_steel_box_4.htm"
+    },
+    "original_sha256": "457eaffe98eef4ae601d139fbd62075ea9ede1f402b173864ed54dbb6ce4bb14",
+    "source_sha256": "457eaffe98eef4ae601d139fbd62075ea9ede1f402b173864ed54dbb6ce4bb14",
+    "output_sha256": "158021ede3ca52a374f41cbb347ed24f77c7171a2999601dabd9adbe3a9eb1c8",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-ir-2012",
+    "source": "millenium-ir-2012-0.png",
+    "brand": "Millenium",
+    "model": "IR-2012",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351450/15147823_800.jpg",
+      "page": "https://www.thomann.fr/millenium_ir_2012.htm"
+    },
+    "original_sha256": "05a7cddfb5b4be373f9cffde94672d12415284bdedf3cd215ffceff856add161",
+    "source_sha256": "05a7cddfb5b4be373f9cffde94672d12415284bdedf3cd215ffceff856add161",
+    "output_sha256": "97fd3e97ef929660892af5c675a490ad58a814278f11353e452cf2706153b063",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-steel-box-2",
+    "source": "millenium-steel-box-2-0.png",
+    "brand": "Millenium",
+    "model": "Steel Box 2",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441217/13339076_800.jpg",
+      "page": "https://www.thomann.fr/millenium_steel_box_2.htm"
+    },
+    "original_sha256": "c832b55f24277c96b446451458d4244175a6cd6c440ff0f803b17908ada7a349",
+    "source_sha256": "c832b55f24277c96b446451458d4244175a6cd6c440ff0f803b17908ada7a349",
+    "output_sha256": "44cfdbc4bc56eb688c05cddae29da6dbe03ed51d3c5b8b8370151581859b7427",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sr-2008",
+    "source": "millenium-sr-2008-0.png",
+    "brand": "Millenium",
+    "model": "SR-2008",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_35/351448/18980423_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sr_2008.htm"
+    },
+    "original_sha256": "98a161558e48480a88223fd7a3b2925e2f3b83784081f4d4c3d25b500a70bd6d",
+    "source_sha256": "98a161558e48480a88223fd7a3b2925e2f3b83784081f4d4c3d25b500a70bd6d",
+    "output_sha256": "8ca32297f024412010793af267fb62f0d1845561aa70a44475baec526b464118",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-steel-box-3",
+    "source": "millenium-steel-box-3-0.png",
+    "brand": "Millenium",
+    "model": "Steel Box 3",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_49/490167/15322952_800.jpg",
+      "page": "https://www.thomann.fr/millenium_steel_box_3.htm"
+    },
+    "original_sha256": "60259aaa5ae01e5a2868ffb3ebb37606653fdc15acf195412b6525777a881717",
+    "source_sha256": "60259aaa5ae01e5a2868ffb3ebb37606653fdc15acf195412b6525777a881717",
+    "output_sha256": "cedd5c99a3e4d472fd7e1a14da56f5c0abfae3e8d6a2bdf96e1f9e79d13ecdbe",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sr2024",
+    "source": "millenium-sr2024-0.png",
+    "brand": "Millenium",
+    "model": "SR-2024",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129419/11839185_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sr2024.htm"
+    },
+    "original_sha256": "6c9a88c608435c5406044e9d45e7b16aa9f1a5bb22555ad854705aade72e6330",
+    "source_sha256": "6c9a88c608435c5406044e9d45e7b16aa9f1a5bb22555ad854705aade72e6330",
+    "output_sha256": "48834c196dc103495dc301184209182e4e263bd91c4305cb6be539de690c2c31",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "on-stage-wsr7500b",
+    "source": "on-stage-wsr7500b-0.png",
+    "brand": "On-Stage",
+    "model": "WSR7500B",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_45/451315/15092068_800.jpg",
+      "page": "https://www.thomann.fr/on_stage_wsr7500b.htm"
+    },
+    "original_sha256": "f41d3e16fc67e5565114fcfa036f1a560e1c93fc114c09230c03bbdf960d86d6",
+    "source_sha256": "f41d3e16fc67e5565114fcfa036f1a560e1c93fc114c09230c03bbdf960d86d6",
+    "output_sha256": "108b87c0ad936cf4d2ef4d3c8b258bfade42a80eacaf4d4b10b56c319db875a5",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-sr2018",
+    "source": "millenium-sr2018-0.png",
+    "brand": "Millenium",
+    "model": "SR-2018",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_12/129418/7380925_800.jpg",
+      "page": "https://www.thomann.fr/millenium_sr2018.htm"
+    },
+    "original_sha256": "1645fc7ce4c50d9347c5a984e3b2a42a032b021dcd98f43dba4eb0c0e61df41c",
+    "source_sha256": "1645fc7ce4c50d9347c5a984e3b2a42a032b021dcd98f43dba4eb0c0e61df41c",
+    "output_sha256": "f74ff68b29a4d8d230f4167fa08607edeaa0d7b94034b07be05d2cc16a4d55cb",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "millenium-steel-box-6",
+    "source": "millenium-steel-box-6-0.png",
+    "brand": "Millenium",
+    "model": "Steel Box 6",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_44/441219/13339221_800.jpg",
+      "page": "https://www.thomann.fr/millenium_steel_box_6.htm"
+    },
+    "original_sha256": "b71581ec1909d23321136be0848acafbee91e54c392db07f67313fca67172228",
+    "source_sha256": "b71581ec1909d23321136be0848acafbee91e54c392db07f67313fca67172228",
+    "output_sha256": "a07c845ec52c43d7fca8b19db510540107ed2b4f1351d58746c64d2827b20749",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-fin-rackmount-case",
+    "source": "wavebone-fin-rackmount-case-0.png",
+    "brand": "Wavebone",
+    "model": "Fin Rackmount Case Wood",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_54/548317/18975113_800.jpg",
+      "page": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm"
+    },
+    "original_sha256": "6c0798dd503f1866f5e8f637d41107ec2ff218862e3e2a2f295e6c05354603fe",
+    "source_sha256": "6c0798dd503f1866f5e8f637d41107ec2ff218862e3e2a2f295e6c05354603fe",
+    "output_sha256": "45ef20f3050e9c47a87fe5567c6481bd6755347d07d40ada9aee557d04c6d8f3",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "gator-frameworks-elite-10u-rack-brn",
+    "source": "gator-frameworks-elite-10u-rack-brn-0.png",
+    "brand": "Gator Frameworks",
+    "model": "Elite 10U Rack BRN",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant product photo, source credited; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_52/523222/17462490_800.jpg",
+      "page": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm"
+    },
+    "original_sha256": "e1cbc93d3a42335b1394601b13b139075b4770dddca00fb2b1e275b33b17d77a",
+    "source_sha256": "e1cbc93d3a42335b1394601b13b139075b4770dddca00fb2b1e275b33b17d77a",
+    "output_sha256": "51214d10cb73a264aa7c773cbac65680d793a3d9a9f97127d5684ac223c36421",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]
