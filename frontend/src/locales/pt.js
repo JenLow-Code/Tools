@@ -1,5 +1,11 @@
 // Portuguese translations — to be filled. Missing keys fall back to the English source.
 export default {
+  "Popularity (review count)": "Popularidade (número de avaliações)",
+  "Best rated (weighted)": "Melhores avaliações (ponderadas)",
+  "Number of reviews": "Número de avaliações",
+  "Weighted rating: 20 prior reviews at 4/5; unrated products last.": "Avaliação ponderada: prior de 20 avaliações a 4/5; produtos sem avaliação no fim.",
+  "Popularity uses retailer review counts, not sales; unrated products last.": "Popularidade baseada em avaliações, não em vendas; produtos sem avaliação no fim.",
+  "Ratings from retailer snapshots, not live data.": "Avaliações de registos de vendedores, não em tempo real.",
   "Sort by": "Ordenar por",
   "Catalogue order": "Ordem do catálogo",
   "Price: low to high": "Preço: crescente",
