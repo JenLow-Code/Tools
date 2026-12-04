@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [fix/material-review-freshness, fix/material-review-source-consistency]
-    paths: ['.github/workflows/material-reviews-refresh.yml']
+    paths: ['.github/workflows/material-reviews-refresh.yml', 'frontend/scripts/refresh-material-reviews.py', 'frontend/scripts/test_refresh_material_reviews.py']
 permissions:
   contents: read
 jobs:
