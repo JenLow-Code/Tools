@@ -500,5 +500,70 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "article identity and available excerpt; full article not independently read"
     }
+  ],
+  "zoom-f6": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Zoom F6",
+      "url": "https://www.soundonsound.com/reviews/zoom-f6",
+      "published": "2021-07",
+      "author": "Hugh Robjohns",
+      "summaryFr": "L'essai apprécie la qualité des préamplis, la compacité et la souplesse de l'enregistrement flottant. L'absence de double carte mémoire et l'amplification casque moins convaincante limitent certaines utilisations professionnelles exigeantes.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
+    }
+  ],
+  "novation-49-sl-mkiii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Novation SL MkIII",
+      "url": "https://www.soundonsound.com/reviews/novation-sl-mkiii",
+      "published": "2018-12",
+      "author": "Simon Sherbourne",
+      "summaryFr": "L'essayeur apprécie le séquenceur autonome polyphonique à huit pistes, les connexions MIDI et CV et le rappel des sessions. Il relève des limites dans le contrôle des plug-ins, l'édition des modèles de contrôle et la navigation. L'article concerne la gamme SL MkIII et présente explicitement le modèle 49 touches.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
+    }
+  ],
+  "ssl-uf8": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "SSL UF8",
+      "url": "https://www.soundonsound.com/reviews/ssl-uf8",
+      "published": "2021-03",
+      "author": "Sam Inglis",
+      "summaryFr": "L'essai apprécie la finition, les faders tactiles et les fonctions personnalisables de SSL 360. Les protocoles MCU et HUI limitent certaines opérations sur les plug-ins ; les touches assignables ne sont pas idéalement placées pour toutes leurs fonctions.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
+    }
+  ],
+  "tascam-model12": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Tascam Model 12",
+      "url": "https://www.soundonsound.com/reviews/tascam-model-12",
+      "published": "2020-12",
+      "author": "Matt Houghton",
+      "summaryFr": "L'auteur apprécie la polyvalence de cette console-enregistreur-interface, le contrôle du logiciel audio et les préamplis peu bruyants. Il regrette l'impossibilité d'utiliser les commandes de transport depuis un menu et l'accès limité aux inserts en lecture.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
+    }
+  ],
+  "ssl-big-six": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "SSL BiG SiX",
+      "url": "https://www.soundonsound.com/reviews/ssl-big-six",
+      "published": "2022-01",
+      "author": "Sam Inglis",
+      "summaryFr": "L'essai souligne la qualité audio, l'intégration USB multipiste et l'ergonomie de la console. L'absence d'entrées-sorties numériques limite l'extension du nombre de pistes enregistrées simultanément, et le talkback demande une prise en main.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
+    }
   ]
 }
