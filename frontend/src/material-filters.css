@@ -43,3 +43,9 @@
 .material-category-home .material-category-directory{transform:scale(var(--material-directory-scale,1));transform-origin:top center}
 .material-category-home .material-category-directory:has(:focus-visible){transform:none}
 @media(prefers-reduced-motion:reduce){.material-category-home .material-category-directory{transform:none}}
+
+/* Reserve a small first-screen overview on desktop only when the normal hero
+   would leave insufficient room. Keep the original photo and full-size grid. */
+@media(min-width:1151px) and (prefers-reduced-motion:no-preference){
+  .page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 390px)))}
+}
