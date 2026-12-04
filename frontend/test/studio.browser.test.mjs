@@ -130,6 +130,10 @@ try{
   const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"];
   const entries=accountPage.locator('.material-category-entry');
   await entries.first().waitFor();
+  assert.equal(await accountPage.locator('.page-equipment .hero-kicker, .page-equipment .page-hero-copy p, .page-equipment .premium-hero-foot, .page-equipment .explore-tabs').count(),0,'equipment landing contains no redundant hero labels or tabs');
+  assert.equal(await accountPage.locator('.page-equipment .page-hero h1').count(),1);
+  assert.equal(await accountPage.locator('#equipment-list.material-category-home').count(),1);
+  assert.equal(await accountPage.locator('.page-hero-art.art-mic').evaluate(el=>getComputedStyle(el).backgroundSize),'cover','preserve original full-width hero');
   for(const [width,columns,minPhoto] of [[1920,3,160],[1280,3,112],[900,2,128],[390,1,116]]){
     await accountPage.setViewportSize({width,height:1000});
     const layout=await accountPage.locator('.material-category-directory').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,width:el.clientWidth,photo:el.querySelector('img').getBoundingClientRect().width,overflow:el.scrollWidth>el.clientWidth+1}));
@@ -205,6 +209,7 @@ try{
   await accountPage.locator('.product-card .compare-pick').nth(0).click();
   await accountPage.locator('.product-card .compare-pick').nth(1).click();
   await accountPage.locator('.compare-submit').click();
+  assert.equal(await accountPage.locator('#equipment-list.compare-panel').count(),1,'comparison remains accessible without tabs');
   assert.equal(await accountPage.locator('.multi-compare-product img').count(),2);
   assert.ok((await accountPage.locator('.multi-compare-product img').evaluateAll(imgs=>imgs.map(im=>im.getAttribute('src')))).every(p=>p.startsWith('/assets/material-normalized/')));
   await accountPage.goto('http://127.0.0.1:4179/equipment/interfaces');
