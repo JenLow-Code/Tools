@@ -282,11 +282,22 @@ try{
     }
     if(category==='mobilier'){
       assert.equal(groups.length,24);
+      const checkSwatchSpacing=async scope=>{
+        const measurements=await scope.locator('.material-finish-options').evaluateAll(groups=>groups.map(group=>{
+          const r=group.getBoundingClientRect(), first=group.querySelector('button').getBoundingClientRect();
+          const last=group.querySelector('button:last-child').getBoundingClientRect();
+          return {left:first.left-r.left,right:r.right-last.right,top:first.top-r.top,bottom:r.bottom-first.bottom};
+        }));
+        assert.ok(measurements.length>0);
+        for(const m of measurements)assert.ok(Object.values(m).every(v=>v>=5.9),JSON.stringify(m));
+      };
+      await checkSwatchSpacing(section);
       const card=section.locator('[data-model-id="millenium-sd-180"]');
       const natural='millenium-sd-180-n-studiodesk',black='millenium-sd-180-b-studiodesk';
       await card.locator('[data-variant-id="'+natural+'"]').click();
       await card.locator('.product-photo').click();
       assert.equal(await accountPage.locator('.pd-media img').getAttribute('src'),'/assets/material-normalized/'+natural+'.webp');
+      await checkSwatchSpacing(accountPage.locator('.pd-body'));
       await accountPage.locator('.pd-body [data-variant-id="'+black+'"]').click();
       assert.equal(await accountPage.locator('.pd-media img').getAttribute('src'),'/assets/material-normalized/'+black+'.webp');
       assert.equal(await accountPage.locator('.pd-body .material-buy-link').getAttribute('href'),reviewedPrices[black].url);
