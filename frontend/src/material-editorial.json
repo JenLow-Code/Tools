@@ -565,5 +565,67 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "retrieved verdict, pros and cons; not a new JenLow test"
     }
+  ],
+  "apple-logic-pro": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Apple Logic Pro 12",
+      "url": "https://www.soundonsound.com/reviews/apple-logic-pro-12",
+      "published": "2026-03",
+      "author": "Mark Wherry",
+      "summaryFr": "L'auteur juge pratique l'analyse harmonique Chord ID et apprécie la prise en charge spatiale des fichiers QTA. Il trouve cette évolution majeure assez modeste en nouveautés et mentionne des fermetures inattendues lors de son travail avec les fichiers QTA, dont la cause pourrait être macOS.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Version Mac 12, extrait indexé comprenant le verdict."
+    },
+    {
+      "publisher": "MusicTech",
+      "title": "Logic Pro 12.3, as reviewed by a Cubase version 1 user",
+      "url": "https://musictech.com/reviews/digital-audio-workstations/logic-pro-12-3-review-by-a-cubase-version-1-user/",
+      "published": "2026-09",
+      "summaryFr": "L'essayeur apprécie les Live Loops, l'accompagnement automatique et la séparation des stems. Il trouve la gestion des groupes de pistes confuse et regrette certaines contraintes de création des pistes auxiliaires.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Version 12.3, verdict et observations indexés."
+    }
+  ],
+  "lewitt-lct-440-pure": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Lewitt LCT 440 Pure",
+      "url": "https://www.soundonsound.com/reviews/lewitt-lct-440-pure",
+      "published": "2017-06",
+      "author": "Paul White",
+      "summaryFr": "Lors de ses prises de voix et de guitare acoustique, l'essayeur apprécie le faible bruit, la clarté du haut du spectre sans agressivité excessive et les accessoires. Il regrette l'absence d'étui de rangement rigide.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé avec essais pratiques et verdict."
+    }
+  ],
+  "rode-rodecaster-duo": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Rode Rodecaster Duo",
+      "url": "https://www.soundonsound.com/reviews/rode-rodecaster-duo",
+      "published": "2024-03",
+      "author": "Matt Houghton",
+      "summaryFr": "L'auteur apprécie la faible nuisance sonore des préamplis, la réserve de puissance des sorties casque et le maintien du grand écran tactile dans un boîtier compact. Il relève la réduction du nombre de canaux et de pads par rapport au Pro II.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé avec observations de l'essayeur."
+    }
+  ],
+  "focal-lensys-professional": [
+    {
+      "publisher": "MusicTech",
+      "title": "Focal Lensys Pro might be the best headphones I’ve ever tried at this price",
+      "url": "https://musictech.com/reviews/studio-recording-gear/focal-lensys-pro-review-best-studio-headphones-under-700/",
+      "published": "2025-07",
+      "author": "Sam Willings",
+      "summaryFr": "L'essayeur souligne le confort, la fabrication et le plaisir d'écoute, tout en rappelant que le prix reste élevé et que l'étui ne le convainc pas. Sa réserve sur un rendu potentiellement trop flatteur mérite d'être distinguée d'une mesure objective.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé du verdict éditorial."
+    }
   ]
 }
