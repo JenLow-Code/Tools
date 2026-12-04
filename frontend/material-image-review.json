@@ -4377,5 +4377,105 @@
     "technical_check": "passed",
     "width": 1200,
     "height": 984
+  },
+  {
+    "id": "focal-alpha-50-evo",
+    "source": "focal-alpha-50-evo-0.png",
+    "brand": "Focal",
+    "model": "Alpha 50 Evo",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection visuelle des planches normalisées 2026-12-04",
+    "approvalNote": "Vue trois-quarts du modèle exact inspectée sur la planche normalisée ; source marchande créditée. Licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/6078b05c5dbfe27b19d955b7c44994290bd3d933_RFC_ALPHA_50_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230062&width=1200",
+      "page": "https://woodbrass.com/products/focal-alpha-evo-50-347559"
+    },
+    "original_sha256": "1999880a2b6a83551e75ea937a842c7aafa5033266f843f39313f17df1388688",
+    "source_sha256": "1999880a2b6a83551e75ea937a842c7aafa5033266f843f39313f17df1388688",
+    "output_sha256": "6f9b6537e324215fe951b6cb51abbbcf617ec2bff02614046e6f4c03ca0b3b24",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-alpha-65-evo",
+    "source": "focal-alpha-65-evo-0.png",
+    "brand": "Focal",
+    "model": "Alpha 65 Evo",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection visuelle des planches normalisées 2026-12-04",
+    "approvalNote": "Vue trois-quarts du modèle exact inspectée sur la planche normalisée ; source marchande créditée. Licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/c32b10eb10bed4dcd6441672fbc773f06e806f13_RFC_ALPHA_65_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230054&width=1200",
+      "page": "https://woodbrass.com/products/focal-alpha-evo-65-347560"
+    },
+    "original_sha256": "e0731e1dadc42b57ab797603ece519db62a8b796e98b32b73d6471eb21f71d4f",
+    "source_sha256": "e0731e1dadc42b57ab797603ece519db62a8b796e98b32b73d6471eb21f71d4f",
+    "output_sha256": "4d79de8e0a817c9157da88fecc8250f9454c5fbad45789cfd4350799410af56c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-alpha-80-evo",
+    "source": "focal-alpha-80-evo-0.png",
+    "brand": "Focal",
+    "model": "Alpha 80 Evo",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection visuelle des planches normalisées 2026-12-04",
+    "approvalNote": "Vue trois-quarts du modèle exact inspectée sur la planche normalisée ; source marchande créditée. Licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/01d068c783e161b070f089867ccb51971899221c_RFC_ALPHA_80_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230074&width=1200",
+      "page": "https://woodbrass.com/products/focal-alpha-evo-80-355499"
+    },
+    "original_sha256": "1d764b5e4bc16896c4864bb9ecae4c6e684a811493c40087ce956e0a83c2334e",
+    "source_sha256": "1d764b5e4bc16896c4864bb9ecae4c6e684a811493c40087ce956e0a83c2334e",
+    "output_sha256": "e35c445cc0a41dc47ad94921d948f6a6261597235d7e8f20d4c54c9cf09f762f",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-alpha-twin-evo",
+    "source": "focal-alpha-twin-evo-0.png",
+    "brand": "Focal",
+    "model": "Alpha Twin Evo",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection visuelle des planches normalisées 2026-12-04",
+    "approvalNote": "Vue trois-quarts du modèle exact inspectée sur la planche normalisée ; source marchande créditée. Licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/6836902301df4044e2018d1c7effce0a84abbc9c_RFC_ALPHA_TWIN_EVO2_1.png?height=1200&pad_color=ffffff&v=1795985616&width=1200",
+      "page": "https://woodbrass.com/products/focal-alpha-evo-twin-355500"
+    },
+    "original_sha256": "d990b2996c19045a1162316dcbae9923387d13dc987a159b8368912cc1c574cc",
+    "source_sha256": "d990b2996c19045a1162316dcbae9923387d13dc987a159b8368912cc1c574cc",
+    "output_sha256": "9a7bcdba3ba560f5a46f2d940eec80f1fcce8f6b754dcc9bcccdec90b4a5b4fb",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "focal-sub-one",
+    "source": "focal-sub-one-0.png",
+    "brand": "Focal",
+    "model": "Sub One",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "JenLow Tools — inspection visuelle des planches normalisées 2026-12-04",
+    "approvalNote": "Vue trois-quarts du modèle exact inspectée sur la planche normalisée ; source marchande créditée. Licence indépendante de reproduction non vérifiée.",
+    "source_catalogue": {
+      "url": "https://woodbrass.com/cdn/shop/files/6291536a7a3352dff9ad0b46ac01b70585e8368c_SubOne_34.jpg?height=1200&pad_color=ffffff&v=1796230083&width=1200",
+      "page": "https://woodbrass.com/products/focal-sub-one-355501"
+    },
+    "original_sha256": "3b274566e5a43f1cc2fd89cf1cc007bec0620898c2628441b0fbe7d7136d189a",
+    "source_sha256": "3b274566e5a43f1cc2fd89cf1cc007bec0620898c2628441b0fbe7d7136d189a",
+    "output_sha256": "38faeca79546b259d269aa7e52197142402971cd15e7ac7e4deecbb5b85e5504",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]

@@ -1,10 +1,10 @@
 {
   "asOf": "2026-12-04",
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
-  "total": 202,
-  "userRated": 169,
-  "professionalReviewed": 29,
-  "withEither": 183,
+  "total": 207,
+  "userRated": 174,
+  "professionalReviewed": 33,
+  "withEither": 188,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -2050,6 +2050,64 @@
         "source": "https://www.thomann.de/be/zaor_onda_mkii_angled_grey.htm"
       },
       "professionalTests": []
+    },
+    {
+      "id": "focal-alpha-50-evo",
+      "brand": "Focal",
+      "model": "Alpha 50 Evo",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/focal_alpha_50_evo.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focal-alpha-65-evo",
+      "brand": "Focal",
+      "model": "Alpha 65 Evo",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/focal_alpha_65_evo.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/focal-alpha-65-evo"
+      ]
+    },
+    {
+      "id": "focal-alpha-80-evo",
+      "brand": "Focal",
+      "model": "Alpha 80 Evo",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focal_alpha_80_evo.htm"
+      },
+      "professionalTests": [
+        "https://www.recordingmag.com/review-focal-alpha-80-evo/"
+      ]
+    },
+    {
+      "id": "focal-alpha-twin-evo",
+      "brand": "Focal",
+      "model": "Alpha Twin Evo",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focal_alpha_twin_evo.htm"
+      },
+      "professionalTests": [
+        "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+      ]
+    },
+    {
+      "id": "focal-sub-one",
+      "brand": "Focal",
+      "model": "Sub One",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/focal_sub_one.htm?type=manufacturer"
+      },
+      "professionalTests": [
+        "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+      ]
     }
   ]
 }

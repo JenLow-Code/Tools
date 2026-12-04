@@ -1665,5 +1665,57 @@
     "method": "indexed",
     "snapshotAge": "2 months",
     "evidence": "User rating for REAPER, all versions: 4.50/5 from 32 reviews."
+  },
+  "focal-alpha-50-evo": {
+    "rating": 4.8,
+    "count": 54,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_50_evo.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 semaine",
+    "evidence": "Exact model aggregate on indexed retailer catalogue listing, not a live product-page check.",
+    "evidenceUrl": "https://www.thomann.de/be/studio_monitors.html"
+  },
+  "focal-alpha-65-evo": {
+    "rating": 4.8,
+    "count": 62,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_65_evo.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "aujourd’hui",
+    "evidence": "Exact model aggregate on indexed retailer catalogue listing today, not a live product-page check.",
+    "evidenceUrl": "https://www.thomann.de/be/studio_monitors.html?ls=50&pg=1"
+  },
+  "focal-alpha-80-evo": {
+    "rating": 4.7,
+    "count": 35,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/focal_alpha_80_evo.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "6 jours",
+    "evidence": "Exact French retailer product-page aggregate, indexed."
+  },
+  "focal-alpha-twin-evo": {
+    "rating": 4.9,
+    "count": 42,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/focal_alpha_twin_evo.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 jours",
+    "evidence": "Exact French retailer product-page aggregate, indexed."
+  },
+  "focal-sub-one": {
+    "rating": 4.5,
+    "count": 16,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_sub_one.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 mois",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
   }
 }

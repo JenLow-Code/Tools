@@ -5,8 +5,8 @@ import {MATERIAL_FINISH_FAMILIES,groupMaterialFinishes,selectedFinish} from '../
 const seed=JSON.parse(fs.readFileSync(new URL('../src/seed.json',import.meta.url),'utf8'));
 test('only explicitly registered furniture finishes are grouped; every reference is preserved',()=>{
  const groups=groupMaterialFinishes(seed.products);
- assert.equal(seed.products.length,202);
- assert.equal(groups.length,188);
+ const groupedVariants=MATERIAL_FINISH_FAMILIES.reduce((sum,family)=>sum+family.variants.length-1,0);
+ assert.equal(groups.length,seed.products.length-groupedVariants);
  assert.equal(groups.filter(g=>g.family).length,8);
  assert.equal(groups.filter(g=>g.products[0].category==='mobilier').length,24);
  assert.deepEqual(groups.flatMap(g=>g.products.map(p=>p.id)).sort(),seed.products.map(p=>p.id).sort());
@@ -29,4 +29,16 @@ test('Zaor ONDA MKII Angled offers exactly four independently selectable finishe
  const group=groupMaterialFinishes(seed.products).find(g=>g.id==='zaor-onda-mkii-angled');
  assert.deepEqual(group.products.map(p=>p.id).sort(),['black','cherry','grey','oak'].map(c=>'zaor-onda-mkii-angled-'+c));
  for(const p of group.products)assert.equal(selectedFinish(group,{[group.id]:p.id}).id,p.id);
+});
+
+test('all five new Focal monitoring products remain independently selectable',()=>{
+ const ids=['focal-alpha-50-evo','focal-alpha-65-evo','focal-alpha-80-evo','focal-alpha-twin-evo','focal-sub-one'];
+ const groups=groupMaterialFinishes(seed.products);
+ for(const id of ids){
+  const g=groups.find(g=>g.products.some(p=>p.id===id));
+  assert.ok(g,id);
+  assert.equal(g.products.length,1,id);
+  assert.equal(g.products[0].category,'monitoring',id);
+  assert.equal(g.products[0].brand,'Focal',id);
+ }
 });
