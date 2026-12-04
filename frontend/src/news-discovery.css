@@ -27,3 +27,22 @@
 @media(max-width:999px){.jn-discovery .jn-release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.jn-discovery .jn-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.jn-discovery .jn-filters label:first-child{grid-column:1/-1}}
 @media(max-width:540px){.jn-discovery .jn-release-grid,.jn-discovery .jn-filters{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.jn-discovery .jn-release-card{transition:none}}
+
+/* Dark release cards are intentional; never inherit the light page's text colors. */
+.jn-discovery .jn-release-card{--jn-card-bg:#142030;--jn-card-title:#F5F7FA;--jn-card-text:#C9D3E0;--jn-card-meta:#A8BDD2;--jn-card-link:#89CAFA;--jn-card-border:#829AB2;background:var(--jn-card-bg);color:var(--jn-card-text);border-color:#344359}
+.jn-discovery .jn-release-card .jn-release-copy h3{color:var(--jn-card-title)}
+.jn-discovery .jn-release-card .jn-release-copy p{color:var(--jn-card-text)}
+.jn-discovery .jn-release-card .jn-release-copy small{color:var(--jn-card-meta)}
+.jn-discovery .jn-release-card .overline,.jn-discovery .jn-release-card .review-by,.jn-discovery .jn-release-card .review-translate{color:var(--jn-card-link)}
+.jn-discovery .jn-release-card .review-translate:hover{color:var(--jn-card-title);text-decoration:underline}
+.jn-discovery .jn-release-card .jn-products button{background:transparent;color:var(--jn-card-title);border-color:var(--jn-card-border)}
+.jn-discovery .jn-release-card .jn-products button:hover{background:#263A50;color:var(--jn-card-title);border-color:var(--jn-card-link)}
+.jn-discovery .jn-release-card:focus-within{border-color:var(--jn-card-link)}
+@media(hover:hover) and (min-width:1000px){.jn-discovery .jn-release-card:hover{border-color:var(--jn-card-link)}}
+.jn-discovery .jn-media figcaption,.jn-discovery .jn-no-image{color:#C9D3E0;background:#101A27}
+.jn-discovery .jn-no-image{opacity:1}
+/* Controls and product links outside dark release cards follow the light JenLow theme. */
+.jn-discovery .jn-filters input,.jn-discovery .jn-filters select,.jn-discovery .jn-filters button,.jn-discovery .jn-pagination button,.jn-discovery .jn-article-grid .jn-products button{background:#fff;color:#17232C;border-color:#8495A5}
+.jn-discovery .jn-filters input::placeholder{color:#536575;opacity:1}
+.jn-discovery .jn-pagination button[aria-current=page]{background:#142030;color:#F5F7FA}
+.jn-discovery .jn-filters button:hover,.jn-discovery .jn-article-grid .jn-products button:hover,.jn-discovery .jn-pagination button:not([aria-current]):not(:disabled):hover{background:#EAF2F8;color:#17232C}
