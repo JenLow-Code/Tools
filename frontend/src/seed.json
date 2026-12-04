@@ -10077,6 +10077,281 @@
       "editorialRefs": [],
       "materialImage": "/assets/material-normalized/zaor-onda-mkii-angled-grey.webp",
       "materialImageCredit": "Zaor / Thomann"
+    },
+    {
+      "id": "focal-alpha-50-evo",
+      "brand": "Focal",
+      "model": "Alpha 50 Evo",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif deux voies à woofer Slatefiber de 5 pouces et tweeter à dôme inversé.",
+      "usage": "Écoute de contrôle, production et mixage.",
+      "strengths": [
+        "Entrées analogiques XLR, TRS et RCA",
+        "Réglages de niveau grave et aigu"
+      ],
+      "limitations": [
+        "Pas d’entrée numérique",
+        "Tarif par enceinte ; acoustique de la pièce à considérer"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies",
+        "Haut-parleur": "5″ Slatefiber + 1″ aluminium",
+        "Réponse en fréquence": "45 Hz – 22 kHz (±3 dB)",
+        "SPL maximal": "101 dB (crête à 1 m)",
+        "Dimensions (H × L × P)": "31 × 22,8 × 23,9 cm",
+        "Poids": "5,95 kg",
+        "Connexions": "XLR · TRS · RCA",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-50-evo",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/alpha-50-evo"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-50-347559"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-50-347559"
+        }
+      ],
+      "image": "/assets/products/focal-alpha-50-evo.png",
+      "images": [
+        "/assets/products/focal-alpha-50-evo.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/6078b05c5dbfe27b19d955b7c44994290bd3d933_RFC_ALPHA_50_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230062&width=1200",
+        "page": "https://woodbrass.com/products/focal-alpha-evo-50-347559"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-alpha-50-evo.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "focal-alpha-65-evo",
+      "brand": "Focal",
+      "model": "Alpha 65 Evo",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif deux voies à woofer Slatefiber de 6,5 pouces et tweeter à dôme inversé.",
+      "usage": "Écoute de contrôle, production et mixage.",
+      "strengths": [
+        "Entrées analogiques XLR, TRS et RCA",
+        "Réglages de niveau grave et aigu"
+      ],
+      "limitations": [
+        "Pas d’entrée numérique",
+        "Tarif par enceinte ; acoustique de la pièce à considérer"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies",
+        "Haut-parleur": "6,5″ Slatefiber + 1″ aluminium",
+        "Réponse en fréquence": "40 Hz – 22 kHz (±3 dB)",
+        "SPL maximal": "104 dB (crête à 1 m)",
+        "Dimensions (H × L × P)": "33,9 × 26,1 × 28,9 cm",
+        "Poids": "7,6 kg",
+        "Connexions": "XLR · TRS · RCA",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-65-evo",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/alpha-65-evo"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-65-347560"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-65-347560"
+        }
+      ],
+      "image": "/assets/products/focal-alpha-65-evo.png",
+      "images": [
+        "/assets/products/focal-alpha-65-evo.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/c32b10eb10bed4dcd6441672fbc773f06e806f13_RFC_ALPHA_65_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230054&width=1200",
+        "page": "https://woodbrass.com/products/focal-alpha-evo-65-347560"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-alpha-65-evo.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "focal-alpha-80-evo",
+      "brand": "Focal",
+      "model": "Alpha 80 Evo",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif deux voies à woofer Slatefiber de 8 pouces et tweeter à dôme inversé.",
+      "usage": "Écoute de contrôle, production et mixage.",
+      "strengths": [
+        "Entrées analogiques XLR, TRS et RCA",
+        "Réglages de niveau grave et aigu"
+      ],
+      "limitations": [
+        "Pas d’entrée numérique",
+        "Tarif par enceinte ; acoustique de la pièce à considérer"
+      ],
+      "specs": {
+        "Architecture": "Active · 2 voies",
+        "Haut-parleur": "8″ Slatefiber + 1″ aluminium",
+        "Réponse en fréquence": "38 Hz – 22 kHz (±3 dB)",
+        "SPL maximal": "106 dB (crête à 1 m)",
+        "Dimensions (H × L × P)": "39 × 29,6 × 33 cm",
+        "Poids": "9,8 kg",
+        "Connexions": "XLR · TRS · RCA",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-80-evo",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/alpha-80-evo"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-80-355499"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-80-355499"
+        }
+      ],
+      "image": "/assets/products/focal-alpha-80-evo.png",
+      "images": [
+        "/assets/products/focal-alpha-80-evo.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/01d068c783e161b070f089867ccb51971899221c_RFC_ALPHA_80_EVO2_1.png?height=1200&pad_color=ffffff&v=1796230074&width=1200",
+        "page": "https://woodbrass.com/products/focal-alpha-evo-80-355499"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-alpha-80-evo.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "focal-alpha-twin-evo",
+      "brand": "Focal",
+      "model": "Alpha Twin Evo",
+      "category": "monitoring",
+      "sub": "Actives",
+      "description": "Moniteur actif horizontal 2,5 voies à deux woofers de 6,5 pouces.",
+      "usage": "Écoute de contrôle, production et mixage.",
+      "strengths": [
+        "Entrées analogiques XLR, TRS et RCA",
+        "Réglages de niveau grave et aigu"
+      ],
+      "limitations": [
+        "Pas d’entrée numérique",
+        "Tarif par enceinte ; acoustique de la pièce à considérer"
+      ],
+      "specs": {
+        "Architecture": "Active · 2,5 voies",
+        "Haut-parleur": "2 × 6,5″ Slatefiber + 1″ aluminium",
+        "Réponse en fréquence": "38 Hz – 22 kHz (±3 dB)",
+        "SPL maximal": "108 dB (crête à 1 m)",
+        "Dimensions (H × L × P)": "26 × 55 × 29 cm",
+        "Poids": "12,2 kg",
+        "Connexions": "XLR · TRS · RCA",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/alpha-twin-evo",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/alpha-twin-evo"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-twin-355500"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-alpha-evo-twin-355500"
+        }
+      ],
+      "image": "/assets/products/focal-alpha-twin-evo.png",
+      "images": [
+        "/assets/products/focal-alpha-twin-evo.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/6836902301df4044e2018d1c7effce0a84abbc9c_RFC_ALPHA_TWIN_EVO2_1.png?height=1200&pad_color=ffffff&v=1795985616&width=1200",
+        "page": "https://woodbrass.com/products/focal-alpha-evo-twin-355500"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-alpha-twin-evo.webp",
+      "materialImageCredit": "Focal / Woodbrass"
+    },
+    {
+      "id": "focal-sub-one",
+      "brand": "Focal",
+      "model": "Sub One",
+      "category": "monitoring",
+      "sub": "Caissons de basse",
+      "description": "Caisson actif à deux woofers de 8 pouces, avec gestion du grave et entrée LFE.",
+      "usage": "Extension du grave en configuration 2.1 ou multicanale.",
+      "strengths": [
+        "Réglages de phase et de coupure",
+        "Entrées et sorties XLR, LFE, bypass"
+      ],
+      "limitations": [
+        "Placement et calibration du grave nécessaires",
+        "18,5 kg"
+      ],
+      "specs": {
+        "Architecture": "Caisson actif 200 W RMS",
+        "Haut-parleur": "2 × 8″ Slatefiber",
+        "Réponse en fréquence": "32 Hz – 120 Hz (±3 dB)",
+        "SPL maximal": "114 dB (crête à 1 m)",
+        "Dimensions (H × L × P)": "47,5 × 31 × 52 cm",
+        "Poids": "18,5 kg",
+        "Connexions": "XLR L/R, LFE, footswitch",
+        "Conditionnement": "Unité"
+      },
+      "manufacturerUrl": "https://www.focal.com/fr/produits/sub-one",
+      "sources": [
+        {
+          "label": "Focal — fiche fabricant",
+          "url": "https://www.focal.com/fr/produits/sub-one"
+        },
+        {
+          "label": "Fiche marchande — Woodbrass",
+          "url": "https://woodbrass.com/products/focal-sub-one-355501"
+        },
+        {
+          "label": "Source du visuel",
+          "url": "https://woodbrass.com/products/focal-sub-one-355501"
+        }
+      ],
+      "image": "/assets/products/focal-sub-one.png",
+      "images": [
+        "/assets/products/focal-sub-one.png"
+      ],
+      "imageCredit": "Focal / Woodbrass",
+      "checkedAt": "2026-12-04",
+      "imageSource": {
+        "url": "https://woodbrass.com/cdn/shop/files/6291536a7a3352dff9ad0b46ac01b70585e8368c_SubOne_34.jpg?height=1200&pad_color=ffffff&v=1796230083&width=1200",
+        "page": "https://woodbrass.com/products/focal-sub-one-355501"
+      },
+      "editorialRefs": [],
+      "materialImage": "/assets/material-normalized/focal-sub-one.webp",
+      "materialImageCredit": "Focal / Woodbrass"
     }
   ],
   "guides": [

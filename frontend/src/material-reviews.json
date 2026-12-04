@@ -1665,5 +1665,55 @@
     "method": "indexed",
     "snapshotAge": "2 months",
     "evidence": "User rating for REAPER, all versions: 4.50/5 from 32 reviews."
+  },
+  "focal-alpha-50-evo": {
+    "rating": 4.8,
+    "count": 48,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_50_evo.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 mois",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
+  },
+  "focal-alpha-65-evo": {
+    "rating": 4.9,
+    "count": 60,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_65_evo.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 mois",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
+  },
+  "focal-alpha-80-evo": {
+    "rating": 4.7,
+    "count": 33,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_80_evo.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 mois",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
+  },
+  "focal-alpha-twin-evo": {
+    "rating": 4.9,
+    "count": 41,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_alpha_twin_evo.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 semaines",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
+  },
+  "focal-sub-one": {
+    "rating": 4.5,
+    "count": 16,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_sub_one.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 mois",
+    "evidence": "Aggregate exact product page, indexed snapshot; not live."
   }
 }
