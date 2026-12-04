@@ -76,3 +76,11 @@
 .material-sort-control select{font:inherit;font-weight:500;color:#253849;background:#fff;border:1px solid #cbd7e0;padding:7px 28px 7px 10px;max-width:100%;min-width:0;cursor:pointer}
 .material-sort-control select:focus-visible{outline:2px solid #2f6c9a;outline-offset:2px}
 @media(max-width:600px){.material-results-toolbar{gap:8px;margin-bottom:14px}.material-sort-control{flex-wrap:wrap}.material-sort-control select{max-width:100%}}
+
+.material-review{display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.5;color:#53687b;margin:3px 0 7px;min-width:0}
+.material-review a{display:flex;gap:6px;align-items:center;flex-wrap:wrap;color:inherit;text-decoration:none}
+.material-review a:hover{text-decoration:underline}
+.material-review a:focus-visible{outline:2px solid #2f6c9a;outline-offset:2px}
+.material-review-stars{font-size:15px;letter-spacing:1px;background:linear-gradient(to right,#a96d17 0 var(--rating-fill),#b7c2cc var(--rating-fill) 100%);background-clip:text;-webkit-background-clip:text;color:transparent;white-space:nowrap}
+.material-review small,.material-review-note{font-size:11px;color:#53687b}
+.material-review-note{margin:-8px 0 14px}
