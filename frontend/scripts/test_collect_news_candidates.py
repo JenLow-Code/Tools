@@ -1,5 +1,10 @@
 import unittest
-from collect_news_candidates import parse_rss, canonical
+import importlib.util
+from pathlib import Path
+spec = importlib.util.spec_from_file_location("collect_news_candidates", Path(__file__).with_name("collect-news-candidates.py"))
+module = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+parse_rss, canonical = module.parse_rss, module.canonical
 
 SOURCE = {"name":"Audiofanzine","url":"https://fr.audiofanzine.com/news"}
 
