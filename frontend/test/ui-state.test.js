@@ -42,3 +42,10 @@ test("material category links round-trip and root clears category",()=>{
  assert.equal(routeFromPath("/equipment",r).materialCategory,undefined);
  assert.equal(pathForNavigation(routeFromPath("/equipment/invalid",r)),"/equipment");
 });
+
+test("all-products route is distinct from category landing and survives refresh",()=>{
+ const route=routeFromPath("/equipment/all-products",{});
+ assert.equal(route.materialCategory,"all-products");
+ assert.equal(pathForNavigation(route),"/equipment/all-products");
+ assert.equal(routeFromPath("/equipment",route).materialCategory,undefined);
+});
