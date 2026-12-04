@@ -157,7 +157,21 @@ try{
     await accountPage.setViewportSize({width,height:1000});
     const tickerLayout=await strip.evaluate(el=>({width:el.getBoundingClientRect().width,parent:el.parentElement.getBoundingClientRect().width,overflow:document.documentElement.scrollWidth>window.innerWidth+1}));
     assert.ok(Math.abs(tickerLayout.width-tickerLayout.parent)<2,'brand strip spans the hero width');
-    assert.equal(tickerLayout.overflow,false,'ticker does not create page overflow');
+    const overflowDetails=await strip.evaluate(el=>{
+      const doc=document.documentElement;
+      const before=doc.scrollWidth;
+      const viewport=doc.clientWidth;
+      const windowRect=el.querySelector('.material-brand-window').getBoundingClientRect();
+      const heroRect=el.previousElementSibling.getBoundingClientRect();
+      const stripRect=el.getBoundingClientRect();
+      el.style.display='none';
+      const baseline=doc.scrollWidth;
+      el.style.removeProperty('display');
+      return {before,baseline,viewport,windowRight:windowRect.right,stripRight:stripRect.right,topGap:stripRect.top-heroRect.bottom};
+    });
+    assert.ok(overflowDetails.before<=Math.max(overflowDetails.baseline,overflowDetails.viewport)+1,JSON.stringify({width,...overflowDetails}));
+    assert.ok(overflowDetails.windowRight<=overflowDetails.stripRight+1,'ticker viewport stays inside strip');
+    assert.ok(Math.abs(overflowDetails.topGap)<2,'strip is directly attached to hero');
     const layout=await accountPage.locator('.material-category-directory').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,width:el.clientWidth,photo:el.querySelector('img').getBoundingClientRect().width,overflow:el.scrollWidth>el.clientWidth+1}));
     assert.equal(layout.columns,columns,`category grid at ${width}px`);
     assert.ok(layout.photo>=minPhoto,`larger category photo at ${width}px`);
