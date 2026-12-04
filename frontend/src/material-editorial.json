@@ -28,5 +28,82 @@
       "title": "Austrian Audio OC818 & OC18",
       "url": "https://www.soundonsound.com/reviews/austrian-audio-oc818-oc18"
     }
+  ],
+  "rme-adi-2-4-pro-se": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "RME ADI-2/4 Pro SE",
+      "url": "https://www.soundonsound.com/reviews/rme-adi-24-pro-se"
+    }
+  ],
+  "audient-asp880": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Audient ASP880",
+      "url": "https://www.soundonsound.com/reviews/audient-asp880"
+    }
+  ],
+  "zoom-livetrak-l6": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Zoom LiveTrak L6",
+      "url": "https://www.soundonsound.com/reviews/zoom-livetrak-l6"
+    }
+  ],
+  "lynx-hilo2": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Lynx Hilo 2",
+      "url": "https://www.soundonsound.com/reviews/lynx-hilo-2"
+    }
+  ],
+  "solid-state-logic-the-bus-plus": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic The Bus+",
+      "url": "https://www.soundonsound.com/reviews/ssl-the-bus-plus"
+    }
+  ],
+  "focal-listen-professional": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Focal Listen Professional review",
+      "url": "https://www.musicradar.com/reviews/focal-listen-professional"
+    }
+  ],
+  "lewitt-pure-tube": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Lewitt Audio Pure Tube",
+      "url": "https://www.soundonsound.com/reviews/lewitt-audio-pure-tube"
+    }
+  ],
+  "ssl-18": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic 18",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-18"
+    }
+  ],
+  "solid-state-logic-six": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic SiX",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-six"
+    }
+  ],
+  "ssl-b-dyn-500": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic B-DYN",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-b-dyn"
+    }
+  ],
+  "genelec-8341a": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Genelec The Ones (8341A & 8331A)",
+      "url": "https://www.soundonsound.com/reviews/genelec-ones"
+    }
   ]
 }
