@@ -23,6 +23,8 @@ import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProd
 import MaterialPrice from "./MaterialPrice.jsx";
 import {ALL_MATERIAL_PRODUCTS,matchesMaterialSearch} from "./material-search.js";
 import {MATERIAL_SORT_OPTIONS,sortMaterialGroups} from "./material-sort.js";
+import MaterialReview from "./MaterialReview.jsx";
+import {materialReview} from "./material-reviews.js";
 import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
 import {groupMaterialFinishes,selectedFinish,finishFamily} from "./material-finishes.js";
 import {materialPrice,isPriceStale} from "./material-prices.js";
@@ -198,7 +200,7 @@ function ProtectedTools({identity,destination}) {
       &&Object.entries(filters.specs||{}).every(([key,selected])=>!selected.length||selected.includes(String(p.specs?.[key]??"")));
   });
   const materialSections=groupMaterialProducts(productCategories,filteredProducts);
-  const sortedMaterialGroups=rows=>sortMaterialGroups(groupMaterialFinishes(rows),{sort:materialSort,selection:finishSelection,priceFor:materialPrice,catalogue:seedProducts,locale});
+  const sortedMaterialGroups=rows=>sortMaterialGroups(groupMaterialFinishes(rows),{sort:materialSort,selection:finishSelection,priceFor:materialPrice,reviewFor:materialReview,catalogue:seedProducts,locale});
   const specKeys=exploreCategory==="all"||allCatalogue?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
   const chooseMaterialCategory=id=>{setExploreCategory(id);};
   const facetChecks=(key,options,label=v=>v)=>options.map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters[key]||[]).includes(v)} onChange={()=>toggleFacet(key,v)}/><span>{label(v)}</span></label>);
@@ -239,6 +241,7 @@ function ProtectedTools({identity,destination}) {
     <div className="product-card-body">
       <span className="overline">{catName(p.category)}{p.sub?" · "+p.sub:""}</span>
       <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {group.model}</h3>
+      <MaterialReview product={p}/>
       <MaterialFinishSwatches product={p} products={group.products} locale={locale} onSelect={id=>chooseFinish(group.id,id)}/>
       <p>{p.description}</p>
       <MaterialPrice product={p}/>
@@ -298,6 +301,7 @@ function ProtectedTools({identity,destination}) {
               </aside>
               <div className="material-filter-results">
                 <div className="material-results-toolbar"><div className="material-result-count" aria-live="polite">{groupMaterialFinishes(filteredProducts).length} {fl("products","produits")} <span>/ {groupMaterialFinishes(facetProducts).length}</span></div><label className="material-sort-control"><span>{t("Sort by")}</span><select aria-label={t("Sort by")} value={materialSort} onChange={e=>setMaterialSort(e.target.value)}>{MATERIAL_SORT_OPTIONS.map(o=><option key={o.id} value={o.id} disabled={o.disabled}>{t(o.label)}</option>)}</select></label></div>
+            {["popular","rating","reviews"].includes(materialSort)&&<p className="material-review-note">{t(materialSort==="rating"?"Weighted rating: 20 prior reviews at 4/5; unrated products last.":"Popularity uses retailer review counts, not sales; unrated products last.")} · {t("Ratings from retailer snapshots, not live data.")}</p>}
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
             <div className="material-sections">{allCatalogue?<section className="material-category-section" data-category={ALL_MATERIAL_PRODUCTS} aria-label={t("All products")}><div className="product-grid">{sortedMaterialGroups(filteredProducts).map(productCard)}</div></section>:materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
@@ -375,6 +379,7 @@ function ProtectedTools({identity,destination}) {
     {detail&&<Modal title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}><div className="product-detail">
       <div className="pd-media"><img src={detail.materialImage} alt={detail.brand+" "+detail.model}/>{detail.materialImageCredit&&<span className="pd-credit">{detail.materialImageCredit}</span>}</div>
       <div className="pd-body">
+        <MaterialReview product={detail} detail/>
         <MaterialFinishSwatches product={detail} products={materialProducts} locale={locale} onSelect={id=>{chooseFinish(finishFamily(detail.id).id,id);setModal({type:"product",id});}}/>
         <p className="pd-desc">{detail.description}</p>
         <MaterialPrice product={detail}/>
