@@ -2,9 +2,9 @@
   "asOf": "2026-12-04",
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
-  "userRated": 172,
-  "professionalReviewed": 65,
-  "withEither": 187,
+  "userRated": 173,
+  "professionalReviewed": 66,
+  "withEither": 188,
   "products": [
     {
       "id": "focusrite-scarlett-2i2-4th",
@@ -858,7 +858,8 @@
       "brand": "Apple",
       "model": "Logic Pro",
       "userRating": {
-        "status": "no_confirmed_rating"
+        "status": "sourced",
+        "source": "https://apps.apple.com/fr/app/logic-pro/id634148309?mt=12&platform=mac&see-all=reviews"
       },
       "professionalTests": [
         "https://www.soundonsound.com/reviews/apple-logic-pro-12",
@@ -1673,7 +1674,9 @@
       "userRating": {
         "status": "no_confirmed_rating"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.recordingmag.com/resources/featured-reviews/lynx-aurora-n/"
+      ]
     },
     {
       "id": "apogee-symphony-i-o-mkii-2x6se",
