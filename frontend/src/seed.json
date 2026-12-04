@@ -2293,7 +2293,15 @@
         "Directivité": "Cardioïde",
         "Connectique": "XLR 3 broches · P48",
         "Bruit propre": "12 dB-A",
-        "SPL maximal": "144 dB (THD 0,5 %)"
+        "SPL maximal": "144 dB (THD 0,5 %)",
+        "Réponse en fréquence": "20 Hz–20 kHz",
+        "Sensibilité": "11 mV/Pa à 1 kHz sur 1 kΩ",
+        "Impédance nominale": "50 Ω",
+        "Dynamique annoncée": "132 dB",
+        "Rapport signal/bruit": "82 dB(A), référence 94 dB SPL",
+        "Dimensions": "Ø52 × 116 mm",
+        "Poids": "Environ 210 g",
+        "Consommation P48": "3,5 mA"
       },
       "manufacturerUrl": "https://www.neumann.com/en-en/products/microphones/tlm-102",
       "sources": [
@@ -2308,6 +2316,10 @@
         {
           "label": "MusicRadar — essai TLM 102",
           "url": "https://www.musicradar.com/reviews/neumann-tlm-102-review"
+        },
+        {
+          "label": "Documentation technique officielle — Neumann",
+          "url": "https://www.neumann.com/en-gb/products/microphones/tlm-102"
         }
       ],
       "image": "/assets/products/neumann-tlm-102.webp",
@@ -2345,7 +2357,10 @@
         "Directivité": "Cardioïde",
         "Connectique": "XLR 3 broches · P48",
         "Bruit propre": "4 dBA",
-        "SPL maximal": "142 dB"
+        "SPL maximal": "142 dB",
+        "Capsule": "HF6, condensateur 1 pouce",
+        "Accessoires": "Suspension, filtre anti-pop, câble XLR",
+        "Sortie": "Analogique XLR uniquement, distinct de la 5e génération USB/XLR"
       },
       "manufacturerUrl": "https://rode.com/en-au/products/nt1-signature-series",
       "sources": [
@@ -2360,6 +2375,10 @@
         {
           "label": "MusicRadar — sélection microphones XLR",
           "url": "https://www.musicradar.com/news/best-xlr-microphones"
+        },
+        {
+          "label": "Documentation technique officielle — RØDE",
+          "url": "https://rode.com/en-us/products/nt1-signature-series"
         }
       ],
       "image": "/assets/products/rode-nt1-signature.png",
@@ -2397,7 +2416,11 @@
         "Directivité": "Cardioïde",
         "Connectique": "XLR 3 broches",
         "Réponse annoncée": "45 Hz–18 kHz",
-        "Impédance": "150 Ω"
+        "Impédance": "150 Ω symétriques",
+        "Sensibilité": "1,5 mV/Pa à 1 kHz, à vide (fiche EMEA)",
+        "Dimensions": "216,7 mm de longueur × Ø54,4 mm maximal",
+        "Poids": "737 g",
+        "Corps": "Acier"
       },
       "manufacturerUrl": "https://www.electrovoice.com/product/re20",
       "sources": [
@@ -4081,7 +4104,9 @@
       "specs": {
         "Type": "Condensateur large membrane",
         "Directivité": "9 positions",
-        "Connectique": "XLR · 48 V"
+        "Connectique": "XLR · 48 V",
+        "Sensibilité": "23 mV/Pa (fiche fabricant indexée)",
+        "Atténuateurs": "−6 / −12 / −18 dB (fiche fabricant indexée)"
       },
       "manufacturerUrl": "https://global.akg.com/3059X00060.html",
       "sources": [
@@ -5172,10 +5197,15 @@
         "Directivité": "Cardioïde fixe",
         "Réponse en fréquence": "20 Hz – 20 kHz",
         "Bruit propre": "7 dB-A",
-        "SPL maximal": "138 dB",
+        "SPL maximal": "138 dB pour 0,5 % THD (signal électrique équivalent)",
         "Impédance": "50 Ω",
         "Alimentation": "48 V phantom",
-        "Connectique": "XLR 3 broches"
+        "Connectique": "XLR 3 broches",
+        "Sensibilité": "23 mV/Pa à 1 kHz sur 1 kΩ, ±1 dB",
+        "Rapport signal/bruit": "87 dB(A), référence 94 dB SPL",
+        "Dimensions": "Ø60 × 132 mm",
+        "Poids": "Environ 450 g",
+        "Consommation P48": "3 mA"
       },
       "manufacturerUrl": "https://www.neumann.com/en-gb/products/microphones/tlm-103/",
       "sources": [
@@ -5190,6 +5220,10 @@
         {
           "label": "Source du visuel",
           "url": "https://www.thomann.fr/neumann_tlm_103.htm"
+        },
+        {
+          "label": "Documentation technique officielle — Neumann",
+          "url": "https://www.neumann.com/en-us/products/microphones/tlm-103?variant=008430"
         }
       ],
       "image": "/assets/products/neumann-tlm103.png",
@@ -5232,7 +5266,14 @@
         "Filtre": "Coupe-bas commutable",
         "Impédance": "200 Ω",
         "Alimentation": "48 V phantom",
-        "Connectique": "XLR"
+        "Connectique": "XLR",
+        "Sensibilité": "20 / 28 / 22 mV/Pa à 1 kHz sur 1 kΩ (omni / cardioïde / 8), ±1 dB",
+        "Bruit propre": "15 / 12 / 14 dB(A) (omni / cardioïde / 8)",
+        "SPL maximal": "117 dB en cardioïde ; 127 dB avec atténuateur, pour 0,5 % THD (signal électrique équivalent)",
+        "Rapport signal/bruit": "79 / 82 / 80 dB(A), référence 94 dB SPL (omni / cardioïde / 8)",
+        "Dimensions": "Ø56 × 200 mm",
+        "Poids": "500 g",
+        "Consommation P48": "0,8 mA"
       },
       "manufacturerUrl": "https://www.neumann.com/en/products/microphones/u-87-ai",
       "sources": [
@@ -5247,6 +5288,10 @@
         {
           "label": "Source du visuel",
           "url": "https://www.thomann.fr/neumann_u87_ai.htm"
+        },
+        {
+          "label": "Documentation technique officielle — Neumann",
+          "url": "https://www.neumann.com/fr-fr/products/microphones/u-87-ai"
         }
       ],
       "image": "/assets/products/neumann-u87-ai.png",
@@ -6142,8 +6187,15 @@
       "specs": {
         "Type": "Condensateur large membrane",
         "Directivité": "Multiples · programmable",
-        "Connectique": "XLR · mini-XLR · 48 V",
-        "Réponse en fréquence": "20 Hz – 20 kHz"
+        "Connectique": "XLR 3 broches principal ; mini-XLR 5 broches pour membrane arrière",
+        "Réponse en fréquence": "20 Hz – 20 kHz",
+        "Sensibilité": "13 mV/Pa, toutes directivités",
+        "Bruit propre": "9 dB SPL(A)",
+        "SPL maximal": "148 dB SPL (158 dB SPL également annoncé par le fabricant ; condition non explicitée dans le tableau)",
+        "Atténuateurs": "−10 / −20 dB",
+        "Filtres passe-haut": "40 et 80 Hz (2e ordre) ; 160 Hz (1er ordre jusqu’à 80 Hz, puis 2e ordre)",
+        "Impédance": "275 Ω symétriques ; charge > 1 kΩ",
+        "Poids": "360 g"
       },
       "manufacturerUrl": "https://austrian.audio/product/oc818/",
       "sources": [
@@ -6194,7 +6246,17 @@
         "Type": "Condensateur à lampe",
         "Directivité": "Cardioïde",
         "Connectique": "Câble 7 broches vers alimentation dédiée",
-        "Conditionnement": "Studio Set · 1 microphone"
+        "Conditionnement": "Studio Set · 1 microphone",
+        "Capsule": "25,4 mm, membrane Mylar dorée de 3 µm",
+        "Lampe": "12AU7/ECC82",
+        "Réponse en fréquence": "20 Hz–20 kHz",
+        "Sensibilité": "28,2 mV/Pa (−31 dBV/Pa)",
+        "Bruit propre": "7 dB(A)",
+        "SPL maximal": "132 dB SPL (seuil THD non précisé dans le tableau)",
+        "Dynamique annoncée": "125 dB(A)",
+        "Dimensions": "196 × 65 × 45 mm",
+        "Poids": "692 g",
+        "Accessoires Studio Set": "Suspension, filtre anti-pop, câble 7 broches, mallette ; alimentation dédiée"
       },
       "manufacturerUrl": "https://www.lewitt-audio.com/fr/microphones/lct-recording/pure-tube",
       "sources": [
@@ -6245,7 +6307,14 @@
         "Type": "Ruban passif",
         "Directivité": "Figure en 8",
         "Connectique": "XLR",
-        "Conditionnement": "Un microphone, pas paire appairée"
+        "Conditionnement": "Un microphone, pas paire appairée",
+        "Ruban": "Aluminium 2,5 µm",
+        "Réponse en fréquence": "30 Hz–15 kHz (±3 dB, fiche technique 2019)",
+        "Sensibilité": "−47 dBV/Pa (fiche technique 2019)",
+        "Impédance de sortie": "300 Ω à 1 kHz ; charge nominale 1,5 kΩ",
+        "SPL maximal": "135 dB à 20 Hz (tableau technique 2019) ; 160 dB à 1 kHz annoncé sur la page produit indexée",
+        "Dimensions": "156 × 25 mm (fiche 2019)",
+        "Poids": "244 g (fiche 2019)"
       },
       "manufacturerUrl": "https://www.royerlabs.com/r-121",
       "sources": [
@@ -6260,6 +6329,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/royer-labs-r-121-153869"
+        },
+        {
+          "label": "Documentation technique officielle — Royer",
+          "url": "https://royerlabs.com/pdf/cutsheets/R-121cutsheet.pdf"
         }
       ],
       "image": "/assets/products/royer-r-121.png",
@@ -6296,7 +6369,9 @@
         "Type": "Condensateur petite membrane",
         "Directivité": "Cardioïde",
         "Connectique": "XLR · P24/P48",
-        "Conditionnement": "Paire appairée · 2 microphones"
+        "Conditionnement": "Paire appairée · 2 microphones",
+        "Bruit propre": "19 dBA SPL (IEC651, fiche fabricant indexée)",
+        "SPL maximal": "140 dB SPL (fiche fabricant indexée)"
       },
       "manufacturerUrl": "https://rode.com/fr-fr/products/m5",
       "sources": [
