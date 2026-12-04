@@ -42,5 +42,71 @@
       "subject": "Kali Audio IN-8 2nd Wave",
       "url": "https://fr.audiofanzine.com/enceinte-active/kali-audio/in-8-2nd-wave/editorial/tests/test-des-kali-in8-2nd-wave.html"
     }
+  ],
+  "fabfilter-pro-q-4": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Best Software Plug-in",
+      "result": "Winner",
+      "scope": "model",
+      "subject": "FabFilter Pro-Q 4",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
+  ],
+  "adam-d3v": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Best Studio Monitor",
+      "result": "Winner",
+      "scope": "model",
+      "subject": "ADAM Audio D3V",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
+  ],
+  "zoom-h5studio": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Best Hardware Audio Recorder",
+      "result": "Winner",
+      "scope": "model",
+      "subject": "Zoom H5studio",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
+  ],
+  "ssl-18": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Audio Interface",
+      "result": "Highly Commended",
+      "scope": "model",
+      "subject": "Solid State Logic SSL 18",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
+  ],
+  "ik-iloud-micro-pro": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Studio Monitor",
+      "result": "Highly Commended",
+      "scope": "model",
+      "subject": "IK Multimedia iLoud Micro Monitor Pro",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
+  ],
+  "zoom-livetrak-l6": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2026,
+      "category": "Hardware Audio Recorder",
+      "result": "Highly Commended",
+      "scope": "model",
+      "subject": "Zoom LiveTrak L6",
+      "url": "https://www.soundonsound.com/reviews/2026-sos-awards-results"
+    }
   ]
 }
