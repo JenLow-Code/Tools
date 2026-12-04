@@ -1,0 +1,48 @@
+name: Integrate reviewed studio furniture
+on:
+  push:
+    branches: [feat/material-studio-furniture]
+    paths: ['.github/workflows/material-furniture-integrate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-furniture
+          path: frontend/merchant-review-furniture
+          run-id: 47284981537
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: merchant-review-furniture-gallery
+          path: frontend/merchant-review-furniture-gallery
+          run-id: 47285422915
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: pip install Pillow numpy
+      - run: python frontend/scripts/integrate-furniture-reviewed.py
+      - run: node frontend/scripts/validate-material.mjs
+      - run: python frontend/scripts/material_images.py validate
+      - run: npm ci && npm test && npm run build
+        working-directory: frontend
+      - run: npm install --no-save --package-lock=false playwright@1.64.1 && npx playwright install --with-deps chromium && node test/studio.browser.test.mjs
+        working-directory: frontend
+      - name: Commit verified catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend/src/seed.json frontend/src/material-prices.json frontend/material-image-review.json frontend/public/assets/products frontend/public/assets/material-normalized
+          if [ -f frontend/material-price-sources.json ]; then git add frontend/material-price-sources.json; fi
+          git commit -m "Add studio furniture: 27 verified photos and catalogue records"
+          git push origin HEAD:feat/material-studio-furniture
