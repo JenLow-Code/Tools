@@ -1,0 +1,722 @@
+{
+  "millenium-sd-180-b-studiodesk": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau de production spacieux avec tablette clavier et étagères de monitoring.",
+    "specs": {
+      "Matériaux": "MDF revêtu, métal",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu, métal",
+      "Finition : Noir"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm",
+    "price": {
+      "amount": 329,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm",
+      "offerTitle": "Millenium SD-180 B StudioDesk",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Direct exact French product page 2026-12-04: 329 EUR TTC, displayed available immediately."
+    }
+  },
+  "thomann-studio-table-l-wood": {
+    "sub": "Bureaux de studio",
+    "description": "Poste compact de composition avec supports orientables pour enceintes.",
+    "specs": {
+      "Matériaux": "MDF revêtu",
+      "Finition": "Bois"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu",
+      "Finition : Bois"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_l_wood.htm",
+    "price": {
+      "amount": 298,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_studio_table_l_wood.htm",
+      "offerTitle": "Thomann Studio Table L Wood",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Direct exact French product page 2026-12-04: 298 EUR TTC, displayed available immediately."
+    }
+  },
+  "thomann-combodesk-88-r-base-black": {
+    "sub": "Bureaux de studio",
+    "description": "Poste de travail conçu par Zaor pour les studios de projet.",
+    "specs": {
+      "Finition": "Noir",
+      "Conception": "Zaor"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Finition : Noir",
+      "Conception : Zaor"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm",
+    "price": {
+      "amount": 399,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_combodesk_88_r_base_black.htm",
+      "offerTitle": "Thomann ComboDesk 88 R-Base Black",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Direct exact French product page 2026-12-04: 399 EUR TTC, displayed available immediately."
+    }
+  },
+  "thomann-studio-table-xl-mkii-wood": {
+    "sub": "Bureaux de studio",
+    "description": "Table de production avec supports de moniteurs orientables.",
+    "specs": {
+      "Matériaux": "MDF revêtu",
+      "Finition": "Bois",
+      "Charge par support moniteur": "15 kg max."
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu",
+      "Finition : Bois"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm",
+    "price": {
+      "amount": 359,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_wood.htm",
+      "offerTitle": "Thomann Studio Table XL MKII Wood",
+      "status": "available",
+      "reviewMethod": "direct_page_audit",
+      "evidence": "Direct exact French product page 2026-12-04: 359 EUR TTC, displayed available immediately."
+    }
+  },
+  "thomann-creative-desk-159-oak": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau avec étagère de monitoring et guidage arrière des câbles.",
+    "specs": {
+      "Rack": "19 pouces, 3 × 3 U",
+      "Finition": "Chêne"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Rack : 19 pouces, 3 × 3 U",
+      "Finition : Chêne"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm",
+    "price": {
+      "amount": 599,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_creative_desk_159_oak.htm",
+      "offerTitle": "Thomann Creative Desk 159 Oak",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 599 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sd-120-c-studiodesk": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau compact avec plateau supérieur et tablette clavier.",
+    "specs": {
+      "Matériaux": "MDF revêtu, métal",
+      "Finition": "Variante C"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu, métal",
+      "Finition : Variante C"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm",
+    "price": {
+      "amount": 189,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm",
+      "offerTitle": "Millenium SD-120 C StudioDesk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 189 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sd-180-n-studiodesk": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau spacieux avec étagères de monitoring et tiroir clavier.",
+    "specs": {
+      "Matériaux": "MDF revêtu, métal",
+      "Finition": "Naturel"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu, métal",
+      "Finition : Naturel"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm",
+    "price": {
+      "amount": 329,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm",
+      "offerTitle": "Millenium SD-180 N StudioDesk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 329 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sd-120-b-studiodesk": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau compact avec étagère haute et tiroir clavier.",
+    "specs": {
+      "Matériaux": "MDF revêtu, métal",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu, métal",
+      "Finition : Noir"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm",
+    "price": {
+      "amount": 189,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm",
+      "offerTitle": "Millenium SD-120 B StudioDesk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 189 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-headquarter-wood": {
+    "sub": "Bureaux de studio",
+    "description": "Poste de production doté d'un support clavier réglable et d'une étagère haute.",
+    "specs": {
+      "Clavier": "Jusqu’à 88 touches",
+      "Rack": "3 × 3 U, 19 pouces",
+      "Réglage tablette": "6 positions",
+      "Finition": "Bois"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Clavier : Jusqu’à 88 touches",
+      "Rack : 3 × 3 U, 19 pouces"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_headquarter_wood.htm",
+    "price": {
+      "amount": 619,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_headquarter_wood.htm",
+      "offerTitle": "Wavebone Headquarter Wood Studio Desk",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 619 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-space-station-rack-desk": {
+    "sub": "Bureaux de studio",
+    "description": "Table d'extension pour système de bureau modulaire.",
+    "specs": {
+      "Matériaux": "Acier, MDF",
+      "Dimensions L × H × P": "535 × 877 × 750 mm"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : Acier, MDF",
+      "Dimensions L × H × P : 535 × 877 × 750 mm"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm",
+    "price": {
+      "amount": null,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_space_station_rack_desk.htm",
+      "offerTitle": "Wavebone Space Station Rack Desk",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Capture fournie : 166 EUR ; fiche marchande indexée : 167 EUR. Tarif actuel non confirmé."
+    }
+  },
+  "thomann-studio-table-xl-mkii-black": {
+    "sub": "Bureaux de studio",
+    "description": "Table de composition avec supports d'enceintes orientables.",
+    "specs": {
+      "Matériaux": "MDF revêtu",
+      "Finition": "Noir",
+      "Charge par support moniteur": "15 kg max."
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : MDF revêtu",
+      "Finition : Noir"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm",
+    "price": {
+      "amount": 359,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thomann_studio_table_xl_mkii_black.htm",
+      "offerTitle": "Thomann Studio Table XL MKII Black",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 359 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "on-stage-ws7500b": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau pour home studio sur structure en Z.",
+    "specs": {
+      "Structure": "Acier",
+      "Surfaces": "Stratifiées",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Structure : Acier",
+      "Surfaces : Stratifiées"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/on_stage_ws7500b.htm",
+    "price": {
+      "amount": 155,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/on_stage_ws7500b.htm",
+      "offerTitle": "On-Stage WS7500B",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 155 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "zaor-onda-mkii-angled-black": {
+    "sub": "Bureaux de studio",
+    "description": "Bureau angulaire de studio avec organisation des câbles.",
+    "specs": {
+      "Matériaux": "Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P": "2375 mm arrière / 1870 mm avant × 670 × 840 mm",
+      "Finition": "Noir"
+    },
+    "usage": "Aménagement d’un espace de production ou d’enregistrement.",
+    "strengths": [
+      "Matériaux : Frêne massif pour panneaux latéraux, avant et pieds",
+      "Dimensions L × H × P : 2375 mm arrière / 1870 mm avant × 670 × 840 mm"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm",
+    "price": {
+      "amount": 1799,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/zaor_onda_mkii_angled_black.htm",
+      "offerTitle": "Zaor ONDA MKII Angled Black",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 1799 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sr2012-studiorack": {
+    "sub": "Racks de studio",
+    "description": "Rack en acier sur quatre roulettes pour équipement de studio.",
+    "specs": {
+      "Matériau": "Acier",
+      "Roulettes": 4,
+      "Capacité": "12 U"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériau : Acier",
+      "Roulettes : 4"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sr2012_studiorack.htm",
+    "price": {
+      "amount": 135,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sr2012_studiorack.htm",
+      "offerTitle": "Millenium SR-2012",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 135 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-ir-2022": {
+    "sub": "Racks de studio",
+    "description": "Armoire rack avec portes avant et arrière verrouillables.",
+    "specs": {
+      "Format": "19 pouces",
+      "Capacité": "22 U",
+      "Matériau": "Acier"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Format : 19 pouces",
+      "Capacité : 22 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_ir_2022.htm",
+    "price": {
+      "amount": 349,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_ir_2022.htm",
+      "offerTitle": "Millenium IR-2022",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 349 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "thon-studio-desktop-6u-maple": {
+    "sub": "Racks de studio",
+    "description": "Rack de bureau à finition érable.",
+    "specs": {
+      "Capacité": "6 U",
+      "Finition": "Érable"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Capacité : 6 U",
+      "Finition : Érable"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm",
+    "price": {
+      "amount": null,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/thon_studio_desktop_6u_maple.htm",
+      "offerTitle": "Thon Studio Desktop 6U maple",
+      "status": "unverified",
+      "reviewMethod": "unconfirmed",
+      "evidence": "Capture fournie : 129 EUR ; fiche marchande indexée : 126 EUR. Tarif actuel non confirmé."
+    }
+  },
+  "millenium-steel-box-4": {
+    "sub": "Racks de studio",
+    "description": "Boîtier rack de table en acier.",
+    "specs": {
+      "Matériau": "Acier",
+      "Capacité": "4 U",
+      "Profondeur utile": "290 mm",
+      "Dimensions": "490 × 300 × 204 mm"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériau : Acier",
+      "Capacité : 4 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_4.htm",
+    "price": {
+      "amount": 38,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_steel_box_4.htm",
+      "offerTitle": "Millenium Steel Box 4",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 38 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-ir-2012": {
+    "sub": "Racks de studio",
+    "description": "Armoire rack de studio à portes verrouillables.",
+    "specs": {
+      "Format": "19 pouces",
+      "Capacité": "12 U",
+      "Matériau": "Acier"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Format : 19 pouces",
+      "Capacité : 12 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_ir_2012.htm",
+    "price": {
+      "amount": 209,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_ir_2012.htm",
+      "offerTitle": "Millenium IR-2012",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 209 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-steel-box-2": {
+    "sub": "Racks de studio",
+    "description": "Boîtier rack compact en acier.",
+    "specs": {
+      "Matériau": "Acier",
+      "Capacité": "2 U",
+      "Profondeur utile": "290 mm",
+      "Dimensions": "490 × 300 × 115 mm"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériau : Acier",
+      "Capacité : 2 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_2.htm",
+    "price": {
+      "amount": 33,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_steel_box_2.htm",
+      "offerTitle": "Millenium Steel Box 2",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 33 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sr-2008": {
+    "sub": "Racks de studio",
+    "description": "Rack ouvert sur roulettes.",
+    "specs": {
+      "Format": "19 pouces",
+      "Capacité": "8 U",
+      "Matériau": "Acier"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Format : 19 pouces",
+      "Capacité : 8 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sr_2008.htm",
+    "price": {
+      "amount": 89,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sr_2008.htm",
+      "offerTitle": "Millenium SR-2008",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 89 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-steel-box-3": {
+    "sub": "Racks de studio",
+    "description": "Boîtier rack en acier pour installation sur table.",
+    "specs": {
+      "Matériau": "Acier",
+      "Capacité": "3 U",
+      "Profondeur utile": "290 mm",
+      "Dimensions": "490 × 300 × 160 mm"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériau : Acier",
+      "Capacité : 3 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_3.htm",
+    "price": {
+      "amount": 35,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_steel_box_3.htm",
+      "offerTitle": "Millenium Steel Box 3",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 35 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sr2024": {
+    "sub": "Racks de studio",
+    "description": "Rack vertical en acier avec roulettes et renforts latéraux.",
+    "specs": {
+      "Format": "19 pouces",
+      "Capacité": "24 U",
+      "Matériau": "Acier"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Format : 19 pouces",
+      "Capacité : 24 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sr2024.htm",
+    "price": {
+      "amount": 179,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sr2024.htm",
+      "offerTitle": "Millenium SR-2024",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 179 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "on-stage-wsr7500b": {
+    "sub": "Racks de studio",
+    "description": "Armoire rack utilisable seule ou associée au bureau WS7500.",
+    "specs": {
+      "Capacité": "12 U",
+      "Série": "WS7500",
+      "Finition": "Noir"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Capacité : 12 U",
+      "Série : WS7500"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/on_stage_wsr7500b.htm",
+    "price": {
+      "amount": 111,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/on_stage_wsr7500b.htm",
+      "offerTitle": "On-Stage WSR7500B",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 111 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-sr2018": {
+    "sub": "Racks de studio",
+    "description": "Rack en acier sur roulettes, muni de renforts latéraux.",
+    "specs": {
+      "Capacité": "18 U",
+      "Matériau": "Acier"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Capacité : 18 U",
+      "Matériau : Acier"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_sr2018.htm",
+    "price": {
+      "amount": 169,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_sr2018.htm",
+      "offerTitle": "Millenium SR-2018",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 169 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "millenium-steel-box-6": {
+    "sub": "Racks de studio",
+    "description": "Boîtier rack en acier pour équipement au format rack.",
+    "specs": {
+      "Matériau": "Acier",
+      "Capacité": "6 U"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériau : Acier",
+      "Capacité : 6 U"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/millenium_steel_box_6.htm",
+    "price": {
+      "amount": 49,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/millenium_steel_box_6.htm",
+      "offerTitle": "Millenium Steel Box 6",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 49 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "wavebone-fin-rackmount-case": {
+    "sub": "Racks de studio",
+    "description": "Rack incliné avec aérations latérales.",
+    "specs": {
+      "Matériaux": "Acier, MDF",
+      "Finition": "Bois"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Matériaux : Acier, MDF",
+      "Finition : Bois"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm",
+    "price": {
+      "amount": 195,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/wavebone_fin_rackmount_case.htm",
+      "offerTitle": "Wavebone Fin Rackmount Case Wood",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 195 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  },
+  "gator-frameworks-elite-10u-rack-brn": {
+    "sub": "Racks de studio",
+    "description": "Meuble rack de la série Elite avec tablette coulissante.",
+    "specs": {
+      "Capacité": "10 U",
+      "Finition": "Noyer brun"
+    },
+    "usage": "Installation et organisation des équipements de studio.",
+    "strengths": [
+      "Capacité : 10 U",
+      "Finition : Noyer brun"
+    ],
+    "limitations": [
+      "Vérifier dimensions, charge admissible et compatibilité avec le matériel avant achat."
+    ],
+    "manufacturerUrl": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm",
+    "price": {
+      "amount": 175,
+      "seller": "Thomann",
+      "url": "https://www.thomann.fr/gator_frameworks_elite_10u_rack_brn.htm",
+      "offerTitle": "Gator Frameworks Elite 10U Rack BRN",
+      "status": "listed",
+      "reviewMethod": "direct_page_indexed",
+      "evidence": "Exact French product page indexed by search, observed 2026-12-04; 175 EUR TTC matches supplied screenshot. Current price and stock not independently confirmed."
+    }
+  }
+}
