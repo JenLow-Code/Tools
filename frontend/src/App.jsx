@@ -21,6 +21,7 @@ import {
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import MaterialPrice from "./MaterialPrice.jsx";
+import {ALL_MATERIAL_PRODUCTS,matchesMaterialSearch} from "./material-search.js";
 import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
 import {groupMaterialFinishes,selectedFinish,finishFamily} from "./material-finishes.js";
 import {materialPrice,isPriceStale} from "./material-prices.js";
@@ -120,6 +121,7 @@ function ProtectedTools({identity,destination}) {
   const [finishSelection,setFinishSelection]=useState({});
   const chooseFinish=(groupId,id)=>setFinishSelection(prev=>({...prev,[groupId]:id}));
   const [exploreSearch,setExploreSearch]=useState("");
+  const [landingSearch,setLandingSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const exploreCategory=route.materialCategory||"all";
   const setExploreCategory=category=>setRoute(r=>({...r,materialCategory:category==="all"?undefined:category,exploreTab:"browse"}));
@@ -127,7 +129,7 @@ function ProtectedTools({identity,destination}) {
   const [filters,setFilters]=useState({});
   const [filterOpen,setFilterOpen]=useState(false);
   const [brandSearch,setBrandSearch]=useState("");
-  useEffect(()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);setFilterOpen(false);},[exploreCategory]);
+  useEffect(()=>{setFilters({});setBrandSearch("");if(exploreCategory==="all"){setExploreSearch("");setLandingSearch("");}setExploreSaved(false);setFitOnly(false);setFilterOpen(false);},[exploreCategory]);
   const setFacet=(key,value)=>setFilters(f=>({...f,[key]:value}));
   const toggleFacet=(key,value)=>setFilters(f=>({...f,[key]:(f[key]||[]).includes(value)?f[key].filter(x=>x!==value):[...(f[key]||[]),value]}));
   const resetMaterial=()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);};
@@ -176,10 +178,11 @@ function ProtectedTools({identity,destination}) {
   const materialProducts=approvedMaterialCatalogue(seedProducts,products);
   const productCategories=orderedMaterialCategories(seedCategories);
   const ownedCategories=new Set(allActive.map(x=>x.category));
-  const displayProducts=materialProducts.filter(p=>((p.brand+" "+p.model+" "+catName(p.category)+" "+(p.sub||"")).toLowerCase().includes(exploreSearch.trim().toLowerCase()))&&(exploreCategory==="all"||p.category===exploreCategory)&&(!exploreSaved||store.wishlist.includes(p.id))&&(!fitOnly||!ownedCategories.has(p.category)));
+  const allCatalogue=exploreCategory===ALL_MATERIAL_PRODUCTS;
+  const displayProducts=materialProducts.filter(p=>matchesMaterialSearch(p,exploreSearch,catName(p.category))&&(exploreCategory==="all"||allCatalogue||p.category===exploreCategory)&&(!exploreSaved||store.wishlist.includes(p.id))&&(!fitOnly||!ownedCategories.has(p.category)));
   const fr=locale==="fr";
   const fl=(en,frText)=>fr?frText:en;
-  const facetProducts=materialProducts.filter(p=>exploreCategory==="all"||p.category===exploreCategory);
+  const facetProducts=materialProducts.filter(p=>exploreCategory==="all"||allCatalogue||p.category===exploreCategory);
   const values=(fn,source=facetProducts)=>[...new Set(source.map(fn).filter(v=>v!==null&&v!==undefined&&v!==""))].sort((a,b)=>String(a).localeCompare(String(b),locale));
   const matchesFacet=(key,value)=>!(filters[key]?.length)||filters[key].includes(value);
   const isOwned=p=>allActive.some(i=>i.productId===p.id||i.legacyKey===p.id||((i.brand||"").trim().toLowerCase()===p.brand.trim().toLowerCase()&&[i.model,i.name].some(v=>[p.model,p.brand+" "+p.model].some(n=>String(v||"").trim().toLowerCase()===n.trim().toLowerCase()))));
@@ -193,13 +196,14 @@ function ProtectedTools({identity,destination}) {
       &&Object.entries(filters.specs||{}).every(([key,selected])=>!selected.length||selected.includes(String(p.specs?.[key]??"")));
   });
   const materialSections=groupMaterialProducts(productCategories,filteredProducts);
-  const specKeys=exploreCategory==="all"?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
+  const specKeys=exploreCategory==="all"||allCatalogue?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
   const chooseMaterialCategory=id=>{setExploreCategory(id);};
   const facetChecks=(key,options,label=v=>v)=>options.map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters[key]||[]).includes(v)} onChange={()=>toggleFacet(key,v)}/><span>{label(v)}</span></label>);
   const unitLabel=v=>({single:fl("Per unit","À l’unité"),pair:fl("Per pair","À la paire"),bundle:fl("Bundle","Pack"),license:fl("License","Licence")}[v]||v);
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
-  const pickCategory=(c)=>{chooseMaterialCategory(c);setExploreTab("browse");goToList();};
+  const pickCategory=(c)=>{setExploreSearch("");setLandingSearch("");chooseMaterialCategory(c);setExploreTab("browse");goToList();};
+  const submitCatalogueSearch=e=>{e.preventDefault();resetMaterial();setExploreSearch(landingSearch.trim());chooseMaterialCategory(ALL_MATERIAL_PRODUCTS);setExploreTab("browse");goToList();};
   const compareProduct=(p)=>{
     if(!compareIds.includes(p.id)&&compareIds.length>=MAX_COMPARE){notify(t("You can compare up to six products."));return;}
     if(compareIds.length===0)setTrayCollapsed(false);
@@ -263,12 +267,13 @@ function ProtectedTools({identity,destination}) {
         {page==="equipment"&&<div className="page-equipment">
           <PageHero title={t("Explore the gear.")} accent={t("Equip your studio.")} variant="mic"/>
           <MaterialBrandStrip products={materialProducts} locale={locale}/>
-          {exploreTab==="browse"&&exploreCategory==="all"&&<MaterialCategoryReveal title={fl("Our categories","Nos catégories")}>
+          {exploreTab==="browse"&&exploreCategory==="all"&&<MaterialCategoryReveal title={fl("Our categories","Nos catégories")} search={<form className="material-home-search" role="search" aria-label={t("Search catalogue")} onSubmit={submitCatalogueSearch}><div className="search-input"><Search size={19} aria-hidden="true"/><input type="search" aria-label={t("Search brands, models, categories…")} placeholder={t("Search brands, models, categories…")} value={landingSearch} onChange={e=>setLandingSearch(e.target.value)}/></div><button type="submit">{t("Search catalogue")}</button></form>}>
             {productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{groupMaterialFinishes(items).length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}
+            <button type="button" className="material-category-entry material-all-entry" data-category={ALL_MATERIAL_PRODUCTS} onClick={()=>pickCategory(ALL_MATERIAL_PRODUCTS)}><span className="material-all-art" aria-hidden="true"><LayoutGrid size={48} strokeWidth={1.3}/></span><span><strong>{t("All products")}</strong><small>{groupMaterialFinishes(materialProducts).length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>
           </MaterialCategoryReveal>}
           {exploreTab==="browse"&&exploreCategory!=="all"&&<>
-            <div id="equipment-list" className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
-            <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
+            <div id="equipment-list" className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{allCatalogue?t("All products"):productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
+            <div className="explore-toolbar"><div className="search-input explore-search"><Search size={18}/><input type="search" aria-label={t("Search brands, models, categories…")} placeholder={t("Search brands, models, categories…")} value={exploreSearch} onChange={e=>setExploreSearch(e.target.value)}/></div>
               <button className={"saved-toggle"+(fitOnly?" active":"")} onClick={()=>setFitOnly(v=>!v)} aria-pressed={fitOnly}><Sparkles size={15}/> {t("Fits my setup")}</button>
               <button className={"saved-toggle"+(exploreSaved?" active":"")} onClick={()=>setExploreSaved(v=>!v)} aria-pressed={exploreSaved}><Heart size={15} fill={exploreSaved?"currentColor":"none"}/> {t("Saved")} ({store.wishlist.length})</button>
               <button type="button" className="saved-toggle" onClick={openComparison}><GitCompareArrows size={15}/> {t("Compare")}{compared.length?` (${compared.length})`:""}</button></div>
@@ -277,7 +282,7 @@ function ProtectedTools({identity,destination}) {
                 <button type="button" className="material-filter-mobile" aria-expanded={filterOpen} aria-controls="material-filter-body" onClick={()=>setFilterOpen(v=>!v)}><Filter size={17}/> {t("Filters")} <ChevronDown size={16}/></button>
                 <div id="material-filter-body" className={filterOpen?"material-filter-body is-open":"material-filter-body"}>
                   <div className="material-filter-heading"><strong>{t("Filters")}</strong><button type="button" onClick={resetMaterial}>{t("Reset")}</button></div>
-                  <details open><summary>{fl("Categories","Catégories")}</summary><label className="material-filter-check"><input type="radio" name="material-category" checked={exploreCategory==="all"} onChange={()=>pickCategory("all")}/>{t("All categories")}</label>{productCategories.map(c=><label className="material-filter-check" key={c.id}><input type="radio" name="material-category" checked={exploreCategory===c.id} onChange={()=>pickCategory(c.id)}/>{c.name}</label>)}</details>
+                  <details open><summary>{fl("Categories","Catégories")}</summary><label className="material-filter-check"><input type="radio" name="material-category" checked={allCatalogue} onChange={()=>chooseMaterialCategory(ALL_MATERIAL_PRODUCTS)}/>{t("All categories")}</label>{productCategories.map(c=><label className="material-filter-check" key={c.id}><input type="radio" name="material-category" checked={exploreCategory===c.id} onChange={()=>chooseMaterialCategory(c.id)}/>{c.name}</label>)}</details>
                   <details><summary>{fl("Subcategories","Sous-catégories")}</summary>{facetChecks("sub",values(p=>p.sub))}</details>
                   <details open><summary>{fl("Brands","Marques")}</summary><input className="material-filter-input" aria-label={fl("Search brands","Rechercher une marque")} placeholder={fl("Search brands","Rechercher une marque")} value={brandSearch} onChange={e=>setBrandSearch(e.target.value)}/><div className="material-filter-options">{facetChecks("brand",values(p=>p.brand).filter(v=>v.toLowerCase().includes(brandSearch.toLowerCase())))}</div></details>
                   <details open><summary>{fl("Price (€)","Prix (€)")}</summary><div className="material-price-inputs">{["min","max"].map(k=><label key={k}>{k==="min"?"Min":"Max"}<input type="number" min="0" step="any" value={filters[k]||""} onChange={e=>setFacet(k,e.target.value)}/></label>)}</div></details>
@@ -291,7 +296,7 @@ function ProtectedTools({identity,destination}) {
               <div className="material-filter-results">
                 <div className="material-result-count" aria-live="polite">{groupMaterialFinishes(filteredProducts).length} {fl("products","produits")} <span>/ {groupMaterialFinishes(facetProducts).length}</span></div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
-            <div className="material-sections">{materialSections.map(({category,products:sectionProducts})=>
+            <div className="material-sections">{allCatalogue?<section className="material-category-section" data-category={ALL_MATERIAL_PRODUCTS} aria-label={t("All products")}><div className="product-grid">{groupMaterialFinishes(filteredProducts).map(productCard)}</div></section>:materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
                 <header className="material-category-heading">
                   <h2 id={"material-category-"+category.id}>{category.name}</h2>
