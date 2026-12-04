@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 86,
+  "professionalReviewed": 89,
   "withEither": 189,
   "products": [
     {
@@ -463,7 +463,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/neumann_tlm_102_bk.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/neumann-tlm-102-review"
+      ]
     },
     {
       "id": "rode-nt1-signature",
@@ -473,7 +475,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/rode_nt1_signature_black.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/rode-nt1-signature-review"
+      ]
     },
     {
       "id": "electro-voice-re20",
@@ -1276,7 +1280,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/de/royer_labs_r121.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://fr.audiofanzine.com/microphone-ruban/royer-labs/r-121/editorial/tests/test-du-micro-royerlabs-r121.html"
+      ]
     },
     {
       "id": "rode-m5-matched-pair",
