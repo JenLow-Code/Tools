@@ -21,6 +21,8 @@ import {
 import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import MaterialPrice from "./MaterialPrice.jsx";
+import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
+import {groupMaterialFinishes,selectedFinish,finishFamily} from "./material-finishes.js";
 import {materialPrice,isPriceStale} from "./material-prices.js";
 import "./material-filters.css";
 import { useT, LOCALES } from "./i18n.jsx";
@@ -115,6 +117,8 @@ function ProtectedTools({identity,destination}) {
   const openAccount=()=>{setModal(null);setProfileView(Boolean(identity.account));setAuthView(true);if(window.location.pathname!=="/login")window.history.pushState(null,"","/login");};
   const closeAccount=()=>{setAuthView(false);setProfileView(false);window.history.replaceState(null,"",pathForNavigation(route));};
   useEffect(()=>{if(authView&&!profileView&&identity.account&&!identity.busy)closeAccount();},[authView,profileView,identity.account,identity.busy]);
+  const [finishSelection,setFinishSelection]=useState({});
+  const chooseFinish=(groupId,id)=>setFinishSelection(prev=>({...prev,[groupId]:id}));
   const [exploreSearch,setExploreSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const exploreCategory=route.materialCategory||"all";
@@ -223,15 +227,16 @@ function ProtectedTools({identity,destination}) {
   };
   const createRequest=(e)=>{e.preventDefault();if(!requestForm.title.trim())return;setStore(s=>({...s,requests:[{id:uid(),title:requestForm.title.trim(),category:requestForm.category,location:requestForm.location.trim()||"Location not set",type:requestForm.type,price:0,availability:"Flexible"},...s.requests]}));setModal(null);notify("Request saved locally · not visible to others");
     postListing("requests",{title:requestForm.title.trim(),category:requestForm.category,type:requestForm.type,location:requestForm.location.trim()||null,availability:"Flexible"},identity.apiToken(),identity.apiDenied).then(res=>{if(res){setMarketData(m=>[res,...m]);notify("Request published to Gear Exchange.");}});};
-  const productCard=(p)=><article className="product-card" key={p.id}>
+  const productCard=(group)=>{const p=selectedFinish(group,finishSelection);return <article className="product-card" key={group.id} data-model-id={group.id} data-product-id={p.id}>
     <button className="product-photo" onClick={()=>setModal({type:"product",id:p.id})} aria-label={"Details for "+p.brand+" "+p.model}><img src={p.materialImage} alt={p.brand+" "+p.model} loading="lazy" decoding="async" width={1200} height={984}/></button>
     <div className="product-card-body">
       <span className="overline">{catName(p.category)}{p.sub?" · "+p.sub:""}</span>
-      <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {p.model}</h3>
+      <h3 onClick={()=>setModal({type:"product",id:p.id})}>{p.brand} {group.model}</h3>
+      <MaterialFinishSwatches product={p} products={group.products} locale={locale} onSelect={id=>chooseFinish(group.id,id)}/>
       <p>{p.description}</p>
       <MaterialPrice product={p}/>
       <div className="product-actions"><button onClick={()=>openAdd(p)}><Plus size={15}/> Add to studio</button><div className="product-quick-actions"><button type="button" className={"small-heart compare-pick"+(compareIds.includes(p.id)?" active":"")} onClick={()=>compareProduct(p)} aria-pressed={compareIds.includes(p.id)} aria-label={t("Compare")+" "+p.brand+" "+p.model} title={t(compareIds.includes(p.id)?"Remove from comparison":"Add to comparison")}><GitCompareArrows size={17}/></button><button className="small-heart" onClick={()=>toggleWish(p.id)} aria-label={"Wishlist "+p.model}><Heart size={17} fill={store.wishlist.includes(p.id)?"currentColor":"none"}/></button></div></div>
-    </div></article>;
+    </div></article>;};
   const compared=compareIds.map(id=>materialProducts.find(p=>p.id===id)).filter(Boolean);
   const cmpSpecs=[...new Set(compared.flatMap(p=>Object.keys(p.specs||{})))];
   const detail=modal?.type==="product"?materialProducts.find(p=>p.id===modal.id):null;
@@ -259,7 +264,7 @@ function ProtectedTools({identity,destination}) {
           <PageHero title={t("Explore the gear.")} accent={t("Equip your studio.")} variant="mic"/>
           <MaterialBrandStrip products={materialProducts} locale={locale}/>
           {exploreTab==="browse"&&exploreCategory==="all"&&<MaterialCategoryReveal title={fl("Our categories","Nos catégories")}>
-            {productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}
+            {productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{groupMaterialFinishes(items).length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}
           </MaterialCategoryReveal>}
           {exploreTab==="browse"&&exploreCategory!=="all"&&<>
             <div id="equipment-list" className="material-category-breadcrumb"><button type="button" onClick={()=>pickCategory("all")}><ArrowLeft size={16}/> {fl("All categories","Toutes les catégories")}</button><ChevronRight size={14} aria-hidden="true"/><strong>{productCategories.find(c=>c.id===exploreCategory)?.name}</strong></div>
@@ -284,15 +289,15 @@ function ProtectedTools({identity,destination}) {
                 </div>
               </aside>
               <div className="material-filter-results">
-                <div className="material-result-count" aria-live="polite">{filteredProducts.length} {fl("products","produits")} <span>/ {facetProducts.length}</span></div>
+                <div className="material-result-count" aria-live="polite">{groupMaterialFinishes(filteredProducts).length} {fl("products","produits")} <span>/ {groupMaterialFinishes(facetProducts).length}</span></div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
             <div className="material-sections">{materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
                 <header className="material-category-heading">
                   <h2 id={"material-category-"+category.id}>{category.name}</h2>
-                  <span className="material-category-count">{sectionProducts.length}</span>
+                  <span className="material-category-count">{groupMaterialFinishes(sectionProducts).length}</span>
                 </header>
-                <div className="product-grid">{sectionProducts.map(productCard)}</div>
+                <div className="product-grid">{groupMaterialFinishes(sectionProducts).map(productCard)}</div>
               </section>)}</div>
             {!filteredProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
             <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: seller observations, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
@@ -362,6 +367,7 @@ function ProtectedTools({identity,destination}) {
     {detail&&<Modal title={detail.brand+" "+detail.model} subtitle={catName(detail.category)+(detail.sub?" · "+detail.sub:"")} onClose={()=>setModal(null)}><div className="product-detail">
       <div className="pd-media"><img src={detail.materialImage} alt={detail.brand+" "+detail.model}/>{detail.materialImageCredit&&<span className="pd-credit">{detail.materialImageCredit}</span>}</div>
       <div className="pd-body">
+        <MaterialFinishSwatches product={detail} products={materialProducts} locale={locale} onSelect={id=>{chooseFinish(finishFamily(detail.id).id,id);setModal({type:"product",id});}}/>
         <p className="pd-desc">{detail.description}</p>
         <MaterialPrice product={detail}/>
         {detail.usage&&<p className="pd-usage"><strong>{t("Typical use.")} </strong>{detail.usage}</p>}

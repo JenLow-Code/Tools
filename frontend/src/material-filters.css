@@ -49,3 +49,10 @@
 @media(min-width:1151px) and (prefers-reduced-motion:no-preference){
   .page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 390px)))}
 }
+
+.material-finishes{display:flex;align-items:center;gap:10px;min-height:32px;margin:4px 0 8px;flex-wrap:wrap}
+.material-finish-options{display:flex;align-items:center;gap:7px}
+.material-finish-options .material-finish-swatch{width:24px;height:24px;padding:0;flex:none;border-radius:50%;border:2px solid #fff;background:var(--finish-color);box-shadow:0 0 0 1px #b9c3cc;cursor:pointer;touch-action:manipulation}
+.material-finish-options .material-finish-swatch[aria-pressed="true"]{box-shadow:0 0 0 2px #2f6c9a}
+.material-finish-options .material-finish-swatch:focus-visible{outline:2px solid #2f6c9a;outline-offset:4px}
+.material-finish-label{font-size:12px;color:#516676}
