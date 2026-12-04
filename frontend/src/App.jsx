@@ -202,7 +202,7 @@ function ProtectedTools({identity,destination}) {
   const unitLabel=v=>({single:fl("Per unit","À l’unité"),pair:fl("Per pair","À la paire"),bundle:fl("Bundle","Pack"),license:fl("License","Licence")}[v]||v);
   const toggleWish=(id)=>setStore(s=>({...s,wishlist:s.wishlist.includes(id)?s.wishlist.filter(x=>x!==id):[...s.wishlist,id]}));
   const goToList=()=>setTimeout(()=>document.getElementById("equipment-list")?.scrollIntoView({behavior:"smooth",block:"start"}),0);
-  const pickCategory=(c)=>{setExploreSearch("");chooseMaterialCategory(c);setExploreTab("browse");goToList();};
+  const pickCategory=(c)=>{setExploreSearch("");setLandingSearch("");chooseMaterialCategory(c);setExploreTab("browse");goToList();};
   const submitCatalogueSearch=e=>{e.preventDefault();resetMaterial();setExploreSearch(landingSearch.trim());chooseMaterialCategory(ALL_MATERIAL_PRODUCTS);setExploreTab("browse");goToList();};
   const compareProduct=(p)=>{
     if(!compareIds.includes(p.id)&&compareIds.length>=MAX_COMPARE){notify(t("You can compare up to six products."));return;}
