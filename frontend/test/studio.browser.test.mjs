@@ -132,6 +132,7 @@ try{
   await entries.first().waitFor();
   assert.equal(await accountPage.locator('.page-equipment .hero-kicker, .page-equipment .page-hero-copy p, .page-equipment .premium-hero-foot, .page-equipment .explore-tabs').count(),0,'equipment landing contains no redundant hero labels or tabs');
   assert.equal(await accountPage.locator('.page-equipment .page-hero h1').count(),1);
+  assert.equal(await accountPage.locator('.page-equipment .page-hero h1').innerText(),'Explorez le matériel.\nÉquipez votre studio.');
   assert.equal(await accountPage.locator('#equipment-list.material-category-home').count(),1);
   assert.equal(await accountPage.locator('.page-hero-art.art-mic').evaluate(el=>getComputedStyle(el).backgroundSize),'cover','preserve original full-width hero');
   for(const [width,columns,minPhoto] of [[1920,3,160],[1280,3,112],[900,2,128],[390,1,116]]){
