@@ -274,8 +274,8 @@ try{
   }
   await sort.selectOption('newest');
   assert.equal(await accountPage.locator('.product-card').count(),originalIds.length);
-  assert.ok(await sort.locator('option[value="popular"]').isDisabled());
-  assert.ok(await sort.locator('option[value="rating"]').isDisabled());
+  assert.ok(await sort.locator('option[value="popular"]').evaluate(el=>el.disabled));
+  assert.ok(await sort.locator('option[value="rating"]').evaluate(el=>el.disabled));
   await sort.selectOption('catalogue');
   assert.deepEqual(await cardIds(),originalIds);
   const globalInput=accountPage.locator('.explore-toolbar input[type="search"]');
