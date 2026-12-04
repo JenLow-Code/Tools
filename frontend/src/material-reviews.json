@@ -1241,5 +1241,425 @@
     "method": "indexed",
     "snapshotAgeMonths": 3,
     "evidence": "Exact product page heading and aggregate rating: 5/5 from 42 customer ratings."
+  },
+  "ams-neve-1073spx": {
+    "rating": 4.8,
+    "count": 67,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ams_neve_1073spx_mono_preamp_eq.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.8/5, 67 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "api-512c": {
+    "rating": 4.9,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/api_audio_512c_mic_pre.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page aggregate: 4.9/5, 15 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "rupert-neve-designs-shelford-channel": {
+    "rating": 4.9,
+    "count": 12,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/rupert_neve_designs_shelford_channel.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4.9/5, 12 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "focal-listen-professional": {
+    "rating": 4.4,
+    "count": 100,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/focal_listen_professional.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4.4/5, 100 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "sound-devices-mixpre6-ii": {
+    "rating": 4.7,
+    "count": 54,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sound_devices_mixpre_6_ii.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.7/5, 54 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "warm-audio-wa76-d": {
+    "rating": 4,
+    "count": 2,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/WA76-D--warm-audio-wa76-d-discrete-fet-compressor-limiter/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 4/5, 2 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "audient-asp880": {
+    "rating": 3.9,
+    "count": 39,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/ASP880--audient-asp880/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 2,
+    "evidence": "Exact product page aggregate: 3.9/5, 39 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "zoom-livetrak-l6": {
+    "rating": 4.4,
+    "count": 12,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/L6--zoom-livetrak-l6-10-channel-compact-digital-mixer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.4/5, 12 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "warm-audio-eqp-wa": {
+    "rating": 4.7,
+    "count": 43,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/EQPWA--warm-audio-eqp-wa-tube-equalizer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page aggregate: 4.7/5, 43 customer ratings or reviews; indexed snapshot, not live."
+  },
+  "kali-sm5": {
+    "rating": 5,
+    "count": 2,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/SM5--kali-audio-sm-5-5-inch-powered-3-way-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 5/5; 2 customer ratings or reviews. Indexed source."
+  },
+  "rode-nt1-signature": {
+    "rating": 4.8,
+    "count": 161,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/rode_nt1_signature_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 161 customer ratings or reviews. Indexed source."
+  },
+  "focusrite-clarett-plus-octopre": {
+    "rating": 4.9,
+    "count": 17,
+    "seller": "Thomann",
+    "url": "https://www.thomann.ie/focusrite_clarett_octopre_542893.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 week",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 17 customer ratings or reviews. Indexed source."
+  },
+  "warm-audio-tb12": {
+    "rating": 4.7,
+    "count": 21,
+    "seller": "Thomann",
+    "url": "https://www.thomann.fr/warm_audio_tb12_tone_beast_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 4.7/5; 21 customer ratings or reviews. Indexed source."
+  },
+  "empirical-labs-el8-x": {
+    "rating": 4.9,
+    "count": 18,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/ELI8XM--empirical-labs-el8x-distressor-with-british-mod-and-image-link/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 18 customer ratings or reviews. Indexed source."
+  },
+  "sonarworks-soundid-reference": {
+    "rating": 4.9,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.ch/sonarworks_soundid_reference_for_speakers_headphones_esd.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Product-specific merchant aggregate: 4.9/5; 15 customer ratings or reviews. Indexed source."
+  },
+  "ik-multimedia-axe-i-o": {
+    "rating": 4.6,
+    "count": 62,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ik_multimedia_axe_i_o.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 4.6/5; 62 customer ratings or reviews. Indexed source."
+  },
+  "dynaudio-core-7": {
+    "rating": 5,
+    "count": 5,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/dynaudio_core_7.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "Product-specific merchant aggregate: 5/5; 5 customer ratings or reviews. Indexed source."
+  },
+  "genelec-8341a": {
+    "rating": 4.8,
+    "count": 9,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/genelec_8341_ap.htm?glp=1",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 9 customer ratings or reviews. Indexed source."
+  },
+  "austrian-audio-oc818": {
+    "rating": 5,
+    "count": 7,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/austrian_audio_oc818_black_studio_set.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 5/5; 7 customer ratings or reviews. Indexed source."
+  },
+  "lewitt-pure-tube": {
+    "rating": 5,
+    "count": 11,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/lewitt_pure_tube_studio_set.htm?type=category",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific merchant aggregate: 5/5; 11 customer ratings or reviews. Indexed source."
+  },
+  "sound-devices-mixpre-10-ii": {
+    "rating": 4.8,
+    "count": 15,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/sound_devices_mixpre_10_ii.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 weeks",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 15 customer ratings or reviews. Indexed source."
+  },
+  "warm-audio-wa-47": {
+    "rating": 4.7,
+    "count": 91,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/WA47--warm-audio-wa-47-large-diaphragm-tube-condenser-microphone/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.7/5; 91 customer ratings or reviews. Indexed source."
+  },
+  "grace-design-m101": {
+    "rating": 4.8,
+    "count": 36,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/m101--grace-design-m101/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.8/5; 36 customer ratings or reviews. Indexed source."
+  },
+  "native-instruments-kontrol-s88-mk3": {
+    "rating": 4.4,
+    "count": 13,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/KontS3-88--native-instruments-kontrol-s88-mk3-88-key-smart-keyboard-controller/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific merchant aggregate: 4.4/5; 13 customer ratings or reviews. Indexed source."
+  },
+  "novation-49-sl-mkiii": {
+    "rating": 3.5,
+    "count": 10,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/SLmk3-49--novation-49sl-mkiii-keyboard-controller-with-sequencer/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific merchant aggregate: 3.5/5; 10 customer ratings or reviews. Indexed source."
+  },
+  "focal-twin6-st6": {
+    "rating": 4.7,
+    "count": 6,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/Twin6--focal-twin6-6.5-inch-2.5-way-powered-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 6 reviews. Indexed source."
+  },
+  "rode-m5-matched-pair": {
+    "rating": 4.8,
+    "count": 60,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/M5MP--rode-m5-matched-pair-compact-condenser-microphones/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Product-specific published user aggregate: 4.8/5; 60 reviews. Indexed source."
+  },
+  "solid-state-logic-the-bus-plus": {
+    "rating": 4.7,
+    "count": 23,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/BusPlusSSL--solid-state-logic-bus-2-channel-bus-compressor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 23 reviews. Indexed source."
+  },
+  "akai-mpk-mini-iv": {
+    "rating": 4.7,
+    "count": 25,
+    "seller": "Thomann",
+    "url": "https://www.thomann.lu/akai_professional_mpk_mini_iv_black.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Product-specific published user aggregate: 4.7/5; 25 reviews. Indexed source."
+  },
+  "mackie-cr3-x": {
+    "rating": 4,
+    "count": 1,
+    "seller": "Cultura",
+    "url": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "7 months",
+    "evidence": "Product-specific published user aggregate: 4/5; 1 reviews. Indexed source."
+  },
+  "arturia-keylab-88-mkii": {
+    "rating": 4.5,
+    "count": 4,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/clavier-maitre-midi-88-touches/arturia/keylab-88-mkii/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "9 months",
+    "evidence": "Product-specific published user aggregate: 4.5/5; 4 reviews. Indexed source."
+  },
+  "psi-a23-m": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/enceinte-active/psi-audio/a23-m/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1.3 years",
+    "evidence": "Product-specific published user aggregate: 5/5; 4 reviews. Indexed source."
+  },
+  "qsc-touchmix16": {
+    "rating": 4.6,
+    "count": 11,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/console-numerique/qsc/touchmix-16/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 11 reviews. Indexed snapshot."
+  },
+  "nektar-impact-lx88-plus": {
+    "rating": 4.6,
+    "count": 22,
+    "seller": "Digitec",
+    "url": "https://www.digitec.ch/fr/s1/product/nektar-impact-lx88-clavier-controleur-midi-6668534",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Exact product user-rating source: 4.6/5, 22 reviews. Indexed snapshot."
+  },
+  "soundcraft-signature-22-mtk": {
+    "rating": 4.6,
+    "count": 7,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/console-fw-usb-mlan/soundcraft/signature-22-mtk/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 7 reviews. Indexed snapshot."
+  },
+  "akai-professional-mpd226": {
+    "rating": 4.6,
+    "count": 8,
+    "seller": "Bax Music",
+    "url": "https://www.bax-shop.co.uk/midi-studio-controllers/akai-professional-mpd226-usb-midi-controller",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 8 reviews. Indexed snapshot."
+  },
+  "thomann-studio-table-xl-mkii-black": {
+    "rating": 3,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.com/thomann_studio_table_xl_mkii_black.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 week",
+    "evidence": "Exact product user-rating source: 3/5, 1 reviews. Indexed snapshot."
+  },
+  "tascam-dr-40xp": {
+    "rating": 4.3,
+    "count": 10,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.com/tascam_dr_40xp.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Exact product user-rating source: 4.3/5, 10 reviews. Indexed snapshot."
+  },
+  "rme-adi-2-4-pro-se": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Music Store",
+    "url": "https://www.musicstore.com/en_OT/EUR/RME-ADI-2-4-Pro-SE/art-REC0016205-000",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Exact product user-rating source: 5/5, 4 reviews. Indexed snapshot."
+  },
+  "genelec-8361a": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/8361AP--genelec-8361a-3-way-coaxial-powered-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 5/5, 4 reviews. Indexed snapshot."
+  },
+  "avid-pro-tools-studio": {
+    "rating": 4.3,
+    "count": 20,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/PTStudio--avid-pro-tools-studio-perpetual-license/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.3/5, 20 reviews. Indexed snapshot."
+  },
+  "cockos-reaper": {
+    "rating": 4.5,
+    "count": 32,
+    "seller": "KVR Audio",
+    "url": "https://www.kvraudio.com/product/reaper-by-cockos/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "User rating for REAPER, all versions: 4.50/5 from 32 reviews."
   }
 }

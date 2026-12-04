@@ -1,0 +1,2055 @@
+{
+  "asOf": "2026-12-04",
+  "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
+  "total": 202,
+  "userRated": 169,
+  "professionalReviewed": 29,
+  "withEither": 183,
+  "products": [
+    {
+      "id": "focusrite-scarlett-2i2-4th",
+      "brand": "Focusrite",
+      "model": "Scarlett 2i2 4th Gen",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focusrite_scarlett_2i2_4th_Generation.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focusrite-scarlett-18i20-4th",
+      "brand": "Focusrite",
+      "model": "Scarlett 18i20 4th Gen",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focusrite_scarlett_18i20_4th_gen.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "audient-id4-mkii",
+      "brand": "Audient",
+      "model": "iD4 MkII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/audient_id4_mkii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "audient-id14-mkii",
+      "brand": "Audient",
+      "model": "iD14 MkII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/audient_id14_mkii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-2-plus-mkii",
+      "brand": "Solid State Logic",
+      "model": "SSL 2+ MkII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_2_mkii_601306.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-12",
+      "brand": "Solid State Logic",
+      "model": "SSL 12",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_12.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "motu-m4",
+      "brand": "MOTU",
+      "model": "M4",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/motu_m4.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "motu-ultralite-mk5",
+      "brand": "MOTU",
+      "model": "UltraLite-mk5",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/motu_ultralite_mk5.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rme-babyface-pro-fs",
+      "brand": "RME",
+      "model": "Babyface Pro FS",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/rme_babyface_pro_fs.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rme-fireface-ucx-ii",
+      "brand": "RME",
+      "model": "Fireface UCX II",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/rme_fireface_ucx_ii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sennheiser-hd490-pro",
+      "brand": "Sennheiser",
+      "model": "HD 490 PRO",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/sennheiser_hd_490_pro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sony-mdr7506",
+      "brand": "Sony",
+      "model": "MDR-7506",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/sony_mdr7506_kopfhoerer.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "audio-technica-ath-m50x",
+      "brand": "Audio-Technica",
+      "model": "ATH-M50x",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/audio_technica_ath_m50_x.htm?type=category"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "mackie-cr3-x",
+      "brand": "Mackie",
+      "model": "CR3-X",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.cultura.com/p-mackie-cr3-x-enceintes-actives-50w-3-la-paire-0663961059632.html"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "jbl-305p-mkii",
+      "brand": "JBL",
+      "model": "305P MkII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/LSR305MK2--jbl-305p-mkii-5-inch-powered-studio-monitor/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "kali-lp6-v2",
+      "brand": "Kali Audio",
+      "model": "LP-6 2nd Wave",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/kali_audio_lp_6_2nd_wave.htm?type=manufacturer"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "kali-in8-v2",
+      "brand": "Kali Audio",
+      "model": "IN-8 2nd Wave",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/kali_audio_in_8_2nd_wave.htm?type=category"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "neumann-kh80-dsp",
+      "brand": "Neumann",
+      "model": "KH 80 DSP",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/neumann_kh_80_dsp.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "neumann-kh120-ii",
+      "brand": "Neumann",
+      "model": "KH 120 II",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/neumann_kh_120_ii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "hedd-type07-mk2",
+      "brand": "HEDD",
+      "model": "TYPE 07 MK2",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/hedd_type_07_mk2.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/hedd-type-07-mk2"
+      ]
+    },
+    {
+      "id": "psi-a14-m",
+      "brand": "PSI Audio",
+      "model": "A14-M Studio",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/psi_audio_a14_m_studio_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "psi-a17-m",
+      "brand": "PSI Audio",
+      "model": "A17-M",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/psi_audio_a17_m_studio_red.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "psi-a23-m",
+      "brand": "PSI Audio",
+      "model": "A23-M",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://fr.audiofanzine.com/enceinte-active/psi-audio/a23-m/avis/"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "kali-sm5",
+      "brand": "Kali Audio",
+      "model": "SM-5",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/SM5--kali-audio-sm-5-5-inch-powered-3-way-studio-monitor/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "genelec-8361a",
+      "brand": "Genelec",
+      "model": "8361A",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/8361AP--genelec-8361a-3-way-coaxial-powered-studio-monitor/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-d3v",
+      "brand": "ADAM Audio",
+      "model": "D3V",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/adam_audio_d3v_black.htm?type=quickSearch"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-t7v",
+      "brand": "ADAM Audio",
+      "model": "T7V",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://soundium.fr/products/adam-audio-t7v"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ik-iloud-micro-pro",
+      "brand": "IK Multimedia",
+      "model": "iLoud Micro Monitor Pro",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ik_multimedia_iloud_micro_monitor_pro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "lewitt-lct-440-pure",
+      "brand": "LEWITT",
+      "model": "LCT 440 PURE",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/lewitt_lct_440_pure.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "lewitt-connect-2",
+      "brand": "LEWITT",
+      "model": "CONNECT 2",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/lewitt_connect_2.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "shure-sm57",
+      "brand": "Shure",
+      "model": "SM57",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/shure_sm57_lc.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "shure-sm58",
+      "brand": "Shure",
+      "model": "SM58",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/shure_sm58.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "arturia-keylab-88-mkii",
+      "brand": "Arturia",
+      "model": "KeyLab 88 MkII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://fr.audiofanzine.com/clavier-maitre-midi-88-touches/arturia/keylab-88-mkii/avis/"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sonarworks-soundid-reference",
+      "brand": "Sonarworks",
+      "model": "SoundID Reference for Speakers & Headphones",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomannmusic.ch/sonarworks_soundid_reference_for_speakers_headphones_esd.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "izotope-rx-11-standard",
+      "brand": "iZotope",
+      "model": "RX 11 Standard",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/izotope_rx_11_standard.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-b-dyn-500",
+      "brand": "Solid State Logic",
+      "model": "B-DYN 500 Series",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_500_b_series_dynamic_modul.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/solid-state-logic-b-dyn"
+      ]
+    },
+    {
+      "id": "warm-audio-tb12",
+      "brand": "Warm Audio",
+      "model": "Tone Beast TB12",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/warm_audio_tb12_tone_beast_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-livetrak-l20r",
+      "brand": "Zoom",
+      "model": "LiveTrak L-20R",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_livetrak_l_20r.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "allen-heath-sq5",
+      "brand": "Allen & Heath",
+      "model": "SQ-5",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/allen_heath_sq5.htm?glp=1"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "behringer-x32",
+      "brand": "Behringer",
+      "model": "X32",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/behringer_x_32.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "qsc-touchmix16",
+      "brand": "QSC",
+      "model": "TouchMix-16",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://fr.audiofanzine.com/console-numerique/qsc/touchmix-16/avis/"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "genelec-unio-prm",
+      "brand": "Genelec",
+      "model": "UNIO PRM",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "neumann-tlm-102",
+      "brand": "Neumann",
+      "model": "TLM 102",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/neumann_tlm_102_bk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rode-nt1-signature",
+      "brand": "RØDE",
+      "model": "NT1 Signature Series",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/rode_nt1_signature_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "electro-voice-re20",
+      "brand": "Electro-Voice",
+      "model": "RE20",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ev_re20_microphone.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rme-adi-2-4-pro-se",
+      "brand": "RME",
+      "model": "ADI-2/4 Pro SE",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.musicstore.com/en_OT/EUR/RME-ADI-2-4-Pro-SE/art-REC0016205-000"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/rme-adi-24-pro-se"
+      ]
+    },
+    {
+      "id": "adam-h715-reference",
+      "brand": "ADAM Audio",
+      "model": "H715 Reference",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focusrite-klevgrand-altitude-harmony",
+      "brand": "Focusrite / Klevgrand",
+      "model": "Altitude Harmony",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-sub8-pro",
+      "brand": "ADAM Audio",
+      "model": "Sub8 PRO",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-sub10-pro",
+      "brand": "ADAM Audio",
+      "model": "Sub10 PRO",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-umd192",
+      "brand": "Solid State Logic",
+      "model": "UMD192",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.bonedo.de/artikel/ssl-umd192-im-test-usb3-audiointerface-fuer-madi-dante/"
+      ]
+    },
+    {
+      "id": "focusrite-control-2",
+      "brand": "Focusrite",
+      "model": "Control 2",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-control",
+      "brand": "ADAM Audio",
+      "model": "ADAM Control",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-a-series-satellite-bundle",
+      "brand": "ADAM Audio",
+      "model": "A Series Satellite Bundle",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-a-series-complete-bundle",
+      "brand": "ADAM Audio",
+      "model": "A Series Complete Bundle",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "adam-a-series-professional-bundle",
+      "brand": "ADAM Audio",
+      "model": "A Series Professional Bundle",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "pulsar-audio-digitape",
+      "brand": "Pulsar Audio",
+      "model": "DigiTape",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "kazrog-vac-rac-tsl",
+      "brand": "Kazrog",
+      "model": "Vac Rac TSL",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "softube-console-1-compact",
+      "brand": "Softube",
+      "model": "Console 1 Compact",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/softube_console_1_compact.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "hedd-type-40-main",
+      "brand": "HEDD Audio",
+      "model": "TYPE 40 Main",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://tapeop.com/reviews/gear/175/type-40-mains-monitor-speakers"
+      ]
+    },
+    {
+      "id": "hedd-type-40-xtd",
+      "brand": "HEDD Audio",
+      "model": "TYPE 40 XTD",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "nugen-vislm-3",
+      "brand": "NUGEN Audio",
+      "model": "VisLM 3",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "izotope-photon",
+      "brand": "iZotope",
+      "model": "Photon",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.bonedo.de/artikel/izotope-photon-test/"
+      ]
+    },
+    {
+      "id": "placid-audio-carbonphone-ru-80",
+      "brand": "Placid Audio",
+      "model": "Carbonphone RU-80",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.mixonline.com/technology/reviews/microphones/placid-audio-carbonphone-ru-80-a-mix-mini-review"
+      ]
+    },
+    {
+      "id": "ua-apollo-twin-x-gen2-duo",
+      "brand": "Universal Audio",
+      "model": "Apollo Twin X Gen 2 DUO",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/universal_audio_apollo_twin_x_duo_gen2_ess.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rme-fireface-ufx-iii",
+      "brand": "RME",
+      "model": "Fireface UFX III",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/rme_fireface_ufx_iii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "arturia-audiofuse-16rig",
+      "brand": "Arturia",
+      "model": "AudioFuse 16Rig",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/arturia_audiofuse_16rig.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/arturia-audiofuse-16rig"
+      ]
+    },
+    {
+      "id": "ssl-18",
+      "brand": "Solid State Logic",
+      "model": "SSL 18",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_18.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/solid-state-logic-18"
+      ]
+    },
+    {
+      "id": "beyerdynamic-dt770-pro-x",
+      "brand": "Beyerdynamic",
+      "model": "DT 770 PRO X",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/beyerdynamic_dt_770_pro_x.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "beyerdynamic-dt900-pro-x",
+      "brand": "Beyerdynamic",
+      "model": "DT 900 PRO X",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/beyerdynamic_dt_900_pro_x.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sennheiser-hd650",
+      "brand": "Sennheiser",
+      "model": "HD 650",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/sennheiser_hd_650_new_version_2019.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "spl-phonitor-x",
+      "brand": "SPL",
+      "model": "Phonitor x",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.theabsolutesound.com/articles/spl-phonitor-x-headphone-amplifier/"
+      ]
+    },
+    {
+      "id": "yamaha-hs5",
+      "brand": "Yamaha",
+      "model": "HS5",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/yamaha_hs_5.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "yamaha-hs8",
+      "brand": "Yamaha",
+      "model": "HS8",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/yamaha_hs_8.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "krk-rokit-rp5-g5",
+      "brand": "KRK",
+      "model": "ROKIT 5 G5",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/krk_rokit_rp5_g5.htm?type=quickSearch"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focal-shape-65",
+      "brand": "Focal",
+      "model": "Shape 65",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focal_shape_65.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "shure-sm7b",
+      "brand": "Shure",
+      "model": "SM7B",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/shure_sm_7b_studiomikro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "akg-c414-xlii",
+      "brand": "AKG",
+      "model": "C414 XLII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/akg_c414_xlii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focusrite-isa-one",
+      "brand": "Focusrite",
+      "model": "ISA One",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/focusrite_isa_one.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ams-neve-1073spx",
+      "brand": "AMS Neve",
+      "model": "1073SPX",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ams_neve_1073spx_mono_preamp_eq.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "warm-audio-wa76-d",
+      "brand": "Warm Audio",
+      "model": "WA76-D",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/WA76-D--warm-audio-wa76-d-discrete-fet-compressor-limiter/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "empirical-labs-el8-x",
+      "brand": "Empirical Labs",
+      "model": "EL8-X Distressor",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/ELI8XM--empirical-labs-el8x-distressor-with-british-mod-and-image-link/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ableton-live12-suite",
+      "brand": "Ableton",
+      "model": "Live 12 Suite",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ableton_live_12_suite.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "apple-logic-pro",
+      "brand": "Apple",
+      "model": "Logic Pro",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "akai-mpk-mini-iv",
+      "brand": "Akai Professional",
+      "model": "MPK Mini IV",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.lu/akai_professional_mpk_mini_iv_black.htm?type=manufacturer"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "arturia-keystep-pro",
+      "brand": "Arturia",
+      "model": "KeyStep Pro",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/arturia_keystep_pro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-uf8",
+      "brand": "Solid State Logic",
+      "model": "UF8",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_uf8.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-h6essential",
+      "brand": "Zoom",
+      "model": "H6essential",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_h6essential.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-f6",
+      "brand": "Zoom",
+      "model": "F6",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_f6.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "tascam-portacapture-x8",
+      "brand": "Tascam",
+      "model": "Portacapture X8",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/tascam_portacapture_x8.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sound-devices-mixpre6-ii",
+      "brand": "Sound Devices",
+      "model": "MixPre-6 II",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/sound_devices_mixpre_6_ii.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-big-six",
+      "brand": "Solid State Logic",
+      "model": "BiG SiX",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_big_six.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "tascam-model12",
+      "brand": "Tascam",
+      "model": "Model 12",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/tascam_model_12.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "yamaha-dm3",
+      "brand": "Yamaha",
+      "model": "DM3",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/yamaha_dm3.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "allen-heath-cq18t",
+      "brand": "Allen & Heath",
+      "model": "CQ-18T",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/allen_heath_cq18t.htm?type=manufacturer"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ssl-alpha8",
+      "brand": "Solid State Logic",
+      "model": "Alpha 8",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_alpha_8.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focusrite-clarett-plus-octopre",
+      "brand": "Focusrite",
+      "model": "Clarett+ OctoPre",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.ie/focusrite_clarett_octopre_542893.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "lynx-hilo2",
+      "brand": "Lynx",
+      "model": "Hilo 2",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/lynx-hilo-2"
+      ]
+    },
+    {
+      "id": "neumann-tlm103",
+      "brand": "Neumann",
+      "model": "TLM 103",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/neumann_tlm_103.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "neumann-u87-ai",
+      "brand": "Neumann",
+      "model": "U 87 Ai",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/neumann_u87_ai.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "avid-pro-tools-studio",
+      "brand": "Avid",
+      "model": "Pro Tools Studio",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/PTStudio--avid-pro-tools-studio-perpetual-license/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "steinberg-cubase-pro15",
+      "brand": "Steinberg",
+      "model": "Cubase Pro 15",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/steinberg_cubase_pro_15.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ableton-push3-controller",
+      "brand": "Ableton",
+      "model": "Push 3 (contrôleur)",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ableton_push_3.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ferrofish-pulse8-ae",
+      "brand": "Ferrofish",
+      "model": "Pulse 8 AE",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ferrofish_pulse8_ae.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "arturia-minifuse-1",
+      "brand": "Arturia",
+      "model": "MiniFuse 1",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/arturia_minifuse_1_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ik-multimedia-axe-i-o",
+      "brand": "IK Multimedia",
+      "model": "AXE I/O",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ik_multimedia_axe_i_o.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "behringer-umc22",
+      "brand": "Behringer",
+      "model": "UMC22",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/behringer_u_phoria_umc22.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "cranborne-audio-500r8",
+      "brand": "Cranborne Audio",
+      "model": "500R8",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/cranborne_audio_500r8.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rode-rodecaster-duo",
+      "brand": "RØDE",
+      "model": "RØDECaster Duo",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/rode_rodecaster_duo.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "hedd-heddphone-d1",
+      "brand": "HEDD",
+      "model": "HEDDphone D1",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/hedd_heddphone_d1.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/hedd-audio-heddphone-d1"
+      ]
+    },
+    {
+      "id": "austrian-audio-full-score-one",
+      "brand": "Austrian Audio",
+      "model": "Full Score one",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.whathifi.com/reviews/austrian-audio-full-score-one"
+      ]
+    },
+    {
+      "id": "adam-audio-a7v",
+      "brand": "ADAM Audio",
+      "model": "A7V",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/adam_a7v.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focal-twin6-st6",
+      "brand": "Focal",
+      "model": "Twin6 ST6",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/Twin6--focal-twin6-6.5-inch-2.5-way-powered-studio-monitor/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "neumann-kh-310-ii",
+      "brand": "Neumann",
+      "model": "KH 310 II",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://fr.audiofanzine.com/enceinte-active/neumann/kh-310-ii/editorial/tests/test-des-neumann-kh-310-ii.html"
+      ]
+    },
+    {
+      "id": "genelec-8341a",
+      "brand": "Genelec",
+      "model": "8341A",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/genelec_8341_ap.htm?glp=1"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/genelec-ones"
+      ]
+    },
+    {
+      "id": "dynaudio-core-7",
+      "brand": "Dynaudio",
+      "model": "Core 7",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/dynaudio_core_7.htm?glp=1"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "brand": "Austrian Audio",
+      "model": "OC818",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/austrian_audio_oc818_black_studio_set.htm?type=manufacturer"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/austrian-audio-oc818-oc18"
+      ]
+    },
+    {
+      "id": "lewitt-pure-tube",
+      "brand": "LEWITT",
+      "model": "PURE TUBE",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/lewitt_pure_tube_studio_set.htm?type=category"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/lewitt-audio-pure-tube"
+      ]
+    },
+    {
+      "id": "royer-r-121",
+      "brand": "Royer",
+      "model": "R-121",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/de/royer_labs_r121.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "brand": "RØDE",
+      "model": "M5 Matched Pair",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/M5MP--rode-m5-matched-pair-compact-condenser-microphones/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "novation-49-sl-mkiii",
+      "brand": "Novation",
+      "model": "49 SL MkIII",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/SLmk3-49--novation-49sl-mkiii-keyboard-controller-with-sequencer/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "native-instruments-kontrol-s88-mk3",
+      "brand": "Native Instruments",
+      "model": "Kontrol S88 MK3",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/KontS3-88--native-instruments-kontrol-s88-mk3-88-key-smart-keyboard-controller/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "novation-launchpad-mini-mk3",
+      "brand": "Novation",
+      "model": "Launchpad Mini MK3",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://soundium.fr/products/novation-launchpad-mini-mk3"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-h1essential",
+      "brand": "Zoom",
+      "model": "H1essential",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_h1essential.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-h5studio",
+      "brand": "Zoom",
+      "model": "H5studio",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_h5studio.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-f8n-pro",
+      "brand": "Zoom",
+      "model": "F8n Pro",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zoom_f8n_pro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "tascam-dr-40xp",
+      "brand": "Tascam",
+      "model": "DR-40XP",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomannmusic.com/tascam_dr_40xp.htm?type=manufacturer"
+      },
+      "professionalTests": [
+        "https://www.musicradar.com/music-tech/recording/tascam-dr-40xp-field-recorder-review"
+      ]
+    },
+    {
+      "id": "yamaha-mg10xu",
+      "brand": "Yamaha",
+      "model": "MG10XU",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://soundium.fr/products/yamaha-mg10xu"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "audient-asp880",
+      "brand": "Audient",
+      "model": "ASP880",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/ASP880--audient-asp880/reviews"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/audient-asp880"
+      ]
+    },
+    {
+      "id": "focal-lensys-professional",
+      "brand": "Focal",
+      "model": "Lensys Professional",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/focal_lensys_professional.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "audio-technica-at4040",
+      "brand": "Audio-Technica",
+      "model": "AT4040",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/audiotechnica_at4040.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "api-512c",
+      "brand": "API",
+      "model": "512c",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/api_audio_512c_mic_pre.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "grace-design-m101",
+      "brand": "Grace Design",
+      "model": "m101",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/m101--grace-design-m101/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "rupert-neve-designs-shelford-channel",
+      "brand": "Rupert Neve Designs",
+      "model": "Shelford Channel",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/rupert_neve_designs_shelford_channel.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "warm-audio-eqp-wa",
+      "brand": "Warm Audio",
+      "model": "EQP-WA",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/EQPWA--warm-audio-eqp-wa-tube-equalizer/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "elysia-channex-studio",
+      "brand": "elysia",
+      "model": "channex|studio",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "reason-studios-reason-14",
+      "brand": "Reason Studios",
+      "model": "Reason 14",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://musictech.com/reviews/digital-audio-workstations/reason-14-review/"
+      ]
+    },
+    {
+      "id": "fabfilter-pro-q-4",
+      "brand": "FabFilter",
+      "model": "Pro-Q 4",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/fabfilter_pro_q_4.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "novation-launchkey-mini-37-mk4",
+      "brand": "Novation",
+      "model": "Launchkey Mini 37 MK4",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/novation_launchkey_mini_37_mk4.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "tascam-dp-24sd",
+      "brand": "Tascam",
+      "model": "DP-24SD",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/tascam_dp_24_sd.htm?type=category"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "sound-devices-mixpre-10-ii",
+      "brand": "Sound Devices",
+      "model": "MixPre-10 II",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/sound_devices_mixpre_10_ii.htm?type=manufacturer"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "solid-state-logic-six",
+      "brand": "Solid State Logic",
+      "model": "SiX",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ssl_six.htm"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/solid-state-logic-six"
+      ]
+    },
+    {
+      "id": "tascam-model-2400",
+      "brand": "Tascam",
+      "model": "Model 2400",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/tascam_model_2400.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zoom-livetrak-l6",
+      "brand": "Zoom",
+      "model": "LiveTrak L6",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/L6--zoom-livetrak-l6-10-channel-compact-digital-mixer/reviews"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/zoom-livetrak-l6"
+      ]
+    },
+    {
+      "id": "soundcraft-notepad-12fx",
+      "brand": "Soundcraft",
+      "model": "Notepad-12FX",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/soundcraft_notepad_12fx.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "cranborne-audio-500adat",
+      "brand": "Cranborne Audio",
+      "model": "500ADAT",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/cranborne_audio_500adat.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "akg-k712-pro",
+      "brand": "AKG",
+      "model": "K712 PRO",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/akg_k_712_pro.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "focal-listen-professional",
+      "brand": "Focal",
+      "model": "Listen Professional",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/focal_listen_professional.htm"
+      },
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/focal-listen-professional"
+      ]
+    },
+    {
+      "id": "lake-people-g103-d-4",
+      "brand": "Lake People",
+      "model": "G103-D-4",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.recordingmag.com/resources/featured-reviews/november-2026-lake-people-g103d4/"
+      ]
+    },
+    {
+      "id": "pmc-result6",
+      "brand": "PMC",
+      "model": "result6",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/pmc_result_6.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "warm-audio-wa-47",
+      "brand": "Warm Audio",
+      "model": "WA-47",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/WA47--warm-audio-wa-47-large-diaphragm-tube-condenser-microphone/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "solid-state-logic-the-bus-plus",
+      "brand": "Solid State Logic",
+      "model": "THE BUS+",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.sweetwater.com/store/detail/BusPlusSSL--solid-state-logic-bus-2-channel-bus-compressor/reviews"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/ssl-the-bus-plus"
+      ]
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "brand": "Image-Line",
+      "model": "FL Studio 2026 Producer Edition",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "bitwig-studio-6",
+      "brand": "Bitwig",
+      "model": "Studio 6",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.musicradar.com/music-tech/daws/bitwig-studio-6-review"
+      ]
+    },
+    {
+      "id": "oeksound-soothe3",
+      "brand": "oeksound",
+      "model": "soothe3",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://musictech.com/reviews/plug-ins/oeksound-soothe3-review/"
+      ]
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "brand": "Nektar",
+      "model": "Impact LX88+",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.digitec.ch/fr/s1/product/nektar-impact-lx88-clavier-controleur-midi-6668534"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "soundcraft-signature-22-mtk",
+      "brand": "Soundcraft",
+      "model": "Signature 22 MTK",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://fr.audiofanzine.com/console-fw-usb-mlan/soundcraft/signature-22-mtk/avis/"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "ferrofish-pulse-16-dx",
+      "brand": "Ferrofish",
+      "model": "Pulse 16 DX",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/ferrofish_pulse16_dx.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "universal-audio-volt-1",
+      "brand": "Universal Audio",
+      "model": "Volt 1",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/universal_audio_volt_1.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "brand": "Lynx",
+      "model": "Aurora(n) 16",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "brand": "Apogee",
+      "model": "Symphony I/O MkII 2x6SE",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/apogee-symphony-io-mkii-2x6se"
+      ]
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "brand": "Prism Sound",
+      "model": "Dream ADA-128",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/prism-sound-dream-ada-128"
+      ]
+    },
+    {
+      "id": "cockos-reaper",
+      "brand": "Cockos",
+      "model": "REAPER",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.kvraudio.com/product/reaper-by-cockos/reviews"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "akai-professional-mpd226",
+      "brand": "Akai Professional",
+      "model": "MPD226",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.bax-shop.co.uk/midi-studio-controllers/akai-professional-mpd226-usb-midi-controller"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sd-180-b-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-180 B StudioDesk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/millenium_sd_180_b_studiodesk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-studio-table-l-wood",
+      "brand": "Thomann",
+      "model": "Studio Table L Wood",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/thomann_studio_table_l_wood.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-combodesk-88-r-base-black",
+      "brand": "Thomann",
+      "model": "ComboDesk 88 R-Base Black",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/thomann_combodesk_88_r_base_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-studio-table-xl-mkii-wood",
+      "brand": "Thomann",
+      "model": "Studio Table XL MKII Wood",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/thomann_studio_table_xl_mkii_wood.htm?type=quickSearch"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-creative-desk-159-oak",
+      "brand": "Thomann",
+      "model": "Creative Desk 159 Oak",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/thomann_creative_desk_159_oak.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sd-120-c-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 C StudioDesk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/millenium_sd_120_c_studiodesk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sd-180-n-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-180 N StudioDesk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/millenium_sd_180_n_studiodesk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sd-120-b-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 B StudioDesk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/millenium_sd_120_b_studiodesk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-headquarter-wood",
+      "brand": "Wavebone",
+      "model": "Headquarter Wood Studio Desk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/wavebone_headquarter_wood.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-space-station-rack-desk",
+      "brand": "Wavebone",
+      "model": "Space Station Rack Desk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/wavebone_space_station_rack_desk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-studio-table-xl-mkii-black",
+      "brand": "Thomann",
+      "model": "Studio Table XL MKII Black",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomannmusic.com/thomann_studio_table_xl_mkii_black.htm?type=quickSearch"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "on-stage-ws7500b",
+      "brand": "On-Stage",
+      "model": "WS7500B",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/on_stage_ws7500b.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zaor-onda-mkii-angled-black",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Black",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zaor_onda_mkii_angled_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sr2012-studiorack",
+      "brand": "Millenium",
+      "model": "SR-2012",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_sr2012_studiorack.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-ir-2022",
+      "brand": "Millenium",
+      "model": "IR-2022",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_ir_2022.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thon-studio-desktop-6u-maple",
+      "brand": "Thon",
+      "model": "Studio Desktop 6U maple",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/thon_studio_desktop_6u_maple.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-steel-box-4",
+      "brand": "Millenium",
+      "model": "Steel Box 4",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_steel_box_4.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-ir-2012",
+      "brand": "Millenium",
+      "model": "IR-2012",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_ir_2012.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-steel-box-2",
+      "brand": "Millenium",
+      "model": "Steel Box 2",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_steel_box_2.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sr-2008",
+      "brand": "Millenium",
+      "model": "SR-2008",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_sr_2008.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-steel-box-3",
+      "brand": "Millenium",
+      "model": "Steel Box 3",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_steel_box_3.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sr2024",
+      "brand": "Millenium",
+      "model": "SR-2024",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_sr2024.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "on-stage-wsr7500b",
+      "brand": "On-Stage",
+      "model": "WSR7500B",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/on_stage_wsr7500b.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sr2018",
+      "brand": "Millenium",
+      "model": "SR-2018",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_sr2018.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-steel-box-6",
+      "brand": "Millenium",
+      "model": "Steel Box 6",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/millenium_steel_box_6.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-fin-rackmount-case",
+      "brand": "Wavebone",
+      "model": "Fin Rackmount Case Wood",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/wavebone_fin_rackmount_case.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "gator-frameworks-elite-10u-rack-brn",
+      "brand": "Gator Frameworks",
+      "model": "Elite 10U Rack BRN",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/gator_frameworks_elite_10u_rack_brn.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "millenium-sd-120-w-studiodesk",
+      "brand": "Millenium",
+      "model": "SD-120 W StudioDesk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-studio-table-l-black",
+      "brand": "Thomann",
+      "model": "Studio Table L Black",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/thomann_studio_table_l_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "thomann-creative-desk-159-black",
+      "brand": "Thomann",
+      "model": "Creative Desk 159 Black",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/thomann_creative_desk_159_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-headquarter-black",
+      "brand": "Wavebone",
+      "model": "Headquarter Black Studio Desk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/wavebone_headquarter_black.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-headquarter-woodgrain",
+      "brand": "Wavebone",
+      "model": "Headquarter Woodgrain Desk",
+      "userRating": {
+        "status": "no_confirmed_rating"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "wavebone-headquarter-white",
+      "brand": "Wavebone",
+      "model": "Headquarter White Studio Desk",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "on-stage-ws7500rb",
+      "brand": "On-Stage",
+      "model": "WS7500RB",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/on_stage_ws7500rb.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "on-stage-ws7500w",
+      "brand": "On-Stage",
+      "model": "WS7500W",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/on_stage_ws7500w.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zaor-onda-mkii-angled-cherry",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Cherry",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zaor_onda_mkii_angled_cherry.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zaor-onda-mkii-angled-oak",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Oak",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.fr/zaor_onda_mkii_angled_oak.htm"
+      },
+      "professionalTests": []
+    },
+    {
+      "id": "zaor-onda-mkii-angled-grey",
+      "brand": "Zaor",
+      "model": "ONDA MKII Angled Grey",
+      "userRating": {
+        "status": "sourced",
+        "source": "https://www.thomann.de/be/zaor_onda_mkii_angled_grey.htm"
+      },
+      "professionalTests": []
+    }
+  ]
+}

@@ -28,5 +28,180 @@
       "title": "Austrian Audio OC818 & OC18",
       "url": "https://www.soundonsound.com/reviews/austrian-audio-oc818-oc18"
     }
+  ],
+  "rme-adi-2-4-pro-se": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "RME ADI-2/4 Pro SE",
+      "url": "https://www.soundonsound.com/reviews/rme-adi-24-pro-se"
+    }
+  ],
+  "audient-asp880": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Audient ASP880",
+      "url": "https://www.soundonsound.com/reviews/audient-asp880"
+    }
+  ],
+  "zoom-livetrak-l6": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Zoom LiveTrak L6",
+      "url": "https://www.soundonsound.com/reviews/zoom-livetrak-l6"
+    }
+  ],
+  "lynx-hilo2": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Lynx Hilo 2",
+      "url": "https://www.soundonsound.com/reviews/lynx-hilo-2"
+    }
+  ],
+  "solid-state-logic-the-bus-plus": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic The Bus+",
+      "url": "https://www.soundonsound.com/reviews/ssl-the-bus-plus"
+    }
+  ],
+  "focal-listen-professional": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Focal Listen Professional review",
+      "url": "https://www.musicradar.com/reviews/focal-listen-professional"
+    }
+  ],
+  "lewitt-pure-tube": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Lewitt Audio Pure Tube",
+      "url": "https://www.soundonsound.com/reviews/lewitt-audio-pure-tube"
+    }
+  ],
+  "ssl-18": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic 18",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-18"
+    }
+  ],
+  "solid-state-logic-six": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic SiX",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-six"
+    }
+  ],
+  "ssl-b-dyn-500": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Solid State Logic B-DYN",
+      "url": "https://www.soundonsound.com/reviews/solid-state-logic-b-dyn"
+    }
+  ],
+  "genelec-8341a": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Genelec The Ones (8341A & 8331A)",
+      "url": "https://www.soundonsound.com/reviews/genelec-ones"
+    }
+  ],
+  "austrian-audio-full-score-one": [
+    {
+      "publisher": "What Hi-Fi?",
+      "title": "Austrian Audio Full Score One review",
+      "url": "https://www.whathifi.com/reviews/austrian-audio-full-score-one"
+    }
+  ],
+  "neumann-kh-310-ii": [
+    {
+      "publisher": "Audiofanzine",
+      "title": "Test des Neumann KH 310 II",
+      "url": "https://fr.audiofanzine.com/enceinte-active/neumann/kh-310-ii/editorial/tests/test-des-neumann-kh-310-ii.html"
+    }
+  ],
+  "tascam-dr-40xp": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Tascam DR-40XP field recorder review",
+      "url": "https://www.musicradar.com/music-tech/recording/tascam-dr-40xp-field-recorder-review"
+    }
+  ],
+  "ssl-umd192": [
+    {
+      "publisher": "Bonedo",
+      "title": "SSL UMD192 im Test",
+      "url": "https://www.bonedo.de/artikel/ssl-umd192-im-test-usb3-audiointerface-fuer-madi-dante/"
+    }
+  ],
+  "placid-audio-carbonphone-ru-80": [
+    {
+      "publisher": "Mix",
+      "title": "Placid Audio Carbonphone RU-80 — Mix mini review",
+      "url": "https://www.mixonline.com/technology/reviews/microphones/placid-audio-carbonphone-ru-80-a-mix-mini-review"
+    }
+  ],
+  "izotope-photon": [
+    {
+      "publisher": "Bonedo",
+      "title": "iZotope Photon Test",
+      "url": "https://www.bonedo.de/artikel/izotope-photon-test/"
+    }
+  ],
+  "bitwig-studio-6": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Bitwig Studio 6 review",
+      "url": "https://www.musicradar.com/music-tech/daws/bitwig-studio-6-review"
+    }
+  ],
+  "reason-studios-reason-14": [
+    {
+      "publisher": "MusicTech",
+      "title": "Reason 14 review",
+      "url": "https://musictech.com/reviews/digital-audio-workstations/reason-14-review/"
+    }
+  ],
+  "oeksound-soothe3": [
+    {
+      "publisher": "MusicTech",
+      "title": "Oeksound soothe3 review",
+      "url": "https://musictech.com/reviews/plug-ins/oeksound-soothe3-review/"
+    }
+  ],
+  "prism-sound-dream-ada-128": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Prism Sound Dream ADA-128",
+      "url": "https://www.soundonsound.com/reviews/prism-sound-dream-ada-128"
+    }
+  ],
+  "lake-people-g103-d-4": [
+    {
+      "publisher": "Recording Magazine",
+      "title": "Lake People G103D4",
+      "url": "https://www.recordingmag.com/resources/featured-reviews/november-2026-lake-people-g103d4/"
+    }
+  ],
+  "apogee-symphony-i-o-mkii-2x6se": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Apogee Symphony I/O MkII 2x6SE",
+      "url": "https://www.soundonsound.com/reviews/apogee-symphony-io-mkii-2x6se"
+    }
+  ],
+  "spl-phonitor-x": [
+    {
+      "publisher": "The Absolute Sound",
+      "title": "SPL Phonitor X Headphone Amplifier",
+      "url": "https://www.theabsolutesound.com/articles/spl-phonitor-x-headphone-amplifier/"
+    }
+  ],
+  "hedd-type-40-main": [
+    {
+      "publisher": "Tape Op",
+      "title": "Type 40 Mains monitor speakers",
+      "url": "https://tapeop.com/reviews/gear/175/type-40-mains-monitor-speakers"
+    }
   ]
 }
