@@ -1,8 +1,8 @@
 import prices from "./material-prices.json";
 export const materialPrice = id => Object.hasOwn(prices,id) ? prices[id] : null;
 export function isPriceStale(price, now = Date.now()) {
-  const observed = Date.parse(price?.checkedAt ?? "");
-  return !Number.isFinite(observed) || now-observed > 30*86400000;
+  const observed = Date.parse(price?.observedAt ?? price?.checkedAt ?? "");
+  return !Number.isFinite(observed) || now-observed > 48*3600000;
 }
 export function displayPrice(price, locale="fr") {
   if (!price || price.amount == null) return null;
