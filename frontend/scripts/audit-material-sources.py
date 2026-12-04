@@ -54,7 +54,7 @@ if __name__=='__main__':
             'rme-adi-2-4-pro-se':'https://musicdelivery.net/fr/products/rme-adi-24-pro-se',
             'nugen-vislm-3':'https://nugenaudio.com/vislm/'
         }
-        targets={id:{**rows[id],'url':url} for id,url in alternatives.items()}
+        targets={id:{**rows[id],'url':url} for id,url in alternatives.items() if id in rows}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         results=list(pool.map(audit,targets.items()))
     pathlib.Path('material-source-audit.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
