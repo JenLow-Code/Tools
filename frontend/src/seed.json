@@ -780,7 +780,9 @@
       "specs": {
         "Conception": "Fermé, dynamique",
         "Impédance": "63 Ω",
-        "Connectique": "Jack 3,5 mm ; adaptateur 6,3 mm ; câble fixe"
+        "Connectique": "Jack 3,5 mm ; adaptateur 6,3 mm ; câble fixe",
+        "Transducteurs": "40 mm, aimants néodyme",
+        "Réponse en fréquence": "10–20 000 Hz"
       },
       "manufacturerUrl": "https://pro.sony/ue_US/products/headphones/mdr-7506",
       "sources": [
@@ -791,6 +793,10 @@
         {
           "label": "MusicRadar — sélection casques studio",
           "url": "https://www.musicradar.com/news/the-best-studio-headphones-top-headphones-for-music-production"
+        },
+        {
+          "label": "Documentation technique officielle — Sony",
+          "url": "https://electronics.sony.com/audio/headphones/all-headphones/p/mdr7506"
         }
       ],
       "image": "/assets/products/sony-mdr7506.jpg",
@@ -1504,7 +1510,14 @@
       "specs": {
         "Type": "Condensateur · capsule 1 pouce",
         "Directivité": "Cardioïde",
-        "Connectique": "XLR 3 broches · 48 V"
+        "Connectique": "XLR 3 broches · 48 V",
+        "Réponse en fréquence": "20–20 000 Hz",
+        "Sensibilité": "27,4 mV/Pa (−31,2 dBV/Pa)",
+        "Bruit propre": "7 dB(A)",
+        "SPL maximal": "140 dB SPL à 0,5 % THD",
+        "Impédance interne": "110 Ω",
+        "Dimensions": "138 × 52 × 36 mm",
+        "Poids": "310 g"
       },
       "manufacturerUrl": "https://www.lewitt-audio.com/microphones/lct-recording/lct-440-pure-",
       "sources": [
@@ -1515,6 +1528,10 @@
         {
           "label": "Sélection vidéo — 8:49",
           "url": "https://www.youtube.com/watch?v=FJFP2bcJuto&t=529s"
+        },
+        {
+          "label": "Documentation technique officielle — LEWITT",
+          "url": "https://www.lewitt-audio.com/fr/microphones/lct-recording/lct-440-pure"
         }
       ],
       "image": "/assets/products/lewitt-lct-440-pure.jpg",
@@ -1597,7 +1614,11 @@
       "specs": {
         "Type": "Dynamique",
         "Directivité": "Cardioïde",
-        "Connectique": "XLR 3 broches"
+        "Connectique": "XLR 3 broches",
+        "Réponse en fréquence": "40–15 000 Hz",
+        "Impédance de sortie": "310 Ω",
+        "Sensibilité": "−56 dBV/Pa (1,6 mV à 1 kHz)",
+        "Poids": "284 g"
       },
       "manufacturerUrl": "https://www.shure.com/en-MEA/insights/faq-whats-the-difference-between-the-sm58-and-the-sm57",
       "sources": [
@@ -1608,6 +1629,10 @@
         {
           "label": "Sélection vidéo — 12:41",
           "url": "https://www.youtube.com/watch?v=FJFP2bcJuto&t=761s"
+        },
+        {
+          "label": "Documentation technique officielle — Shure",
+          "url": "https://www.shure.com/en-US/docs/guide/SM57"
         }
       ],
       "image": "/assets/products/shure-sm57.png",
@@ -1643,7 +1668,11 @@
       "specs": {
         "Type": "Dynamique",
         "Directivité": "Cardioïde",
-        "Connectique": "XLR 3 broches"
+        "Connectique": "XLR 3 broches",
+        "Réponse en fréquence": "50–15 000 Hz",
+        "Impédance de sortie": "300 Ω",
+        "Sensibilité": "−56 dBV/Pa (1,6 mV à 1 kHz)",
+        "Poids": "330 g"
       },
       "manufacturerUrl": "https://www.shure.com/en-US/products/microphones/sm58?variant=SM58-LC",
       "sources": [
@@ -3867,7 +3896,12 @@
       "specs": {
         "Type": "Dynamique",
         "Directivité": "Cardioïde",
-        "Connectique": "XLR"
+        "Connectique": "XLR",
+        "Réponse en fréquence": "50–20 000 Hz",
+        "Impédance de sortie": "150 Ω",
+        "Sensibilité": "−59 dBV/Pa (1,12 mV à 1 kHz)",
+        "Poids": "764 g",
+        "Filtres": "Atténuation des graves et accentuation de présence"
       },
       "manufacturerUrl": "https://www.shure.com/fr-FR/produits/microphones/sm7b",
       "sources": [
@@ -3882,6 +3916,10 @@
         {
           "label": "Source du visuel",
           "url": "https://woodbrass.com/products/shure-sm7b-9415"
+        },
+        {
+          "label": "Documentation technique officielle — Shure",
+          "url": "https://www.shure.com/en-US/docs/guide/SM7b"
         }
       ],
       "image": "/assets/products/shure-sm7b.png",
@@ -6294,8 +6332,10 @@
         "Version H5studio, pas H5 original"
       ],
       "specs": {
-        "Type": "Portable · 16/24 bits ou 32 bits flottants",
-        "Pistes": "4 pistes"
+        "Type": "Portable, enregistrement 16/24 bits fixes ou 32 bits flottants",
+        "Pistes": "4 pistes individuelles + mixage stéréo optionnel (6 pistes au total)",
+        "Résolution": "16/24 bits fixes ou 32 bits flottants",
+        "Interface USB": "4 entrées / 2 sorties"
       },
       "manufacturerUrl": "https://zoomcorp.com/manuals/h5studio-fr/",
       "sources": [
