@@ -1,0 +1,35 @@
+{
+  "focusrite-scarlett-2i2-4th": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2024,
+      "category": "Best Audio Interface",
+      "result": "Winner",
+      "scope": "series",
+      "subject": "Focusrite Scarlett 4th Gen (gamme présentée avant septembre 2023)",
+      "url": "https://www.soundonsound.com/reviews/2024-sos-awards-results"
+    }
+  ],
+  "lewitt-pure-tube": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2024,
+      "category": "Best Microphone",
+      "result": "Winner",
+      "scope": "model",
+      "subject": "Lewitt Audio Pure Tube",
+      "url": "https://www.soundonsound.com/reviews/2024-sos-awards-results"
+    }
+  ],
+  "neumann-kh120-ii": [
+    {
+      "publisher": "Sound On Sound",
+      "year": 2024,
+      "category": "Studio Monitor",
+      "result": "Highly Commended",
+      "scope": "model",
+      "subject": "Neumann KH120 II",
+      "url": "https://www.soundonsound.com/reviews/2024-sos-awards-results"
+    }
+  ]
+}

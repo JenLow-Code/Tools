@@ -6,6 +6,7 @@ import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
 import {merchantOffers} from "./material-price-history.js";
 import MaterialPriceHistory from "./MaterialPriceHistory.jsx";
 import editorial from "./material-editorial.json";
+import awards from "./material-awards.json";
 import {useT} from "./i18n.jsx";
 import "./material-product-detail.css";
 
@@ -19,6 +20,8 @@ function Section({id,title,children}){return <section className="pd-section" ari
 export default function MaterialProductDetail({product,products,locale,onSelect,saved,onSave,onAdd}){
  const {t}=useT();const l=labels[locale]||labels.en;
  const articles=editorial[product.id]||[];
+ const distinctions=awards[product.id]||[];
+ const extra=({fr:["Distinctions éditoriales externes","Aucune distinction sourcée référencée pour ce modèle.","Synthèse de l’essai externe, pas un test JenLow.","Distinction attribuée à la gamme, non au modèle seul."],en:["External editorial awards","No sourced award listed for this model.","External review summary (French), not a JenLow test.","Award for the series, not the individual model."],de:["Externe Auszeichnungen","Keine belegte Auszeichnung erfasst.","Externe Testzusammenfassung (Französisch), kein JenLow-Test.","Auszeichnung für die Serie, nicht das Einzelmodell."],pt:["Distinções editoriais externas","Nenhuma distinção com fonte registada.","Resumo do teste externo (francês), não é um teste JenLow.","Distinção da gama, não do modelo individual."]})[locale]||["External editorial awards","No sourced award listed for this model.","External review summary (French), not a JenLow test.","Award for the series, not the individual model."];
  const offers=merchantOffers(product.id);
  const specs=Object.entries(product.specs||{}).filter(([,v])=>v!==null&&v!==undefined&&v!=="");
  const sources=[...(product.sources||[])];
@@ -42,9 +45,10 @@ export default function MaterialProductDetail({product,products,locale,onSelect,
    </Section>
    <div className="pd-side-sections">
     <Section id="pd-history" title={l.history}><MaterialPriceHistory id={product.id} locale={locale}/></Section>
-    <Section id="pd-editorial" title={l.reviews}>{articles.length?<ul className="pd-links">{articles.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noopener noreferrer">{a.title} <ArrowUpRight size={14}/></a><small>{a.publisher}{a.published?" · "+a.published:""}</small></li>)}</ul>:<p className="pd-muted">{l.reviewsEmpty}</p>}</Section>
+    <Section id="pd-editorial" title={l.reviews}>{articles.length?<ul className="pd-links">{articles.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noopener noreferrer">{a.title} <ArrowUpRight size={14}/></a><small>{a.publisher}{a.author?" · "+a.author:""}{a.published?" · "+a.published:""}</small>{a.summaryFr&&<div className="pd-editorial-summary" lang="fr"><p>{a.summaryFr}</p><small lang={locale}>{extra[2]}</small></div>}</li>)}</ul>:<p className="pd-muted">{l.reviewsEmpty}</p>}</Section>
    </div>
   </div>
+  <Section id="pd-awards" title={extra[0]}>{distinctions.length?<ul className="pd-links pd-award-list">{distinctions.map(a=><li key={a.url+a.category}><a href={a.url} target="_blank" rel="noopener noreferrer">{a.publisher} · {a.year} — {a.result} · {a.category} <ArrowUpRight size={14}/></a><small>{a.subject}</small>{a.scope==="series"&&<p className="pd-muted">{extra[3]}</p>}</li>)}</ul>:<p className="pd-muted">{extra[1]}</p>}</Section>
   <Section id="pd-specifications" title={l.specs}>{specs.length?<dl className="pd-spec-table">{specs.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{String(v)}</dd></div>)}</dl>:<p className="pd-muted">{l.specEmpty}</p>}</Section>
   <Section id="pd-documentation" title={l.sources}>{sources.length?<ul className="pd-links pd-source-links">{sources.map((s,i)=><li key={s.url+"-"+i}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label} <ArrowUpRight size={14}/></a></li>)}</ul>:<p className="pd-muted">{l.sourceEmpty}</p>}<p className="pd-muted pd-source-note">{l.sourceNote}</p></Section>
  </div>;

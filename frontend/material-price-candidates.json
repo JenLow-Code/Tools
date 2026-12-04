@@ -1558,6 +1558,13 @@
       "title": "Focal Alpha 50 Evo",
       "unit": "single",
       "approvedConfiguration": true
+    },
+    {
+      "url": "https://www.sonovente.com/focal-alpha-50-evo-p76158.html",
+      "title": "Focal Alpha 50 Evo (la pièce)",
+      "unit": "single",
+      "origin": "manual_research",
+      "approvedConfiguration": false
     }
   ],
   "focal-alpha-65-evo": [
@@ -1590,6 +1597,13 @@
       "title": "Focal Alpha 80 Evo",
       "unit": "single",
       "approvedConfiguration": false
+    },
+    {
+      "url": "https://www.sonovente.com/focal-alpha-80-evo-la-piece-p81383.html",
+      "title": "Focal Alpha 80 Evo (la pièce)",
+      "unit": "single",
+      "origin": "manual_research",
+      "approvedConfiguration": false
     }
   ],
   "focal-alpha-twin-evo": [
@@ -1615,6 +1629,13 @@
       "title": "Focal Sub One",
       "unit": "single",
       "approvedConfiguration": true
+    },
+    {
+      "url": "https://www.sonovente.com/focal-sub-one-p81389.html",
+      "title": "Focal Sub One",
+      "unit": "single",
+      "origin": "manual_research",
+      "approvedConfiguration": false
     }
   ]
 }

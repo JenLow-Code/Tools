@@ -208,7 +208,12 @@
     {
       "publisher": "Sound On Sound",
       "title": "Focal Alpha 65 Evo",
-      "url": "https://www.soundonsound.com/reviews/focal-alpha-65-evo"
+      "url": "https://www.soundonsound.com/reviews/focal-alpha-65-evo",
+      "published": "2021-09",
+      "author": "Hugh Robjohns",
+      "summaryFr": "L’auteur apprécie la maîtrise du grave, la précision du médium et la stabilité de l’image stéréo. Il regrette l’interrupteur arrière et l’absence de réglage variable de sensibilité.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
     }
   ],
   "focal-alpha-80-evo": [
@@ -223,6 +228,16 @@
       "publisher": "MusicTech",
       "title": "Focal Alpha Twin Evo and Sub One review",
       "url": "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+    },
+    {
+      "publisher": "Sound On Sound",
+      "title": "Focal Alpha Twin Evo",
+      "url": "https://www.soundonsound.com/reviews/focal-alpha-twin-evo",
+      "published": "2022-07",
+      "author": "Phil Ward",
+      "summaryFr": "L’essai souligne le rapport prestation-prix et rappelle que le modèle doit être installé horizontalement, avec suffisamment de place sur le support.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
     }
   ],
   "focal-sub-one": [
@@ -230,6 +245,108 @@
       "publisher": "MusicTech",
       "title": "Focal Alpha Twin Evo and Sub One review",
       "url": "https://musictech.com/reviews/studio-recording-gear/focal-alpha-twin-evo-and-sub-one-review/"
+    }
+  ],
+  "focal-twin6-st6": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Focal ST6 Twin6",
+      "url": "https://www.soundonsound.com/reviews/focal-st6-twin6",
+      "published": "2022-10",
+      "author": "Phil Ward",
+      "summaryFr": "L’essayeur relève un équilibre tonal neutre, un médium lisible et un grave étendu et dynamique. Il émet des réserves sur l’utilité du mode Focus et la dispersion asymétrique.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "focusrite-scarlett-2i2-4th": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Focusrite Scarlett 4th Gen",
+      "url": "https://www.soundonsound.com/reviews/focusrite-scarlett-4th-gen",
+      "published": "2023-10",
+      "author": "Sam Inglis",
+      "summaryFr": "L’essai des petites Scarlett de quatrième génération souligne le fonctionnement convaincant du gain automatique et l’intérêt du mode Air, dont l’auteur souhaiterait pouvoir doser l’intensité.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "focusrite-scarlett-18i20-4th": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Focusrite Scarlett 18i20 4th Gen",
+      "url": "https://www.soundonsound.com/reviews/focusrite-scarlett-18i20-4th-gen",
+      "published": "2025-01",
+      "author": "Sam Inglis",
+      "summaryFr": "L’auteur apprécie la qualité audio, le routage simplifié et l’application de contrôle. Il signale les limites des fonctions de monitoring et du temporisateur de gain automatique.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "audient-id4-mkii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Audient iD4 & iD14 MkII",
+      "url": "https://www.soundonsound.com/reviews/audient-id4-id14-mkii",
+      "published": "2021-06",
+      "author": "Robin Vincent",
+      "summaryFr": "L’auteur apprécie la construction et le rendu audio. Il juge l’iD4 bien adaptée au chant avec guitare, mais limitée par l’impossibilité d’enregistrer un signal ligne stéréo.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "audient-id14-mkii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Audient iD4 & iD14 MkII",
+      "url": "https://www.soundonsound.com/reviews/audient-id4-id14-mkii",
+      "published": "2021-06",
+      "author": "Robin Vincent",
+      "summaryFr": "L’essai apprécie le rendu audio et la construction, ainsi que la connectique et les fonctions de monitoring plus polyvalentes de l’iD14 MkII.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "motu-m4": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "MOTU M4 & M2",
+      "url": "https://www.soundonsound.com/reviews/motu-m4-m2",
+      "summaryFr": "L’essai décrit notamment la possibilité d’écouter directement une entrée tout en traitant une autre entrée via un logiciel.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "rme-babyface-pro-fs": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "RME Babyface Pro FS",
+      "url": "https://www.soundonsound.com/reviews/rme-babyface-pro-fs",
+      "published": "2020-04",
+      "summaryFr": "L’auteur souligne la transparence et la clarté du rendu sonore.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "adam-audio-a7v": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "ADAM Audio A7V",
+      "url": "https://www.soundonsound.com/reviews/adam-audio-a7v",
+      "published": "2023-03",
+      "summaryFr": "L’essai décrit les réglages de correction et de voicing via A Control. L’auteur regrette la position arrière de l’interrupteur et du réglage de sensibilité dans son espace de travail.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
+    }
+  ],
+  "neumann-kh120-ii": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Neumann KH120 II",
+      "url": "https://www.soundonsound.com/reviews/neumann-kh120-ii",
+      "summaryFr": "L’auteur souligne la maîtrise de la conception électroacoustique appliquée au monitoring de proximité, en évoquant d’autres références de cette catégorie.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract"
     }
   ]
 }

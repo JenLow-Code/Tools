@@ -56,3 +56,7 @@
 .product-modal .pd-history-rows{display:grid;gap:8px;margin-top:12px}
 .product-modal .pd-history-rows>div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;font-size:12px;padding:8px 0;border-top:1px solid #dce5eb}
 .product-modal .pd-history-rows a{color:#2f6c9a}
+
+.product-modal .pd-editorial-summary{background:#f7f9fa;border-left:2px solid #6c93b0;padding:12px 14px;display:grid;gap:8px}
+.product-modal .pd-editorial-summary p{margin:0;color:#354b5b;font-size:13px;line-height:1.65}
+.product-modal .pd-award-list li{border:1px solid #dce5eb;padding:14px;background:#f7f9fa}
