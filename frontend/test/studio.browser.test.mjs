@@ -1,3 +1,4 @@
+import {groupMaterialFinishes} from '../src/material-finishes.js';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
@@ -250,27 +251,58 @@ try{
     await section.waitFor();
     const expected=materialSeed.products.filter(p=>p.category===category);
     assert.equal(await sections.count(),1,'only selected category displayed');
-    assert.deepEqual((await section.locator('.product-photo img').evaluateAll(imgs=>imgs.map(im=>new URL(im.src).pathname))).sort(),expected.map(p=>p.materialImage).sort());
-    assert.equal(await section.locator('.material-category-count').textContent(),String(expected.length));
+    const groups=groupMaterialFinishes(expected);
+    assert.equal(await section.locator('.material-category-count').textContent(),String(groups.length));
     const priceRows=section.locator('.product-card .material-price');
-    assert.equal(await priceRows.count(),expected.length);
-    const renderedOffers=await section.locator('.product-card').evaluateAll(cards=>cards.map(card=>({
-      image:new URL(card.querySelector('.product-photo img').src).pathname,
-      status:card.querySelector('.material-price').dataset.priceStatus,
-      amount:card.querySelector('.material-price-value strong').textContent,
-      url:card.querySelector('.material-buy-link').href
-    })));
-    for(const p of expected){
-      const offer=reviewedPrices[p.id], rendered=renderedOffers.find(x=>x.image===p.materialImage);
-      assert.ok(rendered,p.id);
-      assert.equal(rendered.status,offer.status,p.id);
-      assert.equal(rendered.url,new URL(offer.url).href,p.id);
-      const amount=offer.status==='unverified'?'Prix non confirmé':offer.status==='free'?'Gratuit':new Intl.NumberFormat('fr',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2}).format(offer.amount);
-      assert.equal(rendered.amount.replace(/\s/g,' '),amount.replace(/\s/g,' '),p.id);
+    assert.equal(await priceRows.count(),groups.length);
+    for(const group of groups){
+      const card=section.locator('.product-card[data-model-id="'+group.id+'"]');
+      assert.equal(await card.count(),1);
+      if(group.family)assert.equal(await card.locator('.material-finish-swatch').count(),group.products.length);
+      for(const p of group.products){
+        if(group.family)await card.locator('[data-variant-id="'+p.id+'"]').click();
+        assert.equal(await card.getAttribute('data-product-id'),p.id);
+        const rendered=await card.evaluate(card=>({
+          image:new URL(card.querySelector('.product-photo img').src).pathname,
+          status:card.querySelector('.material-price').dataset.priceStatus,
+          amount:card.querySelector('.material-price-value strong').textContent,
+          url:card.querySelector('.material-buy-link').href
+        }));
+        const offer=reviewedPrices[p.id];
+        assert.equal(rendered.image,p.materialImage,p.id);
+        assert.equal(rendered.status,offer.status,p.id);
+        assert.equal(rendered.url,new URL(offer.url).href,p.id);
+        const amount=offer.status==='unverified'?'Prix non confirmé':offer.status==='free'?'Gratuit':new Intl.NumberFormat('fr',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2}).format(offer.amount);
+        assert.equal(rendered.amount.replace(/\s/g,' '),amount.replace(/\s/g,' '),p.id);
+        observed++;
+        if(offer.status==='unverified')unverified++;
+        if(offer.status==='free')free++;
+        await card.locator('.product-photo img').evaluate(async im=>{im.loading='eager';await im.decode();});
+      }
     }
-    observed+=await priceRows.count();
-    unverified+=await section.locator('.material-price[data-price-status="unverified"]').count();
-    free+=await section.locator('.material-price[data-price-status="free"]').count();
+    if(category==='mobilier'){
+      assert.equal(groups.length,24);
+      const card=section.locator('[data-model-id="millenium-sd-180"]');
+      const natural='millenium-sd-180-n-studiodesk',black='millenium-sd-180-b-studiodesk';
+      await card.locator('[data-variant-id="'+natural+'"]').click();
+      await card.locator('.product-photo').click();
+      assert.equal(await accountPage.locator('.pd-media img').getAttribute('src'),'/assets/material-normalized/'+natural+'.webp');
+      await accountPage.locator('.pd-body [data-variant-id="'+black+'"]').click();
+      assert.equal(await accountPage.locator('.pd-media img').getAttribute('src'),'/assets/material-normalized/'+black+'.webp');
+      assert.equal(await accountPage.locator('.pd-body .material-buy-link').getAttribute('href'),reviewedPrices[black].url);
+      await accountPage.locator('.modal-head button').click();
+      assert.equal(await card.getAttribute('data-product-id'),black);
+      await card.locator('.compare-pick').click();
+      assert.equal(await card.locator('.compare-pick').getAttribute('aria-pressed'),'true');
+      await card.locator('[data-variant-id="'+natural+'"]').click();
+      assert.equal(await card.locator('.compare-pick').getAttribute('aria-pressed'),'false');
+      await card.locator('[data-variant-id="'+black+'"]').click();
+      await card.locator('.compare-pick').click();
+      await card.locator('[data-variant-id="'+natural+'"]').click();
+      await card.locator('button[aria-label="Wishlist SD-180 N StudioDesk"]').click();
+      assert.ok(await accountPage.evaluate(()=>JSON.parse(localStorage.getItem('jenlow-tools-front-v1:fixture-account:fixture-profile')||'{}').wishlist.includes('millenium-sd-180-n-studiodesk')));
+      await card.locator('button[aria-label="Wishlist SD-180 N StudioDesk"]').click();
+    }
     const priceLinks=await priceRows.locator('.material-buy-link').evaluateAll(links=>links.map(a=>({href:a.href,target:a.target,rel:a.rel,text:a.textContent})));
     assert.ok(priceLinks.every(a=>a.href.startsWith('https://')&&a.target==='_blank'&&a.rel.includes('noopener')&&a.text.includes('Où acheter')));
     const images=await section.locator('.product-photo img').evaluateAll(async imgs=>{
