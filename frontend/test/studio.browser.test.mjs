@@ -134,9 +134,30 @@ try{
   assert.equal(await accountPage.locator('.page-equipment .page-hero h1').count(),1);
   assert.equal(await accountPage.locator('.page-equipment .page-hero h1').innerText(),'Explorez le matériel.\nÉquipez votre studio.');
   assert.equal(await accountPage.locator('#equipment-list.material-category-home').count(),1);
+  const strip=accountPage.locator('.material-brand-strip');
+  assert.equal(await strip.count(),1);
+  assert.equal(await strip.evaluate(el=>el.previousElementSibling.classList.contains('page-hero')),true);
+  const expectedBrands=[...new Set(materialSeed.products.flatMap(p=>p.brand.split(/\s*\/\s*/)).map(b=>/^hedd(?: audio)?$/i.test(b)?'HEDD Audio':b))].sort(new Intl.Collator('fr',{sensitivity:'base',numeric:true}).compare);
+  const actualBrands=await strip.locator('.material-brand-group:not([aria-hidden]) li').allTextContents();
+  assert.deepEqual(actualBrands,expectedBrands);
+  assert.deepEqual(await strip.locator('.material-brand-group[aria-hidden] li').allTextContents(),actualBrands);
+  const motion=await strip.locator('.material-brand-track').evaluate(el=>el.getAnimations()[0].effect.getKeyframes().map(k=>k.transform));
+  assert.deepEqual(motion,['translateX(0px)','translateX(-50%)']);
+  await strip.getByRole('button',{name:'Mettre le défilement en pause'}).click();
+  assert.equal(await strip.locator('.material-brand-track').evaluate(el=>getComputedStyle(el).animationPlayState),'paused');
+  await strip.getByRole('button',{name:'Reprendre le défilement'}).click();
+  assert.equal(await strip.getAttribute('data-paused'),'false');
+  await accountPage.emulateMedia({reducedMotion:'reduce'});
+  assert.equal(await strip.locator('.material-brand-track').evaluate(el=>getComputedStyle(el).animationName),'none');
+  assert.equal(await strip.locator('.material-brand-group[aria-hidden]').isVisible(),false);
+  await accountPage.emulateMedia({reducedMotion:'no-preference'});
+
   assert.equal(await accountPage.locator('.page-hero-art.art-mic').evaluate(el=>getComputedStyle(el).backgroundSize),'cover','preserve original full-width hero');
   for(const [width,columns,minPhoto] of [[1920,3,160],[1280,3,112],[900,2,128],[390,1,116]]){
     await accountPage.setViewportSize({width,height:1000});
+    const tickerLayout=await strip.evaluate(el=>({width:el.getBoundingClientRect().width,parent:el.parentElement.getBoundingClientRect().width,overflow:document.documentElement.scrollWidth>window.innerWidth+1}));
+    assert.ok(Math.abs(tickerLayout.width-tickerLayout.parent)<2,'brand strip spans the hero width');
+    assert.equal(tickerLayout.overflow,false,'ticker does not create page overflow');
     const layout=await accountPage.locator('.material-category-directory').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,width:el.clientWidth,photo:el.querySelector('img').getBoundingClientRect().width,overflow:el.scrollWidth>el.clientWidth+1}));
     assert.equal(layout.columns,columns,`category grid at ${width}px`);
     assert.ok(layout.photo>=minPhoto,`larger category photo at ${width}px`);
