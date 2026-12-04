@@ -2099,10 +2099,9 @@
         "Aural ID et ses conditions de compatibilité sont à vérifier séparément"
       ],
       "specs": {
-        "Architecture": "Contrôleur 9320A + casque 8550A",
-        "Haut-parleur": "Casque de référence",
-        "Connexions": "USB · analogique · AES/EBU via 9320A",
-        "Conditionnement": "Système PRM · contenu à confirmer auprès du revendeur"
+        "Architecture": "9320A Reference Controller + casque 8550A calibré en usine",
+        "Connexions": "USB, analogique, AES/EBU via 9320A",
+        "Conditionnement": "Système PRM : 9320A et 8550A ; accessoires selon offre"
       },
       "manufacturerUrl": "https://www.genelec.com/unio",
       "sources": [
@@ -2113,6 +2112,10 @@
         {
           "label": "Genelec — distribution PRM",
           "url": "https://support.genelec.com/hc/en-us/articles/26520326220178-Where-can-I-purchase-the-Genelec-UNIO-PRM-system"
+        },
+        {
+          "label": "Genelec — composition du système PRM",
+          "url": "https://support.genelec.com/hc/en-us/articles/26488869028114-What-is-the-Genelec-UNIO-Personal-Reference-Monitoring-System"
         }
       ],
       "image": "/assets/products/genelec-unio-prm.jpg",
@@ -2340,9 +2343,13 @@
       "sub": "Ouverts",
       "description": "Casque ouvert de studio avec transducteurs de 40 mm pour le mixage et le mastering.",
       "specs": {
-        "Conception": "Ouvert, circumaural",
+        "Conception": "Dynamique, ouvert, circumaural",
         "Impédance": "150 Ω",
-        "Transducteurs": "40 mm, membrane PEN revêtue de titane"
+        "Transducteurs": "40 mm PEN revêtu de titane",
+        "Réponse en fréquence": "9 Hz – 40 kHz (−3 dB)",
+        "Sensibilité": "102 dB SPL à 1 V RMS, 1 kHz",
+        "Poids": "300 g hors câble",
+        "Connexion": "Jack 3,5 mm / adaptateur 6,3 mm ; connexion symétrique possible"
       },
       "usage": "Mixage et mastering au casque",
       "strengths": [
@@ -2358,6 +2365,10 @@
         {
           "label": "Documentation et annonce du fabricant",
           "url": "https://www.adam-audio.com/en/news/industry/introducing-the-h715-reference/"
+        },
+        {
+          "label": "ADAM Audio — caractéristiques techniques H715 Reference",
+          "url": "https://www.adam-audio.com/fr/casques/h715-reference/"
         }
       ],
       "checkedAt": "2026-10-27",
@@ -2628,8 +2639,11 @@
       "sub": "Utilitaires",
       "description": "Logiciel de gestion et de calibration des systèmes ADAM compatibles.",
       "specs": {
-        "Type": "Contrôle et calibration",
-        "Compatibilité": "A Series et Sub PRO en réseau"
+        "Type": "Gestion des appareils et calibration",
+        "Compatibilité": "A Series et Sub PRO compatibles en réseau",
+        "Configuration": "Stéréo, stéréo avec deux caissons, immersif jusqu’à 9.1.6",
+        "Calibration": "Réglage manuel, import SoundID Reference sur appareils compatibles",
+        "Traitement": "Correction appliquée au DSP des enceintes"
       },
       "usage": "Ajustement de l’écoute",
       "strengths": [
@@ -2645,6 +2659,10 @@
         {
           "label": "Documentation et annonce du fabricant",
           "url": "https://www.adam-audio.com/en/news/industry/introducing-the-sub8-pro-and-sub10-pro/"
+        },
+        {
+          "label": "ADAM Audio — fonctions et configurations ADAM Control",
+          "url": "https://www.adam-audio.com/en/technology/adam-control-remote-software/"
         }
       ],
       "checkedAt": "2026-10-27",
@@ -3068,8 +3086,13 @@
       "usage": "Contrôle du loudness, des stems et des livrables audio",
       "specs": {
         "Formats": "AAX, VST3, AU et AudioSuite · 64 bits",
-        "Système": "macOS 11 ou Windows 10 minimum selon NUGEN",
-        "Mesures": "Loudness et True Peak · historique ReMEM"
+        "Système": "macOS 11 ou Windows 10 minimum selon NUGEN (pré requis à confirmer sur version installée)",
+        "Mesures": "Loudness, True Peak, LDR (ratio loudness/dialogue)",
+        "Historique ReMEM": "Jusqu’à 24 h, synchronisé au timecode du logiciel hôte",
+        "Suivi": "Plusieurs stems dans un même affichage",
+        "Formats immersifs": "Jusqu’à 9.1.6",
+        "Rapports": "Export QC, notes horodatées",
+        "Normes": "ITU-R BS.1770, EBU R128 dont supplément 4, ATSC A/85 dont 2026-07"
       },
       "strengths": [
         "Vue commune de plusieurs stems et notes horodatées selon NUGEN",
@@ -7677,13 +7700,15 @@
       ],
       "limitations": [
         "Licence Producer Edition distincte des autres éditions",
-        "Prix TTC français non confirmé"
+        "Les tarifs relevés peuvent être promotionnels ; vérifier le prix actuel."
       ],
       "specs": {
-        "Version": "2026",
+        "Version": "2026 (26)",
         "Édition": "Producer",
         "Plateformes": "Windows / macOS",
-        "Type": "STAN"
+        "Type": "STAN",
+        "Licence": "Perpétuelle, mises à jour gratuites de l’édition",
+        "Enregistrement": "Audio et MIDI ; clips audio ; séparation de stems"
       },
       "manufacturerUrl": "https://www.image-line.com/fl-studio/editions/producer-edition",
       "sources": [
@@ -9672,7 +9697,11 @@
         "Clavier": "Jusqu’à 88 touches",
         "Rack": "3 × 3 U, 19 pouces",
         "Réglage tablette": "6 positions",
-        "Finition": "Bois clair"
+        "Finition": "Grain de bois clair",
+        "Dimensions (L × H × P)": "158,7 × 75 × 80 cm (hauteur du plateau)",
+        "Poids assemblé": "Environ 73,3 kg",
+        "Tablette clavier": "135–145 cm de largeur selon fiche revendeur",
+        "Montage": "Kit à monter ; support de câbles en option"
       },
       "usage": "Aménagement d’un espace de production ou d’enregistrement.",
       "strengths": [
