@@ -641,7 +641,7 @@ h1,h2,h3{letter-spacing:-.047em}
 .page-hero,.page-hero.is-short,.news-carousel{
  box-sizing:border-box;height:var(--section-hero-h);min-height:var(--section-hero-h);max-height:var(--section-hero-h);
 }
-.page-hero:not(.news-carousel){padding:clamp(28px,8vh,80px) var(--section-hero-x) clamp(36px,13.6vh,136px)}
+.page-hero:not(.news-carousel){padding:min(80px,8vh,calc(var(--section-hero-h) * .15)) var(--section-hero-x) min(136px,13.6vh,calc(var(--section-hero-h) * .25))}
 .page-hero.is-short{padding:clamp(18px,4vh,40px) var(--section-hero-x) 78px}
 .page-hero-copy{min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7d3e577 transparent}
 .page-hero.is-short h1{font-size:clamp(34px,min(5.4vw,8vh),76px);margin:12px 0 14px}
