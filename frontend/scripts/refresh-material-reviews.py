@@ -1,5 +1,5 @@
 """Refresh exact product aggregate ratings on permitted public merchant pages.
-Historical observations retained for audit only; failed direct observations archived in audit. No review text stored.
+Retain sourced observations if refresh is unavailable; explicitly withdrawn pages require review. No review text stored.
 Writes a candidate snapshot for review; never modifies the production branch.
 """
 import json, pathlib, re, time, unicodedata, datetime, urllib.robotparser, os
@@ -8,7 +8,7 @@ import requests
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 UA="JenLowToolsReviewResearch/1.0 (+https://jenlow.net)"
-HOSTS={"www.thomann.fr":"Thomann","www.thomann.de":"Thomann","woodbrass.com":"Woodbrass","www.woodbrass.com":"Woodbrass","soundium.fr":"Soundium","www.soundium.fr":"Soundium"}
+HOSTS={"www.thomann.fr":"Thomann","www.thomann.de":"Thomann","woodbrass.com":"Woodbrass","www.woodbrass.com":"Woodbrass","soundium.fr":"Soundium","www.soundium.fr":"Soundium","www.sonovente.com":"SonoVente","www.gear4music.fr":"Gear4music","www.gear4music.com":"Gear4music","www.sweetwater.com":"Sweetwater"}
 session=requests.Session()
 session.headers.update({"User-Agent":UA,"Accept-Language":"fr-FR,fr;q=0.9"})
 robots={}; blocked=set(); last={}
@@ -97,7 +97,7 @@ def main():
             result[id]=verified
         elif previous and previous.get("method")=="direct":
             audit[id]["previousObservation"]=previous
-            result.pop(id,None)
+            # Retain the previous observation and its original date; do not erase on connectivity failure.
     print("DIRECT VERIFIED",sum(v.get("status")=="rating_found" for v in audit.values()),"/",len(seed),"AUDITED",len(audit),flush=True)
     (ROOT/"src/material-reviews.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"material-review-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")

@@ -1,0 +1,32 @@
+{
+  "hedd-type07-mk2": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "HEDD Type 07 Mk2",
+      "url": "https://www.soundonsound.com/reviews/hedd-type-07-mk2",
+      "published": "2021-10"
+    }
+  ],
+  "arturia-audiofuse-16rig": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Arturia AudioFuse 16Rig",
+      "url": "https://www.soundonsound.com/reviews/arturia-audiofuse-16rig",
+      "published": "2023-12"
+    }
+  ],
+  "hedd-heddphone-d1": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "HEDD Audio HEDDphone D1",
+      "url": "https://www.soundonsound.com/reviews/hedd-audio-heddphone-d1"
+    }
+  ],
+  "austrian-audio-oc818": [
+    {
+      "publisher": "Sound On Sound",
+      "title": "Austrian Audio OC818 & OC18",
+      "url": "https://www.soundonsound.com/reviews/austrian-audio-oc818-oc18"
+    }
+  ]
+}
