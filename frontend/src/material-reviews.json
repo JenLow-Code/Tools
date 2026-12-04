@@ -1206,5 +1206,45 @@
     "method": "indexed",
     "snapshotAgeMonths": 2,
     "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 91 customer ratings."
+  },
+  "audio-technica-at4040": {
+    "rating": 4.7,
+    "count": 116,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/audiotechnica_at4040.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 116 customer ratings."
+  },
+  "neumann-tlm-102": {
+    "rating": 4.8,
+    "count": 105,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/neumann_tlm_102_bk.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 105 customer ratings."
+  },
+  "electro-voice-re20": {
+    "rating": 4.9,
+    "count": 275,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ev_re20_microphone.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 275 customer ratings."
+  },
+  "royer-r-121": {
+    "rating": 5,
+    "count": 42,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/de/royer_labs_r121.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 5/5 from 42 customer ratings."
   }
 }
