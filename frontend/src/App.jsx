@@ -6,6 +6,7 @@ import {
   ShoppingBag, SlidersHorizontal, Sparkles, Trash2, X
 } from "lucide-react";
 import PageHero from "./PageHero.jsx";
+import MaterialBrandStrip from "./MaterialBrandStrip.jsx";
 import {useToolsIdentity} from "./identity.jsx";
 import {LoginPage} from "./LoginPage.jsx";
 import {isToolsAuthEntry,protectedDestination} from "./auth-route.js";
@@ -255,6 +256,7 @@ function ProtectedTools({identity,destination}) {
 
         {page==="equipment"&&<div className="page-equipment">
           <PageHero title={t("Explore the gear.")} accent={t("Equip your studio.")} variant="mic"/>
+          <MaterialBrandStrip products={materialProducts} locale={locale}/>
           {exploreTab==="browse"&&exploreCategory==="all"&&<section id="equipment-list" className="material-category-home" aria-labelledby="material-home-heading">
             <h2 id="material-home-heading">{fl("Our categories","Nos catégories")}</h2>
             <div className="material-category-directory">{productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}</div>
