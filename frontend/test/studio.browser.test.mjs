@@ -127,7 +127,7 @@ try{
   });
   assert.equal(logo.width,256);assert.equal(logo.height,256);
   assert.equal(logo.corner,0);assert.ok(logo.transparent>20000&&logo.opaque>1000);
-  const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"];
+  const categoryOrder=["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion","mobilier"];
   const entries=accountPage.locator('.material-category-entry');
   await entries.first().waitFor();
   assert.equal(await accountPage.locator('.page-equipment .hero-kicker, .page-equipment .page-hero-copy p, .page-equipment .premium-hero-foot, .page-equipment .explore-tabs').count(),0,'equipment landing contains no redundant hero labels or tabs');
@@ -184,7 +184,9 @@ try{
   const waitCompact=()=>accountPage.waitForFunction(()=>{
     const home=document.querySelector('.material-category-home');
     const value=parseFloat(home.style.getPropertyValue('--material-directory-compact'));
-    return Number.isFinite(value)&&Math.abs(new DOMMatrix(getComputedStyle(home.querySelector('.material-category-directory')).transform).a-value)<.002;
+    const grid=home.querySelector('.material-category-directory');
+    const expected=innerWidth<=600 ? .9 : innerWidth<=1150 ? .78 : Math.max(.02,Math.min(.40,document.documentElement.clientWidth*.28/grid.offsetWidth,Math.max(0,innerHeight-grid.getBoundingClientRect().top-scrollY-8)/grid.offsetHeight));
+    return scrollY<1&&Number.isFinite(value)&&Math.abs(value-expected)<.0001&&Math.abs(new DOMMatrix(getComputedStyle(grid).transform).a-value)<.002;
   });
   for(const [width,height] of [[2560,1280],[1920,1080],[1440,1000],[1280,800]]){
     await accountPage.setViewportSize({width,height});
@@ -198,10 +200,10 @@ try{
       const box=el.getBoundingClientRect();
       return {count:el.children.length,width:box.width,bottom:box.bottom,center:(box.left+box.right)/2,viewport:document.documentElement.clientWidth,scale:new DOMMatrix(getComputedStyle(el).transform).a};
     });
-    assert.equal(overview.count,10);
+    assert.equal(overview.count,categoryOrder.length);
     assert.ok(overview.width<=overview.viewport*.28+1,JSON.stringify({width,height,...overview}));
     assert.ok(Math.abs(overview.center-overview.viewport/2)<2,'centered first-screen overview');
-    assert.ok(overview.bottom<=height+1,'all ten categories fit before scrolling');
+    assert.ok(overview.bottom<=height+1,'all eleven categories fit before scrolling');
     assert.ok(overview.scale<=.4);
   }
   await accountPage.setViewportSize({width:1440,height:1000});
@@ -211,7 +213,14 @@ try{
   const compactWidth=await accountPage.locator('.material-category-entry').first().evaluate(el=>el.getBoundingClientRect().width);
   const end=await accountPage.evaluate(()=>Math.max(1,Math.min(document.scrollingElement.scrollHeight-innerHeight,document.querySelector('.material-category-home').getBoundingClientRect().top+scrollY-innerHeight*.32)));
   await accountPage.evaluate(y=>window.scrollTo({top:y,behavior:'instant'}),end/2);
-  await waitScale((1+compact)/2);
+  await accountPage.waitForFunction(()=>{
+    const home=document.querySelector('.material-category-home');
+    const grid=home.querySelector('.material-category-directory');
+    const c=parseFloat(home.style.getPropertyValue('--material-directory-compact'));
+    const end=Math.max(1,Math.min(document.scrollingElement.scrollHeight-innerHeight,home.getBoundingClientRect().top+scrollY-innerHeight*.32));
+    const p=Math.max(0,Math.min(1,scrollY/end));
+    return p>.35&&p<.65&&Math.abs(new DOMMatrix(getComputedStyle(grid).transform).a-(c+(1-c)*p*p*(3-2*p)))<.002;
+  });
   assert.ok(await getScale()>compact&&await getScale()<1);
   await accountPage.evaluate(y=>window.scrollTo({top:Math.ceil(y),behavior:'instant'}),end);
   await waitScale(1);

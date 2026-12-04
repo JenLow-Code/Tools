@@ -26,9 +26,9 @@ test('unapproved seed rows do not enter the material catalogue',()=>{
  assert.deepEqual(approvedMaterialCatalogue([{id:'new-product',brand:'X',model:'Y',image:'/old.jpg'}]),[]);
 });
 
-test('Material taxonomy contains exactly ten sections in the requested order and covers every approved product once',()=>{
+test('Material taxonomy contains exactly eleven sections in the requested order and covers every approved product once',()=>{
  const categories=orderedMaterialCategories([...seed.categories].reverse());
- assert.deepEqual(categories.map(c=>c.id),["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion"]);
+ assert.deepEqual(categories.map(c=>c.id),["interfaces","casques","monitoring","microphones","traitement","logiciels","midi","enregistreurs","consoles","conversion","mobilier"]);
  const groups=groupMaterialProducts(categories,approvedMaterialCatalogue(seed.products));
  assert.deepEqual(groups.map(g=>g.category.id),MATERIAL_CATEGORY_ORDER);
  const ids=groups.flatMap(g=>g.products.map(p=>p.id));

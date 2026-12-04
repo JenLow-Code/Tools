@@ -1,11 +1,11 @@
 // The editorial seed is the approved publication registry. Live rows may enrich
 // known products, but cannot override the approved image or publish unreviewed IDs.
 const key = value => String(value ?? "").trim().toLowerCase();
-// Material is deliberately a ten-category editorial taxonomy, independent of
+// Material is deliberately a curated editorial taxonomy, independent of
 // the broader Studio / Market categories and of the live API's ordering.
 export const MATERIAL_CATEGORY_ORDER = Object.freeze([
   "interfaces", "casques", "monitoring", "microphones", "traitement",
-  "logiciels", "midi", "enregistreurs", "consoles", "conversion"
+  "logiciels", "midi", "enregistreurs", "consoles", "conversion", "mobilier"
 ]);
 export function orderedMaterialCategories(categories) {
   const byId = new Map(categories.map(c => [c.id,c]));
