@@ -1651,5 +1651,15 @@
     "method": "indexed",
     "snapshotAge": "3 months",
     "evidence": "Exact product user-rating source: 4.3/5, 20 reviews. Indexed snapshot."
+  },
+  "cockos-reaper": {
+    "rating": 4.5,
+    "count": 32,
+    "seller": "KVR Audio",
+    "url": "https://www.kvraudio.com/product/reaper-by-cockos/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "2 months",
+    "evidence": "User rating for REAPER, all versions: 4.50/5 from 32 reviews."
   }
 }
