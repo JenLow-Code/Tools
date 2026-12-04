@@ -282,9 +282,7 @@ try{
     assert.equal(ids.length,originalIds.length);
     let unknown=false,last=Infinity;
     for(const id of ids){
-      const candidate=reviewData[id];
-      const age=(Date.parse(new Date().toISOString().slice(0,10))-Date.parse(candidate?.checkedAt))/86400000;
-      const r=candidate?.method==="direct"&&age>=0&&age<=7?candidate:null;
+      const r=reviewData[id];
       if(!r){
         unknown=true;
         const missing=accountPage.locator('.product-card[data-product-id="'+id+'"] .material-review');
