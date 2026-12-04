@@ -1,0 +1,161 @@
+{
+  "scope": "Targeted source investigation, not a complete external audit of the 205 products",
+  "checkedAt": "2026-12-04",
+  "priceChecks": [
+    {
+      "id": "hedd-type-40-main",
+      "url": "https://hedd.audio/products/type-40-main",
+      "status": "market_uncertain",
+      "note": "13 998 € taxes incluses pour la paire dans l'extrait fabricant ; pays de taxation non établi. Aucun nouveau montant France publié.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "nugen-vislm-3",
+      "url": "https://www.milkaudiostore.com/fr/",
+      "status": "exact_offer_page_missing",
+      "note": "491 € licence complète affichée dans la sélection du magasin ; lien de fiche exacte non vérifié. La fiche de mise à niveau à 245 € ne convient pas.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "izotope-rx-11-standard",
+      "url": "https://www.sonovente.com/izotope-rx-11-standard-licence-p96570.html",
+      "status": "withdrawn",
+      "note": "La fiche exacte indique que le produit n'est plus disponible à la vente. Le prix d'archive n'est pas une offre actuelle.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "kazrog-vac-rac-tsl",
+      "url": "https://kazrog.com/products/vac-rac-tsl",
+      "status": "market_uncertain",
+      "note": "Fiche exacte disponible ; tarif France EUR TTC non établi, annonces tarifaires en USD.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "hedd-type-40-xtd",
+      "url": "https://www.yes-audio.fr/boutique/HEDD-AUDIO-Type-40-XTD-RIGHT-p879920637",
+      "status": "tax_uncertain",
+      "note": "5 415,83 € pour le module droit unitaire, mais traitement TVA non explicite ; ne pas convertir ni extrapoler.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "spl-phonitor-x",
+      "url": "https://www.digitec-derouet.com/catalogueproduit_cd2_6373.html",
+      "status": "tax_uncertain",
+      "note": "2 549 € sans DAC et 2 999 € avec DAC dans la fiche française indexée ; TTC non explicite et disponibilité non établie.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "url": "https://www.thomann.fr/image_line_fl_studio_12_producer_edition.htm",
+      "status": "indexed_price",
+      "note": "169 € TTC, version 26, licence complète Producer, snapshot 3 mois ; promotion historique.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "bitwig-studio-6",
+      "url": "https://www.thomann.fr/bitwig_studio_4.htm",
+      "status": "indexed_price",
+      "note": "377 € TVA incluse, licence perpétuelle complète version 6, snapshot 3 mois.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "oeksound-soothe3",
+      "url": "https://oeksound.com/plugins/",
+      "status": "market_uncertain",
+      "note": "259 USD pour licence complète, mise à niveau distincte. Prix public TTC Audiofanzine 229 € sans revendeur disponible ; ne pas transformer en offre.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "nektar-impact-lx88-plus",
+      "url": "https://www.idealo.fr/prix/5431843/nektar-impact-lx88.html",
+      "status": "exact_offer_page_missing",
+      "note": "Comparateur du 24/10/2026 : 336 € hors livraison via marketplace ; fiche vendeuse exacte non vérifiée.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "lynx-aurora-n-16",
+      "url": "https://www.lynxstudio.com/products/aurora-n/",
+      "status": "configuration_uncertain",
+      "note": "Système modulaire ; aucune offre France pour la configuration exacte 16 canaux validée. Ne pas utiliser tarif Aurora 8 ni ancienne génération.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "apogee-symphony-i-o-mkii-2x6se",
+      "url": "https://www.univers-sons.com/apogee-m442/",
+      "status": "wrong_configuration",
+      "note": "Carte 2x6SE seule repérée, pas châssis complet avec carte. Ne pas publier son prix pour le système.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "prism-sound-dream-ada-128",
+      "url": "https://www.prismsound.io/products/ada-128/",
+      "status": "not_confirmed",
+      "note": "Recherche tarif France EUR TTC pour la configuration exacte sans résultat concluant ; ne pas substituer une configuration.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "cockos-reaper",
+      "url": "https://www.reaper.fm/purchase.php",
+      "status": "market_uncertain",
+      "note": "Tarification officielle en dollars, licences réduite et commerciale distinctes. Pas de prix EUR TTC comparable validé.",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "akai-professional-mpd226",
+      "url": "https://www.cultura.com/p-akai-professional-mpd2-series-mpd226-controleur-midi-usb-16-pads-de-batterie-0694318016954.html",
+      "status": "unavailable",
+      "note": "Produit neuf affiché 199,99 € dans une page indexée, explicitement indisponible en ligne ; pas de nouvelle offre achetable validée.",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "editorialExclusions": [
+    {
+      "id": "adam-h715-reference",
+      "url": "https://www.soundonsound.com/news/h715-reference-headphones-adam-audio",
+      "reason": "Annonce, pas un essai d'écoute ; source fabricant confirme casque ouvert."
+    },
+    {
+      "id": "focusrite-klevgrand-altitude-harmony",
+      "url": "https://www.soundonsound.com/news/klevgrand-release-altitude-harmony",
+      "reason": "Annonce de sortie, pas test."
+    },
+    {
+      "id": "hedd-type-40-xtd",
+      "url": "https://www.soundonsound.com/news/hedd-audio-unveil-type-40-system",
+      "reason": "Annonce du système, pas test du module XTD."
+    },
+    {
+      "id": "kazrog-vac-rac-tsl",
+      "url": "https://www.2point0.fr/magazine-kazrog-vac-rac-tsl-compresseur-opto-tubes.html",
+      "reason": "La rédaction déclare ne pas avoir testé le plug-in en session."
+    },
+    {
+      "id": "adam-sub8-pro",
+      "url": "https://www.mixonline.com/technology/news-products/adam-audio-launches-subwoofers-calibration-platform",
+      "reason": "Annonce, pas test."
+    },
+    {
+      "id": "adam-sub10-pro",
+      "url": "https://www.mixonline.com/technology/news-products/adam-audio-launches-subwoofers-calibration-platform",
+      "reason": "Annonce, pas test."
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "url": "https://musictech.com/reviews/digital-audio-workstations/fl-studio-2025-review/",
+      "reason": "Version 2025 et non 2026 ; article 2026 de MusicTech = annonce, pas test."
+    },
+    {
+      "id": "wavebone-headquarter-woodgrain",
+      "url": "https://www.thomann.fr/wavebone_headquarter_wood.htm",
+      "reason": "46 avis sur autre finition noyer (article 548226), pas Woodgrain (617625)."
+    }
+  ],
+  "technicalChecks": [
+    "genelec-unio-prm",
+    "adam-h715-reference",
+    "adam-control",
+    "nugen-vislm-3",
+    "image-line-fl-studio-2026-producer-edition",
+    "wavebone-headquarter-woodgrain"
+  ]
+}
