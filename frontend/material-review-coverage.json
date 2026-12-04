@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 83,
+  "professionalReviewed": 84,
   "withEither": 189,
   "products": [
     {
@@ -171,7 +171,8 @@
         "source": "https://www.thomann.de/be/kali_audio_lp_6_2nd_wave.htm?type=manufacturer"
       },
       "professionalTests": [
-        "https://www.musicradar.com/reviews/kali-audio-lp-6-2nd-wave-review"
+        "https://www.musicradar.com/reviews/kali-audio-lp-6-2nd-wave-review",
+        "https://www.erinsaudiocorner.com/loudspeakers/kali_lp-6v2/"
       ]
     },
     {
@@ -291,7 +292,8 @@
         "source": "https://soundium.fr/products/adam-audio-t7v"
       },
       "professionalTests": [
-        "https://www.soundonsound.com/reviews/adam-t7v"
+        "https://www.soundonsound.com/reviews/adam-t7v",
+        "https://www.audioholics.com/bookshelf-speaker-reviews/adam-audio-t7v"
       ]
     },
     {
@@ -769,7 +771,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/yamaha_hs_8.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.lesnumeriques.com/enceintes-home-cinema/yamaha-hs8-p22847/test.html"
+      ]
     },
     {
       "id": "krk-rokit-rp5-g5",
@@ -1187,7 +1191,8 @@
         "source": "https://www.thomann.de/be/adam_a7v.htm"
       },
       "professionalTests": [
-        "https://www.soundonsound.com/reviews/adam-audio-a7v"
+        "https://www.soundonsound.com/reviews/adam-audio-a7v",
+        "https://fr.audiofanzine.com/enceinte-active/adam/a7v/editorial/tests/test-des-enceintes-de-monitoring-adam-audio-a7v.html"
       ]
     },
     {
@@ -2153,7 +2158,8 @@
         "source": "https://www.thomann.de/be/focal_alpha_65_evo.htm"
       },
       "professionalTests": [
-        "https://www.soundonsound.com/reviews/focal-alpha-65-evo"
+        "https://www.soundonsound.com/reviews/focal-alpha-65-evo",
+        "https://www.musicradar.com/reviews/focal-alpha-65-evo"
       ]
     },
     {
