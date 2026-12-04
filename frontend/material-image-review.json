@@ -4157,5 +4157,185 @@
     "technical_check": "passed",
     "width": 1200,
     "height": 984
+  },
+  {
+    "id": "millenium-sd-120-w-studiodesk",
+    "source": "millenium-sd-120-w-studiodesk-0.png",
+    "brand": "Millenium",
+    "model": "SD-120 W StudioDesk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/446808.jpg",
+      "page": "https://www.thomann.fr/millenium_sd_120_w_studiodesk.htm"
+    },
+    "original_sha256": "3ae2d424732849845a5c87397eee9d7a124a4ae8abb3858ef4741035c50198d0",
+    "source_sha256": "3ae2d424732849845a5c87397eee9d7a124a4ae8abb3858ef4741035c50198d0",
+    "output_sha256": "4afd57c7a09b334ed6aa67733d9b3bcdb3628c2af7f0490758f30ed08d2bc376",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-studio-table-l-black",
+    "source": "thomann-studio-table-l-black-0.png",
+    "brand": "Thomann",
+    "model": "Studio Table L Black",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/554422.jpg",
+      "page": "https://www.thomann.fr/thomann_studio_table_l_black.htm"
+    },
+    "original_sha256": "f04fad39ad309eba7895d47a4e2105e386c0f804b92bccac9248411f23f6c55c",
+    "source_sha256": "f04fad39ad309eba7895d47a4e2105e386c0f804b92bccac9248411f23f6c55c",
+    "output_sha256": "0d741152cbdee28825312495d8e362b1f212afeeaedf4b1c7141c796c6c2ee8c",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "thomann-creative-desk-159-black",
+    "source": "thomann-creative-desk-159-black-0.png",
+    "brand": "Thomann",
+    "model": "Creative Desk 159 Black",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/573507.jpg",
+      "page": "https://www.thomann.fr/thomann_creative_desk_159_black.htm"
+    },
+    "original_sha256": "681c7844882d67579defc10dca63d013bf9a4f0a085fe2960628cb735579e466",
+    "source_sha256": "681c7844882d67579defc10dca63d013bf9a4f0a085fe2960628cb735579e466",
+    "output_sha256": "9daa41637040eece91e1a94196f0c6e5573a64e95825f6919facff05b7457f65",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-headquarter-black",
+    "source": "wavebone-headquarter-black-0.png",
+    "brand": "Wavebone",
+    "model": "Headquarter Black Studio Desk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/548307.jpg",
+      "page": "https://www.thomann.fr/wavebone_headquarter_black.htm"
+    },
+    "original_sha256": "25cdf1cbb2f1a2e8fab8581760abe9a21b79d7d0f0c81fcb2399872a8de3c0dc",
+    "source_sha256": "25cdf1cbb2f1a2e8fab8581760abe9a21b79d7d0f0c81fcb2399872a8de3c0dc",
+    "output_sha256": "0a207af243a31daa0655993e10c67260d6a5d31e4b75962ab3aaf96e29d6d34d",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-headquarter-woodgrain",
+    "source": "wavebone-headquarter-woodgrain-0.png",
+    "brand": "Wavebone",
+    "model": "Headquarter Woodgrain Desk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/617625.jpg",
+      "page": "https://www.thomann.fr/wavebone_headquarter_woodgrain_desk.htm"
+    },
+    "original_sha256": "16ce2d50a5514010bf5b17896d254437f00739c5962b1ef57cc8c901548b0571",
+    "source_sha256": "16ce2d50a5514010bf5b17896d254437f00739c5962b1ef57cc8c901548b0571",
+    "output_sha256": "d523af8bf3a5d43d5ca1d8bf5ad1cf52739cd404192618c8c0349503b5c29ef9",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "wavebone-headquarter-white",
+    "source": "wavebone-headquarter-white-0.png",
+    "brand": "Wavebone",
+    "model": "Headquarter White Studio Desk",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/564530.jpg",
+      "page": "https://www.thomann.fr/wavebone_headquarter_white_studio_desk.htm"
+    },
+    "original_sha256": "a5448c7ed61d0982ecb6dadaec96fecb609e719b201e7cba4af0cb8929713a2b",
+    "source_sha256": "a5448c7ed61d0982ecb6dadaec96fecb609e719b201e7cba4af0cb8929713a2b",
+    "output_sha256": "4e5b39ee3bf04868218ef68bd25f99b711b0ea14d123a20d507ae543c7a9e857",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "on-stage-ws7500rb",
+    "source": "on-stage-ws7500rb-0.png",
+    "brand": "On-Stage",
+    "model": "WS7500RB",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/451302.jpg",
+      "page": "https://www.thomann.fr/on_stage_ws7500rb.htm"
+    },
+    "original_sha256": "48c636bf3feae531f349bfb3f7b77985991f5cb1fa2600b82ac02147a41016b2",
+    "source_sha256": "48c636bf3feae531f349bfb3f7b77985991f5cb1fa2600b82ac02147a41016b2",
+    "output_sha256": "7ebbbe302c5d238d49e7504365200711c93dbb8efc4d6ceda51fa11709e78f80",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "on-stage-ws7500w",
+    "source": "on-stage-ws7500w-0.png",
+    "brand": "On-Stage",
+    "model": "WS7500W",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/598268.jpg",
+      "page": "https://www.thomann.fr/on_stage_ws7500w.htm"
+    },
+    "original_sha256": "94c13c837ada91baaedb149ad261c5ec95c565c3ace7b4fdd938923a3f6c7998",
+    "source_sha256": "94c13c837ada91baaedb149ad261c5ec95c565c3ace7b4fdd938923a3f6c7998",
+    "output_sha256": "1cd7e27bdfdf140f021f795bab6d9d8395d170fcb451d7a97dc876d6c90351be",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
+  },
+  {
+    "id": "zaor-onda-mkii-angled-cherry",
+    "source": "zaor-onda-mkii-angled-cherry-0.png",
+    "brand": "Zaor",
+    "model": "ONDA MKII Angled Cherry",
+    "standard": "material-v1",
+    "review": "approved",
+    "reviewer": "ChatGPT — visual review 2026-12-04",
+    "approvalNote": "Exact model and clean view selected after visual inspection of normalized contact sheets. Public merchant photo; republication permission not independently verified.",
+    "source_catalogue": {
+      "url": "https://thumbs.static-thomann.de/thumb//bdbmagic/pics/prod/590602.jpg",
+      "page": "https://www.thomann.fr/zaor_onda_mkii_angled_cherry.htm"
+    },
+    "original_sha256": "71f38ac26a784834b31a0225d3c345bb5e31f789fcf4de1e401224a4a21f5554",
+    "source_sha256": "71f38ac26a784834b31a0225d3c345bb5e31f789fcf4de1e401224a4a21f5554",
+    "output_sha256": "19975445143f1d6340bdb81515176d42c4e2ee61f6e8778040864e663da13aa8",
+    "technical_check": "passed",
+    "width": 1200,
+    "height": 984
   }
 ]
