@@ -301,7 +301,8 @@ try{
       assert.equal(Number(await review.getAttribute('data-review-count')),r.count);
       assert.equal(Number(await review.getAttribute('data-review-rating')),r.rating);
       assert.equal(await review.locator('a').getAttribute('href'),r.url);
-      assert.ok((await review.locator('small').innerText()).includes(r.checkedAt));
+      assert.ok((await review.locator('small').allTextContents()).some(note=>note.includes(r.checkedAt)));
+      if(r.scope==='mac_app_across_versions')assert.ok((await review.locator('small').allTextContents()).some(note=>note.includes('toutes versions confondues')));
     }
   }
   await sort.selectOption('catalogue');
