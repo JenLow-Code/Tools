@@ -2,26 +2,28 @@
 Missing/blocked sources never erase existing observations. No review text stored.
 Writes a candidate snapshot for review; never modifies the production branch.
 """
-import json, pathlib, re, time, unicodedata, datetime, urllib.robotparser
+import json, pathlib, re, time, unicodedata, datetime, urllib.robotparser, os
 from urllib.parse import urlsplit
 import requests
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 UA="JenLowToolsReviewResearch/1.0 (+https://jenlow.net)"
-HOSTS={"www.thomann.fr":"Thomann","woodbrass.com":"Woodbrass","www.woodbrass.com":"Woodbrass","soundium.fr":"Soundium","www.soundium.fr":"Soundium"}
+HOSTS={"www.thomann.fr":"Thomann","www.thomann.de":"Thomann","woodbrass.com":"Woodbrass","www.woodbrass.com":"Woodbrass","soundium.fr":"Soundium","www.soundium.fr":"Soundium"}
 session=requests.Session()
 session.headers.update({"User-Agent":UA,"Accept-Language":"fr-FR,fr;q=0.9"})
 robots={}; blocked=set(); last={}
 def norm(s):
-    return re.sub(r'[^a-z0-9]+','',unicodedata.normalize('NFKD',str(s).lower()).encode('ascii','ignore').decode())
+    return re.sub(r'[^a-z0-9+]+','',unicodedata.normalize('NFKD',str(s).lower()).encode('ascii','ignore').decode())
 def read(name):return json.loads((ROOT/'src'/name).read_text())
 def allowed(url):
     u=urlsplit(url); host=u.hostname
-    if u.scheme!="https" or host not in HOSTS or u.port not in (None,443) or u.username or host in blocked:return False
+    if u.scheme!="https" or host not in HOSTS or u.port not in (None,443) or u.username or HOSTS[host] in blocked:return False
     if host not in robots:
         try:
             r=session.get("https://"+host+"/robots.txt",timeout=12,allow_redirects=False)
-            if r.status_code!=200:robots[host]=None
+            if r.status_code!=200:
+                robots[host]=None
+                if r.status_code in (401,403,429,503):blocked.add(HOSTS[host])
             else:
                 parser=urllib.robotparser.RobotFileParser();parser.parse(r.text.splitlines());robots[host]=parser
         except requests.RequestException:robots[host]=None
@@ -35,7 +37,7 @@ def get(url):
     time.sleep(max(0,delay-(time.monotonic()-last.get(host,0))))
     try:
         r=session.get(url,timeout=15,allow_redirects=False)
-        if r.status_code in (401,403,429,503):blocked.add(host)
+        if r.status_code in (401,403,429,503):blocked.add(HOSTS[host])
         if r.status_code!=200:return None
         return BeautifulSoup(r.text,"html.parser")
     except requests.RequestException:return None
@@ -66,11 +68,16 @@ def parse(soup,expected):
     return None
 def main():
     seed=read("seed.json")["products"]; prices=read("material-prices.json"); old=read("material-reviews.json"); result=dict(old)
+    audit={}
+    missing_only=os.environ.get("MATERIAL_REVIEWS_MISSING_ONLY")=="1"
     for p in seed:
         id=p["id"]; previous=old.get(id); offer=prices.get(id,{})
+        if missing_only and previous:continue
         # Existing review source takes precedence. Otherwise only use an approved exact price page.
         source=(previous or offer).get("url",""); host=urlsplit(source).hostname
-        if not source or host not in HOSTS:continue
+        if not source or host not in HOSTS:
+            audit[id]={"status":"unsupported_source","url":source}
+            continue
         names={norm(p["brand"]+" "+p["model"])}
         if offer.get("url")==source and offer.get("offerTitle"):names.add(norm(offer["offerTitle"]))
         # Explicit aliases for exact previously reviewed pages only.
@@ -81,7 +88,11 @@ def main():
         if parsed:
             rating,count=parsed
             result[id]={"rating":rating,"count":count,"seller":HOSTS[host],"url":source,"checkedAt":datetime.datetime.now(datetime.timezone.utc).date().isoformat(),"method":"direct"}
+            audit[id]={"status":"rating_found","url":source}
             print("REFRESHED",id,rating,count,flush=True)
+        else:
+            audit[id]={"status":"no_verified_aggregate" if soup else "unavailable_or_restricted","url":source}
     (ROOT/"src/material-reviews.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+    (ROOT/"material-review-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
     print("COVERAGE",len(result),"/",len(seed),"blocked hosts:",sorted(blocked),flush=True)
 if __name__=="__main__":main()
