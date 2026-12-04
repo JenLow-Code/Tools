@@ -26,7 +26,8 @@ function Carousel({slides, goTo}) {
   const { t } = useT();
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
-  const go = (n) => setI((n + slides.length) % slides.length);
+  const go = (n) => setI(slides.length ? (n + slides.length) % slides.length : 0);
+  useEffect(()=>{setI(n=>Math.min(n,Math.max(0,slides.length-1)));},[slides.length]);
   useEffect(() => {
     if (paused || slides.length < 2) return;
     if (typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -60,6 +61,8 @@ function Carousel({slides, goTo}) {
 }
 
 const PAGE_SIZE = 10;
+// The legacy API does not expose all editorial metadata. Preserve seed metadata by stable ID, without replacing server fields or dropping server-only records.
+const enrich = (rows,seed) => {const byId=new Map(seed.map(x=>[x.id,x]));return rows.map(row=>{const base=byId.get(row.id)||{};const merged={...base,...row};for(const key of ["imageFit","imageCredit","imageAlt","productLinks","tags","practical"])if(row[key]==null&&base[key]!=null)merged[key]=base[key];return merged;});};
 const normalize = (value) => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const families = (item) => [...new Set([...(Array.isArray(item.tags) ? item.tags : []), item.family, item.kind].filter(Boolean))];
 const sortNewest = (a,b) => String(b.date || "").localeCompare(String(a.date || ""));
@@ -88,9 +91,9 @@ export default function NewsPage({notify,identity,onOpenProduct,productIds}) {
   const [page,setPage] = useState(1);
   const [alerts,setAlerts] = useState({});
   const [data,setData] = useState({news:seedNews,releases:seedReleases,events:seedEvents});
-  useEffect(()=>{let alive=true;fetchNews(identity.apiToken(),identity.apiDenied).then(d=>{if(alive&&d&&Array.isArray(d.news))setData({news:d.news,releases:Array.isArray(d.releases)?d.releases:seedReleases,events:Array.isArray(d.events)?d.events:seedEvents});});return()=>{alive=false;};},[]);
+  useEffect(()=>{let alive=true;fetchNews(identity.apiToken(),identity.apiDenied).then(d=>{if(alive&&d&&Array.isArray(d.news))setData({news:enrich(d.news,seedNews),releases:Array.isArray(d.releases)?enrich(d.releases,seedReleases):seedReleases,events:Array.isArray(d.events)?enrich(d.events,seedEvents):seedEvents});});return()=>{alive=false;};},[]);
   const reviews = [...data.news.filter(n=>n.section==="Tests")].sort(sortNewest);
-  const articles = [...data.news.filter(n=>n.section!=="Tests")].sort(sortNewest);
+  
   const releases = [...data.releases].sort(sortNewest);
   const events = [...data.events].sort((a,b)=>String(a.start).localeCompare(String(b.start)));
   const today = new Date().toISOString().slice(0,10);
@@ -141,7 +144,7 @@ export default function NewsPage({notify,identity,onOpenProduct,productIds}) {
         <Media item={r}/>
         <div className="review-meta"><span className="overline">{r.category||r.family||r.kind}</span><span className="review-date">{fmtDate(r.date||r.start)}{r.end&&r.end!==r.start?" – "+fmtDate(r.end):""}</span></div>
         <h3>{r.title}</h3><p>{r.summary}</p>
-        {r.entryType==="events" && <><p><MapPin size={14}/> {r.location}{r.venue?" · "+r.venue:""}</p>{r.practical&&<p>{r.practical}</p>}{(r.end||r.start)<today&&<small>{t("Past event")}</small>}</>}
+        {r.entryType==="events" && <><p><MapPin size={14}/> {r.location}{r.venue?" · "+r.venue:""}</p>{r.practical&&<p>{Array.isArray(r.practical)?r.practical.join(" · "):typeof r.practical==="string"?r.practical:""}</p>}{(r.end||r.start)<today&&<small>{t("Past event")}</small>}</>}
         <ProductLinks item={r} onOpenProduct={onOpenProduct} productIds={productIds}/>
         <Source item={r} label={t(r.entryType==="reviews"?"Read the review":"Read more")}/>
         {r.entryType==="releases" && <button className={"alert-toggle"+(alerts[r.id]?" active":"")} aria-pressed={!!alerts[r.id]} onClick={()=>{setAlerts(s=>({...s,[r.id]:!s[r.id]}));notify(t("Alerts need an account. This only changes the button for now."));}}><Bell size={14}/>{t(alerts[r.id]?"Alert on":"Alert me")}</button>}
