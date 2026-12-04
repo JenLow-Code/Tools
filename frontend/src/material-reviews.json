@@ -656,5 +656,85 @@
     "method": "indexed",
     "snapshotAgeMonths": 4,
     "evidence": "Exact product page heading and aggregate rating: 5/5 from 1 customer ratings."
+  },
+  "tascam-model12": {
+    "rating": 4.7,
+    "count": 194,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/tascam_model_12.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 194 customer ratings."
+  },
+  "ssl-big-six": {
+    "rating": 4.4,
+    "count": 40,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_big_six.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 40 customer ratings."
+  },
+  "tascam-portacapture-x8": {
+    "rating": 4.4,
+    "count": 66,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/tascam_portacapture_x8.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 66 customer ratings."
+  },
+  "zoom-h1essential": {
+    "rating": 4.3,
+    "count": 51,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_h1essential.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.3/5 from 51 customer ratings."
+  },
+  "zoom-h5studio": {
+    "rating": 4.6,
+    "count": 14,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_h5studio.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 14 customer ratings."
+  },
+  "zoom-f8n-pro": {
+    "rating": 4.9,
+    "count": 19,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zoom_f8n_pro.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.9/5 from 19 customer ratings."
+  },
+  "arturia-audiofuse-16rig": {
+    "rating": 4.6,
+    "count": 28,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/arturia_audiofuse_16rig.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 28 customer ratings."
+  },
+  "ssl-18": {
+    "rating": 4.8,
+    "count": 35,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/ssl_18.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 35 customer ratings."
   }
 }
