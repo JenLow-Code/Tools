@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 84,
+  "professionalReviewed": 86,
   "withEither": 189,
   "products": [
     {
@@ -195,7 +195,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/neumann_kh_80_dsp.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.erinsaudiocorner.com/loudspeakers/neumann_kh80/"
+      ]
     },
     {
       "id": "neumann-kh120-ii",
@@ -269,7 +271,9 @@
         "status": "sourced",
         "source": "https://www.sweetwater.com/store/detail/8361AP--genelec-8361a-3-way-coaxial-powered-studio-monitor/reviews"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.recordingmag.com/resources/featured-reviews/december-2021-genelec-8361a/"
+      ]
     },
     {
       "id": "adam-d3v",

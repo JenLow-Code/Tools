@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Ten high-end monitoring technical dossiers, two independent review summaries, one documented award. Targeted review, not exhaustive catalogue certification.",
+  "technicalChecks": [
+    {
+      "id": "genelec-8341a",
+      "url": "https://www.genelec.com/8341a",
+      "status": "direct_page",
+      "note": "Separate peak pair, short term sine and long term IEC-weighted output; dimensions with Iso-Pod."
+    },
+    {
+      "id": "genelec-8361a",
+      "url": "https://www.genelec.com/8361A",
+      "status": "direct_page",
+      "note": "Separate peak, short and long term SPL; long-term RMS at 1 m; self-noise measured in free space."
+    },
+    {
+      "id": "neumann-kh80-dsp",
+      "url": "https://www.neumann.com/fr-fr/products/Moniteurs/kh-80-dsp-a-g",
+      "status": "direct_page",
+      "note": "Free-field 3% THD and typical-room IEC-weighted measurements kept separate."
+    },
+    {
+      "id": "neumann-kh120-ii",
+      "url": "https://www.neumann.com/en-gb/products/monitors/kh-120-ii",
+      "status": "direct_page",
+      "note": "Free-field THD and IEC measurements distinguished; AES67 limited to dedicated variant."
+    },
+    {
+      "id": "psi-a14-m",
+      "url": "https://www.psiaudio.swiss/a14-m-studio/",
+      "status": "direct_page",
+      "note": "Current table; potential peak amplifier power not continuous RMS; 3 SPL durations."
+    },
+    {
+      "id": "psi-a17-m",
+      "url": "https://www.psiaudio.swiss/a17-m-powerful-near-field-studio-monitor/",
+      "status": "direct_page",
+      "note": "Current table, 44 Hz lower cutoff at −6 dB, not older 43 Hz specification."
+    },
+    {
+      "id": "psi-a23-m",
+      "url": "https://www.psiaudio.swiss/a23-m-three-way-studio-monitor-perfection/",
+      "status": "indexed_excerpt",
+      "note": "Direct open inaccessible; only explicit indexed bandwidth, continuous SPL and potential peak power accepted."
+    },
+    {
+      "id": "hedd-type07-mk2",
+      "url": "https://hedd.audio/products/type-07-mk2",
+      "status": "direct_page",
+      "note": "Variant page https://hedd.audio/products/type-07-mk2?country=DE&currency=EUR&variant=39403614765232 table used; SPL per pair and LFE mode distinguished, no unprovided frequency tolerance."
+    },
+    {
+      "id": "dynaudio-core-7",
+      "url": "https://dynaudio.com/professional-audio/core/core-7",
+      "status": "direct_page",
+      "note": "Current table, 40–27 kHz at 85 dB ±3 dB; anechoic vs half-space SPL separated."
+    },
+    {
+      "id": "pmc-result6",
+      "url": "https://pmc-speakers.com/studio/active/result6/",
+      "status": "indexed_excerpt",
+      "note": "Direct page inaccessible; only explicit indexed peak SPL and ATL length added."
+    }
+  ],
+  "measurementProtocol": "https://www.psiaudio.swiss/measurement-protocol/",
+  "editorialChecks": [
+    {
+      "id": "neumann-kh80-dsp",
+      "url": "https://www.erinsaudiocorner.com/loudspeakers/neumann_kh80/",
+      "status": "direct_page",
+      "note": "CTA-2034 measures and written conclusion. No digitized plots."
+    },
+    {
+      "id": "genelec-8361a",
+      "url": "https://www.recordingmag.com/resources/featured-reviews/december-2021-genelec-8361a/",
+      "status": "direct_page",
+      "note": "December 2021 listening experience, GLM and cost; not a current price or numerical customer rating."
+    }
+  ],
+  "award": {
+    "id": "genelec-8361a",
+    "publisher": "Sound On Sound",
+    "year": 2022,
+    "category": "Studio Monitor",
+    "result": "Highly Commended",
+    "url": "https://www.genelec.com/en/-/news/genelec-8361a-picks-up-sos-highly-commended-award",
+    "evidence": "Manufacturer announcement corroborated by 2022 year review https://www.genelec.fi/web/site/-/highlights-of-2022; original award publisher result not located."
+  },
+  "limitations": [
+    "Older PSI A14-M Studio review (2016) not used to transfer earlier amplifier design or performance to current specification.",
+    "HEDD MK2 manufacturer comparison blog gives inconsistent high-frequency limit; exact product table used.",
+    "No SPL normalization between different test protocols, no graph reconstruction.",
+    "KH 310 II and HEDD TYPE 40 not updated in this lot."
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 86,
+    "withSummary": 53,
+    "withEither": 189,
+    "userRated": 173,
+    "prices": 192,
+    "awards": 12
+  }
+}
