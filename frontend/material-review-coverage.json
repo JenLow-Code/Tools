@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 172,
-  "professionalReviewed": 56,
+  "professionalReviewed": 61,
   "withEither": 186,
   "products": [
     {
@@ -890,7 +890,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ssl_uf8.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/ssl-uf8"
+      ]
     },
     {
       "id": "zoom-h6essential",
@@ -910,7 +912,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/zoom_f6.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/zoom-f6"
+      ]
     },
     {
       "id": "tascam-portacapture-x8",
@@ -942,7 +946,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ssl_big_six.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/ssl-big-six"
+      ]
     },
     {
       "id": "tascam-model12",
@@ -952,7 +958,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/tascam_model_12.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/tascam-model-12"
+      ]
     },
     {
       "id": "yamaha-dm3",
@@ -1249,7 +1257,9 @@
         "status": "sourced",
         "source": "https://www.sweetwater.com/store/detail/SLmk3-49--novation-49sl-mkiii-keyboard-controller-with-sequencer/reviews"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/novation-sl-mkiii"
+      ]
     },
     {
       "id": "native-instruments-kontrol-s88-mk3",
