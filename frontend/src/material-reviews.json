@@ -196,5 +196,75 @@
     "checkedAt": "2026-12-04",
     "method": "indexed",
     "snapshotAgeMonths": 2
+  },
+  "millenium-sr2012-studiorack": {
+    "rating": 4.4,
+    "count": 439,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_sr2012_studiorack.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 439 customer ratings."
+  },
+  "millenium-steel-box-4": {
+    "rating": 4.5,
+    "count": 216,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/millenium_steel_box_4.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.5/5 from 216 customer ratings."
+  },
+  "thomann-studio-table-l-wood": {
+    "rating": 4.7,
+    "count": 60,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/thomann_studio_table_l_wood.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 60 customer ratings."
+  },
+  "thomann-creative-desk-159-oak": {
+    "rating": 4.6,
+    "count": 28,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/thomann_creative_desk_159_oak.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 3,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 28 customer ratings."
+  },
+  "thomann-combodesk-88-r-base-black": {
+    "rating": 4.4,
+    "count": 22,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/thomann_combodesk_88_r_base_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.4/5 from 22 customer ratings."
+  },
+  "on-stage-ws7500b": {
+    "rating": 4.7,
+    "count": 67,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/on_stage_ws7500b.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 67 customer ratings."
+  },
+  "zaor-onda-mkii-angled-black": {
+    "rating": 4.6,
+    "count": 5,
+    "seller": "Thomann",
+    "url": "https://www.thomann.de/be/zaor_onda_mkii_angled_black.htm",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAgeMonths": 4,
+    "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 5 customer ratings."
   }
 }
