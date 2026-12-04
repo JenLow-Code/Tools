@@ -189,13 +189,12 @@
     "snapshotAgeMonths": 1
   },
   "yamaha-mg10xu": {
-    "rating": 4.7,
-    "count": 423,
-    "seller": "Thomann",
-    "url": "https://www.thomann.fr/yamaha_mg10_xu.htm",
+    "rating": 5,
+    "count": 3,
+    "seller": "Soundium",
+    "url": "https://soundium.fr/products/yamaha-mg10xu",
     "checkedAt": "2026-12-04",
-    "method": "indexed",
-    "snapshotAgeMonths": 2
+    "method": "direct"
   },
   "millenium-sr2012-studiorack": {
     "rating": 4.4,
@@ -378,14 +377,12 @@
     "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 23 customer ratings."
   },
   "adam-t7v": {
-    "rating": 4.8,
-    "count": 884,
-    "seller": "Thomann",
-    "url": "https://www.thomann.de/be/adam_t7v.htm",
+    "rating": 5,
+    "count": 17,
+    "seller": "Soundium",
+    "url": "https://soundium.fr/products/adam-audio-t7v",
     "checkedAt": "2026-12-04",
-    "method": "indexed",
-    "snapshotAgeMonths": 3,
-    "evidence": "Exact product page heading and aggregate rating: 4.8/5 from 884 customer ratings."
+    "method": "direct"
   },
   "neumann-kh120-ii": {
     "rating": 4.9,
@@ -758,14 +755,12 @@
     "evidence": "Exact product page heading and aggregate rating: 4.6/5 from 68 customer ratings."
   },
   "novation-launchpad-mini-mk3": {
-    "rating": 4.7,
-    "count": 129,
-    "seller": "Thomann",
-    "url": "https://www.thomann.de/be/novation_launchpad_mini_mk3.htm",
+    "rating": 4.9,
+    "count": 10,
+    "seller": "Soundium",
+    "url": "https://soundium.fr/products/novation-launchpad-mini-mk3",
     "checkedAt": "2026-12-04",
-    "method": "indexed",
-    "snapshotAgeMonths": 4,
-    "evidence": "Exact product page heading and aggregate rating: 4.7/5 from 129 customer ratings."
+    "method": "direct"
   },
   "novation-launchkey-mini-37-mk4": {
     "rating": 4.5,

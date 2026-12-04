@@ -1,5 +1,5 @@
 """Refresh exact product aggregate ratings on permitted public merchant pages.
-Missing/blocked sources never erase existing observations. No review text stored.
+Historical observations retained for audit only; failed direct observations archived in audit. No review text stored.
 Writes a candidate snapshot for review; never modifies the production branch.
 """
 import json, pathlib, re, time, unicodedata, datetime, urllib.robotparser, os
@@ -51,6 +51,7 @@ def nodes(obj):
         for k in ("@graph","mainEntity"):
             if k in obj:yield from nodes(obj[k])
 def parse(soup,expected):
+    if re.search(r"\b(?:no longer available|nicht mehr lieferbar|n’est plus disponible|n\x27est plus disponible)\b", " ".join(x.get_text(" ",strip=True) for x in soup.select("h1, h2")),re.I):return None
     candidates=[]
     for script in soup.select('script[type="application/ld+json"]'):
         try: data=json.loads(script.string or script.get_text())
@@ -69,29 +70,35 @@ def parse(soup,expected):
 def main():
     seed=read("seed.json")["products"]; prices=read("material-prices.json"); old=read("material-reviews.json"); result=dict(old)
     audit={}
-    missing_only=os.environ.get("MATERIAL_REVIEWS_MISSING_ONLY")=="1"
     for p in seed:
         id=p["id"]; previous=old.get(id); offer=prices.get(id,{})
-        if missing_only and previous:continue
-        # Existing review source takes precedence. Otherwise only use an approved exact price page.
-        source=(previous or offer).get("url",""); host=urlsplit(source).hostname
-        if not source or host not in HOSTS:
-            audit[id]={"status":"unsupported_source","url":source}
-            continue
-        names={norm(p["brand"]+" "+p["model"])}
-        if offer.get("url")==source and offer.get("offerTitle"):names.add(norm(offer["offerTitle"]))
-        # Explicit aliases for exact previously reviewed pages only.
-        if previous:
-            names.update(norm(x) for x in {"focusrite-scarlett-2i2-4th":["Focusrite Scarlett 2i2 4th Generation"],"shure-sm7b":["Shure SM 7 B"],"focusrite-isa-one":["Focusrite ISA One Analog"]}.get(id,[]))
-        soup=get(source)
-        parsed=parse(soup,names) if soup else None
-        if parsed:
-            rating,count=parsed
-            result[id]={"rating":rating,"count":count,"seller":HOSTS[host],"url":source,"checkedAt":datetime.datetime.now(datetime.timezone.utc).date().isoformat(),"method":"direct"}
-            audit[id]={"status":"rating_found","url":source}
-            print("REFRESHED",id,rating,count,flush=True)
-        else:
-            audit[id]={"status":"no_verified_aggregate" if soup else "unavailable_or_restricted","url":source}
+        # Check existing review page and exact price source separately; never guess a product URL.
+        sources=list(dict.fromkeys(u for u in [(previous or {}).get("url"),offer.get("url")] if u))
+        attempts=[]
+        verified=None
+        for source in sources:
+            host=urlsplit(source).hostname
+            if host not in HOSTS:
+                attempts.append({"url":source,"status":"unsupported_source"});continue
+            names={norm(p["brand"]+" "+p["model"])}
+            if offer.get("url")==source and offer.get("offerTitle"):names.add(norm(offer["offerTitle"]))
+            if previous and previous.get("url")==source:
+                names.update(norm(x) for x in {"focusrite-scarlett-2i2-4th":["Focusrite Scarlett 2i2 4th Generation"],"shure-sm7b":["Shure SM 7 B"],"focusrite-isa-one":["Focusrite ISA One Analog"]}.get(id,[]))
+            soup=get(source)
+            parsed=parse(soup,names) if soup else None
+            attempts.append({"url":source,"status":"rating_found" if parsed else ("no_verified_aggregate" if soup else "unavailable_or_restricted")})
+            if parsed:
+                rating,count=parsed
+                verified={"rating":rating,"count":count,"seller":HOSTS[host],"url":source,"checkedAt":datetime.datetime.now(datetime.timezone.utc).date().isoformat(),"method":"direct"}
+                print("REFRESHED",id,rating,count,flush=True)
+                break
+        audit[id]={"status":"rating_found" if verified else "not_verified","attempts":attempts}
+        if verified:
+            result[id]=verified
+        elif previous and previous.get("method")=="direct":
+            audit[id]["previousObservation"]=previous
+            result.pop(id,None)
+    print("DIRECT VERIFIED",sum(v.get("status")=="rating_found" for v in audit.values()),"/",len(seed),"AUDITED",len(audit),flush=True)
     (ROOT/"src/material-reviews.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"material-review-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
     print("COVERAGE",len(result),"/",len(seed),"blocked hosts:",sorted(blocked),flush=True)
