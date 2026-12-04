@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Six official technical dossiers, three model-specific independent reviews; not a complete external audit",
+  "technicalChecks": [
+    {
+      "id": "allen-heath-sq5",
+      "url": "https://support.allen-heath.com/hc/fr/articles/41332471203985-SQ-5-SQ-6-SQ-7-Guide-de-d%C3%A9marrage",
+      "note": "Original SQ-5, not SQ5+; direct-to-drive channel capacity depends on sample rate.",
+      "status": "official_specs"
+    },
+    {
+      "id": "yamaha-dm3",
+      "url": "https://manual.yamaha.com/pa/mixers/dm3/rm/en-US/7424474891.html",
+      "note": "DM3 Dante model; USB host and storage capacities distinguished; latency measurement conditions retained.",
+      "status": "official_specs"
+    },
+    {
+      "id": "ssl-alpha8",
+      "url": "https://support.solidstatelogic.com/hc/en-gb/articles/24677088231709-SSL-ALPHA-8-User-Guide",
+      "note": "Converter resolution is not an assertion of 32-bit float recording; combined I/O maximum distinct from analogue channels.",
+      "status": "official_specs"
+    },
+    {
+      "id": "focusrite-isa-one",
+      "url": "https://userguides.focusrite.com/hc/fr/articles/17525660671634-ISA-One-performances-et-sp%C3%A9cifications",
+      "note": "Current manufacturer guide; microphone impedance and gain, optional ADN2; ambiguous instrument impedance unit in French translation omitted.",
+      "status": "official_specs"
+    },
+    {
+      "id": "ams-neve-1073spx",
+      "url": "https://www.ams-neve.com/outboard/1073spx/",
+      "note": "Analog SPX exact model, not SPX-D.",
+      "status": "official_specs"
+    },
+    {
+      "id": "audient-asp880",
+      "url": "https://audient.com/products/mic-pres/asp880/tech-specs/",
+      "note": "ADC dynamic range weighted/unweighted, 96 kHz maximum, pad conditional by channel.",
+      "status": "official_specs"
+    }
+  ],
+  "editorialChecks": [
+    {
+      "id": "ssl-alpha8",
+      "url": "https://www.musicradar.com/music-tech/audio-interfaces/ssl-alpha-8-review",
+      "scope": "accessible article, verdict and practical uses"
+    },
+    {
+      "id": "focusrite-isa-one",
+      "url": "https://www.musicradar.com/reviews/tech/focusrite-isa-one-mic-pre-166612",
+      "scope": "accessible historical review, no old price transferred"
+    },
+    {
+      "id": "ams-neve-1073spx",
+      "url": "https://tapeop.com/reviews/gear/127/1073-spx-preamp-eq",
+      "scope": "indexed excerpt only"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "ams-neve-1073spx",
+      "url": "https://www.soundonsound.com/reviews/neve-1073spx-d",
+      "note": "Different model SPX-D."
+    },
+    {
+      "id": "allen-heath-sq5",
+      "note": "SQ5+ specifications not transferred; original manufacturer's product page direct open blocked, support guide used instead."
+    },
+    {
+      "id": "behringer-x32",
+      "url": "https://www.soundonsound.com/reviews/behringer-x32",
+      "note": "Historical review describes original XUF card; current supplied configuration not verified, not added in this lot."
+    }
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 83,
+    "withSummary": 49,
+    "withEither": 189,
+    "userRated": 173,
+    "prices": 192,
+    "awards": 10
+  }
+}

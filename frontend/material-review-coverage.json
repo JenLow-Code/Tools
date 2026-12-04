@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 80,
+  "professionalReviewed": 83,
   "withEither": 189,
   "products": [
     {
@@ -821,7 +821,9 @@
         "status": "sourced",
         "source": "https://www.thomann.fr/focusrite_isa_one.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/tech/focusrite-isa-one-mic-pre-166612"
+      ]
     },
     {
       "id": "ams-neve-1073spx",
@@ -831,7 +833,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ams_neve_1073spx_mono_preamp_eq.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://tapeop.com/reviews/gear/127/1073-spx-preamp-eq"
+      ]
     },
     {
       "id": "warm-audio-wa76-d",
@@ -1010,7 +1014,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/ssl_alpha_8.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/music-tech/audio-interfaces/ssl-alpha-8-review"
+      ]
     },
     {
       "id": "focusrite-clarett-plus-octopre",

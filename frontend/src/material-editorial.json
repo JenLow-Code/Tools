@@ -821,5 +821,40 @@
       "evidenceMethod": "indexed_editorial_extract",
       "evidenceScope": "Extrait indexé seulement, ouverture directe inaccessible ; le DT 900 Pro X est explicitement testé."
     }
+  ],
+  "ssl-alpha8": [
+    {
+      "publisher": "MusicRadar",
+      "title": "SSL Alpha 8 review",
+      "url": "https://www.musicradar.com/music-tech/audio-interfaces/ssl-alpha-8-review",
+      "author": "Jon Musgrave",
+      "summaryFr": "L’essayeur juge l’extension bien conçue et polyvalente, notamment pour les inserts analogiques et le monitoring multicanal. Elle peut aussi servir d’interface USB de niveau ligne lorsqu’on dispose déjà de préamplis externes.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, applications pratiques et verdict consultés."
+    }
+  ],
+  "focusrite-isa-one": [
+    {
+      "publisher": "MusicRadar",
+      "title": "Focusrite ISA One Mic Pre review",
+      "url": "https://www.musicradar.com/reviews/tech/focusrite-isa-one-mic-pre-166612",
+      "author": "Jon Musgrave",
+      "summaryFr": "L’essai souligne la réserve dynamique, la clarté et les possibilités d’ajustement par l’impédance. L’auteur regrette le manque de mélange entre le signal d’entrée et le retour Cue Mix. Son commentaire tarifaire sur l’ancienne carte numérique date de l’essai et n’est pas repris comme prix actuel.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Article accessible, écoute et verdict consultés ; essai historique de l’appareil analogique."
+    }
+  ],
+  "ams-neve-1073spx": [
+    {
+      "publisher": "Tape Op",
+      "title": "1073 SPX preamp/EQ",
+      "url": "https://tapeop.com/reviews/gear/127/1073-spx-preamp-eq",
+      "summaryFr": "L’essayeur retrouve les commandes habituelles des modules 1073 et décrit une coloration plus subtile que celle de ses références vintage. Ce rapprochement relève de son expérience d’écoute, non d’une mesure comparative normalisée.",
+      "checkedAt": "2026-12-04",
+      "evidenceMethod": "indexed_editorial_extract",
+      "evidenceScope": "Extrait indexé du modèle SPX analogique, lecture intégrale non attestée."
+    }
   ]
 }
