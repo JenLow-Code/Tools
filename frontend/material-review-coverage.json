@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 74,
+  "professionalReviewed": 77,
   "withEither": 189,
   "products": [
     {
@@ -146,7 +146,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/sony_mdr7506_kopfhoerer.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.musicradar.com/reviews/sony-mdr-7506-headphones-review"
+      ]
     },
     {
       "id": "audio-technica-ath-m50x",
@@ -156,7 +158,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/audio_technica_ath_m50_x.htm?type=category"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.techradar.com/reviews/audio-technica-ath-m50x"
+      ]
     },
     {
       "id": "kali-lp6-v2",
@@ -1315,7 +1319,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/zoom_h5studio.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://transom.org/2026/zoom-h5studio/"
+      ]
     },
     {
       "id": "zoom-f8n-pro",
