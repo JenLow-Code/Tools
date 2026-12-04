@@ -254,7 +254,7 @@ function ProtectedTools({identity,destination}) {
         <div hidden={page!=="studio"}><StudioWorkspace key={identity.account?.id||"anonymous"} identity={identity} locale={locale} opened={studioOpen} setOpened={setStudioOpen} studioId={studioId} onSelectStudio={setStudioId} addRequest={studioAddRequest} onConsumed={()=>setStudioAddRequest(null)} onSignIn={openAccount} onSnapshot={setStudioSnapshot} active={page==="studio"}/></div>
 
         {page==="equipment"&&<div className="page-equipment">
-          <PageHero title={t("Know your gear.")} accent={t("Find what's next.")} variant="mic"/>
+          <PageHero title={t("Explore the gear.")} accent={t("Equip your studio.")} variant="mic"/>
           {exploreTab==="browse"&&exploreCategory==="all"&&<section id="equipment-list" className="material-category-home" aria-labelledby="material-home-heading">
             <h2 id="material-home-heading">{fl("Our categories","Nos catégories")}</h2>
             <div className="material-category-directory">{productCategories.map(c=>{const items=materialProducts.filter(p=>p.category===c.id);const image=items[0]?.materialImage;return <button key={c.id} type="button" className="material-category-entry" data-category={c.id} onClick={()=>pickCategory(c.id)}>{image&&<img src={image} alt="" loading="lazy" width={120} height={98}/>}<span><strong>{c.name}</strong><small>{items.length} {fl("products","produits")}</small></span><ChevronRight size={18} aria-hidden="true"/></button>})}</div>
