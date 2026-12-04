@@ -1,5 +1,14 @@
 // French translations. Keys are the English source strings used in the components.
 export default {
+  "Sort by": "Trier par",
+  "Catalogue order": "Ordre du catalogue",
+  "Price: low to high": "Prix : du moins cher au plus cher",
+  "Price: high to low": "Prix : du plus cher au moins cher",
+  "Latest catalogue additions": "Derniers ajouts au catalogue",
+  "Alphabetical order (A–Z)": "Ordre alphabétique (A–Z)",
+  "Alphabetical order (Z–A)": "Ordre alphabétique (Z–A)",
+  "Popularity (data unavailable)": "Popularité (données indisponibles)",
+  "Best rated (data unavailable)": "Meilleures évaluations (données indisponibles)",
   "All products": "Tous les produits",
   "Search catalogue": "Rechercher",
   "Where to buy": "Où acheter",

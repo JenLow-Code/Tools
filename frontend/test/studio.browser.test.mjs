@@ -249,6 +249,35 @@ try{
   assert.equal(await accountPage.locator('.material-category-section').getAttribute('data-category'),'all-products');
   assert.equal(await accountPage.locator('.product-card').count(),groupMaterialFinishes(materialSeed.products).length);
   assert.ok(await accountPage.locator('.material-filter-sidebar').getByRole('radio',{name:'Toutes les catégories',exact:true}).isChecked());
+  const sort=accountPage.getByRole('combobox',{name:'Trier par',exact:true});
+  const cardIds=()=>accountPage.locator('.product-card').evaluateAll(cards=>cards.map(c=>c.dataset.productId));
+  const originalIds=await cardIds();
+  for(const direction of ['price-asc','price-desc']){
+    await sort.selectOption(direction);
+    const ids=await cardIds();
+    assert.equal(ids.length,originalIds.length);
+    assert.deepEqual([...ids].sort(),[...originalIds].sort());
+    const amounts=ids.map(id=>reviewedPrices[id].status==='unverified'?null:reviewedPrices[id].amount);
+    let unknown=false,previous=null;
+    for(const amount of amounts){
+      if(amount==null){unknown=true;continue;}
+      assert.ok(!unknown,'unconfirmed prices always last');
+      if(previous!==null)assert.ok(direction==='price-asc'?amount>=previous:amount<=previous);
+      previous=amount;
+    }
+  }
+  for(const direction of ['name-asc','name-desc']){
+    await sort.selectOption(direction);
+    const names=await accountPage.locator('.product-card h3').allTextContents();
+    const collator=new Intl.Collator('fr',{numeric:true,sensitivity:'base'});
+    for(let i=1;i<names.length;i++)assert.ok(collator.compare(names[i-1],names[i])*(direction==='name-asc'?1:-1)<=0);
+  }
+  await sort.selectOption('newest');
+  assert.equal(await accountPage.locator('.product-card').count(),originalIds.length);
+  assert.ok(await sort.locator('option[value="popular"]').evaluate(el=>el.disabled));
+  assert.ok(await sort.locator('option[value="rating"]').evaluate(el=>el.disabled));
+  await sort.selectOption('catalogue');
+  assert.deepEqual(await cardIds(),originalIds);
   const globalInput=accountPage.locator('.explore-toolbar input[type="search"]');
   await globalInput.fill('Zaor chene');
   assert.equal(await accountPage.locator('.product-card').count(),1);

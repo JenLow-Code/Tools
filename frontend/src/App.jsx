@@ -22,6 +22,7 @@ import { fetchCatalogue, fetchMarket, postListing } from "./api.js";
 import { approvedMaterialCatalogue, orderedMaterialCategories, groupMaterialProducts } from "./material-images.js";
 import MaterialPrice from "./MaterialPrice.jsx";
 import {ALL_MATERIAL_PRODUCTS,matchesMaterialSearch} from "./material-search.js";
+import {MATERIAL_SORT_OPTIONS,sortMaterialGroups} from "./material-sort.js";
 import MaterialFinishSwatches from "./MaterialFinishSwatches.jsx";
 import {groupMaterialFinishes,selectedFinish,finishFamily} from "./material-finishes.js";
 import {materialPrice,isPriceStale} from "./material-prices.js";
@@ -121,6 +122,7 @@ function ProtectedTools({identity,destination}) {
   const [finishSelection,setFinishSelection]=useState({});
   const chooseFinish=(groupId,id)=>setFinishSelection(prev=>({...prev,[groupId]:id}));
   const [exploreSearch,setExploreSearch]=useState("");
+  const [materialSort,setMaterialSort]=useState("catalogue");
   const [landingSearch,setLandingSearch]=useState("");
   const [exploreSaved,setExploreSaved]=useState(false);
   const exploreCategory=route.materialCategory||"all";
@@ -132,7 +134,7 @@ function ProtectedTools({identity,destination}) {
   useEffect(()=>{setFilters({});setBrandSearch("");if(exploreCategory==="all"){setExploreSearch("");setLandingSearch("");}setExploreSaved(false);setFitOnly(false);setFilterOpen(false);},[exploreCategory]);
   const setFacet=(key,value)=>setFilters(f=>({...f,[key]:value}));
   const toggleFacet=(key,value)=>setFilters(f=>({...f,[key]:(f[key]||[]).includes(value)?f[key].filter(x=>x!==value):[...(f[key]||[]),value]}));
-  const resetMaterial=()=>{setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);};
+  const resetMaterial=()=>{setMaterialSort("catalogue");setFilters({});setBrandSearch("");setExploreSearch("");setExploreSaved(false);setFitOnly(false);};
   const [compareIds,setCompareIds]=useState(restored.compareIds);
   const [trayCollapsed,setTrayCollapsed]=useState(restored.trayCollapsed);
   const [marketTab,setMarketTab]=useState("all");
@@ -196,6 +198,7 @@ function ProtectedTools({identity,destination}) {
       &&Object.entries(filters.specs||{}).every(([key,selected])=>!selected.length||selected.includes(String(p.specs?.[key]??"")));
   });
   const materialSections=groupMaterialProducts(productCategories,filteredProducts);
+  const sortedMaterialGroups=rows=>sortMaterialGroups(groupMaterialFinishes(rows),{sort:materialSort,selection:finishSelection,priceFor:materialPrice,catalogue:seedProducts,locale});
   const specKeys=exploreCategory==="all"||allCatalogue?[]:[...new Set(facetProducts.flatMap(p=>Object.keys(p.specs||{})))].filter(k=>values(p=>p.specs?.[k]).length>1);
   const chooseMaterialCategory=id=>{setExploreCategory(id);};
   const facetChecks=(key,options,label=v=>v)=>options.map(v=><label className="material-filter-check" key={v}><input type="checkbox" checked={(filters[key]||[]).includes(v)} onChange={()=>toggleFacet(key,v)}/><span>{label(v)}</span></label>);
@@ -294,15 +297,15 @@ function ProtectedTools({identity,destination}) {
                 </div>
               </aside>
               <div className="material-filter-results">
-                <div className="material-result-count" aria-live="polite">{groupMaterialFinishes(filteredProducts).length} {fl("products","produits")} <span>/ {groupMaterialFinishes(facetProducts).length}</span></div>
+                <div className="material-results-toolbar"><div className="material-result-count" aria-live="polite">{groupMaterialFinishes(filteredProducts).length} {fl("products","produits")} <span>/ {groupMaterialFinishes(facetProducts).length}</span></div><label className="material-sort-control"><span>{t("Sort by")}</span><select aria-label={t("Sort by")} value={materialSort} onChange={e=>setMaterialSort(e.target.value)}>{MATERIAL_SORT_OPTIONS.map(o=><option key={o.id} value={o.id} disabled={o.disabled}>{t(o.label)}</option>)}</select></label></div>
             {fitOnly&&<div className="market-info"><Info size={16}/><span>{allActive.length?t("Early prototype: this only shows categories you don't own yet. Real compatibility checks (connectors, drivers, your stated needs) are not built."):t("Add equipment in My Studio first, so there is a setup to match. Until then this filter shows everything.")}</span></div>}
-            <div className="material-sections">{allCatalogue?<section className="material-category-section" data-category={ALL_MATERIAL_PRODUCTS} aria-label={t("All products")}><div className="product-grid">{groupMaterialFinishes(filteredProducts).map(productCard)}</div></section>:materialSections.map(({category,products:sectionProducts})=>
+            <div className="material-sections">{allCatalogue?<section className="material-category-section" data-category={ALL_MATERIAL_PRODUCTS} aria-label={t("All products")}><div className="product-grid">{sortedMaterialGroups(filteredProducts).map(productCard)}</div></section>:materialSections.map(({category,products:sectionProducts})=>
               <section className="material-category-section" key={category.id} data-category={category.id} aria-labelledby={"material-category-"+category.id}>
                 <header className="material-category-heading">
                   <h2 id={"material-category-"+category.id}>{category.name}</h2>
                   <span className="material-category-count">{groupMaterialFinishes(sectionProducts).length}</span>
                 </header>
-                <div className="product-grid">{groupMaterialFinishes(sectionProducts).map(productCard)}</div>
+                <div className="product-grid">{sortedMaterialGroups(sectionProducts).map(productCard)}</div>
               </section>)}</div>
             {!filteredProducts.length&&<div className="empty-state"><p>{exploreSaved&&!store.wishlist.length?t("Nothing saved yet. Use the heart on any product to keep it here."):t("No matching products. You can always add equipment manually in My Studio.")}</p></div>}
             <p className="catalogue-note material-price-disclaimer"><Info size={14}/> {t("Prices in EUR for mainland France: seller observations, not a live or exhaustive market comparison. New products only. Delivery costs, taxes where applicable, and availability must be confirmed with the seller.")}</p>
