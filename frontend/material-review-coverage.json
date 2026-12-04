@@ -3,7 +3,7 @@
   "scope": "Catalogue coverage snapshot; not an exhaustive survey of every retailer. No confirmed rating does not imply no reviews exist. Professional tests are not user ratings.",
   "total": 205,
   "userRated": 173,
-  "professionalReviewed": 72,
+  "professionalReviewed": 74,
   "withEither": 189,
   "products": [
     {
@@ -1125,7 +1125,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/cranborne_audio_500r8.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.mixonline.com/technology/reviews/cranborne-audio-500r8"
+      ]
     },
     {
       "id": "rode-rodecaster-duo",
@@ -1584,7 +1586,9 @@
         "status": "sourced",
         "source": "https://www.thomann.de/be/pmc_result_6.htm"
       },
-      "professionalTests": []
+      "professionalTests": [
+        "https://www.soundonsound.com/reviews/pmc-result6"
+      ]
     },
     {
       "id": "warm-audio-wa-47",
