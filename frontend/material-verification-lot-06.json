@@ -1,0 +1,135 @@
+{
+  "scope": "Focused search on 16 catalogue items without sourced ratings or tests; no new rating accepted, no claim of exhaustive absence. Plus two exact-model reviews and one award.",
+  "checkedAt": "2026-12-04",
+  "uncovered": [
+    {
+      "id": "genelec-unio-prm",
+      "url": "https://www.thomann.co.uk/genelec_unio_prm.htm",
+      "note": "Exact item 600859, cached page without rating. Third-party 4.5/5 from two reviews not corroborated by original retailer; purported Sound&Recording test inaccessible and snippet describes loudspeakers rather than the PRM kit. Forum feedback qualitative only.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-h715-reference",
+      "url": "https://www.soundonsound.com/news/h715-reference-headphones-adam-audio",
+      "note": "Launch news, not an independent listening test.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "focusrite-klevgrand-altitude-harmony",
+      "url": "https://www.soundonsound.com/news/klevgrand-release-altitude-harmony",
+      "note": "Launch news; full Altitude plugin is not the Harmony edition.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-sub8-pro",
+      "url": "https://www.adam-audio.com/en/news/industry/introducing-the-sub8-pro-and-sub10-pro/",
+      "note": "Manufacturer launch; no independent hands-on test established for PRO version.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-sub10-pro",
+      "url": "https://djmag.com/tech/adam-audio-announces-sub8-pro-and-sub10-pro-subwoofers",
+      "note": "Announcement, not an independent measurement or listening test.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "focusrite-control-2",
+      "url": "https://apps.apple.com/fr/app/focusrite-control-2/id6479611881",
+      "note": "iOS companion ratings do not represent desktop MIDI/routing application; no rating transferred.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-control",
+      "url": "https://support.adam-audio.com/hc/en-gb/articles/15691623590930-Compatibility",
+      "note": "Manufacturer support documentation, not a test; predecessor A Control not interchangeable.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-a-series-satellite-bundle",
+      "url": "https://www.adam-audio.com/en/news/industry/a-series-immersive-bundles/",
+      "note": "Bundle-specific independent review not established; no subwoofer included, existing front speakers needed.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-a-series-complete-bundle",
+      "url": "https://eu.adam-audio.com/products/a-series-complete-bundle",
+      "note": "Indexed shop shows zero reviews. Eleven monitors without subwoofer; no score inherited from individual monitors.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "adam-a-series-professional-bundle",
+      "url": "https://eu.adam-audio.com/products/a-series-professional-bundle",
+      "note": "Indexed shop shows zero reviews. Eleven monitors without subwoofer; A8H award not awarded to bundle.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "pulsar-audio-digitape",
+      "url": "https://tutoriels-mao.com/articles/digitape-pulsar-audio-plugin-saturation-bande-gratuit",
+      "note": "Editorial overview gives expected performance from specifications; does not establish firsthand testing.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "kazrog-vac-rac-tsl",
+      "url": "https://www.2point0.fr/magazine-kazrog-vac-rac-tsl-compresseur-opto-tubes.html",
+      "note": "Article explicitly says not yet tested in session; video mirror not verified.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "hedd-type-40-xtd",
+      "url": "https://tapeop.com/reviews/gear/175/type-40-mains-monitor-speakers",
+      "note": "Main tested without XTD; incidental listening to system with XTD not equivalent to separate XTD review.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "nugen-vislm-3",
+      "url": "https://soundbounty.com/en/vislm-review/",
+      "note": "Spec-based rating, not firsthand test; exact v3 scope not established.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "image-line-fl-studio-2026-producer-edition",
+      "url": "https://indieartiststack.com/reviews/fl-studio-review-2026",
+      "note": "Page inaccessible; exact build and hands-on evidence not confirmed.",
+      "status": "no_confirmed_rating_or_test"
+    },
+    {
+      "id": "wavebone-headquarter-woodgrain",
+      "url": "https://www.thomann.de/de/wavebone_headquarter_woodgrain_desk.htm",
+      "note": "Exact article 617625; review counts visible for other finishes only. Cached assembled weight 68 kg conflicts with previous 73.3 kg; both marked uncertain.",
+      "status": "no_confirmed_rating_or_test"
+    }
+  ],
+  "accepted": [
+    {
+      "id": "pmc-result6",
+      "url": "https://www.soundonsound.com/reviews/pmc-result6",
+      "type": "editorial"
+    },
+    {
+      "id": "cranborne-audio-500r8",
+      "url": "https://www.mixonline.com/technology/reviews/cranborne-audio-500r8",
+      "type": "editorial"
+    },
+    {
+      "id": "kali-in8-v2",
+      "url": "https://fr.audiofanzine.com/enceinte-active/kali-audio/in-8-2nd-wave/editorial/tests/test-des-kali-in8-2nd-wave.html",
+      "type": "award",
+      "note": "Innovation 2022, editorial 9/10 not customer rating."
+    }
+  ],
+  "excludedAdditional": [
+    {
+      "id": "yamaha-dm3",
+      "url": "https://www.soundonsound.com/reviews/yamaha-dm3",
+      "note": "Review unit DM3 Standard (DM3S), catalogue model DM3 with Dante; do not transfer exact-model verdict."
+    }
+  ],
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 74,
+    "withSummary": 40,
+    "userRated": 173,
+    "withEither": 189,
+    "uncovered": 16
+  }
+}
