@@ -9,12 +9,12 @@ export default function PageHero({kicker, title, accent, text, foot = [], varian
       <div className={"page-hero-art art-" + variant} aria-hidden="true"/>
       <div className="page-hero-shade" aria-hidden="true"/>
       <div className="page-hero-copy">
-        <span className="hero-kicker">{kicker}</span>
+        {kicker&&<span className="hero-kicker">{kicker}</span>}
         <h1>{title}{accent&&<><br/><em>{accent}</em></>}</h1>
-        <p>{text}</p>
+        {text&&<p>{text}</p>}
         {children}
       </div>
-      <div className="premium-hero-foot">{foot.map(f => <span key={f}>{f}</span>)}</div>
+      {foot.length>0&&<div className="premium-hero-foot">{foot.map(f => <span key={f}>{f}</span>)}</div>}
     </section>
   );
 }
