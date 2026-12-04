@@ -276,7 +276,9 @@ try{
   await sort.selectOption('newest');
   assert.equal(await accountPage.locator('.product-card').count(),originalIds.length);
   const reviewData=JSON.parse(reviewFileRead(new URL('../src/material-reviews.json',import.meta.url),'utf8'));
-  for(const mode of ['popular','rating','reviews']){
+  assert.equal(await sort.locator('option[value="popular"]').count(),0);
+  assert.equal(await sort.locator('option[value="reviews"]').count(),1);
+  for(const mode of ['rating','reviews']){
     await sort.selectOption(mode);
     const ids=await cardIds();
     assert.equal(ids.length,originalIds.length);
