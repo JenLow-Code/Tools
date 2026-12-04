@@ -1561,5 +1561,95 @@
     "method": "indexed",
     "snapshotAge": "1.3 years",
     "evidence": "Product-specific published user aggregate: 5/5; 4 reviews. Indexed source."
+  },
+  "qsc-touchmix16": {
+    "rating": 4.6,
+    "count": 11,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/console-numerique/qsc/touchmix-16/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 11 reviews. Indexed snapshot."
+  },
+  "nektar-impact-lx88-plus": {
+    "rating": 4.6,
+    "count": 22,
+    "seller": "Digitec",
+    "url": "https://www.digitec.ch/fr/s1/product/nektar-impact-lx88-clavier-controleur-midi-6668534",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Exact product user-rating source: 4.6/5, 22 reviews. Indexed snapshot."
+  },
+  "soundcraft-signature-22-mtk": {
+    "rating": 4.6,
+    "count": 7,
+    "seller": "Audiofanzine",
+    "url": "https://fr.audiofanzine.com/console-fw-usb-mlan/soundcraft/signature-22-mtk/avis/",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 7 reviews. Indexed snapshot."
+  },
+  "akai-professional-mpd226": {
+    "rating": 4.6,
+    "count": 8,
+    "seller": "Bax Music",
+    "url": "https://www.bax-shop.co.uk/midi-studio-controllers/akai-professional-mpd226-usb-midi-controller",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "5 months",
+    "evidence": "Exact product user-rating source: 4.6/5, 8 reviews. Indexed snapshot."
+  },
+  "thomann-studio-table-xl-mkii-black": {
+    "rating": 3,
+    "count": 1,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.com/thomann_studio_table_xl_mkii_black.htm?type=quickSearch",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 week",
+    "evidence": "Exact product user-rating source: 3/5, 1 reviews. Indexed snapshot."
+  },
+  "tascam-dr-40xp": {
+    "rating": 4.3,
+    "count": 10,
+    "seller": "Thomann",
+    "url": "https://www.thomannmusic.com/tascam_dr_40xp.htm?type=manufacturer",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "1 month",
+    "evidence": "Exact product user-rating source: 4.3/5, 10 reviews. Indexed snapshot."
+  },
+  "rme-adi-2-4-pro-se": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Music Store",
+    "url": "https://www.musicstore.com/en_OT/EUR/RME-ADI-2-4-Pro-SE/art-REC0016205-000",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "4 months",
+    "evidence": "Exact product user-rating source: 5/5, 4 reviews. Indexed snapshot."
+  },
+  "genelec-8361a": {
+    "rating": 5,
+    "count": 4,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/8361AP--genelec-8361a-3-way-coaxial-powered-studio-monitor/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 5/5, 4 reviews. Indexed snapshot."
+  },
+  "avid-pro-tools-studio": {
+    "rating": 4.3,
+    "count": 20,
+    "seller": "Sweetwater",
+    "url": "https://www.sweetwater.com/store/detail/PTStudio--avid-pro-tools-studio-perpetual-license/reviews",
+    "checkedAt": "2026-12-04",
+    "method": "indexed",
+    "snapshotAge": "3 months",
+    "evidence": "Exact product user-rating source: 4.3/5, 20 reviews. Indexed snapshot."
   }
 }
