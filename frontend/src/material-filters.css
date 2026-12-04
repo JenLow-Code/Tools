@@ -56,3 +56,16 @@
 .material-finish-options .material-finish-swatch[aria-pressed="true"]{box-shadow:0 0 0 2px #2f6c9a}
 .material-finish-options .material-finish-swatch:focus-visible{outline:2px solid #2f6c9a;outline-offset:4px}
 .material-finish-label{font-size:12px;color:#516676}
+
+/* The search remains readable while only the category grid scales. */
+.material-home-search{display:flex;align-items:stretch;gap:10px;width:min(680px,100%);margin:0 auto 22px;padding:0 12px;box-sizing:border-box}
+.material-home-search .search-input{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:1px solid #cbd7e0;background:#fff;padding:0 13px;color:#2f6c9a}
+.material-home-search input{width:100%;min-width:0;border:0;background:transparent;font:inherit;min-height:44px;outline:none;color:#253849}
+.material-home-search .search-input:focus-within{outline:2px solid #2f6c9a;outline-offset:2px}
+.material-home-search>button{border:1px solid #2f6c9a;background:#2f6c9a;color:#fff;font:600 13px Manrope,sans-serif;padding:0 16px;cursor:pointer}
+.material-home-search>button:hover{background:#245879}
+.material-home-search>button:focus-visible{outline:2px solid #2f6c9a;outline-offset:3px}
+.material-category-entry .material-all-art{width:clamp(112px,9vw,180px);aspect-ratio:1200/984;display:grid;place-items:center;flex:none}
+@media(max-width:1150px){.material-category-entry .material-all-art{width:128px}}
+@media(max-width:600px){.material-category-entry .material-all-art{width:116px}.material-home-search{gap:6px;padding:0 4px}.material-home-search>button{padding:0 10px;font-size:12px}}
+@media(min-width:1151px) and (prefers-reduced-motion:no-preference){.page-equipment:has(>.material-category-home)>.page-hero{min-height:min(var(--hero-h),max(340px,calc(100svh - 460px)))}}
