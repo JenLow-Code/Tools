@@ -1,0 +1,124 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Ten microphone technical dossiers, three independent reviews and one distinction; targeted evidence, not full catalogue certification.",
+  "technicalChecks": [
+    {
+      "id": "neumann-tlm-102",
+      "url": "https://www.neumann.com/en-gb/products/microphones/tlm-102",
+      "status": "direct_page"
+    },
+    {
+      "id": "neumann-tlm103",
+      "url": "https://www.neumann.com/en-us/products/microphones/tlm-103?variant=008430",
+      "status": "direct_page"
+    },
+    {
+      "id": "neumann-u87-ai",
+      "url": "https://www.neumann.com/fr-fr/products/microphones/u-87-ai",
+      "status": "direct_page"
+    },
+    {
+      "id": "electro-voice-re20",
+      "url": "https://products.electrovoice.com/emea/en/re20",
+      "status": "direct_page"
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "url": "https://austrian.audio/product/oc818/",
+      "status": "direct_page"
+    },
+    {
+      "id": "lewitt-pure-tube",
+      "url": "https://www.lewitt-audio.com/fr/microphones/lct-recording/pure-tube",
+      "status": "direct_page"
+    },
+    {
+      "id": "royer-r-121",
+      "url": "https://royerlabs.com/pdf/cutsheets/R-121cutsheet.pdf",
+      "status": "pdf_page_2_visually_checked"
+    },
+    {
+      "id": "rode-nt1-signature",
+      "url": "https://rode.com/en-us/products/nt1-signature-series",
+      "status": "direct_page"
+    },
+    {
+      "id": "akg-c414-xlii",
+      "url": "https://global.akg.com/3059X00060.html",
+      "status": "indexed_excerpt"
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "url": "https://rode.com/fr-fr/products/m5",
+      "status": "indexed_spec_table"
+    }
+  ],
+  "limitations": [
+    {
+      "id": "royer-r-121",
+      "note": "2019 datasheet table explicitly says 135 dB at 20 Hz whereas introduction says 30 Hz; table retained with date. Current indexed product page 160 dB at 1 kHz is a different frequency and not a substitute. https://www.royerlabs.com/r-121 direct access failed."
+    },
+    {
+      "id": "austrian-audio-oc818",
+      "note": "Manufacturer page and PDF differ on hypercardioid/supercardioid and depth 35/36 mm; not added. 148/158 dB figures shown without explicit condition, no invented pad association. PDF screenshot inaccessible, HTML table used."
+    },
+    {
+      "id": "electro-voice-re20",
+      "note": "EMEA exact product page gives 1.5 mV/Pa at 1 kHz open circuit; another indexed manufacturer catalogue gives 1.8 mV/Pa. EMEA value explicitly labeled, discrepancy not resolved."
+    },
+    {
+      "id": "akg-c414-xlii",
+      "note": "Direct page blocked, only indexed sensitivity and attenuator values retained; XLS or matched-pair data not transferred."
+    },
+    {
+      "id": "rode-m5-matched-pair",
+      "note": "Product HTML accessible but dynamic technical table absent from direct extraction; indexed values explicitly labeled."
+    },
+    {
+      "id": "rode-nt1-signature",
+      "note": "Only directly accessible capsule and accessories added; digital 5th generation not substituted."
+    },
+    {
+      "id": "warm-audio-wa-47",
+      "note": "Manufacturer direct access failed, no new data."
+    },
+    {
+      "id": "audio-technica-at4040",
+      "note": "Not updated in this lot."
+    }
+  ],
+  "editorialChecks": [
+    {
+      "id": "neumann-tlm-102",
+      "url": "https://www.musicradar.com/reviews/neumann-tlm-102-review",
+      "status": "direct_page"
+    },
+    {
+      "id": "rode-nt1-signature",
+      "url": "https://www.musicradar.com/reviews/rode-nt1-signature-review",
+      "status": "direct_page"
+    },
+    {
+      "id": "royer-r-121",
+      "url": "https://fr.audiofanzine.com/microphone-ruban/royer-labs/r-121/editorial/tests/test-du-micro-royerlabs-r121.html",
+      "status": "direct_page"
+    }
+  ],
+  "award": {
+    "id": "royer-r-121",
+    "publisher": "Audiofanzine",
+    "year": 2025,
+    "category": "Valeur sûre",
+    "url": "https://fr.audiofanzine.com/microphone-ruban/royer-labs/r-121/editorial/tests/test-du-micro-royerlabs-r121.html",
+    "note": "Editorial 9/10 not transferred as customer score."
+  },
+  "coverage": {
+    "total": 205,
+    "professionalReviewed": 89,
+    "withSummary": 56,
+    "withEither": 189,
+    "userRated": 173,
+    "prices": 192,
+    "awards": 13
+  }
+}
