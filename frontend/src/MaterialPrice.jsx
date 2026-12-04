@@ -3,9 +3,9 @@ import {ArrowUpRight} from "lucide-react";
 import {materialPrice,displayPrice,isPriceStale} from "./material-prices.js";
 import {useT} from "./i18n.jsx";
 const UNIT={single:"per unit",pair:"per pair",bundle:"per bundle",license:"per license"};
-export default function MaterialPrice({product}) {
+export default function MaterialPrice({product,observation}) {
   const {t,locale}=useT();
-  const offer=materialPrice(product.id);
+  const offer=observation||materialPrice(product.id);
   if (!offer) return null;
   const stale=isPriceStale(offer);
   const indexed=offer.reviewMethod==="direct_page_indexed";
