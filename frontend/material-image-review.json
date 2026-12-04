@@ -325,56 +325,6 @@
     "approvalNote": "Founder accepted all 64 visuals."
   },
   {
-    "id": "mackie-cr3-x",
-    "source": "mackie-cr3-x.jpg",
-    "status": "candidate_reviewed",
-    "method": "existing or automatic alpha",
-    "issue": "",
-    "sha256": "61923d7870ec85f15240becd86b61f0668ff6d1ed34e36e31d1ccffa8f66ede8",
-    "original_sha256": "cc2c90083251d4afcf8180e08445e55a2389df2af4935e7b6506b04b8d66d152",
-    "source_sha256": "cc2c90083251d4afcf8180e08445e55a2389df2af4935e7b6506b04b8d66d152",
-    "output_sha256": "61923d7870ec85f15240becd86b61f0668ff6d1ed34e36e31d1ccffa8f66ede8",
-    "standard": "material-v1",
-    "width": 1200,
-    "height": 984,
-    "occupancy": 0.7558,
-    "source_catalogue": {
-      "url": "https://www.mackie.ru/upload/iblock/765/mcotts9vepievoky3c7m4mpmh2gk8x6h/A102942_186215_1.jpg",
-      "page": "https://www.mackie.ru/catalog/2-studiya/mackie-cr3-x/"
-    },
-    "technical_check": "passed",
-    "review": "approved",
-    "brand": "Mackie",
-    "model": "CR3-X",
-    "reviewer": "JenLow founder — 2026-12-01",
-    "approvalNote": "Founder accepted all 64 visuals."
-  },
-  {
-    "id": "jbl-305p-mkii",
-    "source": "jbl-305p-mkii.webp",
-    "status": "candidate_reviewed",
-    "method": "automatic mask with manual advertising badge removal",
-    "issue": "",
-    "sha256": "76b42ff8b87aea80172e9fa376719e870eb4ab0b715b2baf7ab10e885f411b6e",
-    "original_sha256": "0e8d28c48bb5eca2d90136375e9234316b388e8745dd9ccf8a80b94a2e3f0533",
-    "source_sha256": "0e8d28c48bb5eca2d90136375e9234316b388e8745dd9ccf8a80b94a2e3f0533",
-    "output_sha256": "76b42ff8b87aea80172e9fa376719e870eb4ab0b715b2baf7ab10e885f411b6e",
-    "standard": "material-v1",
-    "width": 1200,
-    "height": 984,
-    "occupancy": 0.751,
-    "source_catalogue": {
-      "url": "https://adn.harmanpro.com/productattachment/9285/product_attachment/x_large-f9022152dabe3804e140c2299e7249f3.webp",
-      "page": "https://jblpro.com/en-US/products/305p-mkii.html"
-    },
-    "technical_check": "passed",
-    "review": "approved",
-    "brand": "JBL",
-    "model": "305P MkII",
-    "reviewer": "JenLow founder — 2026-12-01",
-    "approvalNote": "Founder accepted all 64 visuals."
-  },
-  {
     "id": "kali-lp6-v2",
     "source": "kali-lp6-v2.webp",
     "status": "candidate_reviewed",
