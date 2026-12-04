@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import {priceSeries,consecutiveSegments} from "../src/material-price-history.js";
+import {priceSeries,consecutiveSegments} from "../src/material-price-history-utils.js";
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),"utf8"));
 const seed=read("../src/seed.json"), prices=read("../src/material-prices.json"),history=read("../src/material-price-history.json"), candidates=read("../material-price-candidates.json");
 test("all active IDs have a history and collection registry, no retired entries",()=>{
