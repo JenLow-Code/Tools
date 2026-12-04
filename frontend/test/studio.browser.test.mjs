@@ -436,8 +436,30 @@ try{
   await accountPage.locator('.product-photo').first().click();
   assert.match(await accountPage.locator('.pd-media img').getAttribute('src'),/^\/assets\/material-normalized\//);
   assert.equal(await accountPage.locator('.pd-body .material-buy-link').count(),1);
+  const dialog=accountPage.locator('.product-modal');
+  for(const [width,height,ratio,vertical] of [[1702,896,.74,.90],[1440,1000,.74,.90],[1024,768,.90,.90],[390,844,.96,.98]]){
+    await accountPage.setViewportSize({width,height});
+    const geometry=await dialog.evaluate(el=>{
+      const r=el.getBoundingClientRect(),body=el.querySelector('.modal-body'),head=el.querySelector('.modal-head');
+      return {width:r.width,height:r.height,left:r.left,right:r.right,bodyWidth:body.clientWidth,scrollWidth:body.scrollWidth,headTop:head.getBoundingClientRect().top,bodyHeight:body.clientHeight,scrollHeight:body.scrollHeight};
+    });
+    assert.ok(Math.abs(geometry.width-width*ratio)<3,JSON.stringify(geometry));
+    assert.ok(Math.abs(geometry.height-height*vertical)<3,JSON.stringify(geometry));
+    assert.ok(geometry.left>=0&&geometry.right<=width+1);
+    assert.ok(geometry.scrollWidth<=geometry.bodyWidth+1,'no horizontal scroll in product detail');
+    assert.ok(geometry.bodyHeight>0);
+    for(const id of ['pd-overview','pd-offers','pd-history','pd-editorial','pd-specifications','pd-documentation'])assert.equal(await dialog.locator('#'+id).count(),1,id);
+    await dialog.locator('.modal-body').evaluate(el=>{el.scrollTop=el.scrollHeight;});
+    assert.ok(Math.abs(await dialog.locator('.modal-head').evaluate(el=>el.getBoundingClientRect().top)-geometry.headTop)<1,'header stays visible while body scrolls');
+    await dialog.locator('.modal-body').evaluate(el=>{el.scrollTop=0;});
+  }
+  await accountPage.setViewportSize({width:1440,height:1000});
+  await dialog.locator('.modal-head button').focus();
+  await accountPage.keyboard.press('Shift+Tab');
+  assert.ok(await dialog.evaluate(el=>el.contains(document.activeElement)),'keyboard focus remains in product dialog');
   await accountPage.keyboard.press('Escape');
-  if(await accountPage.locator('.pd-media').count())await accountPage.locator('.modal-head button').click();
+  await dialog.waitFor({state:'detached'});
+  assert.ok(await accountPage.locator('.product-photo').first().evaluate(el=>document.activeElement===el),'closing restores the product trigger focus');
   await accountPage.locator('.product-card .compare-pick').nth(0).click();
   await accountPage.locator('.product-card .compare-pick').nth(1).click();
   await accountPage.locator('.compare-submit').click();
