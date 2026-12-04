@@ -357,7 +357,7 @@ function ProtectedTools({identity,destination}) {
           </aside>}
         </div>}
 
-        {page==="news"&&<NewsPage notify={notify} identity={identity}/>}
+        {page==="news"&&<NewsPage notify={notify} identity={identity} productIds={new Set(materialProducts.map(p=>p.id))} onOpenProduct={id=>setModal({type:"product",id})}/>}
 
         {page==="market"&&<div className="page-market">
           <PageHero
